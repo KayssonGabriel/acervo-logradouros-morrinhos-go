@@ -417,7 +417,10 @@
       "referencia": "2009-12-11", "numero": "2.585", "artigo": "1º", "pagina": 1,
       "bairro": "Setor Cordeiro / Irinéia de Freitas Chaves", "anterior": null, "atribuido": "Rua José Elias Borges",
       "trecho": "Acesso à AABB entre as avenidas Coronel Fernando Barbosa e Antônio Firmo de Freitas",
-      "nota": "O mesmo nome tem registros postais em mais de um bairro. O alcance postal do trecho descrito no ato requer conferência."
+      "vinculo_postal": {"cep": "75652-322", "bairro": "Setor Cordeiro", "nome": "Rua José Elias Borges"},
+      "data_publicacao": "2009-12-15",
+      "vigencia_desde": "2009-12-15",
+      "nota_ato": "A folha 0134 do IBGE mostra a Rua José Elias Borges entre a Avenida Coronel Fernando Barbosa e a Avenida F (Firmo Antônio de Freitas), junto à área da AABB. A lista municipal de dezembro de 2025 e os Correios registram o CEP 75652-322 para a rua no Setor Cordeiro. O vínculo refere-se à ficha postal do Setor Cordeiro. O portão do clube segue a confirmar. A certidão registra a afixação em 15/12/2009, data de início da vigência pelo art. 3º."
     },
     {
       "id": "lei-2450-2008",
