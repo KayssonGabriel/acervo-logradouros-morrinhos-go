@@ -154,6 +154,14 @@
       "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1, 2],
       "abrangencia": "complementar",
       "nota": "Resultados individuais do Busca CEP transcritos de capturas recebidas e conferidas em 30/11/2026. A data da consulta não aparece nas imagens."
+    },
+    {
+      "id": "correios-busca-rua-215-20261130",
+      "arquivo": "fontes/ceps/correios-2026-11-30-rua-215.csv",
+      "url": "https://buscacepinter.correios.com.br/app/endereco/index.php",
+      "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1],
+      "abrangencia": "complementar",
+      "nota": "Resultado individual do Busca CEP transcrito de captura recebida e conferida em 30/11/2026. A data da consulta não aparece na imagem."
     }
   ],
   "atos": [
@@ -1602,7 +1610,7 @@
           "cep": "75654-066"
         }
       ],
-      "nota_ato": "A cópia assinada do art. 1º registra Dr. Jorivê Guarany Costa para a Rua 215 do Setor Aeroporto. As listas municipais de novembro de 2024 e janeiro de 2025 usam Rua Jorivê Guarani Costa. A edição de dezembro de 2025 e a consulta arquivada dos Correios usam Rua 215 para o mesmo CEP. O art. 2º autoriza a comunicação da mudança aos órgãos citados na lei.",
+      "nota_ato": "A cópia assinada do art. 1º registra Dr. Jorivê Guarany Costa para a Rua 215 do Setor Aeroporto. As listas municipais de novembro de 2024 e janeiro de 2025 usam Rua Jorivê Guarani Costa. A edição de dezembro de 2025 e o resultado individual dos Correios conferido em 30/11/2026 usam Rua 215 para o mesmo CEP. O art. 2º autoriza a comunicação da mudança aos órgãos citados na lei.",
       "tipo_alteracao": "Alteração de denominação"
     },
     {

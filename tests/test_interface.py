@@ -99,10 +99,11 @@ class TestInterface(unittest.TestCase):
         self.assertGreater(primeira['total'], len(primeira['resultados']))
         self.assertNotEqual(primeira['resultados'][0]['trecho_id'], segunda['resultados'][0]['trecho_id'])
 
-    def test_avenidas_preservam_o_nome_retornado_e_as_listas_municipais(self):
-        for cep, bairro, nome in (
-            ('75654-120', 'Setor Aeroporto', 'Avenida 101'),
-            ('75654-206', 'Vila Santos Dumont', 'Avenida Janhyme Vilela'),
+    def test_consultas_individuais_preservam_o_nome_retornado_e_as_listas_municipais(self):
+        for cep, bairro, nome, nome_na_lista in (
+            ('75654-120', 'Setor Aeroporto', 'Avenida 101', 'Avenida Jaime Vilela'),
+            ('75654-206', 'Vila Santos Dumont', 'Avenida Janhyme Vilela', 'Avenida Jaime Vilela'),
+            ('75654-066', 'Setor Aeroporto', 'Rua 215', 'Rua 215'),
         ):
             with self.subTest(cep=cep):
                 trecho, = self.ler_json('/api/consulta', q=cep)['resultados']
@@ -110,7 +111,8 @@ class TestInterface(unittest.TestCase):
                 self.assertTrue(trecho['nome_postal_nos_correios'])
                 fontes = trecho['observacoes_postais']
                 self.assertEqual(fontes[0]['nome_original'], nome)
-                self.assertTrue(any(fonte['nome_original'] == 'Avenida Jaime Vilela'
+                self.assertEqual(fontes[0]['referencia'], '2026-11-30')
+                self.assertTrue(any(fonte['nome_original'] == nome_na_lista
                                     and fonte['referencia'] == '2025-12-09' for fonte in fontes))
 
     def test_filtros_de_pendencia_funcionam_sem_nome_e_com_bairro(self):

@@ -24,6 +24,10 @@ As capturas recebidas em 30/11/2026 mostram um resultado por CEP. A data da cons
 | Setor Aeroporto | 75654-120 | Avenida 101 |
 | Vila Santos Dumont | 75654-206 | Avenida Janhyme Vilela |
 
+### Consulta individual da Rua 215 conferida em 30/11/2026
+
+A captura do Busca CEP mostra **Rua 215, Setor Aeroporto, Morrinhos/GO, CEP 75654-066**. O resultado coincide com a lista municipal de dezembro de 2025 e com a consulta arquivada de 25/11/2026. A denominação da Lei nº 790/1988 e as grafias documentadas permanecem pesquisáveis na mesma ficha. A data da consulta não aparece na captura. [Resultado transcrito](fontes/ceps/correios-2026-11-30-rua-215.csv) · [Lei nº 790/1988](fontes/leis/lei-790-1988.pdf)
+
 Os 13 CEPs municipais não localizados compreendem os 12 casos de Vila Santos Dumont e a Rua Dimas Vítor Souza no Setor Cordeiro. Cada um teve consulta individual pelo CEP. O resultado da busca pelo nome ou bairro foi arquivado quando disponível. A atualização de limites, bairros e eventual substituição dos números exige cadastro ou comunicação oficial que identifique o mesmo trecho. [Resultados por bairro](REVISAO-LEIS.md#conferência-postal-de-vila-santos-dumont-em-25112026)
 
 ## Fichas históricas e trechos sem CEP vinculado
