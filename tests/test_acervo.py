@@ -59,6 +59,7 @@ class TestAcervo(unittest.TestCase):
             'lei-1503-1997': '75650-126', 'lei-165-1974': '75650-034',
             'lei-2759-2011': '75654-108', 'lei-1344-1995': '75654-332',
             'lei-84-1966': '75650-016', 'lei-29-1971': '75650-016',
+            'lei-2067-2004': '75650-140',
         }
         with closing(sqlite3.connect(self.banco)) as db:
             for ato, cep in esperados.items():
@@ -68,8 +69,12 @@ class TestAcervo(unittest.TestCase):
             self.assertEqual(db.execute('''SELECT DISTINCT nome_original FROM observacao_postal_v1
                 WHERE trecho_canonico_id = (SELECT trecho_id FROM ato_nome WHERE id = 'lei-1503-1997')
                 ORDER BY nome_original''').fetchall(), [('Rua Bom Retiro',), ('Rua X',)])
-            self.assertIsNone(db.execute('''SELECT c.cep_publicado FROM ato_nome a
-                JOIN consulta_v1 c USING (trecho_id) WHERE a.id = 'lei-2067-2004' ''').fetchone()[0])
+
+        centro, = self.consultar('Avenida Beira Lago')
+        self.assertEqual((centro['bairro'], centro['cep_publicado']), ('Centro', '75650-140'))
+        venezuela, = self.consultar('75650-161')
+        self.assertEqual(venezuela['bairro'], 'Jardim Venezuela')
+        self.assertEqual(venezuela['historico_nomes'], [])
 
     def test_busca_ceps_anteriores_e_preserva_trechos_sem_substituto(self):
         pares = {

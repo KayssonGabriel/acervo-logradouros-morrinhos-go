@@ -16,7 +16,7 @@ As 60 novas ocorrências correspondem a 56 trechos distintos. Foram criados 21 i
 
 ## Pendências prioritárias
 
-- **Avenida Dante Costa.** A denominação e a data de afixação estão documentadas pela Lei nº 2.067/2004 e por sua certidão. Os Correios identificam dois trechos postais da avenida, no Centro (75650-140) e no Jardim Venezuela (75650-161). Para vincular a antiga Avenida Beira Lago a cada trecho, falta uma planta ou ficha cadastral que situe os limites da avenida descrita em 2004 em relação às quadras desses bairros. O art. 1º menciona o acesso ao Jardim Venezuela. [Lei nº 2.067/2004, p. 1](fontes/leis/lei-2067-2004.pdf#page=1) · [Consulta consolidada dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv)
+- **Avenida Dante Costa.** A Lei nº 2.067/2004 deu o nome Avenida Dante Costa à antiga Avenida Beira Lago. O trecho junto ao Lago das Araras, no Centro, foi associado à ficha do CEP 75650-140. O vínculo da lei com a ficha do Jardim Venezuela, CEP 75650-161, permanece a confirmar. [PDF assinado da Prefeitura](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9b6e976a1dba217994384e794dd9177f.pdf#page=1) · [Conferência do trecho](CONFERENCIA-CEPS.md#avenida-beira-lago--avenida-dante-costa)
 - **Avenida J, Setor Oeste.** A Lei nº 27/1971 atribui o nome Alfredo Lopes de Morais. A nº 121/1973 delimita a Avenida Cel. Fernando Barbosa entre a residência do DERGO e Vila Bela. A nº 561/1984 revoga a nº 121 e denomina o trecho Avenida Genoveva Rezende Carneiro. A planta original é necessária para identificar a extensão comum à lei de 1971. A nº 545/1984 trata da antiga Avenida 250. A Lei nº 2.991/2013 localiza a pista Pedro Carlota de Azevedo na Avenida Genoveva, da Praça do Maçom à Avenida Dr. Gumercindo Otero. [Lei nº 2.991/2013](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.991-Nome-de-pista-de-caminhada.-Pedro-Carlota-de-Azevedo.pdf)
 - **Avenida A e Rua São Miguel.** As leis nº 84/1966 e nº 29/1971 identificam a Avenida A do loteamento do Setor Oeste. A nº 95/1973 toma por objeto a Rua São Miguel e cita a revogação da Lei nº 19/1966. Para esclarecer a relação com a homenagem a Evaristo Frauzino, faltam a íntegra da nº 19 e a planta. Os anos anteriores a 1991 estão fora da série digital localizada na Câmara. [Índice de anos](https://leis.morrinhos.go.leg.br/api/leis/anos)
 
@@ -703,13 +703,13 @@ Documentos do inventário 36.
 
 ### Lei nº 2.067, de 30/03/2004
 
-Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-2067-2004.pdf#page=1) · [Ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/1192/lei-2067-2004)
+Alteração de denominação. Art. 1º, p. 1. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1716) · [PDF assinado da Prefeitura](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9b6e976a1dba217994384e794dd9177f.pdf#page=1) · [Ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/1192/lei-2067-2004)
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Novo | Avenida Beira Lago | Avenida Dante Costa | Avenida recém-construída de acesso aos setores Morro da Saudade, Jardim Venezuela, Jardim Romano, Genoveva Alves e Parque Ecológico | CEP a confirmar |
+| Novo | Avenida Beira Lago | Avenida Dante Costa | Avenida recém-construída de acesso aos setores Morro da Saudade, Jardim Venezuela, Jardim Romano, Genoveva Alves e Parque Ecológico | Centro (75650-140), no trecho junto ao lago. Jardim Venezuela (75650-161), vínculo com a lei a confirmar |
 
-A lei descreve os acessos. Os Correios registram Avenida Dante Costa no Centro (75650-140) e no Jardim Venezuela (75650-161). A relação de endereços do XVII EREGEO da UEG situa o nº 225 no Centro, em frente ao Lago das Araras. Faltam os limites da avenida recém-construída em 2004 para identificar quais quadras dos dois trechos postais receberam a denominação. A certidão manuscrita na página 1 registra a afixação em 14/04/2004. A vigência teve início nessa data, conforme o art. 3º. A ficha da Câmara indica 30/03/2004 para a publicação, data que também consta no cabeçalho do ato. [Relação de endereços da UEG](https://www.eventos.ueg.br/publico/95/download_arquivo)
+A certidão manuscrita na página 1 registra a afixação em 14/04/2004, início da vigência conforme o art. 3º. A ficha da Câmara indica 30/03/2004 para a publicação, data do cabeçalho do ato. [Conferência do trecho](CONFERENCIA-CEPS.md#avenida-beira-lago--avenida-dante-costa)
 
 Documentos do inventário 39.
 
