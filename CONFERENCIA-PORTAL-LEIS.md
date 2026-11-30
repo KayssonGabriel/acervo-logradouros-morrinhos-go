@@ -55,6 +55,37 @@ O Pregão Presencial nº 11/2021 corrobora o uso municipal de Praça do Estudant
 | [805/1988](fontes/leis/lei-805-1988.pdf#page=1) | Rua 214 | Rua João Ferreira Macedo | Alteração de denominação |
 
 
+## Pesquisa de publicação em jornais e arquivos públicos
+
+Pesquisa iniciada em 27/11/2026 e consolidada em 30/11/2026. As 34 leis de 1960 a 1988 continuam com as **datas de publicação em aberto**. A notícia localizada documenta o uso de dois nomes em 1981. As cópias dos atos, com seus artigos e denominações, estão no [quadro de atos de 1960 a 1988](#atos-de-1960-a-1988).
+
+### Ocorrência de época
+
+A reportagem do *Diário da Manhã* de **17/07/1981**, p. 13 do PDF, relata a inauguração da pavimentação da Avenida Alfredo Lopes e a inauguração da Avenida Jahyme Afonso Vilela, em Morrinhos. O jornal registra o uso de formas dos nomes atribuídos nas Leis nº **27/1971** e nº **405/1980**. A matéria relata as obras e deixa em aberto a data de divulgação dos atos. O catálogo histórico guarda a URL, a data, a página e o SHA-256 da edição consultada. [Edição do *Diário da Manhã*](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/07/DIARIO_DA_MANHA_1981_07_17.pdf#page=13) · [Lei nº 27/1971](fontes/leis/lei-27-1971.pdf#page=1) · [Lei nº 405/1980](fontes/leis/lei-405-1980.pdf#page=1) · [Catálogo histórico](dados/pesquisa-historica.json)
+
+### Cobertura da pesquisa
+
+- **Diário Oficial do Estado de Goiás, portal da Agência Brasil Central.** Consultei **96 datas distintas** pelo calendário público. Usei as datas de referência das 34 leis e sete datas alternativas documentais (06/12/1960, 20/12/1960, 24/10/1961, 10/02/1971, 22/12/1972, 10/04/1976, 23/04/1984), mais um e três dias após cada data. O portal retornou «Edição não existente!» em todas as consultas. Essa resposta descreve a disponibilidade no portal para o recorte pesquisado. [Diário Oficial do Estado de Goiás](https://www.diariooficial.abc.go.gov.br/)
+- **Hemeroteca Digital do IHGG.** O catálogo de *O Liberal*, de Morrinhos, mostrava apenas a edição de **20/08/1950**. A coleção intitulada *Diário Oficial*, de Goiânia, mostrava apenas **20/08/1946**. As duas edições antecedem os atos procurados. [*O Liberal*](https://hemeroteca.ihgg.org/publicacao.asp?PUB_IDEN=13) · [*Diário Oficial*](https://hemeroteca.ihgg.org/publicacao.asp?PUB_IDEN=65)
+- **Diário da Manhã no IHGG.** Além da edição de 17/07/1981, verifiquei exemplares nas datas do ato e nos dois dias de referência seguintes usados no levantamento estadual (+1 e +3) para as dez leis de 1980 a 1988. Ao todo, **20 PDFs somaram 647 páginas**. A triagem usou o texto extraído, termos de denominação, nomes de vias e o município. Foi aplicado OCR a **34 páginas** sem texto aproveitável, incluindo as edições de 09 e 10/12/1988. A notícia de 1981 foi conferida na página digitalizada. A triagem depende da legibilidade das imagens e da qualidade do reconhecimento de texto. [Catálogo do *Diário da Manhã*](https://hemeroteca.ihgg.org/publicacao.asp?PUB_IDEN=102)
+- **Biblioteca Nacional.** A busca web pelas coleções indexadas da Hemeroteca Digital, combinando Morrinhos com nomes de logradouros e homenageados, retornou ocorrências fora das datas dos atos, como um edital de 1920 que menciona Saturnino Sebastião de Azeredo no exercício da magistratura. Essas ocorrências identificam pessoas. As páginas da publicação das leis seguem por localizar. [Hemeroteca Digital Brasileira](https://www.gov.br/bn/pt-br/central-de-conteudos/externos/hemeroteca-digital) · [*Correio Official*, 27/11/1920](https://hemeroteca-pdf.bn.gov.br/167487/per167487_1920_00299.pdf)
+- **Inventários públicos.** A UEG documenta a digitalização de *O Liberal* no Projeto Centro de Memória de Morrinhos e a organização de material da década de 1960. O Arquivo Histórico Estadual de Goiás registra fundos municipais e uma hemeroteca em microfilmes e CDs. Um trabalho acadêmico da UFG identifica livros de atas de 1947 a 1960 guardados pela Câmara de Morrinhos. Esses inventários orientam a localização dos exemplares e dos livros quando a edição digital está indisponível. Uma ata pode confirmar a aprovação do ato. Para datar a publicação, é necessária a edição que publicou o texto, a anotação de registro ou a certidão que ateste o ato de publicação. [Projeto Centro de Memória da UEG](https://www.anais.ueg.br/index.php/cepe/article/download/4926/2793) · [Arquivo Histórico Estadual](https://goias.gov.br/cultura/arquivo-historico/) · [Pesquisa da UFG sobre o acervo da Câmara](https://publica.ciar.ufg.br/projetos/xconepec/artigos/11.html)
+
+### Edições do Diário da Manhã por lei
+
+| Lei | PDF acessível e submetido à triagem | Data sem PDF disponível no endereço consultado |
+| --- | --- | --- |
+| 405/1980 | — | 06/11/1980, 07/11/1980, 09/11/1980 |
+| 471/1982 | [05/08/1982](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1982/08/DIARIO_DA_MANHA_1982_08_05.pdf), [06/08/1982](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1982/08/DIARIO_DA_MANHA_1982_08_06.pdf), [08/08/1982](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1982/08/DIARIO_DA_MANHA_1982_08_08.pdf) | — |
+| 481/1982 | [09/11/1982](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1982/11/DIARIO_DA_MANHA_1982_11_09.pdf), [11/11/1982](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1982/11/DIARIO_DA_MANHA_1982_11_11.pdf) | 08/11/1982 |
+| 500/1983 | [12/05/1983](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/05/DIARIO_DA_MANHA_1983_05_12.pdf), [13/05/1983](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/05/DIARIO_DA_MANHA_1983_05_13.pdf), [15/05/1983](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/05/DIARIO_DA_MANHA_1983_05_15.pdf) | — |
+| 506/1983 | [04/08/1983](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/08/DIARIO_DA_MANHA_1983_08_04.pdf), [05/08/1983](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/08/DIARIO_DA_MANHA_1983_08_05.pdf), [07/08/1983](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1983/08/DIARIO_DA_MANHA_1983_08_07.pdf) | — |
+| 521/1984 | [08/03/1984](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1984/03/DIARIO_DA_MANHA_1984_03_08.pdf), [09/03/1984](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1984/03/DIARIO_DA_MANHA_1984_03_09.pdf), [11/03/1984](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1984/03/DIARIO_DA_MANHA_1984_03_11.pdf) | — |
+| 545/1984 | — | 07/08/1984, 08/08/1984, 10/08/1984 |
+| 561/1984 | — | 03/10/1984, 04/10/1984, 06/10/1984 |
+| 790/1988 | [20/10/1988](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1988/10/DIARIO_DA_MANHA_1988_10_20.pdf), [21/10/1988](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1988/10/DIARIO_DA_MANHA_1988_10_21.pdf), [23/10/1988](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1988/10/DIARIO_DA_MANHA_1988_10_23.pdf) | — |
+| 805/1988 | [09/12/1988](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1988/12/DIARIO_DA_MANHA_1988_12_09.pdf), [10/12/1988](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1988/12/DIARIO_DA_MANHA_1988_12_10.pdf) | 12/12/1988 |
+
 ## Revisão das cópias assinadas em 27/11/2026
 
 O quadro desta etapa registra a situação antes da conferência dos [exemplares assinados da Câmara](#cópias-assinadas-da-câmara-e-atos-anteriores-a-1991).

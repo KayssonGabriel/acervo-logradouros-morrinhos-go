@@ -29,6 +29,14 @@
       "sha256": "70be150fa5f213bd57ba4c604669419cf5444e0641ecb797af21104ef8b9dc1d"
     },
     {
+      "id": "diario-da-manha-1981-07-17", "arquivo": "diario-da-manha-1981-07-17.pdf",
+      "url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/07/DIARIO_DA_MANHA_1981_07_17.pdf",
+      "titulo": "Diário da Manhã, reportagem sobre inaugurações em Morrinhos",
+      "publicacao": "1981-07-17", "tipo": "jornal de época", "paginas": [13, 13],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "df53b8fc2beff7ccdbe3d516663722ddda1240eacee9384857caf73eb232d004"
+    },
+    {
       "id": "meira-2017", "arquivo": "meira-2017.pdf",
       "url": "https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf",
       "titulo": "Ideias de progresso e modernização: projetos de (re)urbanização de Morrinhos (1950–1970), de Júlio Cesar Meira",
