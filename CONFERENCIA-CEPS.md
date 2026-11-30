@@ -582,3 +582,76 @@ O cruzamento das 91 fichas então pendentes incluiu o nome atual e os nomes ante
 ### Praça 08 de Março, vinculada pelo nome anterior
 
 O art. 1º da Lei nº 2.154/2005 identifica expressamente a Praça III do Setor Oeste como Praça 08 de Março. A lista municipal de dezembro de 2025 e os Correios registram Praça III no mesmo bairro e no CEP **75650-060**. Os dois nomes levam à mesma ficha. A certidão de afixação do ato tem a data em branco. Com esse vínculo, restam **90 fichas sem CEP vinculado ao trecho da lei**. [PDF assinado da Prefeitura](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/eed3345ce46f48d4c6c9b35ded9b4950.pdf#page=1) · [Lista municipal de dezembro de 2025, p. 18](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=18) · [Resultado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L149)
+
+## Auditoria dos CEPs de Morrinhos/GO em 30/11/2026
+
+A pesquisa geral, com limite de 1.000 resultados, permitiu arquivar 738 endereços distintos de Morrinhos/GO. A leitura das consultas complementares acrescentou 312, totalizando 1.050 CEPs únicos. O cruzamento usou esse conjunto arquivado em 25/11/2026 e oito resultados de consultas individuais transcritos de capturas conferidas em 30/11/2026. Esses resultados acrescentam ou confirmam grafias para CEPs que já estavam no conjunto. A página oficial da Prefeitura continua apontando para as listas integrais de 09/12/2025 e o boletim de outubro. A auditoria usou a base pública do commit `c9d52cd`. [Busca geral arquivada](fontes/ceps/correios-2026-11-25-municipio.csv) · [Consolidado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv) · [Página oficial da Prefeitura](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/)
+
+| Comparação por CEP | Resultado |
+| --- | --- |
+| Lista municipal integral de dezembro | 1.021 CEPs. Desses, 1.008 aparecem no arquivo dos Correios e 13 tiveram busca individual sem resultado na revisão original. |
+| CEPs retornados pelos Correios e ausentes da lista de dezembro | 42. Dois já aparecem no buscador por consultas complementares arquivadas, o 75654-332 e o 75654-350, ambos na Vila Santos Dumont II. |
+| Buscador da base pública | 1.022 CEPs exibidos. Desses, 1.010 aparecem no arquivo dos Correios e 12 continuam com referência municipal e confirmação postal pendente. O 75654-216 da lista municipal fica fora da busca. |
+| CEPs dos Correios ausentes do buscador | 40. São 38 de logradouros ou acessos e dois de serviços postais. Quatorze dos 38 são da Vila Santos Dumont II. |
+
+A comparação de nome e bairro foi feita após igualar caixa, acentos, pontuação e abreviações usuais. Entre a lista municipal e os resultados dos Correios, oito CEPs têm diferença de atribuição, denominação ou grafia além dessa normalização. Em cinco deles, o buscador já apresenta o nome postal observado. Nas três ocorrências abaixo, a comparação ainda encontra a forma municipal no campo postal do buscador.
+
+| CEP | Forma publicada pela Prefeitura | Resultado dos Correios | Situação |
+| --- | --- | --- | --- |
+| 75652-000 | Rua Osvaldo R de Souza | Rua Osvaldo Rodrigues dos Santos | Divergência de sobrenome no Setor Professor Olyntho Cândido. [Resultado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L839) |
+| 75652-200 | Morro Manoel Mendonça | Rua Manoel Mendonça | Mesmo CEP e bairro. A diferença está no tipo de logradouro no Setor Cristo Redentor. [Resultado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L816) |
+| 75654-394 | Rua Joaquina Alves Coutinho | Rua Joaquina Alves Coutino | Variação de grafia já documentada no Arca de Noé. [Conferência](#grafias-em-arca-de-noé-e-vila-santos-dumont) |
+
+### Ligações encontradas para pesquisa
+
+- Os 12 CEPs de Vila Santos Dumont que ficaram sem resultado têm nomes correspondentes na Vila Santos Dumont II. Por exemplo, a Avenida A do registro municipal 75654-214 aparece na II Etapa com 75654-322. A correspondência entre as faces ou quadras de cada registro ainda precisa ser comprovada. [Tabela dos 12 pares](REVISAO-LEIS.md#conferência-postal-de-vila-santos-dumont-em-25112026)
+- A Rua Dimas Vítor Souza tem o CEP 75652-330 no Setor Cordeiro na lista municipal. A busca arquivada localizou a rua de mesmo nome no Setor Aeroporto II com 75652-367. Falta demonstrar a ligação entre os dois trechos. [Lista municipal, p. 15](Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=15) · [Resultado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L599)
+- Para a Avenida Professor José do Nascimento, os Correios registram também o 75650-023 no Setor Oeste. O vínculo já comprovado no acervo está na ficha de Vila Nunes, CEP 75650-014. A observação do Setor Oeste permite investigar a extensão do ato. [Resultados dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L119-L120)
+- O cruzamento dos nomes legais e anteriores das 90 fichas em aberto com os 40 CEPs ausentes do buscador reforçou a pesquisa da Avenida Dante Costa (75650-161 no Jardim Venezuela) e da Rua GA-15A (75656-483 no Jardim Vera Cruz). Ambos os CEPs estão entre os 40 da tabela abaixo. O vínculo com o trecho de cada lei permanece em aberto. [Revisão por ficha](#vínculos-que-continuam-em-aberto)
+
+A cobertura desta revisão corresponde aos documentos e resultados arquivados. O portal público dos Correios orienta o uso do Busca CEP para consultas individuais e indica o e-DNE para outras finalidades. Uma edição do e-DNE permitiria uma conferência integral atualizada por município. [Orientação do Busca CEP](https://buscacepinter.correios.com.br/app/veja_tambem/sobre/index.php) · [Guia de Endereçamento dos Correios](https://www.correios.com.br/enviar/precisa-de-ajuda/guia-de-enderecamento/guia-de-enderecamento)
+
+### CEPs dos Correios ausentes do buscador
+
+| CEP | Nome nos Correios | Bairro | Fonte |
+| --- | --- | --- | --- |
+| 75650-023 | Avenida Professor José do Nascimento | Setor Oeste | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L119) |
+| 75650-161 | Avenida Dante Costa | Jardim Venezuela | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L71) |
+| 75650-197 | Rua 23 | São Francisco de Assis | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L307) |
+| 75650-205 | Rua Domingos Ricardo de Souza | São Francisco de Assis | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L605) |
+| 75650-293 | Rua 12 | Jardim América | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L207) |
+| 75650-732 | Avenida Perimetral | Vila Santa Rosa | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L117) |
+| 75650-734 | Rua Sergipe | Vila Santa Rosa | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L923) |
+| 75650-959 | Clique e Retire dos Correios | Centro | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L602) |
+| 75650-970 | Agência dos Correios | Centro | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L603) |
+| 75652-071 | Alameda Jonas Inocêncio de Oliveira | Setor José Jesuíno Filho | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L9) |
+| 75652-325 | Rua 29 | Setor Cordeiro | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L324) |
+| 75652-354 | Rua Professor José Cândido | Setor Cordeiro | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L869) |
+| 75652-367 | Rua Dimas Vítor Souza | Setor Aeroporto II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L599) |
+| 75652-467 | Rua Eurico Coelho Cruvinel | Jardim Portugal | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L622) |
+| 75654-079 | Rua 22-A | Setor Aeroporto | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L304) |
+| 75654-320 | Rua 213 | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L297) |
+| 75654-322 | Avenida A | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L30) |
+| 75654-324 | Avenida 101A | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L20) |
+| 75654-326 | Rua I | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L721) |
+| 75654-328 | Avenida Tenente Santana | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L136) |
+| 75654-330 | Avenida B | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L46) |
+| 75654-334 | Rua J | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L733) |
+| 75654-336 | Avenida 102 | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L25) |
+| 75654-338 | Rua K | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L791) |
+| 75654-340 | Rua F | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L630) |
+| 75654-342 | Rua G | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L660) |
+| 75654-344 | Rua E | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L615) |
+| 75654-346 | Rua L | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L794) |
+| 75654-348 | Rua D | Vila Santos Dumont II | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L583) |
+| 75654-522 | Avenida Coronel Fernando Barbosa | Reserva Atenas | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L56) |
+| 75654-530 | Avenida Coronel Fernando Barbosa | Lugar Denominado Aldeia | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L54) |
+| 75654-601 | Rua Sargento Neir Garcia dos Santos | Jardim Santa Terezinha I | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L917) |
+| 75654-741 | Via Primária | Distrito Agroindustrial de Morrinhos | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L1018) |
+| 75654-743 | Via Secundária 07 | Distrito Agroindustrial de Morrinhos | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L1024) |
+| 75654-747 | Via Secundária 05 | Distrito Agroindustrial de Morrinhos | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L1023) |
+| 75654-748 | Via Secundária 08 | Distrito Agroindustrial de Morrinhos | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L1025) |
+| 75656-059 | Passagem De Pedestres | Jardim Romano | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L145) |
+| 75656-340 | Estrada Do Café | Jardim Cerrado | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L139) |
+| 75656-483 | Rua GA-15A | Jardim Vera Cruz | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L670) |
+| 75656-485 | Avenida Perimetral | Jardim Vera Cruz | [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L114) |
