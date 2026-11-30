@@ -344,12 +344,15 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/824fc9abb8e598e763c13de5f8d9a5ad.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2007-03-02", "numero": "2.295", "artigo": "1º", "pagina": 1,
+      "data_publicacao": "2007-03-07",
+      "vigencia_desde": "2007-03-07",
       "bairro": "Setor Monte Verde", "anterior": "Avenida Central", "atribuido": "Padre Kleibe França Ribeiro",
       "trecho": "Entre as ruas MV 01 e MV 02",
       "vinculo_postal": {"cep": "75652-396", "bairro": "Conjunto Residencial Monte Verde", "nome": "Avenida Padre Kleibe França Ribeiro"},
       "registros_postais_anteriores": [
         {"cep": "75652-396", "bairro": "Conjunto Habitacional Monte Verde", "nome": "Avenida Central"}
-      ]
+      ],
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 07/03/2007. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2585-2009",
@@ -651,6 +654,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9ec9079ea0d5122e64a32af79fe77792.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2014-08-22",
+      "data_publicacao": "2014-08-29",
+      "vigencia_desde": "2014-08-29",
       "numero": "3.066",
       "artigo": "1º",
       "pagina": 1,
@@ -658,7 +663,8 @@
       "anterior": "Avenida Perimetral",
       "atribuido": "Avenida Presidente Getúlio Vargas",
       "trecho": "Entre a Avenida do Trabalhador e a Estrada do Café",
-      "nota": "A lei não especifica o bairro. A equivalência postal depende de localizar o trecho."
+      "nota": "A lei não especifica o bairro. A equivalência postal depende de localizar o trecho.",
+      "nota_ato": "A lei não especifica o bairro. A equivalência postal depende de localizar o trecho. A certidão na página 1 registra publicação no sítio eletrônico da Associação Goiana dos Municípios em 29/08/2014. O art. 4º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2311-2007",
@@ -667,13 +673,16 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/bccca3f1207edacbc7d25d9e338caa2c.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2007-03-23",
+      "data_publicacao": "2007-03-26",
+      "vigencia_desde": "2007-03-26",
       "numero": "2.311",
       "artigo": "1º",
       "pagina": 1,
       "bairro": "Setor Aeroporto",
       "anterior": "Rua 210",
       "atribuido": "Reverendo Tipple",
-      "trecho_ato": "lei-1448-1996"
+      "trecho_ato": "lei-1448-1996",
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 26/03/2007. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2822-2011",
@@ -709,6 +718,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2d5497084e507d19c942d4becdd543b4.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2009-05-22",
+      "data_publicacao": "2009-05-25",
+      "vigencia_desde": "2009-05-25",
       "numero": "2.517",
       "artigo": "1º",
       "pagina": 1,
@@ -719,7 +730,8 @@
         "cep": "75650-030",
         "bairro": "Setor Oeste",
         "nome": "Rua Geraldo Santana"
-      }
+      },
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 25/05/2009. O art. 3º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2756-2011",
@@ -728,6 +740,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/51e9862b7c51b05c84831a9196dbc4b0.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2011-04-28",
+      "data_publicacao": "2011-05-05",
+      "vigencia_desde": "2011-05-05",
       "numero": "2.756",
       "artigo": "1º",
       "pagina": 1,
@@ -739,7 +753,8 @@
         "cep": "75650-058",
         "bairro": "Setor Oeste",
         "nome": "Rua Pastor Belino Gonçalves Damaceno"
-      }
+      },
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 05/05/2011. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2793-2011",
@@ -841,6 +856,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c5a59ef859b5da3b2436631b44629a02.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2011-08-18",
+      "data_publicacao": "2011-08-24",
+      "vigencia_desde": "2011-08-24",
       "numero": "2.804",
       "artigo": "1º",
       "pagina": 1,
@@ -851,7 +868,8 @@
         "cep": "75654-090",
         "bairro": "Setor Aeroporto",
         "nome": "Rua Vereador Luiz Santiago"
-      }
+      },
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 24/08/2011. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2823-2011",
@@ -860,6 +878,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/63b3d91054adccff7c8ea685fde37cad.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2011-10-17",
+      "data_publicacao": "2011-10-25",
+      "vigencia_desde": "2011-10-25",
       "numero": "2.823",
       "artigo": "1º",
       "pagina": 1,
@@ -877,7 +897,8 @@
           "bairro": "Jardim América",
           "nome": "Rua 15"
         }
-      ]
+      ],
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 25/10/2011. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2292-2007",
@@ -934,6 +955,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b5f9390fda1c427a025269909bc9861d.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2005-08-19",
+      "data_publicacao": "2005-08-23",
+      "vigencia_desde": "2005-08-23",
       "numero": "2.179",
       "artigo": "1º",
       "pagina": 1,
@@ -945,7 +968,8 @@
         "cep": "75654-104",
         "bairro": "Setor Aeroporto",
         "nome": "Avenida Professor Frauzino Sobrinho"
-      }
+      },
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 23/08/2005. O art. 3º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2759-2011",
@@ -954,6 +978,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2c9ba8229fa85f38340645760290ccb3.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2011-04-29",
+      "data_publicacao": "2011-05-05",
+      "vigencia_desde": "2011-05-05",
       "numero": "2.759",
       "artigo": "1º",
       "pagina": 1,
@@ -963,7 +989,7 @@
       "trecho": "Em frente ao quartel da 10ª CIPM",
       "vinculo_postal": {"nome": "Avenida Soldado PM Adonai do Carmo Oliveira", "bairro": "Setor Aeroporto", "cep": "75654-108"},
       "nota": "A lista postal tem Avenida Soldado PM Adonai do Carmo Oliveira. O tipo da via e o alcance do trecho ainda precisam de conferência.",
-      "nota_ato": "A Saneago situa a 10ª CIPM na Avenida 101-A, nº 904, Setor Aeroporto. A lei identifica a 101-A pelo quartel e pelo bairro. A ficha dos Correios emprega o tipo Avenida. O vínculo abrange o trecho da lei no Setor Aeroporto."
+      "nota_ato": "A Saneago situa a 10ª CIPM na Avenida 101-A, nº 904, Setor Aeroporto. A lei identifica a 101-A pelo quartel e pelo bairro. A ficha dos Correios emprega o tipo Avenida. O vínculo abrange o trecho da lei no Setor Aeroporto. A certidão na página 1 registra publicação por afixação no placar do Município em 05/05/2011. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2792-2011",
@@ -2704,13 +2730,16 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a64a15dfbe7861f3727a994f9aa9749f.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2012-11-23",
+      "data_publicacao": "2012-11-29",
+      "vigencia_desde": "2012-11-29",
       "numero": "2.920",
       "artigo": "1º",
       "pagina": 1,
       "bairro": "Residencial Monte Verde",
       "anterior": "Avenida MV-02",
       "atribuido": "Avenida Chiquinho Canedo",
-      "tipo_alteracao": "Alteração de denominação"
+      "tipo_alteracao": "Alteração de denominação",
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 29/11/2012. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-2991-2013",
@@ -3157,13 +3186,16 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/375e8b9112be4b6f3599c9d31c788fed.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2024-05-14",
+      "data_publicacao": "2024-05-23",
+      "vigencia_desde": "2024-05-23",
       "numero": "4.005",
       "artigo": "1º",
       "pagina": 1,
       "bairro": "Setor Jardim América",
       "anterior": "Rua 14",
       "atribuido": "Rua Fábio Tavares",
-      "tipo_alteracao": "Alteração de denominação"
+      "tipo_alteracao": "Alteração de denominação",
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 23/05/2024. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-4034-2024",
@@ -3288,6 +3320,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f98b107cd57ac67e7b900a0af4a57172.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2025-04-03",
+      "data_publicacao": "2025-04-04",
+      "vigencia_desde": "2025-04-04",
       "numero": "4.126",
       "artigo": "1º",
       "pagina": 1,
@@ -3296,7 +3330,8 @@
       "atribuido": "Rua 101-A",
       "tipo_alteracao": "Alteração de denominação",
       "trecho": "O art. 3º revoga a Lei nº 2.759/2011.",
-      "trecho_ato": "lei-2759-2011"
+      "trecho_ato": "lei-2759-2011",
+      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 04/04/2025. O art. 2º estabelece vigência na data da publicação."
     },
     {
       "id": "lei-4288-2026",

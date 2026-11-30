@@ -1,5 +1,7 @@
 # Histórico de nomes de logradouros de Morrinhos (GO)
 
+O [relatório de fontes legislativas](CONFERENCIA-PORTAL-LEIS.md#publicação-e-vigência-de-outras-ruas-e-avenidas) reúne as datas de publicação e vigência conferidas nas certidões em 30/11/2026.
+
 Os exemplares assinados da Prefeitura e as pendências por lei estão no [relatório de fontes legislativas](CONFERENCIA-PORTAL-LEIS.md#revisão-das-cópias-assinadas-em-27112026).
 
 Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrinhos, Goiás. A coluna de nome anterior registra a denominação citada em cada ato. Quando houver várias mudanças, as fontes datadas permitem localizar o nome mais antigo documentado. O CEP reflete a fonte postal indicada.
@@ -24,7 +26,7 @@ O art. 1º atribui à Rua 210 do Setor Aeroporto o nome Rua José Alves de Toled
 
 ### Lei nº 2.295, de 2 de março de 2007
 
-O art. 1º altera o nome da Avenida Central para Padre Kleibe França Ribeiro no trecho do Setor Monte Verde delimitado pelas ruas MV 01 e MV 02. O art. 2º estabelece vigência na data da publicação. A data efetiva da publicação está a conferir. [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/824fc9abb8e598e763c13de5f8d9a5ad.pdf#page=1) · [Cópia local](fontes/leis/lei-2295-2007.pdf)
+O art. 1º altera o nome da Avenida Central para Padre Kleibe França Ribeiro no trecho do Setor Monte Verde delimitado pelas ruas MV 01 e MV 02. A certidão registra publicação por afixação em 07/03/2007, data da vigência pelo art. 2º. [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/824fc9abb8e598e763c13de5f8d9a5ad.pdf#page=1) · [Cópia local](fontes/leis/lei-2295-2007.pdf)
 
 A lista postal de 09/12/2025 registra Avenida Padre Kleibe França Ribeiro, Conjunto Residencial Monte Verde, CEP 75652-396. Conferência direta no Busca CEP pendente. [Lista por bairro, página 2](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=2)
 
@@ -38,11 +40,11 @@ A lista postal de 09/12/2025 registra Rua Juvercina Cipriana da Silva, Jardim Am
 
 ### Lei nº 3.066, de 22 de agosto de 2014
 
-O art. 1º atribui o nome Avenida Presidente Getúlio Vargas ao trecho da Avenida Perimetral entre a Avenida do Trabalhador e a Estrada do Café. O ato identifica os limites do trecho. A correspondência com os registros postais permanece em pesquisa. [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9ec9079ea0d5122e64a32af79fe77792.pdf#page=1) · [Cópia local](fontes/leis/lei-3066-2014.pdf)
+O art. 1º atribui o nome Avenida Presidente Getúlio Vargas ao trecho da Avenida Perimetral entre a Avenida do Trabalhador e a Estrada do Café. A certidão registra publicação no sítio eletrônico da AGM em 29/08/2014, data da vigência pelo art. 4º. A correspondência com os registros postais permanece em pesquisa. [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9ec9079ea0d5122e64a32af79fe77792.pdf#page=1) · [Cópia local](fontes/leis/lei-3066-2014.pdf)
 
 ## Lote de pesquisa de 24/11/2026
 
-No **Setor Aeroporto**, três leis identificam a **Rua 210**. Em 1996 aparece Rua José Alves de Toledo Neto. A Lei nº 2.311/2007 atribui Reverendo Tipple e a Lei nº 2.822/2011 usa Reverendo Archibald Tipple. A de 2011 cita a Lei nº 2.310, cujo PDF publicado trata da Fundação Betuel. Essa divergência permanece no histórico. A lista municipal de dezembro de 2025 registra **Rua Reverendo Archibald Tipple, CEP 75654-064**, no Setor Aeroporto. [Lei nº 1.448/1996](fontes/leis/lei-1448-1996.pdf) · [Lei nº 2.311/2007](fontes/leis/lei-2311-2007.pdf) · [Lei nº 2.822/2011](fontes/leis/lei-2822-2011.pdf) · [Lei nº 2.310/2007 citada no ato](fontes/leis/lei-2310-2007.pdf) · [Lista postal, p. 14](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=14)
+No **Setor Aeroporto**, três leis identificam a **Rua 210**. Em 1996 aparece Rua José Alves de Toledo Neto. A Lei nº 2.311/2007 atribui Reverendo Tipple e teve publicação por afixação e início de vigência em 26/03/2007. A Lei nº 2.822/2011 usa Reverendo Archibald Tipple. A de 2011 cita a Lei nº 2.310, cujo PDF publicado trata da Fundação Betuel. Essa divergência permanece no histórico. A lista municipal de dezembro de 2025 registra **Rua Reverendo Archibald Tipple, CEP 75654-064**, no Setor Aeroporto. [Lei nº 1.448/1996](fontes/leis/lei-1448-1996.pdf) · [Lei nº 2.311/2007](fontes/leis/lei-2311-2007.pdf) · [Lei nº 2.822/2011](fontes/leis/lei-2822-2011.pdf) · [Lei nº 2.310/2007 citada no ato](fontes/leis/lei-2310-2007.pdf) · [Lista postal, p. 14](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=14)
 
 Os atos da tabela estão arquivados com o art. 1º. A coluna de CEP registra os dados da lista por bairro de 09/12/2025. A conferência direta nos Correios permanece pendente. [Lista postal por bairro](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf)
 
