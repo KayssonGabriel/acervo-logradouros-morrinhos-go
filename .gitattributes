@@ -1,0 +1,8 @@
+# As fontes importadas precisam conservar os bytes registrados no SQLite.
+fontes/ceps/correios-2026-11-25-consolidado.csv text eol=crlf
+fontes/ceps/correios-2026-11-25-vila-santos-dumont.csv text eol=crlf
+fontes/ceps/correios-2026-11-30-anel-viario-e-ruas.csv text eol=lf
+fontes/ceps/correios-2026-11-30-avenidas.csv text eol=lf
+fontes/ceps/correios-2026-11-30-rancho-alegre.csv text eol=lf
+fontes/ceps/correios-2026-11-30-rua-215.csv text eol=lf
+fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv text eol=crlf
