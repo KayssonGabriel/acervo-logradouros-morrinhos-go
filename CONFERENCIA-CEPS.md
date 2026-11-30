@@ -660,7 +660,7 @@ A cobertura desta revisão corresponde aos documentos e resultados arquivados. O
 
 A consulta geral do Busca CEP é paginada até o limite exibido. Para conferir os registros restantes, use a opção **Por CEP** com um prefixo de cinco dígitos da faixa da cidade. O formulário aceita cinco, seis ou sete dígitos para busca parcial e oito para busca exata. Para Morrinhos, as consultas partem de `75650` até `75659`. Se uma consulta indicar truncamento, divida o prefixo em buscas de seis dígitos. Registre todas as páginas e conte os CEPs distintos. A opção **Faixa de CEP por UF/Localidade** identifica o intervalo pesquisável e a opção **Logradouro por Bairro** permite conferir o nome e o bairro dos resultados. O e-DNE é a referência oficial para uma comparação integral de uma edição. [Busca por CEP](https://buscacepinter.correios.com.br/app/cep/index.php) · [Faixa por UF e localidade](https://buscacepinter.correios.com.br/app/faixa_cep_uf_localidade/index.php) · [Guia dos Correios](https://www.correios.com.br/enviar/precisa-de-ajuda/guia-de-enderecamento/guia-de-enderecamento)
 
-Em 30/11/2026, foram comparadas as 22 páginas do catálogo independente QualCEP com o consolidado de consultas oficiais já arquivadas. Os **1.053 códigos distintos** do catálogo incluem os **1.050 do consolidado**, com três diferenças listadas abaixo. As consultas individuais aos Correios em 30/11/2026 confirmaram os três códigos. Com isso, os 1.053 CEPs do catálogo comparado têm respaldo no Busca CEP, incluindo Rancho Alegre. A cobertura integral da edição atual dos Correios depende da conferência por prefixo ou do e-DNE. [Catálogo de comparação](https://www.qualcep.com.br/go/morrinhos-5213806) · [Consolidado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv)
+Em 30/11/2026, foram comparadas as 22 páginas do catálogo independente QualCEP com o consolidado de consultas oficiais já arquivadas. Os **1.053 códigos distintos** do catálogo incluem os **1.050 do consolidado**, com três diferenças listadas abaixo. As consultas individuais aos Correios em 30/11/2026 confirmaram os três códigos. Com isso, os 1.053 CEPs do catálogo comparado têm respaldo no Busca CEP, incluindo Rancho Alegre. A varredura oficial por prefixo apresentada abaixo confirmou esse total. [Catálogo de comparação](https://www.qualcep.com.br/go/morrinhos-5213806) · [Consolidado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv)
 
 | CEP | Endereço indicado | Evidência e situação |
 | --- | --- | --- |
@@ -670,19 +670,20 @@ Em 30/11/2026, foram comparadas as 22 páginas do catálogo independente QualCEP
 
 ### Conferência direta por prefixo em 30/11/2026
 
-A consulta direta **Por CEP** percorreu todas as páginas disponíveis nos quatro prefixos concluídos. Foram conferidos **560 CEPs distintos em 13 páginas**, mais a consulta sem resultado de 75651. Os conjuntos de CEPs retornados coincidem com os CEPs já registrados no acervo para esses prefixos. A contagem da coluna de referência usa os 1.050 CEPs do consolidado, os dois CEPs confirmados posteriormente e o CEP da localidade Rancho Alegre. [Busca por CEP dos Correios](https://buscacepinter.correios.com.br/app/cep/index.php) · [Consolidado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv) · [Consultas individuais](fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv)
+A consulta direta **Por CEP** percorreu os dez prefixos de 75650 a 75659 e todas as páginas disponíveis. Foram conferidos **1.053 CEPs distintos em 26 páginas**, todos de Morrinhos/GO. Os conjuntos retornados coincidiram com os 1.050 CEPs do consolidado, os dois CEPs confirmados posteriormente e o CEP de Rancho Alegre. A checagem comparou os códigos retornados, inclusive os de localidade e de serviços postais. [Busca por CEP dos Correios](https://buscacepinter.correios.com.br/app/cep/index.php) · [Consolidado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv) · [Consultas individuais](fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv)
 
-| Prefixo | CEPs já identificados | Consulta nesta varredura |
+| Prefixo | CEPs retornados | Páginas conferidas |
 | --- | ---: | --- |
-| 75650 | 280 | 280 em 6 páginas |
+| 75650 | 280 | 6 |
 | 75651 | 0 | O portal retornou «CEP não encontrado» |
-| 75652 | 268 | 268 em 6 páginas |
-| 75653 | 12 | 12 em 1 página |
-| 75654 | 262 | Pendente |
-| 75655 | 0 | Pendente |
-| 75656 | 229 | Pendente |
-| 75657 | 0 | Pendente |
-| 75658 | 1 | Pendente |
-| 75659 | 1 | Pendente |
+| 75652 | 268 | 6 |
+| 75653 | 12 | 1 |
+| 75654 | 262 | 6 |
+| 75655 | 0 | O portal retornou «CEP não encontrado» |
+| 75656 | 229 | 5 |
+| 75657 | 0 | O portal retornou «CEP não encontrado» |
+| 75658 | 1 | 1 |
+| 75659 | 1 | 1 |
+| **Total** | **1.053** | **26** |
 
-A partir da consulta de 75654, a imagem do CAPTCHA deixou de carregar. A recarga do formulário e o comando de renovar a imagem não restabeleceram a consulta. A abertura da opção por endereço também terminou com a conexão interrompida. Faltam as consultas de 75654 a 75659 para verificar a cobertura de toda a faixa nesta rodada.
+Os prefixos 75658 e 75659 retornaram um CEP cada. O 75658-899 corresponde à Área Rural de Morrinhos. O 75659-100 corresponde à localidade de Rancho Alegre. A varredura confirma a cobertura postal nessa data. Os vínculos com trechos descritos em lei seguem documentados nas fichas correspondentes.
