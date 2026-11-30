@@ -439,7 +439,8 @@
       "anterior": null,
       "atribuido": "Avenida Darcy Chaves",
       "trecho": "Da bifurcação da Avenida Dante Costa, junto ao Lago Municipal, até a captação de água da Saneago",
-      "nota_ato": "A certidão da página 1 registra publicação por afixação em 25/08/2008. O art. 2º estabelece vigência nessa data. A Prefeitura documenta o acesso ao Portal do Lago pela avenida. A cobertura postal do trecho até a captação da Saneago continua em aberto."
+      "vinculo_postal": {"cep": "75656-022", "bairro": "Residencial Portal do Lago", "nome": "Avenida Darcy Chaves"},
+      "nota_ato": "A certidão registra publicação por afixação em 25/08/2008, data de início da vigência pelo art. 2º. A planta municipal e a folha 0089 do IBGE mostram a avenida a partir da bifurcação com a Dante Costa, margeando o Lago Municipal pelo Portal do Lago. Nesse percurso, o CNEFE registra faces da avenida no Portal do Lago e situa a captação da Saneago junto à Alameda das Orquídeas. O CEP 75656-022 identifica o trecho postal do Portal do Lago. A cobertura das fichas de Jardim Romano e Jardim Maria Estela dentro dos limites da lei segue em aberto."
     },
     {
       "id": "lei-2474-2008",
