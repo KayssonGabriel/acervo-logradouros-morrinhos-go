@@ -667,3 +667,22 @@ Em 30/11/2026, foram comparadas as 22 páginas do catálogo independente QualCEP
 | 75650-145 | Rua Luz e Caridade, Centro | A Lei nº 4.386/2026 denomina a via no Setor Central. Os Correios confirmaram o CEP para a rua no Centro em 30/11/2026. O buscador vincula o CEP à Lei nº 4.386/2026. [Resultado transcrito](fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv#L2) [Lei assinada](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5b1e25fa2da35133b322ccb343496e43.pdf) · [Catálogo, p. 2](https://www.qualcep.com.br/go/morrinhos-5213806?p=2) |
 | 75652-701 | Rua CP-7A, Cristina Park | A lista municipal de dezembro registra a Rua CP-7A em Cristina Park 2 com o CEP 75652-724. Os Correios confirmaram o CEP 75652-701 para a Rua CP-7A em Cristina Park em 30/11/2026. O buscador apresenta os dois bairros com seus próprios CEPs. [Resultado transcrito](fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv#L3) [Lista municipal por bairro](Morrinhos-09_12_2025_Ordem-de-Bairro.pdf) · [Catálogo, p. 11](https://www.qualcep.com.br/go/morrinhos-5213806?p=11) |
 | 75659-100 | Rancho Alegre, Morrinhos/GO | As consultas diretas de 25/11/2026 e 30/11/2026 confirmaram o CEP da localidade. O retorno identifica Rancho Alegre sem indicar CEP por rua. [Conferência anterior](#os-14-ceps-presentes-em-janeiro-e-ausentes-em-dezembro-de-2025) · [Catálogo, p. 22](https://www.qualcep.com.br/go/morrinhos-5213806?p=22) |
+
+### Conferência direta por prefixo em 30/11/2026
+
+A consulta direta **Por CEP** percorreu todas as páginas disponíveis nos quatro prefixos concluídos. Foram conferidos **560 CEPs distintos em 13 páginas**, mais a consulta sem resultado de 75651. Os conjuntos de CEPs retornados coincidem com os CEPs já registrados no acervo para esses prefixos. A contagem da coluna de referência usa os 1.050 CEPs do consolidado, os dois CEPs confirmados posteriormente e o CEP da localidade Rancho Alegre. [Busca por CEP dos Correios](https://buscacepinter.correios.com.br/app/cep/index.php) · [Consolidado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv) · [Consultas individuais](fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv)
+
+| Prefixo | CEPs já identificados | Consulta nesta varredura |
+| --- | ---: | --- |
+| 75650 | 280 | 280 em 6 páginas |
+| 75651 | 0 | O portal retornou «CEP não encontrado» |
+| 75652 | 268 | 268 em 6 páginas |
+| 75653 | 12 | 12 em 1 página |
+| 75654 | 262 | Pendente |
+| 75655 | 0 | Pendente |
+| 75656 | 229 | Pendente |
+| 75657 | 0 | Pendente |
+| 75658 | 1 | Pendente |
+| 75659 | 1 | Pendente |
+
+A partir da consulta de 75654, a imagem do CAPTCHA deixou de carregar. A recarga do formulário e o comando de renovar a imagem não restabeleceram a consulta. A abertura da opção por endereço também terminou com a conexão interrompida. Faltam as consultas de 75654 a 75659 para verificar a cobertura de toda a faixa nesta rodada.
