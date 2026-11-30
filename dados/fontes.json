@@ -2684,7 +2684,9 @@
       "bairro": "Setor Oeste",
       "anterior": "Praça III",
       "atribuido": "Praça 08 de Março",
-      "tipo_alteracao": "Alteração de denominação"
+      "tipo_alteracao": "Alteração de denominação",
+      "vinculo_postal": {"cep": "75650-060", "bairro": "Setor Oeste", "nome": "Praça III"},
+      "nota_ato": "O art. 1º identifica expressamente a Praça III do Setor Oeste. A lista municipal de dezembro de 2025 e o Busca CEP dos Correios, consultado em 25/11/2026, usam Praça III para o CEP 75650-060. O campo de data da certidão de afixação está em branco."
     },
     {
       "id": "lei-2192-2005",
