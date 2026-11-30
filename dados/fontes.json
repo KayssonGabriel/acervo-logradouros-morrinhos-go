@@ -174,6 +174,14 @@
       "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1, 2, 3, 4, 5],
       "abrangencia": "complementar",
       "nota": "Resultados do Busca CEP transcritos de capturas recebidas em 30/11/2026. A data da consulta não aparece nas imagens."
+    },
+    {
+      "id": "correios-busca-ruas-luz-e-caridade-e-cp-7a-20261130",
+      "arquivo": "fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv",
+      "url": "https://buscacepinter.correios.com.br/app/cep/index.php",
+      "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1, 2],
+      "abrangencia": "complementar",
+      "nota": "Consultas diretas pelos CEPs 75650-145 e 75652-701 em 30/11/2026."
     }
   ],
   "atos": [
@@ -2329,11 +2337,12 @@
       "bairro": "Setor Central",
       "anterior": null,
       "atribuido": "Rua Luz e Caridade",
+      "vinculo_postal": {"cep": "75650-145", "bairro": "Centro", "nome": "Rua Luz e Caridade"},
       "trecho": "Via abaixo da Praça Doutor Raul Nunes, onde se encontram residências e o Centro Espírita Luz e Caridade",
       "tipo_alteracao": "Denominação",
       "data_publicacao": "2026-11-05",
       "vigencia_desde": "2026-11-05",
-      "nota_ato": "Via anteriormente sem denominação oficial. A certidão registra a afixação em 05/11/2026, data de início da vigência conforme o art. 4º."
+      "nota_ato": "Via anteriormente sem denominação oficial. A certidão registra a afixação em 05/11/2026, data de início da vigência conforme o art. 4º. A consulta direta aos Correios de 30/11/2026 identificou a Rua Luz e Caridade no Centro, com CEP 75650-145."
     },
     {
       "id": "lei-1301-1994",

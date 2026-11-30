@@ -148,7 +148,7 @@ class TestAcervo(unittest.TestCase):
             local = Path(pasta) / 'morrinhos.sqlite3'
             with patch.object(acervo, 'BANCO', local):
                 with closing(acervo.abrir_banco(local)) as db:
-                    self.assertEqual(db.execute('SELECT count(*) FROM observacao_postal').fetchone()[0], 4998)
+                    self.assertEqual(db.execute('SELECT count(*) FROM observacao_postal').fetchone()[0], 5000)
                 self.assertTrue(local.is_file())
                 with closing(acervo.abrir_banco(local, escrita=True)) as db, db:
                     db.execute('CREATE TABLE marcador_local (id INTEGER)')

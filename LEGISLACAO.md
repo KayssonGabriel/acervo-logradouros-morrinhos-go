@@ -14,7 +14,7 @@ A [conferência no Portal do Cidadão](CONFERENCIA-PORTAL-LEIS.md) reúne os lin
 
 | Nome anterior | Nome atribuído | Bairro e trecho | Ato municipal | CEP na lista de 09/12/2025 |
 | --- | --- | --- | --- | --- |
-| Sem denominação oficial | Rua Luz e Caridade | Setor Central, abaixo da Praça Doutor Raul Nunes, na via onde fica o Centro Espírita Luz e Caridade | [Lei nº 4.386, de 03/11/2026, art. 1º](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3237). Publicação e vigência em 05/11/2026 | Sem CEP identificado. A busca nacional por “Luz e Caridade” nos Correios, em 25/11/2026, retornou apenas uma praça de Uberlândia (MG). |
+| Sem denominação oficial | Rua Luz e Caridade | Setor Central, abaixo da Praça Doutor Raul Nunes, na via onde fica o Centro Espírita Luz e Caridade | [Lei nº 4.386, de 03/11/2026, art. 1º](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3237). Publicação e vigência em 05/11/2026 | CEP 75650-145, Centro, confirmado em consulta direta aos Correios de 30/11/2026. [Resultado transcrito](fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv#L2) |
 | Rua 210 | Rua José Alves de Toledo Neto | Setor Aeroporto | Lei nº 1.448, de 22/08/1996, art. 1º | Ver os atos posteriores da Rua 210 |
 | Avenida Central | Padre Kleibe França Ribeiro | Setor Monte Verde, entre as ruas MV 01 e MV 02 | Lei nº 2.295, de 02/03/2007, art. 1º | 75652-396 |
 | Rua 03 | Rua Juvercina Cipriana da Silva | Setor Jardim América | Lei nº 3.119, de 22/05/2015, art. 1º | 75650-281 |
