@@ -1,5 +1,8 @@
 {
   "conciliacoes_postais": [
+    {"cep": "75654-370", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Setor Arca de Noé"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Setor Arca de Noé"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
+    {"cep": "75656-292", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Jardim Colibri"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Jardim Colibri"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
+    {"cep": "75656-392", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Residencial Valéria Reis"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Residencial Valéria Reis"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
     {"cep": "75654-120", "anterior": ["correios-busca-avenidas-20261130", "Avenida 101", "Setor Aeroporto"], "principal": ["lista-2025-12-bairro", "Avenida Jaime Vilela", "Setor Aeroporto"], "evidencia": "Consulta individual no Busca CEP, corroborada pela consulta de 25/11/2026. O vínculo reúne nomes postais do mesmo bairro e CEP, conforme CONFERENCIA-CEPS.md."},
     {"cep_anterior": "75654-216", "cep": "75654-350", "anterior": ["lista-2025-12-bairro", "Rua 216", "Vila Santos Dumont"], "principal": ["correios-busca-vila-santos-dumont-20261125", "Rua 216", "Vila Santos Dumont II"], "evidencia": "Preferência pelo endereço confirmado no Busca CEP dos Correios em 25/11/2026, conforme a revisão documentada em CONFERENCIA-CEPS.md. O IBGE localiza a Rua 216 na Vila Santos Dumont II. A conciliação atualiza a ficha de busca e não estabelece os limites históricos do CEP municipal."},
     {"cep": "75650-054", "anterior": ["lista-2025-01", "Rua Agenor Vicente da Silva", "Setor Oeste"], "principal": ["lista-2025-12-bairro", "Rua Evangelista Valério Cardoso", "Setor Oeste"], "evidencia": "As edições municipais preservam os cinco pares de bairro e CEP ao atualizar o nome para Rua Evangelista Valério Cardoso. Os Correios confirmaram os cinco em 25/11/2026. A Lei nº 3.625/2021 localiza o início do trecho na Rua Pernambuco, no Setor Oeste."},
@@ -162,6 +165,14 @@
       "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1],
       "abrangencia": "complementar",
       "nota": "Resultado individual do Busca CEP transcrito de captura recebida e conferida em 30/11/2026. A data da consulta não aparece na imagem."
+    },
+    {
+      "id": "correios-busca-anel-viario-e-ruas-20261130",
+      "arquivo": "fontes/ceps/correios-2026-11-30-anel-viario-e-ruas.csv",
+      "url": "https://buscacepinter.correios.com.br/app/endereco/index.php",
+      "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1, 2, 3, 4, 5],
+      "abrangencia": "complementar",
+      "nota": "Resultados do Busca CEP transcritos de capturas recebidas em 30/11/2026. A data da consulta não aparece nas imagens."
     }
   ],
   "atos": [
@@ -682,8 +693,48 @@
       "anterior": "Avenida Perimetral",
       "atribuido": "Avenida Presidente Getúlio Vargas",
       "trecho": "Entre a Avenida do Trabalhador e a Estrada do Café",
-      "nota": "A lei não especifica o bairro. A equivalência postal depende de localizar o trecho.",
-      "nota_ato": "A lei não especifica o bairro. A equivalência postal depende de localizar o trecho. A certidão na página 1 registra publicação no sítio eletrônico da Associação Goiana dos Municípios em 29/08/2014. O art. 4º estabelece vigência na data da publicação."
+      "vinculo_postal": {"cep": "75654-370", "bairro": "Setor Arca de Noé", "nome": "Avenida Jadir Machado da Silva"},
+      "nota_ato": "Os Correios registram Avenida Presidente Getúlio Vargas no bairro postal Setor Arca de Noé. A lista municipal registra o mesmo CEP como Avenida Jadir Machado da Silva. O vínculo identifica a ficha postal. A extensão da via de 2014 em relação às pistas e às faces de quadra atuais segue em pesquisa. A certidão registra publicação no sítio eletrônico da Associação Goiana dos Municípios em 29/08/2014, data da vigência conforme o art. 4º."
+    },
+    {
+      "id": "lei-3066-2014",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=797",
+      "registro": "lei-3066-2014-colibri",
+      "arquivo": "fontes/leis/lei-3066-2014.pdf",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9ec9079ea0d5122e64a32af79fe77792.pdf",
+      "pdf_prefeitura_assinado": true,
+      "referencia": "2014-08-22",
+      "data_publicacao": "2014-08-29",
+      "vigencia_desde": "2014-08-29",
+      "numero": "3.066",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "",
+      "anterior": "Avenida Perimetral",
+      "atribuido": "Avenida Presidente Getúlio Vargas",
+      "trecho": "Entre a Avenida do Trabalhador e a Estrada do Café",
+      "vinculo_postal": {"cep": "75656-292", "bairro": "Jardim Colibri", "nome": "Avenida Jadir Machado da Silva"},
+      "nota_ato": "Os Correios registram Avenida Presidente Getúlio Vargas no bairro postal Jardim Colibri. A lista municipal registra o mesmo CEP como Avenida Jadir Machado da Silva. O vínculo identifica a ficha postal. A extensão da via de 2014 em relação às pistas e às faces de quadra atuais segue em pesquisa. A certidão registra publicação no sítio eletrônico da Associação Goiana dos Municípios em 29/08/2014, data da vigência conforme o art. 4º."
+    },
+    {
+      "id": "lei-3066-2014",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=797",
+      "registro": "lei-3066-2014-valeria-reis",
+      "arquivo": "fontes/leis/lei-3066-2014.pdf",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9ec9079ea0d5122e64a32af79fe77792.pdf",
+      "pdf_prefeitura_assinado": true,
+      "referencia": "2014-08-22",
+      "data_publicacao": "2014-08-29",
+      "vigencia_desde": "2014-08-29",
+      "numero": "3.066",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "",
+      "anterior": "Avenida Perimetral",
+      "atribuido": "Avenida Presidente Getúlio Vargas",
+      "trecho": "Entre a Avenida do Trabalhador e a Estrada do Café",
+      "vinculo_postal": {"cep": "75656-392", "bairro": "Residencial Valéria Reis", "nome": "Avenida Jadir Machado da Silva"},
+      "nota_ato": "Os Correios registram Avenida Presidente Getúlio Vargas no bairro postal Residencial Valéria Reis. A lista municipal registra o mesmo CEP como Avenida Jadir Machado da Silva. O vínculo identifica a ficha postal. A extensão da via de 2014 em relação às pistas e às faces de quadra atuais segue em pesquisa. A certidão registra publicação no sítio eletrônico da Associação Goiana dos Municípios em 29/08/2014, data da vigência conforme o art. 4º."
     },
     {
       "id": "lei-2311-2007",
@@ -3061,7 +3112,7 @@
       "tipo_alteracao": "Denominação",
       "trecho": "Parcela postal no Setor Arca de Noé do anel viário entre a Avenida Perimetral e a Estrada do Café",
       "vinculo_postal": {"cep": "75654-370", "bairro": "Setor Arca de Noé", "nome": "Avenida Jadir Machado da Silva"},
-      "nota_ato": "A Prefeitura identifica o Setor Arca de Noé no percurso da obra do anel viário. A lista de dezembro e os Correios registram a avenida no bairro com o CEP 75654-370."
+      "nota_ato": "A Prefeitura identifica o Setor Arca de Noé no percurso da obra do anel viário. A lista de dezembro registra Avenida Jadir Machado da Silva no bairro com o CEP 75654-370. A consulta individual dos Correios usa Avenida Presidente Getúlio Vargas para o mesmo CEP."
     },
     {
       "id": "lei-3586-2020",
@@ -3080,7 +3131,7 @@
       "tipo_alteracao": "Denominação",
       "trecho": "Parcela postal no Jardim Colibri do anel viário entre a Avenida Perimetral e a Estrada do Café",
       "vinculo_postal": {"cep": "75656-292", "bairro": "Jardim Colibri", "nome": "Avenida Jadir Machado da Silva"},
-      "nota_ato": "A Prefeitura identifica o Jardim Colibri no percurso da obra do anel viário. A lista de dezembro e os Correios registram a avenida no bairro com o CEP 75656-292."
+      "nota_ato": "A Prefeitura identifica o Jardim Colibri no percurso da obra do anel viário. A lista de dezembro registra Avenida Jadir Machado da Silva no bairro com o CEP 75656-292. A consulta individual dos Correios usa Avenida Presidente Getúlio Vargas para o mesmo CEP."
     },
     {
       "id": "lei-3586-2020",
@@ -3099,7 +3150,7 @@
       "tipo_alteracao": "Denominação",
       "trecho": "Parcela postal no Residencial Valéria Reis do anel viário entre a Avenida Perimetral e a Estrada do Café",
       "vinculo_postal": {"cep": "75656-392", "bairro": "Residencial Valéria Reis", "nome": "Avenida Jadir Machado da Silva"},
-      "nota_ato": "A Prefeitura identifica o Residencial Valéria Reis no percurso da obra do anel viário. A lista de dezembro e os Correios registram a avenida no bairro com o CEP 75656-392."
+      "nota_ato": "A Prefeitura identifica o Residencial Valéria Reis no percurso da obra do anel viário. A lista de dezembro registra Avenida Jadir Machado da Silva no bairro com o CEP 75656-392. A consulta individual dos Correios usa Avenida Presidente Getúlio Vargas para o mesmo CEP."
     },
     {
       "id": "lei-3598-2021",

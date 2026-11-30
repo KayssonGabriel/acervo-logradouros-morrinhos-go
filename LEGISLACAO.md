@@ -18,7 +18,7 @@ A [conferência no Portal do Cidadão](CONFERENCIA-PORTAL-LEIS.md) reúne os lin
 | Rua 210 | Rua José Alves de Toledo Neto | Setor Aeroporto | Lei nº 1.448, de 22/08/1996, art. 1º | Ver os atos posteriores da Rua 210 |
 | Avenida Central | Padre Kleibe França Ribeiro | Setor Monte Verde, entre as ruas MV 01 e MV 02 | Lei nº 2.295, de 02/03/2007, art. 1º | 75652-396 |
 | Rua 03 | Rua Juvercina Cipriana da Silva | Setor Jardim América | Lei nº 3.119, de 22/05/2015, art. 1º | 75650-281 |
-| Avenida Perimetral | Avenida Presidente Getúlio Vargas | Trecho entre a Avenida do Trabalhador e a Estrada do Café | Lei nº 3.066, de 22/08/2014, art. 1º | A confirmar |
+| Avenida Perimetral | Avenida Presidente Getúlio Vargas | Trecho entre a Avenida do Trabalhador e a Estrada do Café | Lei nº 3.066, de 22/08/2014, art. 1º | 75654-370 no Arca de Noé, 75656-292 no Jardim Colibri e 75656-392 no Residencial Valéria Reis, conforme os Correios |
 
 ### Lei nº 1.448, de 22 de agosto de 1996
 
@@ -40,7 +40,7 @@ A lista postal de 09/12/2025 registra Rua Juvercina Cipriana da Silva, Jardim Am
 
 ### Lei nº 3.066, de 22 de agosto de 2014
 
-O art. 1º atribui o nome Avenida Presidente Getúlio Vargas ao trecho da Avenida Perimetral entre a Avenida do Trabalhador e a Estrada do Café. A certidão registra publicação no sítio eletrônico da AGM em 29/08/2014, data da vigência pelo art. 4º. A correspondência com os registros postais permanece em pesquisa. [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9ec9079ea0d5122e64a32af79fe77792.pdf#page=1) · [Cópia local](fontes/leis/lei-3066-2014.pdf)
+O art. 1º atribui o nome Avenida Presidente Getúlio Vargas ao trecho da Avenida Perimetral entre a Avenida do Trabalhador e a Estrada do Café. A certidão registra publicação no sítio eletrônico da AGM em 29/08/2014, data da vigência pelo art. 4º. Os Correios mostram esse nome em três CEPs que a lista municipal atribui a Avenida Jadir Machado da Silva. As fichas reúnem os dois nomes e as duas leis. O alcance do trecho de 2014 em relação às pistas e às faces postais atuais permanece em pesquisa. [Conferência postal](CONFERENCIA-CEPS.md#resultados-individuais-do-anel-viário-e-de-duas-ruas) [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9ec9079ea0d5122e64a32af79fe77792.pdf#page=1) · [Cópia local](fontes/leis/lei-3066-2014.pdf)
 
 ## Lote de pesquisa de 24/11/2026
 

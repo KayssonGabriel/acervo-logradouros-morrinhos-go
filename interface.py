@@ -55,6 +55,7 @@ LISTAS = {
     'correios-busca-vila-santos-dumont-20261125': 'Busca CEP dos Correios por bairro',
     'correios-busca-avenidas-20261130': 'Busca CEP dos Correios por endereço ou CEP',
     'correios-busca-rua-215-20261130': 'Busca CEP dos Correios por endereço ou CEP',
+    'correios-busca-anel-viario-e-ruas-20261130': 'Resultado do Busca CEP dos Correios',
     'comunicado-cep-geral-2025-03': 'Comunicado sobre o CEP geral',
 }
 CAMPOS_CONSULTA = (

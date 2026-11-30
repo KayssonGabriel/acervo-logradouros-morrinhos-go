@@ -52,7 +52,7 @@ class TestAcervo(unittest.TestCase):
             self.assertEqual(contagem['lista-2024-11'], 970)
             self.assertEqual(contagem['lista-2025-01'], 970)
             self.assertEqual(contagem['lista-2025-01-bairro'], 970)
-            self.assertEqual(db.execute('SELECT count(*) FROM ato_nome').fetchone()[0], 177)
+            self.assertEqual(db.execute('SELECT count(*) FROM ato_nome').fetchone()[0], 179)
 
     def test_vinculos_por_trecho_preservam_as_fontes_e_os_homonimos(self):
         esperados = {
@@ -148,14 +148,14 @@ class TestAcervo(unittest.TestCase):
             local = Path(pasta) / 'morrinhos.sqlite3'
             with patch.object(acervo, 'BANCO', local):
                 with closing(acervo.abrir_banco(local)) as db:
-                    self.assertEqual(db.execute('SELECT count(*) FROM observacao_postal').fetchone()[0], 4993)
+                    self.assertEqual(db.execute('SELECT count(*) FROM observacao_postal').fetchone()[0], 4998)
                 self.assertTrue(local.is_file())
                 with closing(acervo.abrir_banco(local, escrita=True)) as db, db:
                     db.execute('CREATE TABLE marcador_local (id INTEGER)')
                 with closing(acervo.abrir_banco(local)) as db:
                     db.execute('SELECT id FROM marcador_local')
             with closing(acervo.abrir_banco(acervo.BASE_INICIAL)) as db:
-                self.assertEqual(db.execute('SELECT count(*) FROM ato_nome').fetchone()[0], 177)
+                self.assertEqual(db.execute('SELECT count(*) FROM ato_nome').fetchone()[0], 179)
                 self.assertEqual(db.execute('SELECT count(*) FROM mudanca_local').fetchone()[0], 0)
                 self.assertEqual(db.execute('SELECT count(*) FROM conferencia_correios').fetchone()[0], 0)
                 db.execute('ATTACH DATABASE ? AS reimportado', (str(self.banco),))
@@ -326,10 +326,19 @@ class TestAcervo(unittest.TestCase):
 
     def test_renomeacao_parcial_da_perimetral_preserva_os_limites(self):
         resultados = self.consultar('Avenida Perimetral')
-        trecho, = (r for r in resultados if r['fonte_municipal_id'] == 'lei-3066-2014')
-        self.assertEqual(trecho['nome_municipal_documentado'], 'Avenida Presidente Getúlio Vargas')
-        self.assertEqual(trecho['trecho_documentado'], 'Entre a Avenida do Trabalhador e a Estrada do Café')
-        self.assertIsNone(trecho['cep_publicado'])
+        trechos = [
+            r for r in resultados if any(ato['fonte_id'] == 'lei-3066-2014' for ato in r['historico_nomes'])
+        ]
+        ceps = {'75654-370', '75656-292', '75656-392'}
+        self.assertEqual(len(trechos), len(ceps))
+        self.assertEqual({r['cep_publicado'] for r in trechos}, ceps)
+        for trecho in trechos:
+            with self.subTest(cep=trecho['cep_publicado']):
+                ato, = (a for a in trecho['historico_nomes'] if a['fonte_id'] == 'lei-3066-2014')
+                self.assertEqual(ato['trecho_no_ato'], 'Entre a Avenida do Trabalhador e a Estrada do Café')
+                self.assertEqual(trecho['nome_municipal_documentado'], 'Anel Viário Jadir Machado da Silva')
+        for nome in ('Avenida Presidente Getúlio Vargas', 'Avenida Jadir Machado da Silva'):
+            self.assertEqual({trecho['cep_publicado'] for trecho in self.consultar(nome)}, ceps)
 
     def test_busca_entende_abreviacao_e_bairro_digitado_com_o_nome(self):
         casos = (

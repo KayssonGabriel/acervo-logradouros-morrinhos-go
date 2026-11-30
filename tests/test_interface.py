@@ -104,6 +104,11 @@ class TestInterface(unittest.TestCase):
             ('75654-120', 'Setor Aeroporto', 'Avenida 101', 'Avenida Jaime Vilela'),
             ('75654-206', 'Vila Santos Dumont', 'Avenida Janhyme Vilela', 'Avenida Jaime Vilela'),
             ('75654-066', 'Setor Aeroporto', 'Rua 215', 'Rua 215'),
+            ('75654-370', 'Setor Arca de Noé', 'Avenida Presidente Getúlio Vargas', 'Avenida Jadir Machado da Silva'),
+            ('75656-292', 'Jardim Colibri', 'Avenida Presidente Getúlio Vargas', 'Avenida Jadir Machado da Silva'),
+            ('75656-392', 'Residencial Valéria Reis', 'Avenida Presidente Getúlio Vargas', 'Avenida Jadir Machado da Silva'),
+            ('75650-295', 'Jardim América', 'Rua Fábio Tavares', 'Rua Fábio Tavares'),
+            ('75650-424', 'JK', 'Rua João Pinto de Oliveira', 'Rua João Pinto de Oliveira'),
         ):
             with self.subTest(cep=cep):
                 trecho, = self.ler_json('/api/consulta', q=cep)['resultados']
