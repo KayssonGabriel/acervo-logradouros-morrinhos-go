@@ -168,15 +168,30 @@ function exibirHistorico(trecho) {
         ato.vigencia_desde && `Vigência desde ${dataFormatada(ato.vigencia_desde)}`, ato.nota], ato, 'Abrir lei',
     ),
   }));
-  const usos = (trecho.nomes_historicos || []).map((registro) => {
-    const paginas = [`Registro do nome na p. ${registro.pagina}`];
-    if (registro.pagina_correspondencia !== registro.pagina) paginas.push(`Correspondência na p. ${registro.pagina_correspondencia}`);
-    return {
-      data: registro.ano ? String(registro.ano) : null,
-      rotulo: registro.ano ? 'Ano de uso registrado em fonte histórica' : 'Uso registrado em fonte histórica',
-      registro: documento(registro.nome, [paginas.join(' · '), registro.fonte, registro.nota],
-        {url: registro.url, pagina: registro.pagina_correspondencia}),
-    };
+  const usosPorNomeEData = new Map();
+  for (const fonte of trecho.nomes_historicos || []) {
+    const data = fonte.data_uso || (fonte.ano ? String(fonte.ano) : null);
+    const chave = JSON.stringify([fonte.nome.normalize('NFC').toLocaleLowerCase('pt-BR'), data]);
+    if (!usosPorNomeEData.has(chave)) usosPorNomeEData.set(chave, {nome: fonte.nome, data, fontes: []});
+    usosPorNomeEData.get(chave).fontes.push(fonte);
+  }
+  const usos = Array.from(usosPorNomeEData.values(), ({nome, data, fontes}) => {
+    const apenasJornais = fontes.every((fonte) => fonte.tipo_fonte === 'jornal de época');
+    const rotulo = apenasJornais ? 'Uso do nome documentado em jornal'
+      : data?.length === 4 ? 'Ano de uso registrado em fonte histórica' : 'Uso registrado em fonte histórica';
+    const agrupar = fontes.length > 1 || apenasJornais;
+    const registro = elemento('div', null, 'fontes-do-uso');
+    if (agrupar) registro.append(elemento('strong', nome, 'nome-do-uso'));
+    for (const fonte of fontes) {
+      const jornal = fonte.tipo_fonte === 'jornal de época';
+      const paginas = [`Registro do nome na p. ${fonte.pagina}`];
+      if (fonte.pagina_correspondencia !== fonte.pagina) paginas.push(`Correspondência na p. ${fonte.pagina_correspondencia}`);
+      registro.append(documento(agrupar ? fonte.fonte : nome,
+        [paginas.join(' · '), !agrupar && fonte.fonte, fonte.nota],
+        {url: fonte.url, pagina: jornal ? fonte.pagina : fonte.pagina_correspondencia},
+        jornal ? 'Abrir notícia' : 'Abrir fonte'));
+    }
+    return {data, rotulo, registro};
   });
   const mudancas = (trecho.mudancas_cadastradas || []).map((mudanca) => {
     const anterior = mudanca.cep_anterior || 'a confirmar';

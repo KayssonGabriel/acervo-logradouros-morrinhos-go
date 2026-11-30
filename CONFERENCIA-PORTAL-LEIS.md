@@ -106,6 +106,8 @@ Pesquisa iniciada em 27/11/2026 e consolidada em 30/11/2026. As 34 leis de 1960 
 
 ### Ocorrência de época
 
+A notícia aparece na aba **Histórico de nomes** das duas avenidas, com a data da edição e o link para a página 13. O vínculo usa o trecho de cada lei. A data da publicação legal continua em aberto.
+
 A reportagem do *Diário da Manhã* de **17/07/1981**, p. 13 do PDF, relata a inauguração da pavimentação da Avenida Alfredo Lopes e a inauguração da Avenida Jahyme Afonso Vilela, em Morrinhos. O jornal registra o uso de formas dos nomes atribuídos nas Leis nº **27/1971** e nº **405/1980**. A matéria relata as obras e deixa em aberto a data de divulgação dos atos. O catálogo histórico guarda a URL, a data, a página e o SHA-256 da edição consultada. [Edição do *Diário da Manhã*](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/07/DIARIO_DA_MANHA_1981_07_17.pdf#page=13) · [Lei nº 27/1971](fontes/leis/lei-27-1971.pdf#page=1) · [Lei nº 405/1980](fontes/leis/lei-405-1980.pdf#page=1) · [Catálogo histórico](dados/pesquisa-historica.json)
 
 ### Cobertura da pesquisa

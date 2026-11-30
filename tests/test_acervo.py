@@ -108,6 +108,22 @@ class TestAcervo(unittest.TestCase):
                 self.assertEqual((resultado['bairro'], resultado['cep_publicado']), ('Centro', cep))
                 self.assertTrue(any(registro['nome'] == nome for registro in resultado['nomes_historicos']))
 
+    def test_noticia_de_epoca_vinculada_as_duas_avenidas(self):
+        for nome, lei, mencao in (
+            ('Avenida Dr. Alfredo Lopes de Morais', 'lei-27-1971', 'Avenida Alfredo Lopes'),
+            ('Avenida Janhyme Vilela', 'lei-405-1980', 'Avenida Jahyme Afonso Vilela'),
+        ):
+            with self.subTest(nome=nome):
+                trecho, = self.consultar(nome)
+                ato, = (ato for ato in trecho['historico_nomes'] if ato['fonte_id'] == lei)
+                self.assertIsNone(ato['data_publicacao'])
+                noticia, = trecho['nomes_historicos']
+                self.assertEqual(noticia['nome'], mencao)
+                self.assertEqual(noticia['data_uso'], '1981-07-17')
+                self.assertEqual(noticia['tipo_fonte'], 'jornal de época')
+                self.assertEqual(noticia['pagina'], 13)
+                self.assertEqual(noticia['fonte_id'], 'diario-da-manha-1981-07-17')
+
     def test_primeiro_uso_copia_base_inicial_sem_sobrescrever_a_base_local(self):
         with tempfile.TemporaryDirectory() as pasta:
             local = Path(pasta) / 'morrinhos.sqlite3'

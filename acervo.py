@@ -68,7 +68,10 @@ def abrir_banco(caminho, escrita=False):
         if escrita and versao == 4:
             db.executescript((RAIZ / 'dados/migracao-005.sql').read_text(encoding='utf-8'))
             versao = 5
-        if versao != 5 and not (versao in (2, 3, 4) and not escrita):
+        if escrita and versao == 5:
+            db.executescript((RAIZ / 'dados/migracao-006.sql').read_text(encoding='utf-8'))
+            versao = 6
+        if versao != 6 and not (versao in (2, 3, 4, 5) and not escrita):
             raise ValueError(f'Versão de esquema não suportada para consulta: {versao}. Execute importar para migrar.')
     except (sqlite3.Error, OSError, ValueError):
         db.close()
@@ -227,6 +230,13 @@ def encontrar_trecho_postal(db, vinculo):
     return resultado[0]['id']
 
 
+def encontrar_trecho_do_ato(db, registro):
+    ato = db.execute('SELECT trecho_id FROM ato_nome WHERE id = ?', (registro,)).fetchone()
+    if ato is None:
+        raise ValueError(f'Ato de referência ainda não registrado: {registro}')
+    return ato['trecho_id']
+
+
 def importar_ato(db, ato, campos=None):
     if campos is None:
         campos, _ = dados_fonte(ato, 'lei_municipal')
@@ -238,10 +248,7 @@ def importar_ato(db, ato, campos=None):
     if vinculo:
         trecho = encontrar_trecho_postal(db, vinculo)
     elif trecho_ato:
-        anterior_registrado = db.execute('SELECT trecho_id FROM ato_nome WHERE id = ?', (trecho_ato,)).fetchone()
-        if anterior_registrado is None:
-            raise ValueError(f'Ato de referência ainda não registrado: {trecho_ato}')
-        trecho = anterior_registrado['trecho_id']
+        trecho = encontrar_trecho_do_ato(db, trecho_ato)
     else:
         trecho = garantir_trecho(db, 'trecho_de_lei', ato_id, ato['bairro'])
     if db.execute('SELECT 1 FROM equivalencia_trecho WHERE anterior_id = ?', (trecho,)).fetchone():
@@ -290,19 +297,25 @@ def importar_nomes_historicos(db, catalogo):
     registros = []
     for nome in catalogo['ocorrencias_conferidas']:
         vinculo = nome.get('vinculo_postal')
-        if not vinculo:
+        trecho_ato = nome.get('trecho_ato')
+        if vinculo and trecho_ato:
+            raise ValueError(f"Indique um único vínculo para a ocorrência {nome['id']}.")
+        if not vinculo and not trecho_ato:
             continue
-        if chave(nome['nome_correspondente']) != chave(vinculo['nome']):
+        if vinculo and chave(nome['nome_correspondente']) != chave(vinculo['nome']):
             raise ValueError(f"Nome do vínculo postal difere da correspondência histórica: {nome['id']}.")
         fonte = fontes[nome['fonte_id']]
-        trecho = encontrar_trecho_postal(db, vinculo)
-        registros.append((nome['id'], trecho, nome['nome'], chave(nome['nome']), nome.get('ano'),
+        trecho = encontrar_trecho_do_ato(db, trecho_ato) if trecho_ato else encontrar_trecho_postal(db, vinculo)
+        data_uso = nome.get('data_uso')
+        ano = date.fromisoformat(data_uso).year if data_uso else nome.get('ano')
+        registros.append((nome['id'], trecho, nome['nome'], chave(nome['nome']), ano,
                           fonte['id'], fonte['titulo'], fonte['url'], nome['pagina'],
-                          nome['pagina_correspondencia'], nome['nota_vinculo']))
+                          nome.get('pagina_correspondencia', nome['pagina']), nome['nota_vinculo'],
+                          data_uso, fonte.get('tipo')))
     db.execute('DELETE FROM nome_historico')
     db.executemany('''INSERT INTO nome_historico (id, trecho_id, nome, nome_chave, ano, fonte_id, fonte, url,
-                                                  pagina, pagina_correspondencia, nota)
-                      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)''', registros)
+                                                  pagina, pagina_correspondencia, nota, data_uso, tipo_fonte)
+                      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)''', registros)
 
 
 def conciliar_listas(db, registros):
@@ -542,6 +555,7 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
         registros = registros[deslocamento:deslocamento + limite]
     resultados = []
     versao = db.execute('PRAGMA user_version').fetchone()[0]
+    campos_fonte_historica = 'data_uso, tipo_fonte' if versao >= 6 else 'NULL AS data_uso, NULL AS tipo_fonte'
     for linha in registros:
         resultado = dict(linha)
         resultado.pop('bairro_chave')
@@ -556,8 +570,8 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
               AND o.nome_chave <> ? AND f.referencia < (SELECT max(referencia) FROM fonte WHERE abrangencia = 'integral')
             GROUP BY o.nome_chave ORDER BY o.nome_chave
         ''', (linha['trecho_id'], chave(linha['nome_postal_publicado'] or '')))]
-        resultado['nomes_historicos'] = [dict(nome) for nome in db.execute('''
-            SELECT nome, ano, fonte_id, fonte, url, pagina, pagina_correspondencia, nota
+        resultado['nomes_historicos'] = [dict(nome) for nome in db.execute(f'''
+            SELECT nome, ano, fonte_id, fonte, url, pagina, pagina_correspondencia, nota, {campos_fonte_historica}
             FROM nome_historico_v1 WHERE trecho_canonico_id = ? ORDER BY ano, nome, id
         ''', (linha['trecho_id'],))] if versao >= 4 else []
         resultado['mudancas_cadastradas'] = [dict(mudanca) for mudanca in db.execute('''

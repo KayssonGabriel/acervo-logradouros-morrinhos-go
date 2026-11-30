@@ -127,6 +127,9 @@ button:disabled { cursor: default; }
 .evento-historico .registro { grid-template-columns: minmax(0, 1fr) auto; min-height: 0; gap: 4px 15px; padding: 0; }
 .evento-historico .registro > svg { display: none; }
 .evento-historico .registro a { justify-self: start; }
+.nome-do-uso { display: block; font-size: clamp(17px, 1.5vw, 23px); line-height: 1.26; overflow-wrap: anywhere; }
+.fontes-do-uso .nome-do-uso ~ .registro { padding-block: 6px; }
+.fontes-do-uso .nome-do-uso ~ .registro strong { font-size: 1em; }
 .fontes-anteriores { border-top: 1px solid var(--linha); }
 .fontes-anteriores summary { padding: 12px 6px; color: var(--verde); cursor: pointer; font-size: .88em; }
 .vazio, .mensagem { color: var(--secundaria); padding: 21px 12px; }

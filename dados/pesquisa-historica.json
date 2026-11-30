@@ -66,6 +66,18 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "alfredo-lopes-diario-1981", "nome": "Avenida Alfredo Lopes", "localidade": "Morrinhos",
+      "fonte_id": "diario-da-manha-1981-07-17", "pagina": 13, "data_uso": "1981-07-17",
+      "trecho_ato": "lei-27-1971",
+      "nota_vinculo": "A reportagem registra a inauguração da pavimentação com a forma abreviada do nome atribuído pela Lei nº 27/1971."
+    },
+    {
+      "id": "jahyme-vilela-diario-1981", "nome": "Avenida Jahyme Afonso Vilela", "localidade": "Morrinhos",
+      "fonte_id": "diario-da-manha-1981-07-17", "pagina": 13, "data_uso": "1981-07-17",
+      "trecho_ato": "lei-405-1980",
+      "nota_vinculo": "A reportagem registra a inauguração da avenida e usa a variante Jahyme Afonso Vilela. A Lei nº 405/1980 atribui a grafia Janhyme Vilela."
+    },
     {"id": "acude", "nome": "Rua do Açude", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "dr-antero", "nome": "Rua do Dr. Antero", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "boa-vista", "nome": "Rua Boa Vista", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
