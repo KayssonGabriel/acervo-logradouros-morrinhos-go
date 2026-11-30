@@ -1,5 +1,6 @@
 {
   "conciliacoes_postais": [
+    {"cep": "75650-014", "anterior": ["lista-2025-01", "Avenida Professor José do Nascimento", "Setor Oeste"], "principal": ["lista-2025-12-bairro", "Avenida Professor José do Nascimento", "Vila Nunes"], "evidencia": "O nome e o CEP se repetem nas duas edições. A folha 521380605000102 e o CNEFE 2022 situam as duas referências de bairro em faces do mesmo eixo. A ficha atual usa Vila Nunes, conforme a lista de dezembro e os Correios."},
     {"cep": "75654-370", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Setor Arca de Noé"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Setor Arca de Noé"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
     {"cep": "75656-292", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Jardim Colibri"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Jardim Colibri"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
     {"cep": "75656-392", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Residencial Valéria Reis"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Residencial Valéria Reis"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
@@ -315,11 +316,11 @@
       "atribuido": "Avenida Professor José do Nascimento",
       "vinculo_postal": {
         "cep": "75650-014",
-        "bairro": "Setor Oeste",
+        "bairro": "Vila Nunes",
         "nome": "Avenida Professor José do Nascimento"
       },
-      "nota": "O art. 2º cita a Lei nº 036, de 25/08/1960. A edição postal de dezembro de 2025 traz Vila Nunes para o mesmo nome e CEP. O alcance dessa mudança de bairro está em pesquisa.",
-      "nota_ato": "O art. 2º cita a Lei nº 036, de 25/08/1960. A edição postal de dezembro de 2025 traz Vila Nunes para o mesmo nome e CEP. O alcance dessa mudança de bairro está em pesquisa. A ficha da Câmara informa publicação em 19/03/1998. Data efetiva a conferir no registro de publicação. A Lei nº 36/1960 identifica a Avenida C do loteamento na zona oeste como Avenida José Nascimento.",
+      "nota": "O art. 2º cita a Lei nº 036, de 25/08/1960. A edição postal de dezembro de 2025 traz Vila Nunes para o mesmo nome e CEP. A folha 521380605000102 e o CNEFE 2022 mostram faces do mesmo eixo com referências a Vila Nunes e Setor Oeste. O vínculo vale para o segmento postal de Vila Nunes.",
+      "nota_ato": "O art. 2º cita a Lei nº 036, de 25/08/1960. A edição postal de dezembro de 2025 traz Vila Nunes para o mesmo nome e CEP. A folha 521380605000102 e o CNEFE 2022 mostram faces do mesmo eixo com referências a Vila Nunes e Setor Oeste. O vínculo vale para o segmento postal de Vila Nunes. A ficha da Câmara informa publicação em 19/03/1998. Data efetiva a conferir no registro de publicação. A Lei nº 36/1960 identifica a Avenida C do loteamento na zona oeste como Avenida José Nascimento.",
       "tipo_alteracao": "Nova denominação com revogação expressa"
     },
     {
@@ -2981,7 +2982,9 @@
       "atribuido": "Rua VC-06",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
       "trecho": "Lote B da quadra A-1",
-      "registro": "lei-3391-2018-1"
+      "registro": "lei-3391-2018-1",
+      "vinculo_postal": {"cep": "75656-500", "bairro": "Jardim Vera Cruz", "nome": "Rua VC-6"},
+      "nota_ato": "A folha 521380605000084 do IBGE e o CNEFE 2022 identificam a Rua VC-06 no Vera Cruz. A lista municipal de dezembro e os Correios registram o CEP da via nesse bairro. A afetação se limita ao lote descrito no art. 1º."
     },
     {
       "id": "lei-3391-2018",
@@ -2998,7 +3001,9 @@
       "atribuido": "Rua VC-04",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
       "trecho": "Lote C da quadra A-1",
-      "registro": "lei-3391-2018-2"
+      "registro": "lei-3391-2018-2",
+      "vinculo_postal": {"cep": "75656-494", "bairro": "Jardim Vera Cruz", "nome": "Rua VC-4"},
+      "nota_ato": "A folha 521380605000084 do IBGE e o CNEFE 2022 identificam a Rua VC-04 no Vera Cruz. A lista municipal de dezembro e os Correios registram o CEP da via nesse bairro. A afetação se limita ao lote descrito no art. 1º."
     },
     {
       "id": "lei-3403-2019",
@@ -3169,7 +3174,8 @@
       "atribuido": "Rua CR3",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
       "trecho": "Entre a Avenida F e a Rua 29, na área de 1.964,03 m²",
-      "nota_ato": "A certidão registra afixação em 01/03/2021, data de início da vigência pelo art. 2º. A folha 521380605000112 do IBGE e o recorte D4 da planta municipal situam o trecho entre a Avenida F e a Rua 29. A Rua CR-2 aparece em outro traçado. As listas postais registram Rua CR-3 em três bairros. O vínculo do trecho da lei com uma ficha postal depende da identificação das faces abrangidas."
+      "vinculo_postal": {"cep": "75652-182", "bairro": "Setor Cristo Redentor", "nome": "Rua CR-3"},
+      "nota_ato": "A certidão registra afixação em 01/03/2021, data de vigência pelo art. 2º. A folha 521380605000112 do IBGE situa o trecho entre a Avenida F e a Rua 29. O CNEFE 2022 identifica endereços da CR-3 em faces desse trecho no Setor Cristo Redentor. O vínculo se limita à ficha postal desse bairro."
     },
     {
       "id": "lei-3696-2021",
@@ -3185,7 +3191,9 @@
       "anterior": null,
       "atribuido": "Rua 25",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
-      "trecho": "Lote 1 da quadra 56, com 263,38 m²"
+      "trecho": "Lote 1 da quadra 56, com 263,38 m²",
+      "vinculo_postal": {"cep": "75652-118", "bairro": "Jardim Santa Fé", "nome": "Rua 25"},
+      "nota_ato": "A Lei nº 1.775/2000 identifica uma área remanescente da ampliação da Rua 25 na quadra 56, com fundos confrontando o lote 1. A Lei nº 3.696/2021 afeta o próprio lote 1, onde já situa a Rua 25. A folha 521380605000079 do IBGE mostra a via no Jardim Santa Fé."
     },
     {
       "id": "lei-3805-2022",
@@ -3385,7 +3393,9 @@
       "atribuido": "Rua VC-16",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
       "trecho": "Prolongamento no lote B da quadra B, Avenida Álvaro Teixeira de Camargo",
-      "registro": "lei-4113-2025-1"
+      "registro": "lei-4113-2025-1",
+      "vinculo_postal": {"cep": "75656-522", "bairro": "Jardim Vera Cruz", "nome": "Rua VC-16"},
+      "nota_ato": "O art. 1º, I, identifica o prolongamento da Rua VC-16 na Avenida Álvaro Teixeira de Camargo, no Jardim Vera Cruz. O CNEFE 2022 confirma o nome e o bairro da rua. O CEP vinculado é o da ficha postal da via. A cobertura específica do lote afetado não foi individualizada na fonte postal."
     },
     {
       "id": "lei-4113-2025",
@@ -3402,7 +3412,9 @@
       "atribuido": "Rua VC-18",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
       "trecho": "Prolongamento no lote A da quadra B, Avenida Álvaro Teixeira de Camargo",
-      "registro": "lei-4113-2025-2"
+      "registro": "lei-4113-2025-2",
+      "vinculo_postal": {"cep": "75656-530", "bairro": "Jardim Vera Cruz", "nome": "Rua VC-18"},
+      "nota_ato": "O art. 1º, II, identifica o prolongamento da Rua VC-18 na Avenida Álvaro Teixeira de Camargo, no Jardim Vera Cruz. O CNEFE 2022 confirma o nome e o bairro da rua. O CEP vinculado é o da ficha postal da via. A cobertura específica do lote afetado não foi individualizada na fonte postal."
     },
     {
       "id": "lei-4113-2025",

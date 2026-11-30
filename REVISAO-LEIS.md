@@ -48,7 +48,7 @@ Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-36
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Novo | Avenida C | Avenida José Nascimento | Zona oeste | Avenida Professor José do Nascimento · Setor Oeste · 75650-014 |
+| Novo | Avenida C | Avenida José Nascimento | Zona oeste | Avenida Professor José do Nascimento · Vila Nunes · 75650-014 |
 
 O art. 1º autoriza a denominação da avenida do novo loteamento na zona oeste. O cabeçalho traz 25/08/1960, o fecho da Câmara indica 06/12/1960 e a ordem «Publique-se. Registre-se.» traz 20/12/1960. A data de efetiva publicação permanece a confirmar. O art. 2º vincula a revogação de disposições em contrário à publicação. A Lei nº 1.576/1998 cita expressamente a Lei nº 36 e denomina o trecho Avenida Professor José do Nascimento. Na lista de janeiro de 2025, o CEP 75650-014 consta no Setor Oeste. A edição de dezembro situa o mesmo nome e CEP em Vila Nunes.
 
@@ -647,9 +647,9 @@ Nova denominação com revogação expressa. Art. 1º, p. 1. [PDF do acervo](fon
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Complementado | Avenida José Nascimento | Avenida Professor José do Nascimento | Setor Oeste | Avenida Professor José do Nascimento · Setor Oeste · 75650-014 |
+| Complementado | Avenida José Nascimento | Avenida Professor José do Nascimento | Setor Oeste | Avenida Professor José do Nascimento · Vila Nunes · 75650-014 |
 
-O art. 2º cita a Lei nº 036, de 25/08/1960. A edição postal de dezembro de 2025 traz Vila Nunes para o mesmo nome e CEP. O alcance dessa mudança de bairro está em pesquisa. A ficha da Câmara informa publicação em 19/03/1998. Data efetiva a conferir no registro de publicação. A Lei nº 36/1960 identifica a Avenida C do loteamento na zona oeste como Avenida José Nascimento.
+O art. 2º cita a Lei nº 036, de 25/08/1960. A edição postal de dezembro de 2025 traz Vila Nunes para o mesmo nome e CEP. As faces censitárias do IBGE situam o mesmo eixo em Setor Oeste e Vila Nunes. O ato foi associado à ficha postal de Vila Nunes conforme a lista de dezembro. [Conferência do vínculo](CONFERENCIA-CEPS.md#revisão-das-22-fichas-com-candidato-postal-pelo-nome) A ficha da Câmara informa publicação em 19/03/1998. Data efetiva a conferir no registro de publicação. A Lei nº 36/1960 identifica a Avenida C do loteamento na zona oeste como Avenida José Nascimento.
 
 Documentos do inventário 30.
 
