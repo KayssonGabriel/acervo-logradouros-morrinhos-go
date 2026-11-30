@@ -76,6 +76,48 @@
       "sha256": "eba5828ca9c7e3e04fd902d61547faf1a54342f9ecfb015c69eb79302c9591d2"
     },
     {
+      "id": "lei-1331-1995-jahyme", "arquivo": "lei-1331-1995.pdf",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/46f22e1733fe84b519dba23e567a20fc.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2451",
+      "pdf_prefeitura_assinado": true,
+      "titulo": "Lei nº 1.331/1995, art. 1º", "publicacao": "1995",
+      "tipo": "referência em lei municipal", "paginas": [1, 1],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "64b40f95d236c4791a9e2cdc7e4e19099e78fb49b89e5c6d3c2e80ce79c42989"
+    },
+    {
+      "id": "pvg-2212-2005", "arquivo": "pvg2212.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf",
+      "titulo": "Lei nº 2.212/2005, Planta de Valores Imobiliários", "publicacao": "2005",
+      "tipo": "cadastro fiscal municipal", "paginas": [3, 3],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "11f8a272694691e4cc7f988ce6044db651fd0d27d6952537d71807f99e95e307"
+    },
+    {
+      "id": "cadastro-habitacional-2009-nome-da-avenida", "arquivo": "cadastro-habitacional-2009.pdf",
+      "url": "",
+      "titulo": "Cadastro habitacional municipal de 2009",
+      "tipo": "cadastro municipal", "paginas": [42, 42],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "bc507079ef4ad0ae5d6adaff36e5a811452b74d5af276fe2bd1a2641a641a5bc"
+    },
+    {
+      "id": "pvg-3011-2013", "arquivo": "pvg3011.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf",
+      "titulo": "Lei nº 3.011/2013, Planta de Valores Imobiliários", "publicacao": "2013",
+      "tipo": "cadastro fiscal municipal", "paginas": [4, 4],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "2ad384e97aeecae0b7feb15063e7b621e2c3d69a220d1163b8ea74decaffc50f"
+    },
+    {
+      "id": "cadastro-alfabetico-nov-2024-jorive", "arquivo": "lista-2024-11.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2024/11/DNE_Lista_de_Logradouros_Ordem_Alfabetica_241113_172319.pdf",
+      "titulo": "Cadastro alfabético de logradouros de novembro de 2024",
+      "publicacao": "2024-11", "tipo": "cadastro postal municipal", "paginas": [13, 13],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "37c7658f0d532a5ccbc14cd122d268fde4fbb4eae2177a2cad6ff317e140eb91"
+    },
+    {
       "id": "plano-saude-2022-2025", "arquivo": "plano-saude-2022-2025.pdf",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2024/04/PLANO-MUNICIPAL-DE-SAUDE-MORRINHOS-2022-a-2025.pdf",
       "titulo": "Plano Municipal de Saúde de Morrinhos 2022–2025, seção de contexto municipal",
@@ -105,6 +147,31 @@
       "fonte_id": "diario-da-manha-1981-07-17", "pagina": 13, "data_uso": "1981-07-17",
       "trecho_ato": "lei-405-1980",
       "nota_vinculo": "A reportagem registra a inauguração da avenida e usa a variante Jahyme Afonso Vilela. A Lei nº 405/1980 atribui a grafia Janhyme Vilela."
+    },
+    {
+      "id": "jahyme-vilela-lei-1331", "nome": "Avenida Jahyme Vilela", "localidade": "Vila Santos Dumont",
+      "fonte_id": "lei-1331-1995-jahyme", "pagina": 1, "ano": 1995, "trecho_ato": "lei-405-1980",
+      "nota_vinculo": "A lei que denomina a praça da rotatória usa Jahyme Vilela como referência na confluência com a Rua 214 e as avenidas 101-A e 101-B. O vínculo com a avenida da Vila Santos Dumont se apoia na localização da rotatória na Lei nº 2.687/2010 e na folha 521380605000026 do IBGE."
+    },
+    {
+      "id": "jaime-afonso-vilela-cadastro-2009", "nome": "Avenida Jaime Afonso Vilela", "localidade": "Vila Santos Dumont",
+      "fonte_id": "cadastro-habitacional-2009-nome-da-avenida", "pagina": 42, "ano": 2009, "trecho_ato": "lei-405-1980",
+      "nota_vinculo": "O cadastro registra Jaime Afonso Vilela na Vila Santos Dumont. A referência conserva apenas o nome da via e o bairro porque o PDF contém dados pessoais."
+    },
+    {
+      "id": "jorive-costa-pvg-2005", "nome": "Rua Jorive Costa", "localidade": "Setor Aeroporto",
+      "fonte_id": "pvg-2212-2005", "pagina": 3, "ano": 2005, "trecho_ato": "lei-790-1988",
+      "nota_vinculo": "A planta de valores usa a forma abreviada da via do Setor Aeroporto denominada pela Lei nº 790/1988."
+    },
+    {
+      "id": "jorive-costa-pvg-2013", "nome": "Rua Jorivê Costa", "localidade": "Setor Aeroporto",
+      "fonte_id": "pvg-3011-2013", "pagina": 4, "ano": 2013, "trecho_ato": "lei-790-1988",
+      "nota_vinculo": "O Anexo I registra a forma abreviada no Setor Aeroporto."
+    },
+    {
+      "id": "jorive-guarani-lista-2024", "nome": "Rua Jorivê Guarani Costa", "localidade": "Setor Aeroporto",
+      "fonte_id": "cadastro-alfabetico-nov-2024-jorive", "pagina": 13, "ano": 2024, "trecho_ato": "lei-790-1988",
+      "nota_vinculo": "O cadastro de novembro de 2024 usa a forma sem Dr. e com Guarani no CEP 75654-066. A lista municipal de dezembro de 2025 e os Correios registram Rua 215 com esse CEP."
     },
     {"id": "acude", "nome": "Rua do Açude", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "dr-antero", "nome": "Rua do Dr. Antero", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},

@@ -336,7 +336,9 @@ Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-40
 | --- | --- | --- | --- | --- |
 | Novo | Avenida 101 | Avenida Janhyme Vilela | Vila Santos Dumont · Conjunto Habitacional Vila Santos Dumont | Avenida Jaime Vilela · Vila Santos Dumont · 75654-206 |
 
-Na lista postal do bairro, a grafia é “Avenida Jaime Vilela”. O homônimo do Setor Aeroporto tem CEP distinto.
+A cópia assinada da Lei nº 405/1980 usa **Avenida Janhyme Vilela** para a antiga **Avenida 101** do Conjunto Habitacional Vila Santos Dumont. O *Diário da Manhã* de 17/07/1981 usa **Avenida Jahyme Afonso Vilela**. A Lei nº 1.331/1995 usa **Avenida Jahyme Vilela** na descrição da rotatória junto à Rua 214 e às avenidas 101-A e 101-B. A relação com a Vila Santos Dumont é documentada no histórico da rotatória. O cadastro habitacional de 2009 usa **Avenida Jaime Afonso Vilela** nesse bairro. A ficha conserva apenas o nome da via e o bairro dessa fonte. [Notícia, p. 13](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1981/07/DIARIO_DA_MANHA_1981_07_17.pdf#page=13) · [Lei nº 1.331/1995, PDF assinado](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/46f22e1733fe84b519dba23e567a20fc.pdf#page=1) · [Histórico da rotatória](CONFERENCIA-PORTAL-LEIS.md#rotatória-da-avenida-101-b)
+
+A lista municipal de dezembro de 2025 e a consulta arquivada dos Correios usam **Avenida Jaime Vilela**, CEP **75654-206**, na Vila Santos Dumont. As variantes são pesquisáveis nessa ficha. O trecho de CEP **75654-120**, no Setor Aeroporto, tem ficha própria. A data de publicação da Lei nº 405/1980 segue em aberto. [Lista de dezembro, pp. 13 e 21](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=21) · [Consulta arquivada dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L110)
 
 Documentos do inventário 50.
 
@@ -432,7 +434,7 @@ Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-79
 | --- | --- | --- | --- | --- |
 | Novo | Rua 215 | Rua Dr. Jorivê Guarany Costa | Setor Aeroporto | Rua 215 · Setor Aeroporto · 75654-066 |
 
-A lista municipal grafa “Rua Jorivê Guarani Costa”. A Rua 215 aparece nas listas anteriores no mesmo bairro e CEP. O art. 2º autoriza o envio da comunicação ao registro imobiliário, à Telegoiás, à Celg e aos Correios.
+A cópia assinada da Lei nº 790/1988 dá à **Rua 215** o nome **Rua Dr. Jorivê Guarany Costa**. As plantas de valores do Setor Aeroporto usam **Rua Jorive Costa** em 2005 e **Rua Jorivê Costa** em 2013. As listas municipais de novembro de 2024 e janeiro de 2025 registram **Rua Jorivê Guarani Costa** no CEP **75654-066**. A lista de dezembro de 2025 e a consulta arquivada dos Correios registram **Rua 215** no mesmo bairro e CEP. As grafias encontram a mesma ficha. O art. 2º autoriza a comunicação da mudança. A data de publicação da lei segue em aberto. [Planta de valores de 2005, p. 3](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf#page=3) · [Planta de valores de 2013, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=4) · [Lista de novembro de 2024, p. 13](https://morrinhos.go.gov.br/wp-content/uploads/2024/11/DNE_Lista_de_Logradouros_Ordem_Alfabetica_241113_172319.pdf#page=13) · [Lista de dezembro de 2025, p. 14](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=14) · [Consulta arquivada dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L299)
 
 Documentos do inventário 60.
 

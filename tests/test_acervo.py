@@ -117,12 +117,31 @@ class TestAcervo(unittest.TestCase):
                 trecho, = self.consultar(nome)
                 ato, = (ato for ato in trecho['historico_nomes'] if ato['fonte_id'] == lei)
                 self.assertIsNone(ato['data_publicacao'])
-                noticia, = trecho['nomes_historicos']
+                noticia, = (registro for registro in trecho['nomes_historicos']
+                            if registro['fonte_id'] == 'diario-da-manha-1981-07-17')
                 self.assertEqual(noticia['nome'], mencao)
                 self.assertEqual(noticia['data_uso'], '1981-07-17')
                 self.assertEqual(noticia['tipo_fonte'], 'jornal de época')
                 self.assertEqual(noticia['pagina'], 13)
                 self.assertEqual(noticia['fonte_id'], 'diario-da-manha-1981-07-17')
+
+    def test_variantes_de_jaime_vilela_e_jorive_costa_preservam_os_trechos(self):
+        for cep, bairro, variantes in (
+            ('75654-206', 'Vila Santos Dumont', (
+                'Avenida Jaime Vilela', 'Avenida 101', 'Avenida Janhyme Vilela',
+                'Avenida Jahyme Afonso Vilela', 'Avenida Jahyme Vilela', 'Avenida Jaime Afonso Vilela',
+            )),
+            ('75654-066', 'Setor Aeroporto', (
+                'Rua 215', 'Rua Dr. Jorivê Guarany Costa', 'Rua Jorivê Guarani Costa', 'Rua Jorivê Costa',
+            )),
+        ):
+            ficha, = self.consultar(cep)
+            for nome in variantes:
+                with self.subTest(nome=nome):
+                    trecho, = self.consultar(nome, '--bairro', bairro)
+                    self.assertEqual(trecho['trecho_id'], ficha['trecho_id'])
+        resultados = self.consultar('Avenida Jaime Vilela')
+        self.assertEqual({item['cep_publicado'] for item in resultados}, {'75654-206', '75654-120'})
 
     def test_primeiro_uso_copia_base_inicial_sem_sobrescrever_a_base_local(self):
         with tempfile.TemporaryDirectory() as pasta:
