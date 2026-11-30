@@ -687,3 +687,9 @@ A consulta direta **Por CEP** percorreu os dez prefixos de 75650 a 75659 e todas
 | **Total** | **1.053** | **26** |
 
 Os prefixos 75658 e 75659 retornaram um CEP cada. O 75658-899 corresponde à Área Rural de Morrinhos. O 75659-100 corresponde à localidade de Rancho Alegre. A varredura confirma a cobertura postal nessa data. Os vínculos com trechos descritos em lei seguem documentados nas fichas correspondentes.
+
+### Inclusão dos CEPs na base pública
+
+A busca atual passou de **1.012 para 1.053 dos CEPs retornados pelos Correios**. Foram importados os 40 registros da tabela de ausências da auditoria e o CEP **75659-100** de Rancho Alegre. A contagem anterior de 40 ausências no conjunto de 1.053 incluía, por engano, uma observação de Rancho Alegre guardada em edição antiga que a busca atual ocultava.
+
+O cadastro inclui 38 CEPs de vias ou acessos, dois de serviços postais (Clique e Retire e a agência de Morrinhos) e um de localidade (Rancho Alegre). A Lei nº 2.474/2008 documenta os nomes de oito vias no povoado. A consulta postal identifica a localidade inteira, por isso o CEP 75659-100 tem ficha própria. O vínculo dos novos registros postais aos trechos das leis depende da comprovação indicada em cada ficha. [Consolidado dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv) · [Consulta de Rancho Alegre](fontes/ceps/correios-2026-11-30-rancho-alegre.csv) · [Lei nº 2.474/2008](fontes/leis/lei-2474-2008.pdf#page=1)

@@ -148,7 +148,7 @@ class TestAcervo(unittest.TestCase):
             local = Path(pasta) / 'morrinhos.sqlite3'
             with patch.object(acervo, 'BANCO', local):
                 with closing(acervo.abrir_banco(local)) as db:
-                    self.assertEqual(db.execute('SELECT count(*) FROM observacao_postal').fetchone()[0], 5000)
+                    self.assertEqual(db.execute('SELECT count(*) FROM observacao_postal').fetchone()[0], 5041)
                 self.assertTrue(local.is_file())
                 with closing(acervo.abrir_banco(local, escrita=True)) as db, db:
                     db.execute('CREATE TABLE marcador_local (id INTEGER)')
@@ -198,8 +198,12 @@ class TestAcervo(unittest.TestCase):
     def test_cep_geral_historico_tem_escopo_municipal(self):
         self.assertEqual(self.consultar('75650-000'), [])
 
-    def test_lista_anterior_preserva_povoado_sem_bairro_informado(self):
-        self.assertEqual(self.consultar('75659-100'), [])
+    def test_cep_de_rancho_alegre_preserva_fonte_anterior_sem_duplicar_o_povoado(self):
+        atual, = self.consultar('75659-100')
+        self.assertEqual(atual['nome_postal_publicado'], 'Rancho Alegre')
+        self.assertEqual(atual['conferencia_correios'], 'confirmado')
+        self.assertFalse(atual['bairro'])
+        self.assertFalse(atual['historico_nomes'])
         with tempfile.TemporaryDirectory() as pasta:
             banco = Path(pasta) / 'rancho.sqlite3'
             self.assertEqual(self.cli('backup', str(banco)).returncode, 0)
@@ -210,7 +214,8 @@ class TestAcervo(unittest.TestCase):
                                '--evidencia', 'Consulta de teste', banco=banco)
             self.assertEqual(retorno.returncode, 0, retorno.stderr)
             ficha, = self.consultar('75659-100', banco=banco)
-            self.assertEqual(ficha['situacao_postal'], 'confirmado_correios')
+            self.assertEqual(ficha['trecho_id'], atual['trecho_id'])
+            self.assertIn('lista-2025-01', {obs['fonte_id'] for obs in ficha['observacoes_postais']})
 
     def test_conferencia_fica_associada_apenas_a_observacao_escolhida(self):
         banco = Path(self.pasta.name) / 'conferencia.sqlite3'

@@ -1,5 +1,6 @@
 {
   "conciliacoes_postais": [
+    {"cep": "75659-100", "anterior": ["lista-2025-01", "Povoado de Rancho Alegre", null], "principal": ["correios-busca-rancho-alegre-20261130", "Rancho Alegre", ""], "evidencia": "A lista municipal e a confirmação dos Correios identificam o mesmo povoado e CEP, sem logradouro ou bairro no retorno postal."},
     {"cep": "75650-014", "anterior": ["lista-2025-01", "Avenida Professor José do Nascimento", "Setor Oeste"], "principal": ["lista-2025-12-bairro", "Avenida Professor José do Nascimento", "Vila Nunes"], "evidencia": "O nome e o CEP se repetem nas duas edições. A folha 521380605000102 e o CNEFE 2022 situam as duas referências de bairro em faces do mesmo eixo. A ficha atual usa Vila Nunes, conforme a lista de dezembro e os Correios."},
     {"cep": "75654-370", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Setor Arca de Noé"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Setor Arca de Noé"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
     {"cep": "75656-292", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Jardim Colibri"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Jardim Colibri"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
@@ -182,6 +183,23 @@
       "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1, 2],
       "abrangencia": "complementar",
       "nota": "Consultas diretas pelos CEPs 75650-145 e 75652-701 em 30/11/2026."
+    },
+    {
+      "id": "correios-busca-cobertura-morrinhos-20261125",
+      "arquivo": "fontes/ceps/correios-2026-11-25-consolidado.csv",
+      "url": "https://buscacepinter.correios.com.br/app/cep/index.php",
+      "referencia": "2026-11-25", "formato": "consulta_csv",
+      "linhas_selecionadas": [8, 19, 24, 29, 45, 53, 55, 70, 113, 116, 118, 135, 138, 144, 206, 296, 303, 306, 323, 582, 598, 601, 602, 604, 614, 621, 629, 659, 669, 720, 732, 790, 793, 868, 916, 922, 1017, 1022, 1023, 1024],
+      "abrangencia": "complementar",
+      "nota": "Resultados arquivados do Busca CEP antes ausentes da base pública. Inclui 38 CEPs de vias ou trechos e dois de serviços postais. Os códigos foram reconferidos na varredura por prefixo de 30/11/2026."
+    },
+    {
+      "id": "correios-busca-rancho-alegre-20261130",
+      "arquivo": "fontes/ceps/correios-2026-11-30-rancho-alegre.csv",
+      "url": "https://buscacepinter.correios.com.br/app/cep/index.php",
+      "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1],
+      "abrangencia": "complementar",
+      "nota": "CEP da localidade de Rancho Alegre, sem logradouro no retorno dos Correios. O nome da localidade identifica a ficha. Transcrição do resultado registrado no relatório de conferência."
     }
   ],
   "atos": [

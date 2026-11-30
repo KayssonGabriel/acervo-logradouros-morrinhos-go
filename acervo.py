@@ -325,7 +325,7 @@ def conciliar_listas(db, registros):
             fonte, nome, bairro = registro[papel]
             cep = registro.get('cep_anterior', registro['cep']) if papel == 'anterior' else registro['cep']
             linha, = db.execute('''SELECT DISTINCT trecho_id FROM observacao_postal
-                WHERE fonte_id = ? AND nome_original = ? AND bairro_original = ? AND cep = ?''',
+                WHERE fonte_id = ? AND nome_original = ? AND bairro_original IS ? AND cep = ?''',
                 (fonte, nome, bairro, cep)).fetchall()
             ids.append(linha[0])
         anterior, principal = ids
