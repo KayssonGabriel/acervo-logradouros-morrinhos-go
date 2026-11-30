@@ -125,11 +125,11 @@ for (const aba of abas) {
 }
 
 function nome(trecho) {
-  return trecho.nome_municipal_documentado || trecho.nome_postal_publicado || 'Logradouro';
+  return trecho.nome_exibicao || trecho.nome_municipal_documentado || trecho.nome_postal_publicado || 'Logradouro';
 }
 
 function descricaoNomePostal(trecho) {
-  const legal = trecho.nome_municipal_documentado;
+  const legal = trecho.nome_exibicao || trecho.nome_municipal_documentado;
   const postal = trecho.nome_postal_publicado;
   if (!legal || !postal || legal.localeCompare(postal, 'pt-BR', {sensitivity: 'accent'}) === 0) return '';
   const origem = trecho.nome_postal_nos_correios ? 'Nos Correios' : 'Na lista postal';
@@ -138,7 +138,7 @@ function descricaoNomePostal(trecho) {
 
 function nomesHistoricosDoResultado(trecho) {
   const chave = (valor) => valor.normalize('NFC').toLocaleLowerCase('pt-BR');
-  const vistos = new Set([trecho.nome_postal_publicado, trecho.nome_municipal_documentado].filter(Boolean).map(chave));
+  const vistos = new Set([trecho.nome_postal_publicado, nome(trecho)].filter(Boolean).map(chave));
   const nomes = [
     ...(trecho.nomes_historicos || []).map((registro) => registro.nome),
     ...trecho.historico_nomes.flatMap((ato) => [ato.nome_anterior, ato.nome_atribuido]),
@@ -188,7 +188,7 @@ function exibirHistorico(trecho) {
       if (fonte.pagina_correspondencia !== fonte.pagina) paginas.push(`Correspondência na p. ${fonte.pagina_correspondencia}`);
       registro.append(documento(agrupar ? fonte.fonte : nome,
         [paginas.join(' · '), !agrupar && fonte.fonte, fonte.nota],
-        {url: fonte.url, pagina: jornal ? fonte.pagina : fonte.pagina_correspondencia},
+        {...fonte, pagina: jornal ? fonte.pagina : fonte.pagina_correspondencia},
         jornal ? 'Abrir notícia' : 'Abrir fonte'));
     }
     return {data, rotulo, registro};

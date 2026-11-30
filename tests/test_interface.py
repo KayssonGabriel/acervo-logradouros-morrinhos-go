@@ -47,6 +47,26 @@ class TestInterface(unittest.TestCase):
         self.assertNotIn('evidencia_conferencia', trecho)
         self.assertNotIn('arquivo', trecho['observacoes_postais'][0])
 
+    def test_praca_sady_exibe_grafia_municipal_e_preserva_o_ato(self):
+        ids = set()
+        for nome in ('Sady Carnot', 'Praça Sady Carnot de Ávila', 'Praça Sady Carnt'):
+            with self.subTest(nome=nome):
+                dados = self.ler_json('/api/consulta', q=nome)
+                self.assertNotEqual(dados['criterio'], 'aproximada')
+                trecho, = dados['resultados']
+                ids.add(trecho['trecho_id'])
+                self.assertEqual(trecho['nome_exibicao'], 'Praça Sady Carnot de Ávila')
+                ato, = trecho['historico_nomes']
+                self.assertEqual(ato['nome_atribuido'], 'Praça Sady Carnt')
+                self.assertIn('possível erro de digitação', ato['nota'])
+                self.assertFalse(ato['pdf_prefeitura_assinado'])
+                self.assertEqual(ato['url'], '/fontes/leis/lei-109-1973.pdf')
+                fonte, = (item for item in trecho['nomes_historicos'] if item['fonte_id'] == 'lei-2061-2004-sady')
+                self.assertTrue(fonte['pdf_prefeitura_assinado'])
+                self.assertTrue(fonte['ficha_prefeitura'].endswith('/id=1711'))
+                self.assertTrue(fonte['url'].endswith('/6c91c7488e3ed18c4593d89a7360f39e.pdf'))
+        self.assertEqual(len(ids), 1)
+
     def test_fontes_legais_indicam_disponibilidade_de_exemplar_assinado(self):
         fontes = {fonte['id']: fonte for fonte in self.ler_json('/api/fontes')['fontes']}
         self.assertTrue(fontes['lei-2292-2007']['pdf_prefeitura_assinado'])

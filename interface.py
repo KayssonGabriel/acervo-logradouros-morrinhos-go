@@ -25,6 +25,14 @@ FICHAS_CAMARA = {ato['id']: ato['camara'] for ato in ATOS_CATALOGADOS if 'camara
 PDFS_PREFEITURA_ASSINADOS = {ato['id']: ato['url'] for ato in ATOS_CATALOGADOS
                             if ato.get('pdf_prefeitura_assinado')}
 PDFS_CAMARA_ASSINADOS = {ato['id']: ato['url'] for ato in ATOS_CATALOGADOS if ato.get('pdf_camara_assinado')}
+NOMES_DE_EXIBICAO = {
+    (ato['id'], ato['atribuido']): ato['nome_exibicao']
+    for ato in ATOS_CATALOGADOS if ato.get('nome_exibicao')
+}
+FONTES_HISTORICAS = {
+    fonte['id']: fonte for fonte in json.loads(
+        (RAIZ / 'dados/pesquisa-historica.json').read_text(encoding='utf-8'))['fontes']
+}
 LEIS_LOCAIS = {
     '/' + ato['arquivo']: RAIZ / ato['arquivo']
     for ato in ATOS_CATALOGADOS
@@ -92,6 +100,13 @@ def resultados_publicos(db, params):
     resultados = []
     for trecho in dados['resultados']:
         resumo = {campo: trecho[campo] for campo in CAMPOS_CONSULTA}
+        nome_municipal = trecho['nome_municipal_documentado']
+        for ato in reversed(trecho['historico_nomes']):
+            if ato['nome_atribuido'] == nome_municipal:
+                nome_exibicao = NOMES_DE_EXIBICAO.get((ato['fonte_id'], nome_municipal))
+                if nome_exibicao:
+                    resumo['nome_exibicao'] = nome_exibicao
+                break
         endereco = (trecho['nome_postal_publicado'], trecho['bairro'], trecho['cep_publicado'])
         resumo['nome_postal_nos_correios'] = trecho['conferencia_correios'] == 'confirmado' or (
             trecho['conferencia_correios'] == 'pendente' and endereco in ENDERECOS_CORREIOS
@@ -101,9 +116,15 @@ def resultados_publicos(db, params):
              **fonte_legal_publica(ato['fonte_id'], ato['url'])}
             for ato in trecho['historico_nomes']
         ]
-        resumo['nomes_historicos'] = [
-            {**nome, 'url': url_publica(nome['url'])} for nome in trecho['nomes_historicos']
-        ]
+        resumo['nomes_historicos'] = []
+        for nome in trecho['nomes_historicos']:
+            fonte = FONTES_HISTORICAS.get(nome['fonte_id'], {})
+            referencia = {**nome, 'url': url_publica(fonte.get('url', nome['url']))}
+            if fonte.get('ficha_prefeitura'):
+                referencia['ficha_prefeitura'] = url_publica(fonte['ficha_prefeitura'])
+            if fonte.get('pdf_prefeitura_assinado'):
+                referencia['pdf_prefeitura_assinado'] = True
+            resumo['nomes_historicos'].append(referencia)
         resumo['observacoes_postais'] = [
             {**{campo: observacao[campo] for campo in CAMPOS_POSTAIS},
              'titulo': LISTAS.get(observacao['fonte_id'], 'Lista postal'),

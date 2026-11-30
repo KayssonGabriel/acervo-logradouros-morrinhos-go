@@ -153,7 +153,7 @@ Para **38 leis**, o PDF assinado publicado pela Prefeitura ainda não foi locali
 | 29/1971 | [Cópia do acervo](fontes/leis/lei-29-1971.pdf) | Exemplar municipal por localizar |
 | 86/1972 | [Cópia do acervo](fontes/leis/lei-86-1972.pdf) | Exemplar municipal por localizar |
 | 95/1973 | [Cópia do acervo](fontes/leis/lei-95-1973.pdf) | Exemplar municipal por localizar |
-| 109/1973 | [Cópia do acervo](fontes/leis/lei-109-1973.pdf) | Exemplar municipal por localizar |
+| 109/1973 | [Cópia do acervo](fontes/leis/lei-109-1973.pdf) | Cópia sem assinaturas visíveis. A busca por 109/1973 no Portal do Cidadão ficou sem resultado. A [Lei nº 2.061/2004 assinada](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6c91c7488e3ed18c4593d89a7360f39e.pdf#page=1) cita o ato de 1973 e confirma o nome do homenageado. [Ficha da Prefeitura da Lei nº 2.061/2004](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1711) |
 | 112/1973 | [Cópia do acervo](fontes/leis/lei-112-1973.pdf) | Exemplar municipal por localizar |
 | 118/1973 | [Cópia do acervo](fontes/leis/lei-118-1973.pdf) | Exemplar municipal por localizar |
 | 119/1973 | [Cópia do acervo](fontes/leis/lei-119-1973.pdf) | Exemplar municipal por localizar |
