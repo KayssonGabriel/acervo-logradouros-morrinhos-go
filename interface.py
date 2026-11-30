@@ -53,6 +53,7 @@ LISTAS = {
     'lista-2025-01-bairro': 'Cadastro por bairro de janeiro de 2025',
     'lista-2024-11': 'Cadastro de logradouros de novembro de 2024',
     'correios-busca-vila-santos-dumont-20261125': 'Busca CEP dos Correios por bairro',
+    'correios-busca-avenidas-20261130': 'Busca CEP dos Correios por endereço ou CEP',
     'comunicado-cep-geral-2025-03': 'Comunicado sobre o CEP geral',
 }
 CAMPOS_CONSULTA = (

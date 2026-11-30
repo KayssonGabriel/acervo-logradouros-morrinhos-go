@@ -15,6 +15,15 @@ As consultas por Jardim, Setor, Vila, Residencial, Morro, Distrito, Cordeiro, Ce
 | Morro Manoel Mendonça | Setor Cristo Redentor | 75652-200 | Rua Manoel Mendonça, Setor Cristo Redentor, Morrinhos/GO, 75652-200 |
 | Rua Osvaldo R de Souza | Setor Professor Olyntho Cândido | 75652-000 | Rua Osvaldo Rodrigues dos Santos, Setor Professor Olyntho Cândido, Morrinhos/GO, 75652-000 |
 
+### Consultas individuais das avenidas conferidas em 30/11/2026
+
+As capturas recebidas em 30/11/2026 mostram um resultado por CEP. A data da consulta não aparece nas imagens. A transcrição registra apenas os campos exibidos. Cada ficha mantém o próprio bairro e CEP e apresenta também a grafia **Avenida Jaime Vilela** das listas municipais de dezembro de 2025. Na Vila Santos Dumont, a consulta arquivada de 25/11/2026 também usava Jaime Vilela. O resultado individual usa a mesma grafia da Lei nº 405/1980 para esse trecho. [Resultados transcritos](fontes/ceps/correios-2026-11-30-avenidas.csv) · [Busca CEP](https://buscacepinter.correios.com.br/app/endereco/index.php) · [Lista municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf)
+
+| Bairro | CEP | Nome no resultado individual dos Correios |
+| --- | --- | --- |
+| Setor Aeroporto | 75654-120 | Avenida 101 |
+| Vila Santos Dumont | 75654-206 | Avenida Janhyme Vilela |
+
 Os 13 CEPs municipais não localizados compreendem os 12 casos de Vila Santos Dumont e a Rua Dimas Vítor Souza no Setor Cordeiro. Cada um teve consulta individual pelo CEP. O resultado da busca pelo nome ou bairro foi arquivado quando disponível. A atualização de limites, bairros e eventual substituição dos números exige cadastro ou comunicação oficial que identifique o mesmo trecho. [Resultados por bairro](REVISAO-LEIS.md#conferência-postal-de-vila-santos-dumont-em-25112026)
 
 ## Fichas históricas e trechos sem CEP vinculado

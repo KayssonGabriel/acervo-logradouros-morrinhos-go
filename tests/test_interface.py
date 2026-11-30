@@ -99,6 +99,20 @@ class TestInterface(unittest.TestCase):
         self.assertGreater(primeira['total'], len(primeira['resultados']))
         self.assertNotEqual(primeira['resultados'][0]['trecho_id'], segunda['resultados'][0]['trecho_id'])
 
+    def test_avenidas_preservam_o_nome_retornado_e_as_listas_municipais(self):
+        for cep, bairro, nome in (
+            ('75654-120', 'Setor Aeroporto', 'Avenida 101'),
+            ('75654-206', 'Vila Santos Dumont', 'Avenida Janhyme Vilela'),
+        ):
+            with self.subTest(cep=cep):
+                trecho, = self.ler_json('/api/consulta', q=cep)['resultados']
+                self.assertEqual((trecho['bairro'], trecho['nome_postal_publicado']), (bairro, nome))
+                self.assertTrue(trecho['nome_postal_nos_correios'])
+                fontes = trecho['observacoes_postais']
+                self.assertEqual(fontes[0]['nome_original'], nome)
+                self.assertTrue(any(fonte['nome_original'] == 'Avenida Jaime Vilela'
+                                    and fonte['referencia'] == '2025-12-09' for fonte in fontes))
+
     def test_filtros_de_pendencia_funcionam_sem_nome_e_com_bairro(self):
         sem_cep = self.ler_json('/api/consulta', pendencia_cep='sem_cep_atual', bairro='Povoado de Marcelânia')
         self.assertEqual(sem_cep['criterio'], 'pendencias')
