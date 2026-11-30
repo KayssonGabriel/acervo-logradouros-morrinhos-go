@@ -146,7 +146,7 @@ Denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-109-1973.pdf#page
 | --- | --- | --- | --- | --- |
 | Novo | Não informado | Praça Sady Carnt | Entre as ruas Major Evaristo Frauzino e Paraná e a Avenida Cel. Pedro Nunes | CEP a confirmar |
 
-O artigo grafa “Sady Carnt”. A Avenida Cel. Pedro Nunes integra os limites da praça. O artigo não identifica bairro ou CEP.
+A cópia do artigo grafa “Sady Carnt”. A Lei nº 2.061/2004 associa o nome Sady Carnot de Ávila à praça e cita expressamente a Lei nº 109/1973. O termo de referência do Pregão nº 11/2021 registra a forma Praça Sady Carnot de Ávila. A Avenida Cel. Pedro Nunes integra os limites da praça. A numeração 1451 e um CEP próprio da praça continuam sem confirmação nas fontes consultadas. [Lei nº 2.061/2004, art. 1º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.061-D-nome-a-Prdio-Pblico.pdf#page=1) · [Pregão nº 11/2021, p. 14](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/11-2021-pregao-Servicos-de-poda-de-grama-e-limpeza-de-canteiros-gramados-de-pracas-e-avenidas-1.pdf#page=14)
 
 Documentos do inventário 10.
 

@@ -72,7 +72,7 @@ O Pregão Presencial nº 11/2021 corrobora o uso municipal de Praça do Estudant
 | [29/1971](fontes/leis/lei-29-1971.pdf#page=1) | Avenida A | Avenida Dezembargador Saturnino Sebastião de Azeredo | Alteração de denominação |
 | [86/1972](fontes/leis/lei-86-1972.pdf#page=1) | Avenida Araguaia | Avenida Dr. Gumercindo Marquez de Otero | Alteração de denominação |
 | [95/1973](fontes/leis/lei-95-1973.pdf#page=1) | Rua São Miguel | Rua Major Evaristo Frauzino | Alteração de denominação |
-| [109/1973](fontes/leis/lei-109-1973.pdf#page=1) | — | Praça Sady Carnt | Denominação |
+| [109/1973](fontes/leis/lei-109-1973.pdf#page=1) | — | Praça Sady Carnt, como consta na cópia. A Prefeitura usa Praça Sady Carnot de Ávila. | Denominação |
 | [112/1973](fontes/leis/lei-112-1973.pdf#page=1) | — | Praça Lindolfo Cândido Ribeiro | Denominação |
 | [118/1973](fontes/leis/lei-118-1973.pdf#page=1) | Avenida Dr. Gumercindo Marquez de Otero | Avenida Dr. Gumercindo Otero | Nova denominação com revogação expressa |
 | [119/1973](fontes/leis/lei-119-1973.pdf#page=1) | Rua 17 | Rua Prefeito Manoel Lemos Mendonça | Alteração de denominação |

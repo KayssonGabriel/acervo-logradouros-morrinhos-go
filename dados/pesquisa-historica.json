@@ -58,6 +58,22 @@
       "sha256": "eb71c51580215d00e304ce8a9f046f8a371cdd7721eee4659bf537a44765ab50"
     },
     {
+      "id": "lei-2061-2004-sady", "arquivo": "lei-2061-2004.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.061-D-nome-a-Prdio-Pblico.pdf",
+      "titulo": "Lei nº 2.061/2004, art. 1º, parágrafo único",
+      "publicacao": "2004", "tipo": "ato municipal sobre prédio público", "paginas": [1, 1],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "35741db1d5d9a9a25916723a424ef83a7fae358fbc499e1c4e7b0fa5a049b1b1"
+    },
+    {
+      "id": "pregao-11-2021-pracas", "arquivo": "pregao-11-2021.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/11-2021-pregao-Servicos-de-poda-de-grama-e-limpeza-de-canteiros-gramados-de-pracas-e-avenidas-1.pdf",
+      "titulo": "Pregão Presencial nº 11/2021 da Prefeitura de Morrinhos",
+      "publicacao": "2021", "tipo": "edital municipal", "paginas": [14, 14],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "eba5828ca9c7e3e04fd902d61547faf1a54342f9ecfb015c69eb79302c9591d2"
+    },
+    {
       "id": "plano-saude-2022-2025", "arquivo": "plano-saude-2022-2025.pdf",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2024/04/PLANO-MUNICIPAL-DE-SAUDE-MORRINHOS-2022-a-2025.pdf",
       "titulo": "Plano Municipal de Saúde de Morrinhos 2022–2025, seção de contexto municipal",
@@ -66,6 +82,16 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "sady-carnot-lei-2061", "nome": "Praça Sady Carnot de Ávila", "localidade": "Morrinhos",
+      "fonte_id": "lei-2061-2004-sady", "pagina": 1, "ano": 2004, "trecho_ato": "lei-109-1973",
+      "nota_vinculo": "Ao denominar o Centro de Saúde, o parágrafo único do art. 1º informa que a praça onde ele foi construído já levava o nome do homenageado pela Lei nº 109/1973."
+    },
+    {
+      "id": "sady-carnot-pregao-2021", "nome": "Praça Sady Carnot de Ávila", "localidade": "Morrinhos",
+      "fonte_id": "pregao-11-2021-pracas", "pagina": 14, "ano": 2021, "trecho_ato": "lei-109-1973",
+      "nota_vinculo": "O termo de referência usa Praça Sady Carnot de Ávila na lista de locais mantidos pela Prefeitura."
+    },
     {
       "id": "alfredo-lopes-diario-1981", "nome": "Avenida Alfredo Lopes", "localidade": "Morrinhos",
       "fonte_id": "diario-da-manha-1981-07-17", "pagina": 13, "data_uso": "1981-07-17",
