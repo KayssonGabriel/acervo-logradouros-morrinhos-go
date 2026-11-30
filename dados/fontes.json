@@ -392,11 +392,13 @@
       "numero": "2.450",
       "artigo": "1º",
       "pagina": 1,
+      "data_publicacao": "2008-08-25",
+      "vigencia_desde": "2008-08-25",
       "bairro": "",
       "anterior": null,
       "atribuido": "Avenida Darcy Chaves",
       "trecho": "Da bifurcação da Avenida Dante Costa, junto ao Lago Municipal, até a captação de água da Saneago",
-      "nota": "Trecho definido no ato. Há mais de um CEP publicado para avenidas com esse nome."
+      "nota_ato": "A certidão da página 1 registra publicação por afixação em 25/08/2008. O art. 2º estabelece vigência nessa data. A Prefeitura documenta o acesso ao Portal do Lago pela avenida. A cobertura postal do trecho até a captação da Saneago continua em aberto."
     },
     {
       "id": "lei-2474-2008",
@@ -2503,8 +2505,14 @@
       "bairro": "Setor J.K.",
       "anterior": "Rua 03",
       "atribuido": "Rua João Pinto de Oliveira",
+      "vinculo_postal": {
+        "cep": "75650-424",
+        "bairro": "JK",
+        "nome": "Rua João Pinto de Oliveira"
+      },
       "tipo_alteracao": "Alteração de denominação",
-      "trecho": "O ato identifica o homenageado como João Bolinha."
+      "trecho": "O ato identifica o homenageado como João Bolinha.",
+      "nota_ato": "O art. 1º identifica a antiga Rua 03 no Setor J.K. A lista municipal de dezembro e os Correios registram Rua João Pinto de Oliveira no JK com o CEP 75650-424."
     },
     {
       "id": "lei-1824-2001",
@@ -3051,7 +3059,47 @@
       "anterior": null,
       "atribuido": "Anel Viário Jadir Machado da Silva",
       "tipo_alteracao": "Denominação",
-      "trecho": "Entre a Avenida Perimetral e a Estrada do Café"
+      "trecho": "Parcela postal no Setor Arca de Noé do anel viário entre a Avenida Perimetral e a Estrada do Café",
+      "vinculo_postal": {"cep": "75654-370", "bairro": "Setor Arca de Noé", "nome": "Avenida Jadir Machado da Silva"},
+      "nota_ato": "A Prefeitura identifica o Setor Arca de Noé no percurso da obra do anel viário. A lista de dezembro e os Correios registram a avenida no bairro com o CEP 75654-370."
+    },
+    {
+      "id": "lei-3586-2020",
+      "registro": "lei-3586-2020-colibri",
+      "arquivo": "fontes/leis/lei-3586-2020.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=213",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8c45d82999372c0f4198dabffd5a0bf8.pdf",
+      "pdf_prefeitura_assinado": true,
+      "referencia": "2020-12-21",
+      "numero": "3.586",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "Bairro não especificado no ato",
+      "anterior": null,
+      "atribuido": "Anel Viário Jadir Machado da Silva",
+      "tipo_alteracao": "Denominação",
+      "trecho": "Parcela postal no Jardim Colibri do anel viário entre a Avenida Perimetral e a Estrada do Café",
+      "vinculo_postal": {"cep": "75656-292", "bairro": "Jardim Colibri", "nome": "Avenida Jadir Machado da Silva"},
+      "nota_ato": "A Prefeitura identifica o Jardim Colibri no percurso da obra do anel viário. A lista de dezembro e os Correios registram a avenida no bairro com o CEP 75656-292."
+    },
+    {
+      "id": "lei-3586-2020",
+      "registro": "lei-3586-2020-valeria-reis",
+      "arquivo": "fontes/leis/lei-3586-2020.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=213",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8c45d82999372c0f4198dabffd5a0bf8.pdf",
+      "pdf_prefeitura_assinado": true,
+      "referencia": "2020-12-21",
+      "numero": "3.586",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "Bairro não especificado no ato",
+      "anterior": null,
+      "atribuido": "Anel Viário Jadir Machado da Silva",
+      "tipo_alteracao": "Denominação",
+      "trecho": "Parcela postal no Residencial Valéria Reis do anel viário entre a Avenida Perimetral e a Estrada do Café",
+      "vinculo_postal": {"cep": "75656-392", "bairro": "Residencial Valéria Reis", "nome": "Avenida Jadir Machado da Silva"},
+      "nota_ato": "A Prefeitura identifica o Residencial Valéria Reis no percurso da obra do anel viário. A lista de dezembro e os Correios registram a avenida no bairro com o CEP 75656-392."
     },
     {
       "id": "lei-3598-2021",
@@ -3215,8 +3263,13 @@
       "bairro": "Setor Jardim América",
       "anterior": "Rua 14",
       "atribuido": "Rua Fábio Tavares",
+      "vinculo_postal": {
+        "cep": "75650-295",
+        "bairro": "Jardim América",
+        "nome": "Rua Fábio Tavares"
+      },
       "tipo_alteracao": "Alteração de denominação",
-      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 23/05/2024. O art. 2º estabelece vigência na data da publicação."
+      "nota_ato": "A certidão na página 1 registra publicação por afixação em 23/05/2024. O art. 2º estabelece vigência nessa data. A Prefeitura e os Correios registram Rua Fábio Tavares com o CEP 75650-295. A Lei nº 299/1977 também menciona uma Rua 14 no Jardim América. A ficha de Rua Heitor de Bastos, CEP 75650-298, permanece separada enquanto não se apura o alcance dos dois atos."
     },
     {
       "id": "lei-4034-2024",
