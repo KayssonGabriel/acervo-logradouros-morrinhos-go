@@ -1,0 +1,179 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "dante-costa-eixo-2010",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -49.102126,
+            -17.727643
+          ],
+          [
+            -49.102067,
+            -17.727866
+          ],
+          [
+            -49.102009,
+            -17.728231
+          ],
+          [
+            -49.101963,
+            -17.728549
+          ],
+          [
+            -49.101858,
+            -17.728855
+          ],
+          [
+            -49.101719,
+            -17.729102
+          ],
+          [
+            -49.101452,
+            -17.729325
+          ],
+          [
+            -49.101057,
+            -17.729478
+          ],
+          [
+            -49.100592,
+            -17.729631
+          ],
+          [
+            -49.100197,
+            -17.729761
+          ],
+          [
+            -49.099814,
+            -17.729902
+          ],
+          [
+            -49.099512,
+            -17.730078
+          ],
+          [
+            -49.099198,
+            -17.730302
+          ],
+          [
+            -49.098931,
+            -17.730584
+          ],
+          [
+            -49.09864,
+            -17.730902
+          ],
+          [
+            -49.098408,
+            -17.731232
+          ],
+          [
+            -49.098199,
+            -17.731691
+          ],
+          [
+            -49.098059,
+            -17.731997
+          ],
+          [
+            -49.098025,
+            -17.732244
+          ]
+        ]
+      },
+      "properties": {
+        "logradouro": "Avenida Dante Costa",
+        "nome": "Avenida Dante Costa na folha 0060 do IBGE",
+        "tipo": "eixo_viario",
+        "situacao": "referencia_cartografica",
+        "cep_referencia": null,
+        "bairro_referencia": null,
+        "nota": "Traçado aproximado extraído da folha 521380605000060 de 2010 e comparado com a planta municipal de 2025. Os vértices representam o eixo da via para pesquisa, sem delimitação postal ou dos limites do ato de 2004.",
+        "fontes": [
+          "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dante-costa-acesso-jardim-venezuela",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.102126,
+          -17.727643
+        ]
+      },
+      "properties": {
+        "logradouro": "Avenida Dante Costa",
+        "nome": "Acesso à Rua 1 e bifurcação com a Avenida Darcy Chaves",
+        "tipo": "marco_viario",
+        "situacao": "cobertura_a_confirmar",
+        "cep_referencia": "75650-161",
+        "bairro_referencia": "Jardim Venezuela",
+        "nota": "Ponto aproximado. A Rua 1 liga o bairro à bifurcação. O CEP é confirmado pelos Correios no bairro. A face ou faixa de numeração atendida neste ponto e sua relação com a Lei nº 2.067/2004 permanecem a confirmar.",
+        "fontes": [
+          "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1456",
+          "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1716",
+          "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L70-L71"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dante-costa-street-view-2012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.102178,
+          -17.728783
+        ]
+      },
+      "properties": {
+        "logradouro": "Avenida Dante Costa",
+        "nome": "Panorama de fevereiro de 2012",
+        "tipo": "referencia_visual",
+        "situacao": "via_visivel_em_2012",
+        "cep_referencia": null,
+        "bairro_referencia": null,
+        "nota": "O panorama mostra a avenida pavimentada perto da bifurcação em fevereiro de 2012. A imagem serve para localizar a via.",
+        "fontes": [
+          "https://www.google.com/maps/@?api=1&map_action=pano&pano=C-6e3kJLQhSnhJnYywt84A&heading=145&pitch=0",
+          "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dante-costa-hotel-beira-lago",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.099148,
+          -17.730927
+        ]
+      },
+      "properties": {
+        "logradouro": "Avenida Dante Costa",
+        "nome": "Beira Lago Palace Hotel",
+        "tipo": "endereco_publico",
+        "situacao": "correspondencia_por_endereco_e_bairro",
+        "cep_referencia": "75650-140",
+        "bairro_referencia": "Centro",
+        "nota": "O CNEFE e a Goiás Turismo localizam o hotel na Avenida Dante Costa, no Centro. A ficha postal confirma a avenida no bairro. O ponto é uma referência para o vínculo e deixa os extremos e as faces do CEP em aberto.",
+        "fontes": [
+          "https://www.goiasturismo.go.gov.br/pt/apoio/morrinhos/hotel/beira-lago-palace-hotel",
+          "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L70-L71"
+        ]
+      }
+    }
+  ]
+}
