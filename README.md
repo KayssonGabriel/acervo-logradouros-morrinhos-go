@@ -83,6 +83,7 @@ O recorte é **Morrinhos, Goiás (IBGE 5213806)**. A [base inicial](dados/base-i
 | Listas postais, boletins e mapa | [Listas da Prefeitura](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/) · [Mapa municipal](https://morrinhos.go.gov.br/mapa-da-cidade-de-morrinhos/) |
 | Atos de denominação e renomeação | [Índice legislativo e PDFs](LEGISLACAO.md) · [Leis da Câmara](https://leis.morrinhos.go.leg.br/leis) |
 | Nomes antigos, jornais, plantas e censos | [Roteiro de pesquisa histórica](PESQUISA.md) · [Catálogo de fontes históricas](dados/pesquisa-historica.json) |
+| Trechos investigados, mapas e próximos passos | [Caderno público de investigação cartográfica](pesquisa-cartografica/README.md) |
 | Proveniência e edições das fontes importadas | [Catálogo de fontes do banco](dados/fontes.json) |
 | Conferência postal direta | [Busca CEP dos Correios](https://buscacepinter.correios.com.br/app/endereco/index.php) |
 

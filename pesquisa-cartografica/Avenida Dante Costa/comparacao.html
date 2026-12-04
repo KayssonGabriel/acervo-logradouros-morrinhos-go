@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avenida Dante Costa · Comparação cartográfica</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #19332d; background: #f5f7f3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1130px; padding: 32px 24px; margin: auto; }
+    h1 { margin: 0 0 6px; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.08; }
+    h2 { font-size: 1.2rem; }
+    header p { margin: 0 0 20px; color: #496158; }
+    .controls { display: grid; gap: 8px; max-width: 620px; margin-block: 16px; }
+    .controls label { font-weight: 650; }
+    .range { display: flex; align-items: center; gap: 12px; font-size: .9rem; }
+    input[type="range"] { width: 100%; min-width: 55px; accent-color: #0c6855; }
+    input:focus-visible, a:focus-visible { outline: 2px solid #2268ad; outline-offset: 4px; }
+    .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 12px; padding: 0; list-style: none; font-size: .9rem; }
+    .legend li { display: inline-flex; gap: 7px; align-items: center; }
+    .swatch { width: 23px; height: 0; display: inline-block; border-top: 4px solid #08654e; }
+    .swatch.old { border-top: 4px dashed #265b9d; }
+    .swatch.point { width: 12px; height: 12px; border: 2px solid #874208; border-radius: 50%; }
+    figure { margin: 0; }
+    .map { position: relative; width: 100%; aspect-ratio: 1024 / 600; background: #fff; overflow: hidden; border: 1px solid #b1c3bb; border-radius: 12px; isolation: isolate; }
+    .map > * { width: 100%; height: 100%; position: absolute; inset: 0; }
+    #planta { opacity: .65; }
+    svg .label { font-size: 18px; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-width: 6; stroke-linejoin: round; fill: #18352d; }
+    svg .paint { stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; fill: none; }
+    figcaption { margin-block: 10px 0; color: #496158; font-size: .92rem; }
+    section { margin-top: 21px; padding-top: 4px; border-top: 1px solid #c8d4cd; }
+    section p { line-height: 1.5; max-width: 84ch; }
+    a { color: #0b5d4b; }
+    @media (max-width: 550px) { main { padding: 22px 14px; } .range { font-size: .8rem; } svg .label { font-size: 23px; } }
+  </style>
+</head>
+<body>
+<main>
+<p><a href="../comparacao-orla.html">Voltar à pesquisa da orla</a></p>
+  <header>
+    <h1>Avenida Dante Costa</h1>
+    <p>Comparação entre a folha do IBGE de 2010 e a planta municipal de 2025</p>
+  </header>
+  <div class="controls">
+    <label for="camada">Visibilidade da planta de 2025 <output for="camada" id="valor">65%</output></label>
+    <div class="range"><span>IBGE 2010</span><input id="camada" type="range" min="0" max="100" value="65" aria-describedby="instrucao"><span>Prefeitura 2025</span></div>
+  </div>
+  <ul class="legend" aria-label="Legenda">
+    <li><span class="swatch old" aria-hidden="true"></span>Eixo na folha de 2010</li>
+    <li><span class="swatch" aria-hidden="true"></span>Eixo na planta de 2025</li>
+    <li><span class="swatch point" aria-hidden="true"></span>Referência para investigar o CEP</li>
+  </ul>
+  <figure>
+    <div class="map">
+      <img src="ibge-2010.png" alt="">
+      <img id="planta" src="planta-2025.png" alt="">
+      <svg viewBox="0 0 1024 600" role="img" aria-labelledby="titulo-mapa descricao-mapa">
+        <title id="titulo-mapa">Comparação dos eixos da Avenida Dante Costa na orla</title>
+        <desc id="descricao-mapa">Os traçados de 2010 e 2025 seguem o mesmo corredor entre a bifurcação com a Darcy Chaves, junto ao acesso pela Rua 1, e a GO-213. O hotel é a referência do CEP do Centro. A cobertura no Jardim Venezuela está em pesquisa.</desc>
+        <polyline class="paint" stroke="#fff" style="stroke-width:8" points="382,135 387.7,155.2 393.6,188.3 398.4,217.2 408.5,244.8 421.7,267.1 446.7,287 483.3,300.3 526.4,313.5 563,324.6 598.5,336.8 626.6,352.4 655.9,372.3 680.9,397.5 708.2,426 730.1,455.6 750.1,497 763.4,524.6 767,547"/>
+        <polyline class="paint" stroke="#08654e" points="382,135 396,160 412,205 430,261 449,290 481,309 523,323 566,338 610,355 650,380 687,415 718,455 745,496 758,534 767,547"/>
+        <polyline class="paint" stroke="#265b9d" stroke-dasharray="8 7" points="382,135 387.7,155.2 393.6,188.3 398.4,217.2 408.5,244.8 421.7,267.1 446.7,287 483.3,300.3 526.4,313.5 563,324.6 598.5,336.8 626.6,352.4 655.9,372.3 680.9,397.5 708.2,426 730.1,455.6 750.1,497 763.4,524.6 767,547"/>
+        <circle cx="382" cy="135" r="8" fill="#fff" stroke="#874208" stroke-width="3"/>
+        <text class="label" x="394" y="121">Bifurcação e acesso pela Rua 1</text>
+        <circle cx="663" cy="428" r="8" fill="#fff" stroke="#874208" stroke-width="3"/>
+        <text class="label" x="650" y="446" text-anchor="end">Hotel · 75650-140</text>
+        <text class="label" x="802" y="565">GO-213</text>
+      </svg>
+    </div>
+    <figcaption id="instrucao">Use o controle para alternar as plantas. Os eixos foram traçados visualmente e as plantas foram alinhadas por dois entroncamentos.</figcaption>
+  </figure>
+  <section aria-label="Resultado da comparação">
+    <h2>Onde conferir a divisão dos CEPs</h2>
+    <p>As duas plantas mostram a avenida no mesmo corredor da orla. A posição das linhas é aproximada e as diferenças entre elas permitem orientar a leitura dos mapas, sem atribuir as variações a obras. O hotel é a referência geográfica do <strong>75650-140, Centro</strong>. A bifurcação orienta a pesquisa do <strong>75650-161, Jardim Venezuela</strong>. Ainda falta localizar uma frente de quadra atendida por esse CEP e identificar o fim da cobertura do CEP do Centro. Os mapas também deixam em aberto o limite da via em 2004.</p>
+    <p><a href="https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip">IBGE, folha 521380605000060</a> · <a href="https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf">Planta municipal de 2025</a> · <a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;pano=C-6e3kJLQhSnhJnYywt84A&amp;heading=145&amp;pitch=0">Street View de 2012</a> · <a href="https://www.goiasturismo.go.gov.br/pt/apoio/morrinhos/hotel/beira-lago-palace-hotel">Endereço público do hotel</a></p>
+  </section>
+</main>
+<script>
+  const camada = document.getElementById('camada');
+  const planta = document.getElementById('planta');
+  const valor = document.getElementById('valor');
+  camada.addEventListener('input', () => {
+    planta.style.opacity = String(camada.valueAsNumber / 100);
+    valor.value = camada.value + '%';
+  });
+</script>
+</body>
+</html>

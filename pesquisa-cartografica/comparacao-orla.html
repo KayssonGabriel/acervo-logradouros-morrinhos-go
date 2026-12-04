@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orla do Lago Recanto das Araras · Pesquisa cartográfica</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, sans-serif; color: #19332d; background: #f5f7f3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { margin: auto; max-width: 1180px; padding: 30px 22px; }
+  h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; }
+  h2 { margin: 28px 0 12px; font-size: 1.25rem; }
+  p { max-width: 90ch; line-height: 1.55; }
+  a { color: #075f4d; }
+  figure { margin: 0; }
+  .map { position: relative; width: 100%; aspect-ratio: 1700 / 950; border-radius: 12px; overflow: hidden; border: 1px solid #aabbb3; }
+  .map img,.map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .map img { opacity: .57; }
+  .route { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .mark { fill: #fff; stroke: #17362f; stroke-width: 4; }
+  .number { fill: #17362f; text-anchor: middle; dominant-baseline: central; font-size: 28px; font-weight: 750; }
+  figcaption { margin: 8px 0 0; color: #496158; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 25px; margin: 12px 0; list-style: none; padding: 0; }
+  .legend span { display: inline-block; width: 23px; margin-inline-end: 7px; border-top: 4px solid #086952; vertical-align: middle; }
+  .legend .darcy { border-color: #60439a; }
+  li { margin-bottom: 8px; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 620px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #bfccc5; vertical-align: top; }
+  th { background: #e2eee7; }
+  td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Orla do Lago Recanto das Araras</h1>
+    <p>Avenidas Dante Costa e Darcy Chaves no mesmo recorte da planta municipal.</p>
+  </header>
+  <ul class="legend" aria-label="Legenda">
+    <li><span aria-hidden="true"></span>Avenida Dante Costa</li>
+    <li><span class="darcy" aria-hidden="true"></span>Trecho da Avenida Darcy Chaves descrito em 2008</li>
+  </ul>
+  <figure>
+    <div class="map">
+      <img src="planta-orla-2025.png" alt="">
+      <svg viewBox="0 0 1700 950" role="img" aria-labelledby="titulo descricao">
+        <title id="titulo">Traçados de pesquisa das avenidas Dante Costa e Darcy Chaves</title>
+        <desc id="descricao">A Dante Costa segue da bifurcação até a GO-213. A Darcy Chaves segue para leste pela borda do Portal do Lago em direção à captação. Quatro pontos marcam a bifurcação, a região da captação, o hotel e a quadra 01 do Portal do Lago.</desc>
+        <polyline class="route" stroke="#fff" stroke-width="18" points="575,367 589,392 605,437 623,493 642,522 674,541 716,555 759,570 803,587 843,612 880,647 911,687 938,728 951,766 960,779"/>
+        <polyline class="route" stroke="#086952" stroke-width="10" points="575,367 589,392 605,437 623,493 642,522 674,541 716,555 759,570 803,587 843,612 880,647 911,687 938,728 951,766 960,779"/>
+        <polyline class="route" stroke="#fff" stroke-width="18" points="575,367 612,356 711,356 739,352 778,338 841,307 906,278 957,254 990,224 1040,181 1070,173 1097,163"/>
+        <polyline class="route" stroke="#60439a" stroke-width="10" points="575,367 612,356 711,356 739,352 778,338 841,307 906,278 957,254 990,224 1040,181 1070,173 1097,163"/>
+        <polygon points="733,293 899,219 913,239 908,265 746,345 729,347"
+          fill="#ffd88d" fill-opacity=".38" stroke="#80450b" stroke-width="4" stroke-dasharray="8 5">
+          <title>Quadra 01 na planta municipal. Referência cadastral para comparar os nomes dos bairros.</title>
+        </polygon>
+        <circle class="mark" cx="829" cy="281" r="21"/><text class="number" x="829" y="281">4</text>
+        <circle class="mark" cx="575" cy="367" r="21"/><text class="number" x="575" y="367">1</text>
+        <circle class="mark" cx="1097" cy="163" r="21"/><text class="number" x="1097" y="163">2</text>
+        <circle class="mark" cx="856" cy="660" r="21"/><text class="number" x="856" y="660">3</text>
+      </svg>
+    </div>
+    <figcaption>Os traçados indicam o percurso da pesquisa. Os pontos são aproximados e as linhas não delimitam CEPs. <a href="https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf">Planta municipal de 2025</a></figcaption>
+  </figure>
+  <ol>
+    <li><strong>Bifurcação com acesso pela Rua 1.</strong> Ponto de partida comum às duas pesquisas.</li>
+    <li><strong>Região da captação da Saneago.</strong> O CNEFE dá uma referência da Saneago junto à Alameda das Orquídeas, na face 003 da quadra censitária 025. A delimitação municipal de 2003 já menciona a estrada de acesso e o portão da captação no entorno do Jardim Romano e dos córregos Maria Lucinda e Pipoca. <a href="https://morrinhos.go.gov.br/wp-content/uploads/2023/11/1.998-Parque-Municipal.pdf#page=1">Lei nº 1.998/2003, art. 1º, III</a>. <a href="ibge-folha-0089.png">Folha 0089 do IBGE</a></li>
+    <li><strong>Face do hotel no Centro.</strong> Referência geográfica do 75650-140 na Dante Costa. <a href="Avenida Dante Costa/comparacao.html">Comparação das plantas de 2010 e 2025</a></li>
+    <li><strong>Quadra 01 do Portal do Lago.</strong> A planta a situa entre a Avenida Darcy Chaves e a Alameda das Bromélias. A área em tracejado é uma referência de quadra para investigar Jardim Maria Estela.</li>
+  </ol>
+  <h2>O que falta conferir para cada CEP</h2>
+  <p><a href="faces-da-orla.html">Ver os recortes e a conferência por face de quadra</a></p>
+  <div class="table">
+  <table>
+    <thead><tr><th scope="col">CEP</th><th scope="col">Bairro</th><th scope="col">Evidência e ponto em aberto</th></tr></thead>
+    <tbody>
+      <tr><td>75650-140</td><td>Centro</td><td>Referência na face do hotel. A cobertura até a bifurcação ainda precisa ser delimitada.</td></tr>
+      <tr><td>75650-161</td><td>Jardim Venezuela</td><td>A agenda oficial associa a Dante Costa ao Jardim Venezuela junto ao lago. A frente atendida pelo código e o limite de 2004 ainda precisam ser localizados. <a href="#dante-jardim-venezuela">Ver as fontes</a>.</td></tr>
+      <tr><td>75656-022</td><td>Residencial Portal do Lago</td><td>Vínculo com o trecho de 2008 já documentado. O CNEFE situa a avenida nas faces 026-003, 005-003, 025-002 e 004-003 do setor censitário 0089. Essas faces orientam a comparação com os bairros vizinhos.</td></tr>
+      <tr><td>75656-052</td><td>Jardim Romano</td><td>Ficha postal confirmada. O CNEFE 2010 já registra uma face da própria Darcy Chaves no Jardim Romano. A cobertura atual continua em pesquisa. <a href="faces-da-orla.html#jardim-romano">Ver a comparação com o primeiro lance da Darcy Chaves</a>.</td></tr>
+      <tr><td>75656-000</td><td>Jardim Maria Estela</td><td>Ficha postal confirmada. A busca pelo bairro no CNEFE 2022 não localizou uma face da Darcy Chaves com esse nome de bairro.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <section aria-labelledby="dante-jardim-venezuela">
+  <h2 id="dante-jardim-venezuela">Dante Costa junto ao Jardim Venezuela</h2>
+  <p><strong>A agenda oficial de 25/06/2026 situa o Lago Recanto das Araras na Avenida Dante Costa, no Jardim Venezuela.</strong> A Prefeitura confirma a realização do evento na data. O endereço do evento reforça a associação da avenida com o bairro do CEP 75650-161. Ainda falta a informação postal da entrada e das faces atendidas pelo código. <a href="https://goias.gov.br/governo/governador/">Agenda do Governo de Goiás</a> · <a href="https://morrinhos.go.gov.br/goias-social-leva-servicos-cidadania-e-investimentos-no-esporte-para-morrinhos/">Registro da Prefeitura</a></p>
+  <p><strong>Beira Lago continuou em uso depois de 2004.</strong> O balanço de obras de 2015 usa os dois nomes juntos ao descrever o mutirão de varrição. A referência confirma que o nome anterior continuava em uso pela própria Prefeitura. O balanço deixa em aberto os limites desse trecho. <a href="https://morrinhos.go.gov.br/secretaria-municipal-de-obras-divulga-balanco-de-atividades-de-2015/">Balanço municipal de 2015</a></p>
+  <p>A planta de 2000 situa Jardim Venezuela entre o Setor Central e Jardim Goiás. Uma pesquisa da UEG registra a formação do lago artificial em 2004. O edital do Jardim Japonês, de 2016, dá outro ponto de referência para o conjunto do lago e o descreve pela Rua 01, no Morro da Saudade. São referências de épocas e finalidades distintas. O traçado completo da antiga Beira Lago e a divisão dos CEPs 75650-140 e 75650-161 continuam em pesquisa. <a href="https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf#page=108">Figura 15 da pesquisa da UFG</a> · <a href="https://www.bdtd.ueg.br/bitstream/tede/601/2/Dissertacao__Veronica.pdf#page=65">Pesquisa da UEG</a> · <a href="https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-08-16-Edital.pdf#page=12">Edital de 2016</a></p>
+  <p><a href="jardim-venezuela-planta-2000.png">Abrir o recorte da planta de 2000 com Jardim Venezuela e Setor Central</a></p>
+  </section>
+  <section aria-labelledby="portal-e-maria-estela">
+  <h2 id="portal-e-maria-estela">Portal do Lago e Jardim Maria Estela</h2>
+  <p>A página pública da incorporadora identifica o empreendimento e menciona seu memorial descritivo. A Lei nº 3.360/2018 já usa o nome Portal do Lago. A planta de aprovação e o memorial seguem em aberto. <a href="https://rizzoimobiliaria.com.br/loteamentos/residencial-portal-do-lago/">Página do loteamento</a> · <a href="https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.360-Desafeta-area.-Portal-do-Lago.pdf#page=1">Lei nº 3.360/2018</a></p>
+  <p>A planta municipal situa a quadra 01 entre a Avenida Darcy Chaves e a Alameda das Bromélias. É uma referência para comparar os perímetros. A equivalência entre Jardim Maria Estela e Portal do Lago depende de uma planta de aprovação, memorial ou outro documento que mostre a área com os dois nomes.</p>
+  <p><strong>O trecho do 75656-000 segue a confirmar.</strong> A lista oficial de dezembro de 2025 e as consultas arquivadas dos Correios trazem Jardim Maria Estela e Portal do Lago em linhas separadas. A referência da quadra 01 ajuda a orientar a procura, e nenhum dos dois cadastros consultados atribui o <strong>75656-000</strong> àquele endereço. A área destacada no mapa indica a quadra em pesquisa, sem atribuição postal. <a href="https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=2">Lista municipal, p. 2</a> · <a href="https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L72-L74">Consultas arquivadas dos Correios</a></p>
+  </section>
+  <h2>Estacionamento da Superintendência de Esporte e Lazer</h2>
+  <p>Um edital de 2021 dá o endereço da unidade na Dante Costa, no Lago Municipal. O regulamento do percurso de 5 km descreve a saída do estacionamento pela Darcy Chaves antes de chegar à Dante Costa. As duas fontes dão referências para localizar o acesso. O CEP da entrada segue a confirmar. <a href="https://morrinhos.go.gov.br/wp-content/uploads/2023/11/62-2021-pregao-Prestacao-de-servicos-de-internet-SRP.pdf#page=21">Edital municipal, p. 21</a> · <a href="https://sistime.com.br/eventos/wp-content/uploads/2022/07/no-limite-extreme-2022-corrida-de-rua.pdf#page=6">Regulamento da prova, p. 6</a></p>
+  <p><a href="https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1716">Lei nº 2.067/2004</a> · <a href="https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1456">Lei nº 2.450/2008</a> · <a href="https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf">Lista municipal de dezembro de 2025</a> · <a href="https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L70-L74">Consultas arquivadas dos Correios</a></p>
+  <p><a href="trechos-em-pesquisa.html">Ver a conferência dos outros trechos de Morrinhos</a></p>
+</main>
+</body>
+</html>
