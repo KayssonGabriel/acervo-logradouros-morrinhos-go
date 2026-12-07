@@ -109,7 +109,7 @@ Conferência da base pública em **7 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-Estas pendências complementam o inventário das 86 fichas. Elas envolvem cobertura parcial, códigos associados a uma via existente ou referências históricas em pesquisa. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 36 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -123,6 +123,58 @@ Estas pendências complementam o inventário das 86 fichas. Elas envolvem cobert
 | [Avenida Professor José do Nascimento](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-professor-jose-do-nascimento) | O mapa distingue faces da Vila Nunes e do Setor Oeste. Falta delimitar os CEPs 75650-014 e 75650-023 e o alcance da Avenida C citada no ato de 1960. |
 | [Rua Porto Alegre](pesquisa-cartografica/trechos-em-pesquisa.html#porto-alegre) | Verificar até onde o 75650-152 cobre o prolongamento em direção ao JK, a partir da Rua Minas Gerais. |
 | [101-A, rotatória e quartel](pesquisa-cartografica/trechos-em-pesquisa.html#rua-101a-quartel) | Localizar a transição entre os CEPs 75654-104 e 75654-108 no Setor Aeroporto e verificar a extensão da denominação de 2025 nas demais fichas postais. |
+| [Via Secundária 05 do DAIMO](pesquisa-cartografica/trechos-em-pesquisa.html#via-secundaria-05-do-daimo) | O 75654-747 identifica a via. Sobrepor o polígono da Lei nº 3.239/2017 à planta e verificar quais frentes permanecem atendidas pelo CEP. |
+| [Praça Padre Primo Scussolino e Parque Lavínia Oliveira Silva](pesquisa-cartografica/trechos-em-pesquisa.html#praca-scussolino) | O memorial e o IBGE localizam o conjunto. Confirmar eventual CEP próprio da praça. O 75650-134 está publicado para a Praça do Coreto, em entrada distinta da lista municipal. |
+| [Antiga Rua 22](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22) | As fichas em cinco bairros têm CEPs distintos. Traçar os limites por face e conferir, em planta da época, o trecho histórico do Setor Oeste citado na Lei nº 2.792/2011. |
+| [Praça da Lavanderia](pesquisa-cartografica/trechos-em-pesquisa.html#praca-da-lavanderia) | A praça está localizada entre as ruas 25 e 25-A, com CEP próprio 75650-200. Falta verificar o perímetro cadastral em relação às frentes das vias vizinhas. |
+| [Rua 210, atual Rua Reverendo Archibald Tipple](pesquisa-cartografica/trechos-em-pesquisa.html#rua-210-tipple) | O 75654-064 está publicado para a via no Setor Aeroporto. Falta verificar a cobertura por lado ou numeração, inclusive nos dois lados da Avenida 100. |
+| [Avenida Presidente Getúlio Vargas e Anel Viário Jadir Machado da Silva](pesquisa-cartografica/trechos-em-pesquisa.html#anel-viario-jadir) | O cadastro reúne as variantes em três fichas com CEPs próprios. Delimitar os trechos de 75654-370, 75656-292 e 75656-392 por bairro, pista e face, em relação aos atos de 2014 e 2020. |
+| [Avenida B e Avenida Pe. Samuel Chamel](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-b-samuel-chamel) | Delimitar qual parte da Avenida B da Vila Santos Dumont foi denominada em 1982 e conferir o vínculo com 75654-330 na segunda etapa. |
+| [Ruas 214 e 215 do Setor Aeroporto](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-214-215-aeroporto) | Os nomes legais e postais estão registrados. Falta a cobertura por face ou faixa de numeração dos CEPs 75654-069 e 75654-066. |
+| [Antiga Rua 21, hoje Rua João Júlio de Oliveira](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-ruas-12-18-21) | Delimitar a divisão entre 75650-048 no Setor Oeste e 75654-030 na Vila Bela. |
+| [Avenida 101 e Avenida Jaime Vilela](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-101-jaime-vilela) | O 75654-120 pertence à ficha postal do Setor Aeroporto e o 75654-206 à da Vila Santos Dumont. Verificar se o ato de 1980 alcança faces do Aeroporto e delimitar a entrega por lado. |
+| [Avenida Coronel Fernando Barbosa e antiga Avenida 250](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-fernando-barbosa-250) | Localizar os extremos da Avenida 250 antes da extensão de 1984 e comparar o percurso até a Praça Lions com as frentes atendidas por cada CEP. |
+| [Avenida Engenheiro Flávio Cascão e antiga Avenida D](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-d-flavio-cascao) | Conferir se o ato de 1994 se estende às faces da Vila Nunes, onde consta o CEP 75650-004, e delimitar os trechos do Jardim Santa Fé e de São Pedro. |
+| [Avenida Ângelo Auricchio e Avenida dos Trabalhadores](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-angelo-auricchio) | A lei documenta os extremos e a passagem pelo Parque Ecológico. Localizar toda a ligação e verificar a cobertura dos CEPs por bairro, lado e numeração até o DAIMO. |
+| [Rua Luz e Caridade](pesquisa-cartografica/trechos-em-pesquisa.html#rua-luz-e-caridade) | O 75650-145 já está vinculado à rua no Centro. Falta o detalhamento da cobertura por lado e numeração. |
+| [Ruas 3, 3A e 6 do JK](pesquisa-cartografica/trechos-em-pesquisa.html#jk-ruas-3-3a-6) | Localizar em cadastro público o alcance da antiga Rua 03 da Lei nº 1.823/2001, com referência aos códigos 75650-424 da Rua João Pinto de Oliveira e 75650-418 da Rua 3A. |
+| [Avenida Antônio Gonçalves Leite, Tita ou Tito](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-antonio-tito) | A ficha de Genoveva Alves tem 75656-542. Conferir a face junto ao Jardim Romano e o limite perto da Serrinha. |
+| [Avenida Firmo Antônio de Freitas e Avenida F](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) | Confirmar qual face usa o 75652-324 no Setor Cordeiro. A pesquisa do antigo 75652-350 também consta no caso de Carmem Lúcia. |
+| [Ruas Helenione e Tereza de Freitas Felter](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-ceramica) | As duas vias e os CEPs 75652-298 e 75652-300 estão identificados. Conferir a abertura física até a Rua 5 e localizar os atos que sustentem as grafias. |
+| [Avenida Armídio Felipe Santiago e antiga Avenida B](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-avenida-armidio) | A lei localiza a Avenida B em São Pedro, com referência postal 75652-278. Delimitar o encontro das faces desse CEP com as da Avenida B de Vila Nunes, 75650-010. |
+| [Zezé Romano e Setor Cordeiro II](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) | A mudança de bairro postal está documentada para 75652-740 e 75652-742. Falta a divisão por quadras ou lados e a delimitação cadastral do desmembramento. |
+| [Rua Prefeito Felício Chaves e antiga Rua 11](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) | Delimitar até onde o 75650-026 do Setor Oeste segue no eixo em direção ao Jardim Santa Fé. |
+| [Avenida Saturnino Azeredo e antiga Avenida A](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-saturnino-avenida-a) | As duas mudanças de nome estão documentadas. Identificar as faces atendidas pelo 75650-016 no Setor Oeste. |
+| [Rua Pastor Belino Gonçalves Damaceno e antiga Rua 20](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-pastor-belino) | O trecho da lei está localizado. Falta a distribuição por face de 75650-058 e a separação física em relação à Rua 20 A. |
+| [Rua José Elias Borges, junto à AABB](CONFERENCIA-CEPS.md#rua-josé-elias-borges-e-o-acesso-à-aabb) | O ato está vinculado ao 75652-322 do Setor Cordeiro. A posição do portão do clube em relação à rua da lei ainda precisa de comprovação. |
+| [Rua 4 no Jardim Santa Terezinha](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) | A ficha legal de 2023 está vinculada ao 75654-616 na segunda etapa. Verificar os limites do 75654-601 (Sargento Neir) em relação ao 75654-596 (Eurípedes) na primeira etapa. |
+| [Ruas CR-2 e CR-3 no Cristo Redentor](CONFERENCIA-CEPS.md#ruas-cr-2-e-cr-3-no-cristo-redentor) | O 75652-150 está confirmado para CR-2 e o 75652-151 para CR-3 na II Etapa. O 75652-182 está vinculado à CR-3 no Cristo Redentor. Verificar a face registrada como Jardim Santa Fé. |
+
+## CEPs municipais sem retorno nas consultas arquivadas
+
+A conferência individual de **25 de novembro de 2026** registrou 13 códigos da lista municipal sem retorno. A base pública ainda guarda 12 como observações da edição municipal mais recente. O **75654-216** foi retirado da busca atual, e **75654-350** aparece na ficha dos Correios da Vila Santos Dumont II. Nos demais casos, a existência de uma ficha com o mesmo nome em outro bairro fornece uma pista. A confirmação de substituição exige demonstrar a correspondência entre os trechos. Esta tabela descreve o resultado arquivado. [Conferência geral](CONFERENCIA-CEPS.md#consulta-individual-da-rua-215-conferida-em-30112026) · [Resultados detalhados da Vila Santos Dumont](REVISAO-LEIS.md#conferência-postal-de-vila-santos-dumont-em-25112026) · [Comparação da Rua Dimas Vítor Souza](CONFERENCIA-CEPS.md#ligações-encontradas-para-pesquisa)
+
+| Via e bairro na lista municipal | CEP municipal sem retorno | CEP dos Correios para o mesmo nome em outro bairro |
+| --- | --- | --- |
+| Avenida A, Vila Santos Dumont | 75654-214 | 75654-322, Vila Santos Dumont II |
+| Avenida B, Vila Santos Dumont | 75654-240 | 75654-330, Vila Santos Dumont II |
+| Avenida Sebastião Dias Coelho, Vila Santos Dumont | 75654-246 | 75654-332, Vila Santos Dumont II |
+| Rua 216, Vila Santos Dumont | 75654-216 | 75654-350, Vila Santos Dumont II |
+| Rua D, Vila Santos Dumont | 75654-218 | 75654-348, Vila Santos Dumont II |
+| Rua E, Vila Santos Dumont | 75654-220 | 75654-344, Vila Santos Dumont II |
+| Rua F, Vila Santos Dumont | 75654-222 | 75654-340, Vila Santos Dumont II |
+| Rua G, Vila Santos Dumont | 75654-224 | 75654-342, Vila Santos Dumont II |
+| Rua I, Vila Santos Dumont | 75654-228 | 75654-326, Vila Santos Dumont II |
+| Rua J, Vila Santos Dumont | 75654-256 | 75654-334, Vila Santos Dumont II |
+| Rua K, Vila Santos Dumont | 75654-254 | 75654-338, Vila Santos Dumont II |
+| Rua L, Vila Santos Dumont | 75654-250 | 75654-346, Vila Santos Dumont II |
+| Rua Dimas Vítor Souza, Setor Cordeiro | 75652-330 | 75652-367, Setor Aeroporto II |
+
+Os códigos de listas anteriores que desapareceram da edição de dezembro de 2025 têm um quadro próprio. Cinco continuam sem substituto comprovado naquele quadro. Os quatro do Carmem Lúcia e o 75650-500 já estão na seção de pendências adicionais acima. [Comparação dos 14 CEPs ausentes em dezembro](CONFERENCIA-CEPS.md#os-14-ceps-presentes-em-janeiro-e-ausentes-em-dezembro-de-2025)
+
+## Pendências de fonte legislativa
+
+Datas de afixação ou publicação ainda em aberto e exemplares assinados por localizar podem ser acompanhados na [conferência das leis](CONFERENCIA-PORTAL-LEIS.md) e no [índice legislativo](LEGISLACAO.md). Por exemplo, o vínculo postal das ruas II e III de São Pedro já está no acervo, e a data efetiva de publicação da Lei nº 1.333/1995 segue em aberto. [Ficha cartográfica de São Pedro](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333)
 
 ## Onde a próxima conferência pode avançar
 
