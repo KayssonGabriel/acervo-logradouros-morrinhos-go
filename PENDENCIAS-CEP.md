@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 126 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 129 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 57 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 60 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -130,6 +130,9 @@ O quadro reúne 57 casos documentados de cobertura parcial, correspondência his
 | [Rua Antônio Rosa Ribeiro Falcão](pesquisa-cartografica/trechos-em-pesquisa.html#rua-antonio-rosa-falcao) | O IBGE registra seis faces no Setor Olinto Cândido. Na quadra 026, a rua encontra duas vias com fichas postais no José Jesuíno Filho. Falta identificar a divisão entre 75652-004 e 75652-096. |
 | [Avenida Doutor Eduval Pereira Maia](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-eduval-pereira-maia) | Edital e IBGE situam a avenida no Jardim Helena e no Parque das Laranjeiras. Falta documentar a ligação entre os dois pontos e a cobertura de 75654-698 e 75654-566. |
 | [Rua Maria Ferreira de Souza](pesquisa-cartografica/trechos-em-pesquisa.html#rua-maria-ferreira-souza) | O IBGE localiza faces opostas com referências a José Jesuíno e Olinto Cândido, junto à Rua Antônio Rosa Ribeiro Falcão. Falta confirmar a cobertura por face de 75652-086 e 75652-002. |
+| [Rua Rio de Janeiro](pesquisa-cartografica/trechos-em-pesquisa.html#rua-rio-de-janeiro) | A face da Escola Dom Bosco aparece no Centro no IBGE e no edital municipal. O TRE-GO usa São Francisco de Assis para o local de votação. Falta confirmar o CEP da escola e a cobertura de 75650-146 e 75650-174 por face. |
+| [Rua 13 de Maio](pesquisa-cartografica/trechos-em-pesquisa.html#rua-13-de-maio) | O IBGE registra Centro e Jardim América em faces opostas junto à Barão do Rio Branco. Falta comprovar a cobertura de 75650-154 e 75650-272 por quadra, face ou numeração. |
+| [Rua e Alameda das Orquídeas](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) | O IBGE situa a rua no Parque das Laranjeiras (75654-568) e a alameda no Portal do Lago (75656-030). Falta localizar as faces do Jardim Santa Terezinha I (75654-592) e confirmar a cobertura por quadra. |
 | [Avenida G](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) | Localizar a forma abreviada Avenida Genoveva no 75650-028 do Setor Oeste. Os CEPs da Avenida G do Centro e da Vila Nunes têm fichas próprias. |
 | [Rua Alagoas e antiga Rua 10](pesquisa-cartografica/trechos-em-pesquisa.html#alagoas-rua-10) | Verificar se a antiga Rua 10 do Morro da Saudade I corresponde à Rua Alagoas do 75650-558 junto à bifurcação. A Rua 10 do Morro da Saudade II tem o 75650-588. |
 | [Rua Adelino Ribeiro da Silva e GO-213](pesquisa-cartografica/trechos-em-pesquisa.html#rua-adelino-ribeiro-da-silva-e-go-213) | Procurar uma fonte postal da época que situe a antiga referência 75650-500. O mapa e as fontes atuais dão referências para a rua e a rodovia. |
