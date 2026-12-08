@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 124 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 126 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -10,7 +10,7 @@ Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dado
 
 | Ficha | Bairro ou localidade no acervo | Lei e artigo | Evidência que falta |
 | --- | --- | --- | --- |
-| [Avenida Dr. Gumercindo Otero](pesquisa-cartografica/trechos-em-pesquisa.html#gumercindo-otero) | Bairro a confirmar | [118/1973](fontes/leis/lei-118-1973.pdf#page=1), art. 2º | Centro 75650-070, Aeroporto 75654-052, Noroeste 75656-170, Oeste 75650-062 e Carmo 75656-228. A face da Escola Eudóxio aparece como Aeroporto no CNEFE e Noroeste no cadastro municipal. Confirmar o CEP dessa face e delimitar a antiga Avenida Araguaia das leis de 1972 e 1973. |
+| [Avenida Dr. Gumercindo Otero](pesquisa-cartografica/trechos-em-pesquisa.html#gumercindo-otero) | Bairro a confirmar | [118/1973](fontes/leis/lei-118-1973.pdf#page=1), art. 2º | O recorte reúne as faces do Centro (75650-070), Aeroporto (75654-052), Noroeste (75656-170), Oeste (75650-062) e Carmo (75656-228). A face da Escola Eudóxio aparece como Aeroporto no CNEFE e Noroeste no cadastro municipal. Confirmar a cobertura postal por face e delimitar a antiga Avenida Araguaia das leis de 1972 e 1973. |
 | [Rua Maestro Vicente José Vieira](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | Bairro a confirmar | [64/1961](fontes/leis/lei-64-1961.pdf#page=1), art. 1º | Centro 75650-082, Jardim América 75650-270, Noroeste 75656-192 e São Francisco 75650-216. Traçar a antiga Rua Belo Horizonte de 1961. |
 | [Rua Major Evaristo Frauzino](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) | Bairro a confirmar | [95/1973](fontes/leis/lei-95-1973.pdf#page=1), art. 1º | Centro 75650-076, Noroeste 75656-186 e São Francisco 75650-202. Traçar a antiga Rua São Miguel e esclarecer a Lei nº 19/1966 citada no ato. |
 | [Rua Minervino Quintino Martins](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | Bairro a confirmar | [500/1983](fontes/leis/lei-500-1983.pdf#page=1), art. 1º | Centro 75650-150 e Jardim América 75650-276. Localizar o eixo da antiga Rua Uberlândia. |
@@ -109,7 +109,7 @@ Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 55 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 57 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -128,6 +128,8 @@ O quadro reúne 55 casos documentados de cobertura parcial, correspondência his
 | [Avenida 101-B](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-101b-bairros) | O IBGE situa faces no Setor Aeroporto e na Vila Mutirão. A antiga Rua 22 chega à 101-B no trecho citado pela Lei nº 3.625/2021. Falta localizar as faces postais do Aeroporto III e delimitar 75654-110, 75654-164 e 75654-184. |
 | [Avenida Perimetral](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-perimetral-bairros) | O recorte situa as faces do Noroeste e do Carmo no entorno do encontro com Gumercindo Otero. Falta localizar os trechos postais de Jardim Vera Cruz e Vila Santa Rosa e delimitar 75656-182, 75656-226, 75656-485 e 75650-732. |
 | [Rua Antônio Rosa Ribeiro Falcão](pesquisa-cartografica/trechos-em-pesquisa.html#rua-antonio-rosa-falcao) | O IBGE registra seis faces no Setor Olinto Cândido. Na quadra 026, a rua encontra duas vias com fichas postais no José Jesuíno Filho. Falta identificar a divisão entre 75652-004 e 75652-096. |
+| [Avenida Doutor Eduval Pereira Maia](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-eduval-pereira-maia) | Edital e IBGE situam a avenida no Jardim Helena e no Parque das Laranjeiras. Falta documentar a ligação entre os dois pontos e a cobertura de 75654-698 e 75654-566. |
+| [Rua Maria Ferreira de Souza](pesquisa-cartografica/trechos-em-pesquisa.html#rua-maria-ferreira-souza) | O IBGE localiza faces opostas com referências a José Jesuíno e Olinto Cândido, junto à Rua Antônio Rosa Ribeiro Falcão. Falta confirmar a cobertura por face de 75652-086 e 75652-002. |
 | [Avenida G](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) | Localizar a forma abreviada Avenida Genoveva no 75650-028 do Setor Oeste. Os CEPs da Avenida G do Centro e da Vila Nunes têm fichas próprias. |
 | [Rua Alagoas e antiga Rua 10](pesquisa-cartografica/trechos-em-pesquisa.html#alagoas-rua-10) | Verificar se a antiga Rua 10 do Morro da Saudade I corresponde à Rua Alagoas do 75650-558 junto à bifurcação. A Rua 10 do Morro da Saudade II tem o 75650-588. |
 | [Rua Adelino Ribeiro da Silva e GO-213](pesquisa-cartografica/trechos-em-pesquisa.html#rua-adelino-ribeiro-da-silva-e-go-213) | Procurar uma fonte postal da época que situe a antiga referência 75650-500. O mapa e as fontes atuais dão referências para a rua e a rodovia. |
