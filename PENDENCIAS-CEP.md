@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **7 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 106 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **7 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 109 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **7 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 38 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 41 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -151,6 +151,9 @@ O quadro reúne 38 casos documentados de cobertura parcial, correspondência his
 | [Ruas CR-2 e CR-3 no Cristo Redentor](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) | A face 004-004 de Jardim Santa Fé fica diante de uma face do Cristo Redentor no trecho da Lei nº 3.598/2021. O 75652-182 está vinculado ao ato. Falta verificar se a face de Santa Fé usa 75652-132. A CR-3 da II Etapa tem 75652-151, e a CR-2 da II Etapa tem 75652-150. |
 | [Estrada do Café](pesquisa-cartografica/trechos-em-pesquisa.html#estrada-do-cafe-genoveva-vera-cruz) | O memorial localiza 342 m de obra entre Antônio Tito e GA-16. O CNEFE registra Genoveva Alves e Fazenda Vera Cruz em faces opostas. Delimitar os cinco CEPs por face ou numeração. |
 | [Rua Geraldo José de Sousa e antiga MV-2](pesquisa-cartografica/trechos-em-pesquisa.html#mv2-chiquinho-canedo) | O memorial localiza a obra entre MV-3 e MV-14, e o CNEFE distingue Monte Verde, Jardim Portugal e Bela Vista por lado. Delimitar os quatro CEPs e a abrangência da denominação Chiquinho Canedo. |
+| [Avenida Central entre Aeroporto II e Cristina Park](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-central-quatro-bairros) | O IBGE mostra faces de quatro bairros no mesmo corredor. A Lei nº 2.295/2007 delimita a denominação Padre Kleibe França Ribeiro ao trecho do Monte Verde entre MV-01 e MV-02. Falta identificar as transições entre 75652-378, 75652-442, 75652-396 e 75652-690. |
+| [Avenida Antônio Alves Rabelo](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) | A Base de Faces situa a continuidade até Dona Ondina. Os cruzamentos com CR-6, CR-7 e CR-10 e a quadra do Projeto Alcance dão referências no Cristo Redentor. Delimitar 75652-186, 75652-154 e 75652-762. |
+| [Rua Ermelinda Gonzaga de Aquino](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) | Olyntho Cândido e José Jesuíno aparecem em lados opostos no CNEFE. Confirmar a cobertura de 75652-007, 75652-140 e 75652-100, incluindo a face cuja referência de bairro diverge. |
 
 ## CEPs municipais sem retorno nas consultas arquivadas
 
