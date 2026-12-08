@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 129 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 132 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 60 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 63 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -133,6 +133,9 @@ O quadro reúne 60 casos documentados de cobertura parcial, correspondência his
 | [Rua Rio de Janeiro](pesquisa-cartografica/trechos-em-pesquisa.html#rua-rio-de-janeiro) | A face da Escola Dom Bosco aparece no Centro no IBGE e no edital municipal. O TRE-GO usa São Francisco de Assis para o local de votação. Falta confirmar o CEP da escola e a cobertura de 75650-146 e 75650-174 por face. |
 | [Rua 13 de Maio](pesquisa-cartografica/trechos-em-pesquisa.html#rua-13-de-maio) | O IBGE registra Centro e Jardim América em faces opostas junto à Barão do Rio Branco. Falta comprovar a cobertura de 75650-154 e 75650-272 por quadra, face ou numeração. |
 | [Rua e Alameda das Orquídeas](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) | O IBGE situa a rua no Parque das Laranjeiras (75654-568) e a alameda no Portal do Lago (75656-030). Falta localizar as faces do Jardim Santa Terezinha I (75654-592) e confirmar a cobertura por quadra. |
+| [Ruas 17 e 18](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-17-18-tres-bairros) | A planta municipal localiza as duas vias na Vila Nova III. Junto à 101-A, o IBGE situa faces opostas da Rua 18 no Aeroporto e na Vila Mutirão. Falta localizar o trecho da Rua 17 na Vila Mutirão (75654-188) e verificar a distribuição postal por face. |
+| [Rua Professor José Cândido](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) | O IBGE registra faces opostas com localidades Cristo Redentor e São Pedro entre a Alameda Jonas Inocêncio e a Rua Doutor Antônio Carneiro. Falta localizar o trecho do Cordeiro (75652-354) e delimitar a cobertura do Cristo Redentor (75652-194). |
+| [Avenida Doutor Álvaro Teixeira de Camargo](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-alvaro-teixeira-camargo) | O mapa localiza faces no Jardim Vera Cruz, com referências na VC-14 e na Avenida Roma. Falta localizar as faces do Residencial Darcy Chaves e delimitar a cobertura de 75656-490 e 75656-630. |
 | [Avenida G](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) | Localizar a forma abreviada Avenida Genoveva no 75650-028 do Setor Oeste. Os CEPs da Avenida G do Centro e da Vila Nunes têm fichas próprias. |
 | [Rua Alagoas e antiga Rua 10](pesquisa-cartografica/trechos-em-pesquisa.html#alagoas-rua-10) | Verificar se a antiga Rua 10 do Morro da Saudade I corresponde à Rua Alagoas do 75650-558 junto à bifurcação. A Rua 10 do Morro da Saudade II tem o 75650-588. |
 | [Rua Adelino Ribeiro da Silva e GO-213](pesquisa-cartografica/trechos-em-pesquisa.html#rua-adelino-ribeiro-da-silva-e-go-213) | Procurar uma fonte postal da época que situe a antiga referência 75650-500. O mapa e as fontes atuais dão referências para a rua e a rodovia. |
