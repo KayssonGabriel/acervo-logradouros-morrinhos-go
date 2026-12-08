@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 118 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 121 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 49 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 52 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -122,6 +122,9 @@ O quadro reúne 49 casos documentados de cobertura parcial, correspondência his
 | [Rua Coronel João Lopes Zedes](pesquisa-cartografica/trechos-em-pesquisa.html#joao-lopes-zedes) | O recorte mostra faces no Centro e no Setor Noroeste, com referências nas ruas X, Piauí e Pará. Falta localizar as faces do Jardim América e delimitar os CEPs 75650-084, 75650-274 e 75656-198. |
 | [Rua Amazonas](pesquisa-cartografica/trechos-em-pesquisa.html#rua-amazonas) | A Prefeitura localiza o cruzamento com a Avenida Coronel Pedro Nunes e o IBGE registra faces do Centro e do Noroeste no entorno. Falta confirmar a abrangência de 75650-074 e 75656-174 por face. |
 | [Rua Coronel Bento Godoy](pesquisa-cartografica/trechos-em-pesquisa.html#coronel-bento-godoy) | O CNEFE registra uma face no Residencial Dona Ondina entre as ruas RDO 3 e RDO 4 e usa Cristina Park para a face vizinha. Falta confirmar se a RDO 4 separa alguma faixa de entrega dos CEPs 75652-758 e 75652-734. |
+| [Avenida Ivanolph Mesquita](pesquisa-cartografica/trechos-em-pesquisa.html#ivanolph-mesquita) | O recorte localiza a chegada à GO-213 e as faces opostas de Sol Nascente e Vinícius Cândido junto à Rua 3. Falta localizar as faces da Estância da Saudade e do Sol Nascente 2ª Etapa e confirmar a cobertura de 75650-590, 75650-682, 75650-652 e 75650-610. |
+| [Rua Geraldino de Freitas](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) | Dois recortes localizam o nome no Aeroporto II e no Residencial Antônio Correia Bueno. Falta delimitar 75652-362 e 75652-564 e localizar as faces de 75652-352 no Cordeiro, registrado em janeiro de 2025 como Carmem Lúcia. |
+| [Rua Pernambuco](pesquisa-cartografica/trechos-em-pesquisa.html#rua-pernambuco) | O IBGE registra faces com localidades Centro e Setor Oeste nas aproximações da Avenida Gumercindo Otero. Falta confirmar se os limites de entrega de 75650-096 e 75650-050 coincidem com essa referência. |
 | [Avenida G](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) | Localizar a forma abreviada Avenida Genoveva no 75650-028 do Setor Oeste. Os CEPs da Avenida G do Centro e da Vila Nunes têm fichas próprias. |
 | [Rua Alagoas e antiga Rua 10](pesquisa-cartografica/trechos-em-pesquisa.html#alagoas-rua-10) | Verificar se a antiga Rua 10 do Morro da Saudade I corresponde à Rua Alagoas do 75650-558 junto à bifurcação. A Rua 10 do Morro da Saudade II tem o 75650-588. |
 | [Rua Adelino Ribeiro da Silva e GO-213](pesquisa-cartografica/trechos-em-pesquisa.html#rua-adelino-ribeiro-da-silva-e-go-213) | Procurar uma fonte postal da época que situe a antiga referência 75650-500. O mapa e as fontes atuais dão referências para a rua e a rodovia. |
