@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **7 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 104 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **7 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 106 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **7 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 36 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 38 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -148,7 +148,9 @@ O quadro reúne 36 casos documentados de cobertura parcial, correspondência his
 | [Rua Pastor Belino Gonçalves Damaceno e antiga Rua 20](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-pastor-belino) | O trecho da lei está localizado. Falta a distribuição por face de 75650-058 e a separação física em relação à Rua 20 A. |
 | [Rua José Elias Borges, junto à AABB](CONFERENCIA-CEPS.md#rua-josé-elias-borges-e-o-acesso-à-aabb) | O ato está vinculado ao 75652-322 do Setor Cordeiro. A posição do portão do clube em relação à rua da lei ainda precisa de comprovação. |
 | [Rua 4 no Jardim Santa Terezinha](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) | A ficha legal de 2023 está vinculada ao 75654-616 na segunda etapa. Verificar os limites do 75654-601 (Sargento Neir) em relação ao 75654-596 (Eurípedes) na primeira etapa. |
-| [Ruas CR-2 e CR-3 no Cristo Redentor](CONFERENCIA-CEPS.md#ruas-cr-2-e-cr-3-no-cristo-redentor) | O 75652-150 está confirmado para CR-2 e o 75652-151 para CR-3 na II Etapa. O 75652-182 está vinculado à CR-3 no Cristo Redentor. Verificar a face registrada como Jardim Santa Fé. |
+| [Ruas CR-2 e CR-3 no Cristo Redentor](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) | A face 004-004 de Jardim Santa Fé fica diante de uma face do Cristo Redentor no trecho da Lei nº 3.598/2021. O 75652-182 está vinculado ao ato. Falta verificar se a face de Santa Fé usa 75652-132. A CR-3 da II Etapa tem 75652-151, e a CR-2 da II Etapa tem 75652-150. |
+| [Estrada do Café](pesquisa-cartografica/trechos-em-pesquisa.html#estrada-do-cafe-genoveva-vera-cruz) | O memorial localiza 342 m de obra entre Antônio Tito e GA-16. O CNEFE registra Genoveva Alves e Fazenda Vera Cruz em faces opostas. Delimitar os cinco CEPs por face ou numeração. |
+| [Rua Geraldo José de Sousa e antiga MV-2](pesquisa-cartografica/trechos-em-pesquisa.html#mv2-chiquinho-canedo) | O memorial localiza a obra entre MV-3 e MV-14, e o CNEFE distingue Monte Verde, Jardim Portugal e Bela Vista por lado. Delimitar os quatro CEPs e a abrangência da denominação Chiquinho Canedo. |
 
 ## CEPs municipais sem retorno nas consultas arquivadas
 
