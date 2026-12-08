@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 132 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 135 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 63 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 66 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -176,6 +176,9 @@ O quadro reúne 63 casos documentados de cobertura parcial, correspondência his
 | [Avenida Central entre Aeroporto II e Cristina Park](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-central-quatro-bairros) | O IBGE mostra faces de quatro bairros no mesmo corredor. A Lei nº 2.295/2007 delimita a denominação Padre Kleibe França Ribeiro ao trecho do Monte Verde entre MV-01 e MV-02. Falta identificar as transições entre 75652-378, 75652-442, 75652-396 e 75652-690. |
 | [Avenida Antônio Alves Rabelo](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) | A Base de Faces situa a continuidade até Dona Ondina. Os cruzamentos com CR-6, CR-7 e CR-10 e a quadra do Projeto Alcance dão referências no Cristo Redentor. Delimitar 75652-186, 75652-154 e 75652-762. |
 | [Rua Ermelinda Gonzaga de Aquino](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) | Olyntho Cândido e José Jesuíno aparecem em lados opostos no CNEFE. Confirmar a cobertura de 75652-007, 75652-140 e 75652-100, incluindo a face cuja referência de bairro diverge. |
+| [Avenida Senador Hermenegildo de Morais](pesquisa-cartografica/trechos-em-pesquisa.html#senador-hermenegildo-centro-oeste) | A Prefeitura confirma 75650-122 no Paço Municipal, com face localizada no IBGE. Perto da Rua da Feira, o IBGE distingue lados do Centro e Setor Oeste. Falta delimitar a cobertura de 75650-122 e 75650-040 por face. |
+| [Rua MV-14](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mv14) | Entre a Avenida Central e a antiga MV-2, o IBGE registra Monte Verde e Cristina Park em lados opostos. Falta confirmar a cobertura de 75652-436 e 75652-680 por face. |
+| [Rua Mogno](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mogno) | O IBGE registra faces de Mirante do Bosque (75656-600 na lista postal) e Vera Cruz junto à GA-16. Falta comprovar se a face de Vera Cruz pertence ao trecho postal do Desmembramento Fernando Azzi Teixeira (75656-592) e localizar as faces do Jardim Colibri (75656-302). |
 
 ## CEPs municipais sem retorno nas consultas arquivadas
 
