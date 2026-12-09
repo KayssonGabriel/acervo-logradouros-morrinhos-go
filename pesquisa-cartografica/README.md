@@ -2,7 +2,7 @@
 
 O [relatório de pendências de CEP](../PENDENCIAS-CEP.md) lista as 86 fichas sem vínculo na base pública e indica o que falta em cada uma.
 
-Pesquisa sobre logradouros, nomes anteriores e CEPs de **Morrinhos, Goiás (IBGE 5213806)**. A edição de 9 de dezembro de 2026 reúne **149 fichas**, entre casos já documentados e investigações em andamento. As fichas indicam as fontes consultadas, as referências que aparecem nos mapas e os pontos que ainda dependem de comprovação.
+Pesquisa sobre logradouros, nomes anteriores e CEPs de **Morrinhos, Goiás (IBGE 5213806)**. A edição de 9 de dezembro de 2026 reúne **152 fichas**, entre casos já documentados e investigações em andamento. As fichas indicam as fontes consultadas, as referências que aparecem nos mapas e os pontos que ainda dependem de comprovação.
 
 Este caderno é documentação. O programa consulta o catálogo e o banco do acervo. Um CEP citado como hipótese, uma rua localizada no mapa ou um nome usado em placa só passa ao buscador depois da conferência do vínculo correspondente.
 
