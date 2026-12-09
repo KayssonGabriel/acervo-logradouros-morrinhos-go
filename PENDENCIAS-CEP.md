@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 135 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **9 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 137 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **8 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 66 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 68 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -179,6 +179,8 @@ O quadro reúne 66 casos documentados de cobertura parcial, correspondência his
 | [Avenida Senador Hermenegildo de Morais](pesquisa-cartografica/trechos-em-pesquisa.html#senador-hermenegildo-centro-oeste) | A Prefeitura confirma 75650-122 no Paço Municipal, com face localizada no IBGE. Perto da Rua da Feira, o IBGE distingue lados do Centro e Setor Oeste. Falta delimitar a cobertura de 75650-122 e 75650-040 por face. |
 | [Rua MV-14](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mv14) | Entre a Avenida Central e a antiga MV-2, o IBGE registra Monte Verde e Cristina Park em lados opostos. Falta confirmar a cobertura de 75652-436 e 75652-680 por face. |
 | [Rua Mogno](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mogno) | O IBGE registra faces de Mirante do Bosque (75656-600 na lista postal) e Vera Cruz junto à GA-16. Falta comprovar se a face de Vera Cruz pertence ao trecho postal do Desmembramento Fernando Azzi Teixeira (75656-592) e localizar as faces do Jardim Colibri (75656-302). |
+| [Rua Manoel de Freitas](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) | O IBGE de 2010 localiza o nome no triângulo junto à Coronel Pedro Nunes e Dom Pedro II. A planta municipal de 2025 localiza o nome também no Jardim Venezuela, junto à Rua 2. Falta delimitar a cobertura de 75650-118 e 75650-166. |
+| [Ruas Aroeira, Ipê e Cedro](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-aroeira-ipe-cedro) | O IBGE localiza as três vias no mesmo recorte do Mirante do Bosque e registra Vera Cruz em uma face da Rua Ipê. Falta localizar as faces postais do Jardim Colibri, explicar a referência a Vera Cruz e delimitar a cobertura dos CEPs. |
 
 ## CEPs municipais sem retorno nas consultas arquivadas
 
