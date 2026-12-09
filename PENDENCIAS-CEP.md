@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **9 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 144 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **9 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 146 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **9 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 75 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 77 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -188,6 +188,8 @@ O quadro reúne 75 casos documentados de cobertura parcial, correspondência his
 | [Rua Goiás e Alameda Goiás](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-alameda-goias) | O IBGE localiza a rua no Centro (75650-088) e a alameda no Jardim Goiás (75656-140). Falta localizar as faces postais da Rua Goiás no Jardim Romano II (75656-040) e delimitar a cobertura. |
 | [Rua GA-16](pesquisa-cartografica/trechos-em-pesquisa.html#ga-16-divisa) | A Prefeitura situa a rotatória com a GA-8 e a VC-7 na divisa. O IBGE localiza faces opostas do Jardim Vera Cruz (75656-482) e do Genoveva Alves (75656-546). Falta localizar as faces do Desmembramento Fernando Azzi Teixeira (75656-594) e delimitar a entrega dos três CEPs. |
 | [Rua 7 de Setembro e ramais A e B](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sete-de-setembro-ramais) | O IBGE localiza faces da via principal no Centro (75650-078), no Setor Noroeste (75656-188) e em São Francisco de Assis (75650-212), além dos ramais A (75650-214) e B (75650-206). A Lei nº 1.707/1999 dá uma referência para o Ramal B junto à Viela Porto Alegre. Falta comprovar o limite postal de cada trecho. |
+| [Ruas BV-3 e BV-5](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) | O IBGE identifica faces do Jardim Bela Vista e do Jardim Portugal em lados opostos de ambas as ruas. Faltam localizar as faces postais do Jardim Bela Vista II (75652-594 e 75652-586) e delimitar a cobertura dos três CEPs de cada rua. |
+| [Rua Sergipe](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sergipe) | O IBGE localiza uma face da Vila Santa Rosa (CEP postal 75650-734) junto à Rua 4 e faces do Centro (75650-100) no entorno. Falta comprovar os limites de entrega dos dois CEPs. |
 
 ## CEPs municipais sem retorno nas consultas arquivadas
 
