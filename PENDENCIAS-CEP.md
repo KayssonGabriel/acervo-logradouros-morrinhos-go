@@ -1,6 +1,6 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-Conferência da base pública em **9 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 152 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+Conferência da base pública em **11 de dezembro de 2026**. A auditoria de `dados/base-inicial.sqlite3` encontrou **86 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 14 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
@@ -109,7 +109,7 @@ Conferência da base pública em **9 de dezembro de 2026**. A auditoria de `dado
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 83 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 84 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 86 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -196,6 +196,7 @@ O quadro reúne 83 casos documentados de cobertura parcial, correspondência his
 | [Ruas 209, 212 e 213](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) | O IBGE localiza faces das três ruas no Setor Aeroporto e na Vila Santos Dumont. Na 213, há faces opostas nas etapas I e II junto à Avenida 101. A planta municipal situa a quadra cadastral 12 junto à 213. O Diário Oficial da União já registrava essa quadra no Santos Dumont II em 2023 com o CEP geral. Falta vincular o CEP específico 75654-320 à quadra e delimitar a cobertura dos demais CEPs. |
 | [Ruas 204A e 205B](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-204a-205b) | O IBGE localiza as duas vias entre a Rua 19 e a antiga Rua 22. A Rua 19 aparece na lista do Aeroporto III e serve de referência para localizar as faces postais de 75654-148 e 75654-152. |
 | [Rua RI-8](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) | O IBGE localiza duas faces do Residencial dos Ipês (75654-436), com referências nas ruas RI-2 e RI-9. A planta municipal situa a RI-8 na divisa com o Residencial Aldeia (75654-500), junto à Área 01, quadra 14. Falta comprovar os limites de entrega por face ou numeração. |
+| [Ruas 20 e 21](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) | O IBGE localiza ambas junto à Avenida 100, no Aeroporto, e um trecho distinto da Rua 21 em São Francisco de Assis (75650-190). A planta municipal localiza o encontro das duas ruas na Vila Nova III, entre as quadras 4 e 5. Falta distinguir as faces postais do Aeroporto III (75654-146 e 75654-142) e delimitar a entrega dos CEPs. |
 
 ## CEPs municipais sem retorno nas consultas arquivadas
 
