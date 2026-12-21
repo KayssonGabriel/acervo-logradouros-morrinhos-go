@@ -1,6 +1,19 @@
 {
   "fontes": [
     {
+      "id": "lei-1707-1999-jose-vigilato",
+      "arquivo": "lei-1707-1999.pdf",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3deb8a847956b596275feb68c1c5ab27.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2153",
+      "pdf_prefeitura_assinado": true,
+      "titulo": "Lei nº 1.707/1999, art. 1º",
+      "publicacao": "1999",
+      "tipo": "referência em lei municipal",
+      "paginas": [1, 1],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "1d7b8067ee628ef25fbb0fda251affe6970be57e5e38bf1cf5f5b5a27244c187"
+    },
+    {
       "id": "diario-da-manha-1995-08-02",
       "arquivo": "diario-da-manha-1995-08-02.pdf",
       "url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1995/08/DIARIO_DA_MANHA_1995_08_02.pdf",
@@ -154,6 +167,17 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "praca-jose-vigilato-lei-1707",
+      "nome": "Praça José Vigilato",
+      "localidade": "São Francisco de Assis",
+      "fonte_id": "lei-1707-1999-jose-vigilato",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 1999,
+      "trecho_ato": "lei-1707-1999",
+      "nota_vinculo": "O art. 1º denomina a Praça José Vieira da Silva e identifica o homenageado entre parênteses como José Vigilato. A forma com o apelido remete à mesma ficha."
+    },
     {
       "id": "praca-wa-diario-1995",
       "nome": "Praça W. A.",
