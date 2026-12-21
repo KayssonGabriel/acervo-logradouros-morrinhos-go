@@ -1,12 +1,12 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-A auditoria de `dados/base-inicial.sqlite3` encontrou **81 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 9 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+A auditoria de `dados/base-inicial.sqlite3` encontrou **79 fichas com ato municipal e sem CEP associado**. Dessas, 70 registram uma denominação e 9 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
 **Contagem.** O inventário conserva as fichas criadas para redações sucessivas de um mesmo ato. Por exemplo, Espraiado tem sete fichas para quatro vias, e a Praça Rotary Cidade dos Pomares tem fichas para os atos de 2007 e 2023. As denominações da tabela seguem o cadastro legislativo, inclusive quando o caderno documenta outra grafia.
 
-## Ruas, avenidas e rodovia (17 fichas)
+## Ruas, avenidas e rodovia (15 fichas)
 
 | Ficha | Bairro ou localidade no acervo | Lei e artigo | Evidência que falta |
 | --- | --- | --- | --- |
@@ -21,8 +21,6 @@ A auditoria de `dados/base-inicial.sqlite3` encontrou **81 fichas com ato munici
 | [Rua FC-05](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) | Irinéa Freitas Chaves | [4.113/2025](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2e5443046b8d8cb4f8145dd1872d0c2f.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2910), art. 1º | 75652-486 para a FC-05 existente no Setor Irinéia de Freitas. Falta a frente do prolongamento no lote 01-B da quadra 18. |
 | [Rua GA-15A](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) | Jardim Vera Cruz | [3.403/2019](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0c413cfd595811b1f55c628df73fee72.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=224), art. 1º | 75656-483 no Vera Cruz e 75656-596 no Desmembramento Fernando Azzi Teixeira. Localizar o lote A da quadra D e esclarecer GA-16 no caput e GA-15A no parágrafo. |
 | [Rua América](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) | Loteamento da Praça Rui Barbosa | [38/1965](fontes/leis/lei-38-1965.pdf#page=1), art. 1º | Localizar as quadras A e B da planta histórica ligada à Praça Rui Barbosa para identificar a Rua América e o endereço atual. |
-| [Rua 01](pesquisa-cartografica/trechos-em-pesquisa.html#morro-2-prolongamentos-01-10) | Residencial Morro da Saudade | [4.385/2026](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/814ba3cfc2cb809021495abec22a2e21.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3235), art. 1º | 75650-570 confirmado no cadastro da escola da Rua 1 existente. O edital de 2015 localiza a Rua 1 entre as ruas 5 e 10, ao lado do presídio. Delimitar o lote 03 da quadra 21 e conferir se seu acesso entra na cobertura. |
-| [Rua 10](pesquisa-cartografica/trechos-em-pesquisa.html#morro-2-prolongamentos-01-10) | Residencial Morro da Saudade | [4.385/2026](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/814ba3cfc2cb809021495abec22a2e21.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3235), art. 1º | 75650-588 para a Rua 10 existente no Morro II e 75650-558 para Rua Alagoas. Delimitar o lote 05 da quadra 21 e confirmar a cobertura do prolongamento. |
 | [Rua Engenheiro Ovídio S. Tannus](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) | Setor Jardim Santa Terezinha | [1.574/1998](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9bf63f18779c56e967ba4068dd7d0df5.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2185), art. 1º | A lei denomina a Rua 02. Localizar o endereço postal dessa rua. Os CEPs 75654-600 e 75654-612 são da Avenida 2, em eixo distinto. |
 | Avenida Dr. Alfredo Lopes de Morais | Setor Oeste | [27/1971](fontes/leis/lei-27-1971.pdf#page=1), art. 1º | Identificar a Avenida J do loteamento do Setor Oeste em 1971. Distinguir os trechos das demais leis que também usaram Avenida J. |
 | [Rua Esperança](pesquisa-cartografica/trechos-em-pesquisa.html#rua-esperanca-sao-francisco) | São Francisco de Assis | [1.939/2002](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f678afba341aa1edae1afb3b4ff4d7a9.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1897), art. 1º | Rua X localizada, CEP 75650-204. Localizar a confrontação da antiga chácara para saber de onde sai a Rua Esperança e pesquisar CEP próprio. |
@@ -104,10 +102,12 @@ A auditoria de `dados/base-inicial.sqlite3` encontrou **81 fichas com ato munici
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 89 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 81 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 91 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 79 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
+| [Rua 1, Morro da Saudade II](pesquisa-cartografica/trechos-em-pesquisa.html#morro-2-prolongamentos-01-10) | O lote 03 da quadra 21 está localizado na planta de afetação. Os atos foram vinculados ao 75650-570 da Rua 1 existente na junção. Falta confirmação postal dentro do prolongamento. |
+| [Rua 10, Morro da Saudade II](pesquisa-cartografica/trechos-em-pesquisa.html#morro-2-prolongamentos-01-10) | Planta e memorial ligam o lote 05 à Rua 10 existente, no 75650-588. Falta localizar a transição postal com o 75650-558 da Alagoas junto à bifurcação com a Rua 9. |
 | [Dante Costa e antiga Beira Lago](pesquisa-cartografica/comparacao-orla.html#dante-jardim-venezuela) | O 75650-140 está vinculado no Centro e o CNES o documenta num ponto da quadra 03. Localizar a primeira frente atendida pelo 75650-161, no Jardim Venezuela, e conferir se o trecho integrava a avenida em 2004. |
 | [Darcy Chaves](pesquisa-cartografica/faces-da-orla.html#jardim-romano) | O 75656-022 está vinculado à lei no Portal do Lago. Delimitar 75656-052 no Jardim Romano e 75656-000 no Jardim Maria Estela. Para comparar Maria Estela e Portal do Lago, localizar planta de aprovação ou memorial com os perímetros. |
 | [Rua 14 do Jardim América](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-america-rua-14) | A Prefeitura documenta a esquina com a Rua 1 na quadra 01 e outro endereço na quadra 19. A Seduc informa 75650-306 para o colégio na Rua 14, e os Correios atribuem esse código à Rua Barão do Rio Branco. Identificar a cobertura de 75650-298 (Heitor de Bastos) e 75650-295 (Fábio Tavares) por quadra, face ou faixa de números. |
@@ -226,7 +226,7 @@ Datas de afixação ou publicação ainda em aberto e exemplares assinados por l
 
 ## Onde a próxima conferência pode avançar
 
-1. **Morro da Saudade II.** Procurar o desenho público da quadra 21 e dos lotes afetados em 2026. O cadastro estadual da escola já dá um ponto confirmado no 75650-570 da Rua 1 existente.
+1. **Morro da Saudade II.** A planta da quadra 21 já localiza os lotes. Procurar referência postal dentro dos prolongamentos e na transição com a Rua Alagoas, junto à Rua 9.
 2. **Rua 14 e orla.** Buscar um cadastro institucional, edital ou memorial recente com CEP e referência de pelo menos uma quadra, entrada ou faixa de números no trecho ainda sem delimitação.
 3. **Espraiado e Rancho Alegre.** Priorizar os protótipos citados pelas leis. Uma única planta pode resolver várias fichas de localização de uma vez. A confirmação postal de cada via é uma segunda etapa.
 

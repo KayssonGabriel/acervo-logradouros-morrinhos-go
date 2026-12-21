@@ -3525,7 +3525,8 @@
       "anterior": null,
       "atribuido": "Rua 01",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
-      "trecho": "Prolongamento no lote 03 da quadra 21. Redação posterior pela Lei nº 4.385/2026."
+      "trecho": "Prolongamento no lote 03 da quadra 21. Redação posterior pela Lei nº 4.385/2026.",
+      "vinculo_postal": {"nome": "Rua 1", "bairro": "Morro da Saudade II", "cep": "75650-570"}
     },
     {
       "id": "lei-4295-2026",
@@ -3541,7 +3542,9 @@
       "anterior": null,
       "atribuido": "Rua 01",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
-      "trecho": "O ato inclui o lote 05 da quadra 21. A Lei nº 4.385/2026 especificou o prolongamento da Rua 10 nesse lote."
+      "trecho": "O ato inclui o lote 05 da quadra 21. A Lei nº 4.385/2026 especificou o prolongamento da Rua 10 nesse lote.",
+      "vinculo_postal": {"nome": "Rua 10", "bairro": "Morro da Saudade II", "cep": "75650-588"},
+      "nota_ato": "A redação de março usava Rua 01 também para o lote 05. A exposição de motivos do Projeto de Lei nº 3.712/2026 explica que o dispositivo foi revogado por incorreção material. O vínculo postal segue a destinação da Lei nº 4.385/2026."
     },
     {
       "id": "lei-4301-2026",
@@ -3575,6 +3578,7 @@
       "tipo_alteracao": "Afetação de trecho para circulação pública",
       "trecho": "Prolongamento no lote 03 da quadra 21, com 1.647,80 m². Nova redação da Lei nº 4.288/2026.",
       "registro": "lei-4385-2026-1",
+      "nota_ato": "A planta pública apresentada com o Projeto de Lei nº 3.648/2026 localiza o lote 03 no encontro com o eixo existente da Rua 1 do Morro da Saudade II, cadastrado com CEP 75650-570. Falta delimitar a distribuição postal dentro do prolongamento.",
       "trecho_ato": "lei-4288-2026"
     },
     {
@@ -3593,6 +3597,7 @@
       "tipo_alteracao": "Afetação de trecho para circulação pública",
       "trecho": "Prolongamento no lote 05 da quadra 21, com 4.687,68 m². O art. 2º revoga os arts. 1º-B e 1º-C da Lei nº 4.288/2026.",
       "registro": "lei-4385-2026-2",
+      "nota_ato": "A planta e o memorial do Projeto de Lei nº 3.648/2026 situam o lote 05 desde a bifurcação da Rua Alagoas com a Rua 9 até a Rua 10 do Morro da Saudade II, cadastrada com CEP 75650-588. O vínculo se apoia na junção com a Rua 10 existente. A divisão postal até a bifurcação com a Rua Alagoas segue em aberto.",
       "trecho_ato": "lei-4295-2026"
     }
   ],
