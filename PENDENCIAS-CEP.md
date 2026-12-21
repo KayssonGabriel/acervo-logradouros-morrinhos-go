@@ -1,16 +1,15 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-A auditoria de `dados/base-inicial.sqlite3` encontrou **83 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 11 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+A auditoria de `dados/base-inicial.sqlite3` encontrou **82 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 10 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
 **Contagem.** O inventário conserva as fichas criadas para redações sucessivas de um mesmo ato. Por exemplo, Espraiado tem sete fichas para quatro vias, e a Praça Rotary Cidade dos Pomares tem fichas para os atos de 2007 e 2023. As denominações da tabela seguem o cadastro legislativo, inclusive quando o caderno documenta outra grafia.
 
-## Ruas, avenidas e rodovia (19 fichas)
+## Ruas, avenidas e rodovia (18 fichas)
 
 | Ficha | Bairro ou localidade no acervo | Lei e artigo | Evidência que falta |
 | --- | --- | --- | --- |
-| [Avenida Dr. Gumercindo Otero](pesquisa-cartografica/trechos-em-pesquisa.html#gumercindo-otero) | Bairro a confirmar | [118/1973](fontes/leis/lei-118-1973.pdf#page=1), art. 2º | O recorte reúne as faces do Centro (75650-070), Aeroporto (75654-052), Noroeste (75656-170), Oeste (75650-062) e Carmo (75656-228). A face da Escola Eudóxio aparece como Aeroporto no CNEFE e Noroeste no cadastro municipal. Confirmar a cobertura postal por face e delimitar a antiga Avenida Araguaia das leis de 1972 e 1973. |
 | [Rua Maestro Vicente José Vieira](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | Bairro a confirmar | [64/1961](fontes/leis/lei-64-1961.pdf#page=1), art. 1º | Centro 75650-082, Jardim América 75650-270, Noroeste 75656-192 e São Francisco 75650-216. Traçar a antiga Rua Belo Horizonte de 1961. |
 | [Rua Major Evaristo Frauzino](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) | Bairro a confirmar | [95/1973](fontes/leis/lei-95-1973.pdf#page=1), art. 1º | Centro 75650-076, Noroeste 75656-186 e São Francisco 75650-202. Traçar a antiga Rua São Miguel e esclarecer a Lei nº 19/1966 citada no ato. |
 | [Rua Minervino Quintino Martins](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | Bairro a confirmar | [500/1983](fontes/leis/lei-500-1983.pdf#page=1), art. 1º | Centro 75650-150 e Jardim América 75650-276. Localizar o eixo da antiga Rua Uberlândia. |
@@ -106,7 +105,7 @@ A auditoria de `dados/base-inicial.sqlite3` encontrou **83 fichas com ato munici
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 87 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 83 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 88 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 82 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -197,6 +196,7 @@ O quadro reúne 87 casos documentados de cobertura parcial, correspondência his
 | [Avenida Chiquinho Canedo e MV-02](pesquisa-cartografica/trechos-em-pesquisa.html#mv2-chiquinho-canedo) | O ato de 2012 foi vinculado à ficha do Monte Verde (75652-393). As leis de 2012 e 2020 identificam a MV-02 nesse bairro, e o memorial municipal situa o trecho entre MV-3 e MV-14. A extensão do nome Chiquinho Canedo nos bairros vizinhos segue em aberto. |
 | [Praça Lions](pesquisa-cartografica/trechos-em-pesquisa.html#praca-lions) | O ato da Praça do Trevo no Setor Oeste foi vinculado à Praça Lions (75650-029). A face 006-003 do setor 0010P do IBGE localiza a praça nesse bairro. A Vila Nunes tem a ficha 75650-008. Falta delimitar a cobertura dos dois CEPs por face. |
 | [Rua 22 no Setor Oeste](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22) | O endereço do Colégio Equilíbrio liga o nº 111 da antiga Rua 22 à Rua Evangelista Valério Cardoso, 75650-054. As listas municipais preservam o CEP do Setor Oeste ao mudar o nome. A ficha postal reúne as leis de 2011 e 2021. Os limites históricos por face seguem em pesquisa. |
+| [Avenida Dr. Gumercindo Otero](pesquisa-cartografica/trechos-em-pesquisa.html#gumercindo-otero) | Os atos de 1972 e 1973 foram vinculados à ficha do Centro (75650-070). A planta histórica identifica a Avenida Araguaia entre Piauí e Pará, e o endereço do nº 450 comprova o CEP em uma face. Falta delimitar a extensão histórica e a cobertura nos demais bairros. |
 
 ## CEPs municipais sem retorno nas consultas arquivadas
 

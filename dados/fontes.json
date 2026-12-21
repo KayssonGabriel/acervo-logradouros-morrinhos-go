@@ -1235,7 +1235,9 @@
       "bairro": "",
       "anterior": "Avenida Araguaia",
       "atribuido": "Avenida Dr. Gumercindo Marquez de Otero",
-      "nota_ato": "O cabeçalho e a aprovação da Câmara indicam 10/11/1972. A Lei nº 118/1973 identifica a mesma Avenida Araguaia, mas cita a Lei nº 86 com data de 22/12/1972. O art. 1º não informa bairro. Vigência na publicação, cuja data não consta na cópia.",
+      "trecho": "Trecho comprovado no Centro, entre as ruas Piauí e Pará",
+      "vinculo_postal": {"nome": "Avenida Doutor Gumercindo Otero", "bairro": "Centro", "cep": "75650-070"},
+      "nota_ato": "A planta municipal de 2000, reproduzida no estudo da UFG, registra Avenida Araguaia entre Piauí e Pará. O CNEFE localiza o nº 450 na face 015-004 do setor 0002P, no Centro. A Prefeitura identifica o mesmo número no endereço histórico do Crefim, e um endereço comercial publicado no local usa o CEP 75650-070, registrado também na lista municipal e nos Correios. O vínculo documenta o trecho do Centro. O cabeçalho indica 10/11/1972, e a Lei nº 118/1973 cita 22/12/1972. A data de publicação segue em aberto.",
       "tipo_alteracao": "Alteração de denominação"
     },
     {
@@ -1293,7 +1295,8 @@
       "anterior": "Avenida Dr. Gumercindo Marquez de Otero",
       "atribuido": "Avenida Dr. Gumercindo Otero",
       "trecho_ato": "lei-86-1972",
-      "nota_ato": "Os arts. 1º e 2º identificam a antiga Avenida Araguaia. A cópia assinada grafa «Marquez» e a outra cópia da Lei nº 118 grafa «Marques». O art. 1º revoga a Lei nº 86, que cita como de 22/12/1972, embora o cabeçalho do exemplar da Câmara indique 10/11/1972. A lista postal usa Avenida Doutor Gumercindo Otero no Centro (75650-070), no Setor Aeroporto (75654-052), no Setor Noroeste (75656-170), no Setor Oeste (75650-062) e na Vila Nossa Senhora do Carmo (75656-228). Os limites da avenida de 1973 precisam de planta. Vigência na publicação, cuja data não consta na cópia.",
+      "trecho": "Trecho comprovado no Centro, entre as ruas Piauí e Pará",
+      "nota_ato": "Os arts. 1º e 2º identificam a antiga Avenida Araguaia. A cópia assinada grafa «Marquez» e a outra cópia da Lei nº 118 grafa «Marques». O art. 1º revoga a Lei nº 86, que cita como de 22/12/1972, embora o cabeçalho do exemplar da Câmara indique 10/11/1972. A ficha do Centro reúne os dois atos pelo trecho cartograficamente localizado entre Piauí e Pará, com endereço documentado no nº 450. A abrangência histórica nos demais bairros e a data de publicação seguem em aberto.",
       "tipo_alteracao": "Nova denominação com revogação expressa"
     },
     {

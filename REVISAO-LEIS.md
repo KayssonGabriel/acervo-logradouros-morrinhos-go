@@ -120,7 +120,7 @@ Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-86
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Novo | Avenida Araguaia | Avenida Dr. Gumercindo Marquez de Otero | Localização a confirmar | CEP a confirmar |
+| Novo | Avenida Araguaia | Avenida Dr. Gumercindo Marquez de Otero | Trecho localizado entre Piauí e Pará, no Centro | 75650-070 |
 
 O cabeçalho e a aprovação da Câmara indicam 10/11/1972. A Lei nº 118/1973 identifica a mesma Avenida Araguaia, mas cita a Lei nº 86 com data de 22/12/1972. O art. 1º não informa bairro. Vigência na publicação, cuja data não consta na cópia.
 
@@ -168,9 +168,9 @@ Nova denominação com revogação expressa. Art. 2º, p. 1. [PDF do acervo](fon
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Novo | Avenida Dr. Gumercindo Marquez de Otero | Avenida Dr. Gumercindo Otero | Localização a confirmar | CEP a confirmar |
+| Novo | Avenida Dr. Gumercindo Marquez de Otero | Avenida Dr. Gumercindo Otero | Trecho localizado entre Piauí e Pará, no Centro | 75650-070 |
 
-Os arts. 1º e 2º identificam a antiga Avenida Araguaia. A cópia assinada grafa «Marquez» e a outra cópia da Lei nº 118 grafa «Marques». O art. 1º revoga a Lei nº 86, que cita como de 22/12/1972, embora o cabeçalho do exemplar da Câmara indique 10/11/1972. A vigência começa na publicação, cuja data está em aberto. **CEPs confirmados nos Correios em 25/11/2026** para a Avenida Doutor Gumercindo Otero em Morrinhos, nos bairros Centro (75650-070), Setor Aeroporto (75654-052), Setor Noroeste (75656-170), Setor Oeste (75650-062) e Vila Nossa Senhora do Carmo (75656-228). A ligação das leis com os trechos postais depende de localizar os limites da antiga Avenida Araguaia. [Conferência postal e referência histórica](CONFERENCIA-CEPS.md#revisão-das-22-fichas-com-candidato-postal-pelo-nome)
+Os arts. 1º e 2º identificam a antiga Avenida Araguaia. A cópia assinada grafa «Marquez» e a outra cópia da Lei nº 118 grafa «Marques». O art. 1º revoga a Lei nº 86, que cita como de 22/12/1972, embora o cabeçalho do exemplar da Câmara indique 10/11/1972. A vigência começa na publicação, cuja data está em aberto. **CEPs confirmados nos Correios em 25/11/2026** para a Avenida Doutor Gumercindo Otero em Morrinhos, nos bairros Centro (75650-070), Setor Aeroporto (75654-052), Setor Noroeste (75656-170), Setor Oeste (75650-062) e Vila Nossa Senhora do Carmo (75656-228). Os dois atos estão associados à ficha do Centro (75650-070), com comprovação cartográfica entre Piauí e Pará e postal no nº 450. Os demais limites históricos seguem em pesquisa. [Mapa e fontes](pesquisa-cartografica/trechos-em-pesquisa.html#gumercindo-otero). [Conferência postal e referência histórica](CONFERENCIA-CEPS.md#revisão-das-22-fichas-com-candidato-postal-pelo-nome)
 
 Documentos do inventário 65, 66.
 
