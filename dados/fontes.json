@@ -2946,7 +2946,8 @@
       "anterior": null,
       "atribuido": "Quadra Poliesportiva Rosália Ribeiro da Silva",
       "tipo_alteracao": "Denominação",
-      "trecho": "O artigo denomina a praça da Rua 04, esquina com a Rua 07, quadra 03, lote 1."
+      "trecho": "O artigo denomina a praça da Rua 04, esquina com a Rua 07, quadra 03, lote 1.",
+      "nota_ato": "O CNEFE 2022 identifica a quadra pelo nome na Rua 7, no Morro da Saudade I. O CEP 75650-532 é da rua. A fonte não indica a posição do portão nem um CEP exclusivo da quadra."
     },
     {
       "id": "lei-3280-2017",
@@ -3015,7 +3016,7 @@
       "atribuido": "Praça Eulício Rodrigues Moreira",
       "tipo_alteracao": "Denominação",
       "trecho": "Entre as ruas MV 03 e FC 05",
-      "nota_ato": "A certidão do exemplar assinado registra a afixação. A quadra da praça foi localizada entre as duas ruas indicadas na lei. O CEP próprio segue em aberto."
+      "nota_ato": "A certidão do exemplar assinado registra a afixação. A quadra da praça foi localizada entre as duas ruas indicadas na lei. O CEP próprio segue em aberto. Na mesma quadra, o CNEFE 2022 registra um complexo esportivo e de lazer na MV-3, no Setor Felício Chaves, sem informar o nome da praça. Os CEPs da Viela MV-3 no Monte Verde e da Rua MV-3 no Aeroporto II não identificam essa face."
     },
     {
       "id": "lei-3339-2018",
@@ -3319,7 +3320,10 @@
       "atribuido": "Praça Sargento Baltazar José de Menezes",
       "tipo_alteracao": "Denominação",
       "trecho": "Entre a Avenida Jaime Vilela e as ruas 10, 01 e 12",
-      "registro": "lei-3933-2023-1"
+      "registro": "lei-3933-2023-1",
+      "nota_ato": "O CNEFE 2022 registra um complexo esportivo e de lazer na Rua 12, na quadra da praça. O registro antecede a denominação de 2023 e não identifica a entrada. O CEP 75654-208 pertence à Rua 12.",
+      "data_publicacao": "2023-09-06",
+      "vigencia_desde": "2023-09-06"
     },
     {
       "id": "lei-3933-2023",
@@ -3336,7 +3340,10 @@
       "atribuido": "Praça Rotary Club Cidade dos Pomares",
       "tipo_alteracao": "Denominação",
       "trecho": "Quadra V, entre as avenidas Jaime Vilela, A e H. O art. 3º revoga a Lei nº 2.328/2007.",
-      "registro": "lei-3933-2023-2"
+      "registro": "lei-3933-2023-2",
+      "nota_ato": "A certidão registra a publicação por afixação em 06/09/2023. O art. 3º estabelece a vigência na publicação e revoga a Lei nº 2.328/2007.",
+      "data_publicacao": "2023-09-06",
+      "vigencia_desde": "2023-09-06"
     },
     {
       "id": "lei-3939-2023",
@@ -3632,7 +3639,7 @@
       "atribuido": "Praça Renato Antônio Fernandes",
       "tipo_alteracao": "Denominação",
       "trecho": "Rua Maria Rosa com a Avenida Francisco Rosa Campos",
-      "nota_ato": "A certidão do exemplar assinado registra a afixação. O projeto municipal publicado no PNCP delimita a praça em parte da área pública APM-2, com frente para a Avenida Francisco Rosa Campos. O CEP próprio segue em aberto."
+      "nota_ato": "A certidão do exemplar assinado registra a afixação. O projeto municipal publicado no PNCP delimita a praça em parte da área pública APM-2, com frente para a Avenida Francisco Rosa Campos. O CEP próprio segue em aberto. A Prefeitura também identifica a praça na Avenida Francisco Rosa Campos na notícia da inauguração. O CEP 75654-384 é da avenida. A posição da entrada não foi confirmada."
     },
     {
       "id": "lei-4385-2026",
