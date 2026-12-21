@@ -90,11 +90,11 @@ A Rua 4 do **Jardim Santa Terezinha II** aparece com CEP próprio, 75654-616, na
 
 ### Povoado Rancho Alegre
 
-O art. 1º da Lei nº 2.474/2008 dá nome a oito vias. As denominações estão no banco com as alíneas de **a** a **h**. A lista de dezembro de 2025 tem um CEP para a localidade de Rancho Alegre. A atribuição dos CEPs por via e a localização do protótipo citado na lei continuam em pesquisa. [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3efdbfb837891f31578fa95da5f3debe.pdf#page=1) · [Cópia local](fontes/leis/lei-2474-2008.pdf) · [Lista postal](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf)
+O art. 1º da Lei nº 2.474/2008 dá nome a oito vias. As denominações estão no banco com as alíneas de **a** a **h**. A certidão do exemplar assinado registra publicação e início da vigência em 15/12/2008. A lista de dezembro de 2025 tem um CEP para a localidade de Rancho Alegre. A atribuição dos CEPs por via e a localização do protótipo citado na lei continuam em pesquisa. [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3efdbfb837891f31578fa95da5f3debe.pdf#page=1) · [Cópia local](fontes/leis/lei-2474-2008.pdf) · [Lista postal](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf)
 
 ### Povoado Espraiado
 
-O art. 1º da Lei nº 2.475/2008 apresenta quatro denominações no Trevo de Pontalina. A Lei nº 3.045/2014 substitui a redação desse artigo. A Rua Edma Ramos aparece nas duas versões e pode ser consultada com ambos os atos. As outras três denominações diferem entre as redações. O protótipo citado em 2008 ou outro documento de localização pode esclarecer as correspondências entre elas. [Lei nº 2.475/2008](fontes/leis/lei-2475-2008.pdf) · [Lei nº 3.045/2014](fontes/leis/lei-3045-2014.pdf)
+O art. 1º da Lei nº 2.475/2008 apresenta quatro denominações no Trevo de Pontalina. A Lei nº 3.045/2014 substitui a redação desse artigo. As certidões dos exemplares assinados registram publicação e início da vigência em 15/12/2008 para a primeira lei e em 26/05/2014 para a segunda. A Rua Edma Ramos aparece nas duas versões e pode ser consultada com ambos os atos. As outras três denominações diferem entre as redações. O protótipo citado em 2008 ou outro documento de localização pode esclarecer as correspondências entre elas. [Lei nº 2.475/2008](fontes/leis/lei-2475-2008.pdf) · [Lei nº 3.045/2014](fontes/leis/lei-3045-2014.pdf)
 
 ## Reordenamento postal e fontes para pesquisa no cartório
 
