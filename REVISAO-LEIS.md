@@ -226,9 +226,9 @@ Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-16
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Novo | Praça do Trevo | Praça Lions Clube de Morrinhos | Setor Oeste · Trevo próximo ao Cristo Redentor | CEP a confirmar |
+| Novo | Praça do Trevo | Praça Lions Clube de Morrinhos | Setor Oeste · Trevo próximo ao Cristo Redentor | Praça Lions · Setor Oeste · 75650-029 |
 
-Há registros de Praça Lions nos CEPs 75650-029 e 75650-008, inclusive com variação de bairro entre as listas. A localização do trevo exige conferência em planta antes de vincular um CEP.
+A face 006-003 do setor 0010P do CNEFE situa a Praça Lions no Setor Oeste no trevo descrito pela lei. A lista municipal e os Correios registram 75650-029 nesse bairro. A ficha de Vila Nunes (75650-008) e a delimitação postal por face constam na [pesquisa cartográfica](pesquisa-cartografica/trechos-em-pesquisa.html#praca-lions).
 
 Documentos do inventário 32.
 

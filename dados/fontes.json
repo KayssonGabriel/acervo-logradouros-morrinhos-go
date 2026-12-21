@@ -1379,7 +1379,8 @@
       "anterior": "Praça do Trevo",
       "atribuido": "Praça Lions Clube de Morrinhos",
       "trecho": "Trevo próximo ao Cristo Redentor",
-      "nota_ato": "Há registros de Praça Lions nos CEPs 75650-029 e 75650-008, inclusive com variação de bairro entre as listas. A localização do trevo exige conferência em planta antes de vincular um CEP.",
+      "nota_ato": "O art. 1º identifica o trevo junto ao Cristo Redentor no Setor Oeste. O CNEFE de 2022 registra a face 006-003 do setor 0010P como Praça Lions, Setor Oeste. A lista municipal de dezembro e os Correios identificam Praça Lions nesse bairro com 75650-029. A Praça Lions na Vila Nunes tem ficha postal própria, 75650-008. A distribuição por face está em pesquisa.",
+      "vinculo_postal": {"nome": "Praça Lions", "bairro": "Setor Oeste", "cep": "75650-029"},
       "tipo_alteracao": "Alteração de denominação"
     },
     {
@@ -2854,7 +2855,9 @@
       "anterior": "Avenida MV-02",
       "atribuido": "Avenida Chiquinho Canedo",
       "tipo_alteracao": "Alteração de denominação",
-      "nota_ato": "A certidão na página 1 registra publicação por afixação no placar do Município em 29/11/2012. O art. 2º estabelece vigência na data da publicação."
+      "trecho": "Avenida MV-02 no Residencial Monte Verde",
+      "vinculo_postal": {"nome": "Rua Geraldo José de Souza", "bairro": "Conjunto Residencial Monte Verde", "cep": "75652-393"},
+      "nota_ato": "O art. 1º situa a MV-02 no Residencial Monte Verde. A Lei nº 3.532/2020 inclui expressamente Monte Verde no percurso da MV-02 e atribui o nome Geraldo José de Sousa. O memorial municipal de pavimentação localiza a MV-02 de Monte Verde entre MV-3 e MV-14. O vínculo de 2012 fica restrito à ficha postal desse bairro. A certidão na página 1 registra a afixação em 29/11/2012, data de vigência conforme o art. 2º."
     },
     {
       "id": "lei-2991-2013",
