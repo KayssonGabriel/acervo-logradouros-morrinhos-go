@@ -1,6 +1,17 @@
 {
   "fontes": [
     {
+      "id": "edital-09-2019-praca-jardim-goias",
+      "arquivo": "09-19-Edital_Assinado-1-1.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/09-19-Edital_Assinado-1-1.pdf",
+      "titulo": "Tomada de Preços nº 09/2019 da Prefeitura de Morrinhos",
+      "publicacao": "2019",
+      "tipo": "edital municipal de obra",
+      "paginas": [1, 18],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "ce73080e6a3280252a70d72c1eb685d1033f716000fa9518e63f8c3a24311b29"
+    },
+    {
       "id": "lei-1712-1999-sr-neca",
       "arquivo": "lei-1712-1999.pdf",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0b14e45385a798ea03c45339b9462cfd.pdf",
@@ -180,6 +191,17 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "praca-setor-jardim-goias-edital-2019",
+      "nome": "Praça do Setor Jardim Goiás",
+      "localidade": "Setor Jardim Goiás",
+      "fonte_id": "edital-09-2019-praca-jardim-goias",
+      "pagina": 1,
+      "pagina_correspondencia": 18,
+      "ano": 2019,
+      "trecho_ato": "lei-3975-2024",
+      "nota_vinculo": "O edital usa a designação Praça do Setor Jardim Goiás. O memorial situa a praça entre a Alameda Goiás e as ruas JG I, JG II e JG VI. A Lei nº 3.975/2024 atribui o nome Mario Estevão Prudente à praça desse mesmo trecho."
+    },
     {
       "id": "praca-sr-neca-lei-1712",
       "nome": "Praça Sr. Neca",
