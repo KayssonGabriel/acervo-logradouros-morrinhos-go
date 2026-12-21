@@ -1,6 +1,34 @@
 {
   "fontes": [
     {
+      "id": "diario-da-manha-1995-08-02",
+      "arquivo": "diario-da-manha-1995-08-02.pdf",
+      "url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1995/08/DIARIO_DA_MANHA_1995_08_02.pdf",
+      "titulo": "Diário da Manhã de 02/08/1995",
+      "publicacao": "1995-08-02",
+      "tipo": "jornal de época",
+      "paginas": [
+        4,
+        4
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "d9e840598e0f2f95e4e1df98cf80eb6449637348ff3dde03e42ecd37770fd94e"
+    },
+    {
+      "id": "diario-da-manha-1996-11-13",
+      "arquivo": "diario-da-manha-1996-11-13.pdf",
+      "url": "https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1996/11/DIARIO_DA_MANHA_1996_11_13.pdf",
+      "titulo": "Diário da Manhã de 13/11/1996",
+      "publicacao": "1996-11-13",
+      "tipo": "jornal de época",
+      "paginas": [
+        5,
+        5
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "a75780cfcc845d38b3be94ed0faf865fc7763b220b754d26365f85068fce2813"
+    },
+    {
       "id": "leal-1892", "arquivo": "leal-1892.pdf",
       "url": "https://bibliotecafuturo.com.br/wp-content/uploads/tainacan-items/52/9513/VIAGEM-AS-TERRAS-GOIANAS.pdf",
       "titulo": "Viagem às Terras Goyanas, de Oscar Leal", "publicacao": "1892",
@@ -126,6 +154,28 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "praca-wa-diario-1995",
+      "nome": "Praça W. A.",
+      "localidade": "Jardim América",
+      "fonte_id": "diario-da-manha-1995-08-02",
+      "pagina": 4,
+      "pagina_correspondencia": 4,
+      "data_uso": "1995-08-02",
+      "trecho_ato": "lei-1358-1995",
+      "nota_vinculo": "A reportagem sobre o sesquicentenário de Morrinhos registra a inauguração da Praça W. A. no Jardim América e descreve o lago e as quadras. Em 1996, a Lei nº 1.437 deu à praça o nome Walter de Aquino."
+    },
+    {
+      "id": "praca-wa-diario-1996",
+      "nome": "Praça Walter de Aquino",
+      "localidade": "Jardim América",
+      "fonte_id": "diario-da-manha-1996-11-13",
+      "pagina": 5,
+      "pagina_correspondencia": 5,
+      "data_uso": "1996-11-13",
+      "trecho_ato": "lei-1358-1995",
+      "nota_vinculo": "A reportagem de 1996 usa o nome Walter de Aquino ao incluir a praça entre os equipamentos inaugurados no sesquicentenário de Morrinhos, em 1995."
+    },
     {
       "id": "sady-carnot-lei-2061", "nome": "Praça Sady Carnot de Ávila", "localidade": "Morrinhos",
       "fonte_id": "lei-2061-2004-sady", "pagina": 1, "ano": 2004, "trecho_ato": "lei-109-1973",
