@@ -2551,7 +2551,8 @@
       "anterior": null,
       "atribuido": "Praça Manoel Agostinho Vieira",
       "tipo_alteracao": "Denominação",
-      "trecho": "Confluência das ruas Coronel João Lopes Zedes e X"
+      "trecho": "Confluência das ruas Coronel João Lopes Zedes e X",
+      "nota_ato": "O art. 1º identifica o homenageado entre parênteses como Sr. Neca. A correspondência entre o terreno candidato e a praça segue em pesquisa."
     },
     {
       "id": "lei-1731-2000",
@@ -3000,6 +3001,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d1fc1a17461087669930c34694e78be1.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2018-06-13",
+      "data_publicacao": "2018-06-14",
+      "vigencia_desde": "2018-06-14",
       "numero": "3.333",
       "artigo": "1º",
       "pagina": 1,
@@ -3007,7 +3010,8 @@
       "anterior": null,
       "atribuido": "Praça Eulício Rodrigues Moreira",
       "tipo_alteracao": "Denominação",
-      "trecho": "Entre as ruas MV 03 e FC 05"
+      "trecho": "Entre as ruas MV 03 e FC 05",
+      "nota_ato": "A certidão do exemplar assinado registra a afixação. A quadra da praça foi localizada entre as duas ruas indicadas na lei. O CEP próprio segue em aberto."
     },
     {
       "id": "lei-3339-2018",
@@ -3607,6 +3611,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b4fe27f20ead39406f0b42e9377109e7.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2026-03-18",
+      "data_publicacao": "2026-03-23",
+      "vigencia_desde": "2026-03-23",
       "numero": "4.301",
       "artigo": "1º",
       "pagina": 1,
@@ -3614,7 +3620,8 @@
       "anterior": null,
       "atribuido": "Praça Renato Antônio Fernandes",
       "tipo_alteracao": "Denominação",
-      "trecho": "Rua Maria Rosa com a Avenida Francisco Rosa Campos"
+      "trecho": "Rua Maria Rosa com a Avenida Francisco Rosa Campos",
+      "nota_ato": "A certidão do exemplar assinado registra a afixação. O projeto municipal publicado no PNCP delimita a praça em parte da área pública APM-2, com frente para a Avenida Francisco Rosa Campos. O CEP próprio segue em aberto."
     },
     {
       "id": "lei-4385-2026",

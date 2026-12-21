@@ -1,6 +1,19 @@
 {
   "fontes": [
     {
+      "id": "lei-1712-1999-sr-neca",
+      "arquivo": "lei-1712-1999.pdf",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0b14e45385a798ea03c45339b9462cfd.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2158",
+      "pdf_prefeitura_assinado": true,
+      "titulo": "Lei nº 1.712/1999, art. 1º",
+      "publicacao": "1999",
+      "tipo": "referência em lei municipal",
+      "paginas": [1, 1],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "0d289046d3b2b2d60c523e0281011a7c4acdabfaba88891c5bb00a1e5f1db724"
+    },
+    {
       "id": "lei-1707-1999-jose-vigilato",
       "arquivo": "lei-1707-1999.pdf",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3deb8a847956b596275feb68c1c5ab27.pdf",
@@ -167,6 +180,17 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "praca-sr-neca-lei-1712",
+      "nome": "Praça Sr. Neca",
+      "localidade": "Setor Noroeste",
+      "fonte_id": "lei-1712-1999-sr-neca",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 1999,
+      "trecho_ato": "lei-1712-1999",
+      "nota_vinculo": "O art. 1º denomina a Praça Manoel Agostinho Vieira e identifica o homenageado como Sr. Neca. A busca pelo apelido remete à mesma ficha."
+    },
     {
       "id": "praca-jose-vigilato-lei-1707",
       "nome": "Praça José Vigilato",
