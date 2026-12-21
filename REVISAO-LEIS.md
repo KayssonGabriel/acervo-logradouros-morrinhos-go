@@ -21,7 +21,7 @@ As 60 novas ocorrências correspondem a 56 trechos distintos. Foram criados 21 i
 - **Avenida A e Rua São Miguel.** As leis nº 84/1966 e nº 29/1971 identificam a Avenida A do loteamento do Setor Oeste. A nº 95/1973 toma por objeto a Rua São Miguel e cita a revogação da Lei nº 19/1966. Para esclarecer a relação com a homenagem a Evaristo Frauzino, faltam a íntegra da nº 19 e a planta. Os anos anteriores a 1991 estão fora da série digital localizada na Câmara. [Índice de anos](https://leis.morrinhos.go.leg.br/api/leis/anos)
 
   A Lei nº 95/1973 já comprova a mudança de Rua São Miguel para Rua Major Evaristo Frauzino. Para localizar a via em uma planta de 1973, a Lei nº 109, de 21 de maio do mesmo ano, fornece uma referência: a praça delimitada pelas ruas Major Evaristo Frauzino e Paraná e pela Avenida Cel. Pedro Nunes. Essa confrontação ajuda a identificar um ponto do percurso. A extensão do nome antigo nos três bairros postais atuais ainda depende de documentação cadastral. [Lei nº 95/1973](fontes/leis/lei-95-1973.pdf) · [Lei nº 109/1973](fontes/leis/lei-109-1973.pdf)
-- **Rua 22.** A Lei nº 2.792/2011 usa «Agenor Vicente de Souza» no Setor Oeste. A nº 3.625/2021 usa «Evangelista Valério Cardoso» entre a Rua Pernambuco e a Rua 101 B. A lista municipal anterior traz «Agenor Vicente da Silva». As listas postais foram conciliadas nos cinco pares de bairro e CEP. Os extremos de 2021 estão localizados. A sobreposição com o ato de 2011 depende da delimitação histórica do bairro. [Conferência postal](CONFERENCIA-CEPS.md#rua-22-em-cinco-bairros)
+- **Rua 22.** A Lei nº 2.792/2011 usa «Agenor Vicente de Souza» no Setor Oeste. A nº 3.625/2021 usa «Evangelista Valério Cardoso» entre a Rua Pernambuco e a Rua 101 B. A lista municipal anterior traz «Agenor Vicente da Silva». As listas postais foram conciliadas nos cinco pares de bairro e CEP. Os extremos de 2021 estão localizados. A ficha do Setor Oeste reúne os dois atos. A extensão histórica por face segue em pesquisa. [Conferência postal](CONFERENCIA-CEPS.md#rua-22-em-cinco-bairros)
 
   O art. 1º da Lei nº 2.060, de 10/03/2004, situa o imóvel de 10.000 m² da CRISA na esquina da Rua 1-A com a Rua 22, no Setor Oeste. A Lei nº 2.065/2004 acrescentou autorização para serviços no imóvel. A esquina fornece um ponto de referência para localizar a antiga Rua 22 em planta. A extensão comum aos atos de 2011 e 2021 continua pendente. [Lei nº 2.060/2004](https://leis.morrinhos.go.leg.br/leis/1186/lei-2060-2004) · [Lei nº 2.065/2004](https://leis.morrinhos.go.leg.br/leis/1191/lei-2065-2004)
 
@@ -719,11 +719,11 @@ Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-27
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Complementado | Rua 22 | Rua Agenor Vicente de Souza | Setor Oeste | CEP a confirmar |
+| Complementado | Rua 22 | Rua Agenor Vicente de Souza | Setor Oeste | Rua Evangelista Valério Cardoso · 75650-054 |
 
 Vigência documentada em 29/06/2011.
 
-Correspondência com as observações postais ainda a confirmar. A Lei nº 3.625/2021 denomina Rua Evangelista Valério Cardoso o trecho da Rua 22 entre a Rua Pernambuco e a Rua 101 B. O percurso de 2021 está localizado nas folhas 0010 e 0029 do Censo 2010 do IBGE. As listas de novembro de 2024 e janeiro de 2025 registram «Rua Agenor Vicente da Silva». Em dezembro de 2025, os mesmos cinco pares de bairro e CEP aparecem como «Rua Evangelista Valério Cardoso», grafia conferida nos Correios. A lei de 2011 registra «Souza». A delimitação cadastral do Setor Oeste em 2011 ainda precisa ser verificada. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.
+O endereço do Colégio Equilíbrio documenta o nº 111 na Rua 22 e na Rua Evangelista Valério Cardoso, no Setor Oeste. A lista municipal conserva o CEP 75650-054 ao mudar o nome postal. O vínculo vale para essa ficha. A extensão histórica por face segue em pesquisa. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara. [Mapa e fontes](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22)
 
 ### Lei nº 2.793, de 22/06/2011
 

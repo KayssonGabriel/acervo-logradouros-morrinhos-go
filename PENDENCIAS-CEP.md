@@ -1,12 +1,12 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-A auditoria de `dados/base-inicial.sqlite3` encontrou **84 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 12 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+A auditoria de `dados/base-inicial.sqlite3` encontrou **83 fichas com ato municipal e sem CEP associado**. Dessas, 72 registram uma denominação e 11 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 
 **Contagem.** O inventário conserva as fichas criadas para redações sucessivas de um mesmo ato. Por exemplo, Espraiado tem sete fichas para quatro vias, e a Praça Rotary Cidade dos Pomares tem fichas para os atos de 2007 e 2023. As denominações da tabela seguem o cadastro legislativo, inclusive quando o caderno documenta outra grafia.
 
-## Ruas, avenidas e rodovia (20 fichas)
+## Ruas, avenidas e rodovia (19 fichas)
 
 | Ficha | Bairro ou localidade no acervo | Lei e artigo | Evidência que falta |
 | --- | --- | --- | --- |
@@ -27,7 +27,6 @@ A auditoria de `dados/base-inicial.sqlite3` encontrou **84 fichas com ato munici
 | [Rua Engenheiro Ovídio S. Tannus](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) | Setor Jardim Santa Terezinha | [1.574/1998](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9bf63f18779c56e967ba4068dd7d0df5.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2185), art. 1º | A lei denomina a Rua 02. Localizar o endereço postal dessa rua. Os CEPs 75654-600 e 75654-612 são da Avenida 2, em eixo distinto. |
 | Avenida Dr. Alfredo Lopes de Morais | Setor Oeste | [27/1971](fontes/leis/lei-27-1971.pdf#page=1), art. 1º | Identificar a Avenida J do loteamento do Setor Oeste em 1971. Distinguir os trechos das demais leis que também usaram Avenida J. |
 | [Avenida Genoveva Rezende Carneiro](pesquisa-cartografica/trechos-em-pesquisa.html#genoveva-macom) | Setor Oeste | [561/1984](fontes/leis/lei-561-1984.pdf#page=1), art. 1º e 2º | Aeroporto 75654-050, Vila Bela 75654-042 e Vila Nunes 75650-001. O CNEFE localiza a face do posto da Polícia Técnico-Científica no Aeroporto e faces de Vila Bela do outro lado da avenida. Localizar a antiga Avenida 250 e verificar quais trechos postais correspondem ao ato de 1984. |
-| Rua Agenor Vicente de Souza | Setor Oeste | [2.792/2011](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2ffcfecefecdc61223f9936c67fe509b.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1057), art. 1º | A variante postal Agenor Vicente da Silva aparece substituída por Evangelista Valério Cardoso em cinco fichas. Identificar o trecho da lei que usa Agenor Vicente de Souza no Setor Oeste. |
 | [Rua Esperança](pesquisa-cartografica/trechos-em-pesquisa.html#rua-esperanca-sao-francisco) | São Francisco de Assis | [1.939/2002](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f678afba341aa1edae1afb3b4ff4d7a9.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1897), art. 1º | Rua X localizada, CEP 75650-204. Localizar a confrontação da antiga chácara para saber de onde sai a Rua Esperança e pesquisar CEP próprio. |
 | [Rua 10-A](pesquisa-cartografica/trechos-em-pesquisa.html#rua-10a-santos-dumont) | Vila Santos Dummont | [3.339/2018](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7f183bcc2813093269cee49fb857bb32.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=455), art. 1º | A Lei nº 3.390/2018 confirma a frente para a Rua 10-A na quadra 22-B. Delimitar a área 01-A da via. O 75654-268 é da Rua 10 existente. |
 
@@ -107,7 +106,7 @@ A auditoria de `dados/base-inicial.sqlite3` encontrou **84 fichas com ato munici
 
 ## Pendências adicionais de trechos com CEP em outra ficha
 
-O quadro reúne 86 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 84 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
+O quadro reúne 87 casos documentados de cobertura parcial, correspondência histórica ou delimitação cadastral. Ele complementa as 83 fichas da base e inclui situações em que o CEP da via já está vinculado. Para o histórico completo das comparações postais, consulte o [relatório de conferência](CONFERENCIA-CEPS.md).
 
 | Caso | O que falta comprovar |
 | --- | --- |
@@ -197,6 +196,7 @@ O quadro reúne 86 casos documentados de cobertura parcial, correspondência his
 | [Ruas 20 e 21](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) | O IBGE localiza ambas junto à Avenida 100, no Aeroporto, e um trecho distinto da Rua 21 em São Francisco de Assis (75650-190). A planta municipal localiza o encontro das duas ruas na Vila Nova III, entre as quadras 4 e 5. Falta distinguir as faces postais do Aeroporto III (75654-146 e 75654-142) e delimitar a entrega dos CEPs. |
 | [Avenida Chiquinho Canedo e MV-02](pesquisa-cartografica/trechos-em-pesquisa.html#mv2-chiquinho-canedo) | O ato de 2012 foi vinculado à ficha do Monte Verde (75652-393). As leis de 2012 e 2020 identificam a MV-02 nesse bairro, e o memorial municipal situa o trecho entre MV-3 e MV-14. A extensão do nome Chiquinho Canedo nos bairros vizinhos segue em aberto. |
 | [Praça Lions](pesquisa-cartografica/trechos-em-pesquisa.html#praca-lions) | O ato da Praça do Trevo no Setor Oeste foi vinculado à Praça Lions (75650-029). A face 006-003 do setor 0010P do IBGE localiza a praça nesse bairro. A Vila Nunes tem a ficha 75650-008. Falta delimitar a cobertura dos dois CEPs por face. |
+| [Rua 22 no Setor Oeste](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22) | O endereço do Colégio Equilíbrio liga o nº 111 da antiga Rua 22 à Rua Evangelista Valério Cardoso, 75650-054. As listas municipais preservam o CEP do Setor Oeste ao mudar o nome. A ficha postal reúne as leis de 2011 e 2021. Os limites históricos por face seguem em pesquisa. |
 
 ## CEPs municipais sem retorno nas consultas arquivadas
 

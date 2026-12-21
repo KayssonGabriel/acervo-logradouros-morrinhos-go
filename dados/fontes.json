@@ -1105,8 +1105,8 @@
       "bairro": "Setor Oeste",
       "anterior": "Rua 22",
       "atribuido": "Rua Agenor Vicente de Souza",
-      "nota": "Correspondência com as observações postais ainda a confirmar.",
-      "nota_ato": "Correspondência com as observações postais ainda a confirmar. A Lei nº 3.625/2021 denomina Rua Evangelista Valério Cardoso o trecho da Rua 22 entre a Rua Pernambuco e a Rua 101 B. O percurso de 2021 está localizado nas folhas 0010 e 0029 do Censo 2010 do IBGE. As listas de novembro de 2024 e janeiro de 2025 registram «Rua Agenor Vicente da Silva». Em dezembro de 2025, os mesmos cinco pares de bairro e CEP aparecem como «Rua Evangelista Valério Cardoso», grafia conferida nos Correios. A lei de 2011 registra «Souza». A delimitação cadastral do Setor Oeste em 2011 ainda precisa ser verificada. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.",
+      "vinculo_postal": {"nome": "Rua Evangelista Valério Cardoso", "bairro": "Setor Oeste", "cep": "75650-054"},
+      "nota_ato": "A Lei nº 2.792/2011 denomina a Rua 22 no Setor Oeste. A Resolução CEE/CEB nº 425/2019 situa o Colégio Equilíbrio na Rua 22, nº 111, nesse bairro. O cadastro escolar registra a mesma unidade e número na Rua Evangelista Valério Cardoso, CEP 75650-054. As listas municipais preservam esse CEP no Setor Oeste ao trocar Agenor Vicente da Silva por Evangelista Valério Cardoso. A lei de 2011 usa Souza. O vínculo se limita à ficha do Setor Oeste. A delimitação histórica por face segue em pesquisa. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.",
       "data_publicacao": "2011-06-29",
       "vigencia_desde": "2011-06-29",
       "tipo_alteracao": "Alteração de denominação"
