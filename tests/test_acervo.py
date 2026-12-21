@@ -334,6 +334,17 @@ class TestAcervo(unittest.TestCase):
         resultado, = self.consultar('Rua Edma Ramos', '--bairro', 'Povoado Espraiado')
         self.assertEqual([ato['numero'] for ato in resultado['historico_nomes']], ['2.475', '3.045'])
 
+    def test_espraiado_avenida_unica_conserva_as_duas_redacoes(self):
+        antiga, = self.consultar('Avenida José Ferreira Machado')
+        atual, = self.consultar('Avenida José Fernandes Machado')
+        self.assertEqual(antiga['trecho_id'], atual['trecho_id'])
+        self.assertEqual(atual['nome_municipal_documentado'], 'Avenida José Fernandes Machado')
+        self.assertIsNone(atual['cep_publicado'])
+        self.assertEqual([a['numero'] for a in atual['historico_nomes']], ['2.475', '3.045'])
+        for nome in ('Rua Joaquim Beija', 'Rua Joaquim Beijo', 'Rua Luzia Cândido M. dos Santos', 'Rua Luíza Mesquita dos Santos'):
+            ficha, = self.consultar(nome, '--bairro', 'Povoado Espraiado')
+            self.assertEqual(len(ficha['historico_nomes']), 1)
+
     def test_renomeacao_parcial_da_perimetral_preserva_os_limites(self):
         resultados = self.consultar('Avenida Perimetral')
         trechos = [

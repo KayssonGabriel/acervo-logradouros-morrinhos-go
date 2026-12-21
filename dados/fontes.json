@@ -377,12 +377,19 @@
     },
     {
       "id": "lei-1732-2000",
-      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2031", "arquivo": "fontes/leis/lei-1732-2000.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2031",
+      "arquivo": "fontes/leis/lei-1732-2000.pdf",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/eacd5468e8b3a6ee2ec513bc3effb554.pdf",
       "pdf_prefeitura_assinado": true,
-      "referencia": "2000-02-21", "numero": "1.732", "artigo": "1º", "pagina": 1,
-      "bairro": "Povoado de Marcelânia", "anterior": null, "atribuido": "Rua Dona Etelvina Rosa de Jesus",
-      "trecho": "Via principal do povoado de Marcelânia"
+      "referencia": "2000-02-21",
+      "numero": "1.732",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "Povoado de Marcelânia",
+      "anterior": null,
+      "atribuido": "Rua Dona Etelvina Rosa de Jesus",
+      "trecho": "Via principal do povoado de Marcelânia",
+      "nota_ato": "O art. 1º usa a expressão “rua principal” para localizar a via. Não declara Rua Central como nome anterior."
     },
     {
       "id": "lei-1939-2002",
@@ -604,7 +611,8 @@
       "anterior": null,
       "atribuido": "Rua Joaquim Beija",
       "trecho": "Trevo de Pontalina",
-      "nota": "Redação original do art. 1º, substituída pela Lei nº 3.045/2014. As correspondências entre grafias alteradas dependem da identificação física das vias."
+      "nota": "Redação original do art. 1º, substituída pela Lei nº 3.045/2014. As correspondências entre grafias alteradas dependem da identificação física das vias.",
+      "nota_ato": "A Lei nº 3.045/2014 substituiu o art. 1º. Seu inciso I traz Rua Joaquim Beijo. Falta confirmar a posição dessa rua na planta de 2008."
     },
     {
       "id": "lei-2475-2008",
@@ -623,7 +631,8 @@
       "anterior": null,
       "atribuido": "Rua Luzia Cândido M. dos Santos",
       "trecho": "Trevo de Pontalina",
-      "nota": "Redação original do art. 1º, substituída pela Lei nº 3.045/2014. As correspondências entre grafias alteradas dependem da identificação física das vias."
+      "nota": "Redação original do art. 1º, substituída pela Lei nº 3.045/2014. As correspondências entre grafias alteradas dependem da identificação física das vias.",
+      "nota_ato": "A Lei nº 3.045/2014 substituiu o art. 1º. O inciso II traz Rua Luíza Mesquita dos Santos. A lei não indica os limites dessa rua."
     },
     {
       "id": "lei-2475-2008",
@@ -661,7 +670,8 @@
       "anterior": null,
       "atribuido": "Avenida José Ferreira Machado",
       "trecho": "Trevo de Pontalina",
-      "nota": "Redação original do art. 1º, substituída pela Lei nº 3.045/2014. As correspondências entre grafias alteradas dependem da identificação física das vias."
+      "nota": "Redação original do art. 1º, substituída pela Lei nº 3.045/2014. As correspondências entre grafias alteradas dependem da identificação física das vias.",
+      "nota_ato": "Única avenida do art. 1º. A Lei nº 3.045/2014 substituiu esse artigo e registra a única avenida como José Fernandes Machado. A correspondência é legislativa. O traçado e o CEP continuam em aberto."
     },
     {
       "id": "lei-3045-2014",
@@ -680,7 +690,8 @@
       "anterior": null,
       "atribuido": "Rua Joaquim Beijo",
       "trecho": "Trevo de Pontalina",
-      "nota": "Nova redação do art. 1º da Lei nº 2.475/2008."
+      "nota": "Nova redação do art. 1º da Lei nº 2.475/2008.",
+      "nota_ato": "O art. 1º original da Lei nº 2.475/2008 traz Rua Joaquim Beija na alínea a. A diferença na última vogal e a posição na lista sugerem correspondência, ainda sem confirmação cartográfica."
     },
     {
       "id": "lei-3045-2014",
@@ -699,7 +710,8 @@
       "anterior": null,
       "atribuido": "Rua Luíza Mesquita dos Santos",
       "trecho": "Trevo de Pontalina",
-      "nota": "Nova redação do art. 1º da Lei nº 2.475/2008."
+      "nota": "Nova redação do art. 1º da Lei nº 2.475/2008.",
+      "nota_ato": "A alínea b do art. 1º original da Lei nº 2.475/2008 traz Rua Luzia Cândido M. dos Santos. A posição na lista não basta para confirmar a mesma via."
     },
     {
       "id": "lei-3045-2014",
@@ -738,7 +750,9 @@
       "anterior": null,
       "atribuido": "Avenida José Fernandes Machado",
       "trecho": "Trevo de Pontalina",
-      "nota": "Nova redação do art. 1º da Lei nº 2.475/2008."
+      "nota": "Nova redação do art. 1º da Lei nº 2.475/2008.",
+      "nota_ato": "A nova redação do art. 1º da Lei nº 2.475/2008 mantém uma única avenida no Trevo de Pontalina. A redação anterior traz José Ferreira Machado. A lei não delimita as quadras.",
+      "trecho_ato": "lei-2475-2008-d"
     },
     {
       "id": "lei-3066-2014",
@@ -1512,7 +1526,7 @@
       "anterior": "Praça 24 de Outubro",
       "atribuido": "Praça Professor José Cândido",
       "trecho": "Em frente ao edifício do fórum local",
-      "nota_ato": "O cabeçalho data o ato de 6 de maio de 1976 e o fecho indica 10 de abril de 1976. A lista registra uma rua homônima no Setor Cristo Redentor. O CEP da praça permanece em aberto.",
+      "nota_ato": "O cabeçalho data o ato de 6 de maio de 1976 e o fecho indica 10 de abril de 1976. A Rua Professor José Cândido tem registros no Setor Cristo Redentor e no Setor Cordeiro. Esses endereços não identificam a praça em frente ao antigo fórum.",
       "tipo_alteracao": "Alteração de denominação"
     },
     {
@@ -2807,7 +2821,9 @@
       "atribuido": "Praça Rotary Club Cidade dos Pomares",
       "tipo_alteracao": "Denominação",
       "trecho": "Entre as avenidas Jaime Vilela e A e as ruas 1 e 10. Lei expressamente revogada pelo art. 3º da Lei nº 3.933/2023.",
-      "nota_ato": "A Lei nº 3.933/2023 revogou expressamente este ato e descreveu duas praças em etapas distintas."
+      "nota_ato": "A Lei nº 3.933/2023 revogou expressamente este ato e descreveu duas praças em etapas distintas.",
+      "data_publicacao": "2007-04-25",
+      "vigencia_desde": "2007-04-25"
     },
     {
       "id": "lei-2359-2007",
@@ -2997,7 +3013,9 @@
       "anterior": null,
       "atribuido": "Rua 10",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
-      "trecho": "Área 01-A, com 1.164,45 m², situada na Rua 10. A Lei nº 3.339/2018 identifica a área como Rua 10-A."
+      "trecho": "Área 01-A, com 1.164,45 m², situada na Rua 10. A Lei nº 3.339/2018 identifica a área como Rua 10-A.",
+      "data_publicacao": "2018-03-28",
+      "vigencia_desde": "2018-03-28"
     },
     {
       "id": "lei-3333-2018",
@@ -3033,7 +3051,10 @@
       "atribuido": "Rua 10-A",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
       "trecho": "Área 01-A, com 1.164,45 m²",
-      "trecho_ato": "lei-3316-2018"
+      "trecho_ato": "lei-3316-2018",
+      "nota_ato": "O art. 1º denomina Rua 10-A a área 01-A já descrita na Lei nº 3.316/2018. A referência à Rua 10 no ato anterior situa a área e não implica renomeação de toda a Rua 10.",
+      "data_publicacao": "2018-08-24",
+      "vigencia_desde": "2018-08-24"
     },
     {
       "id": "lei-3340-2018",
