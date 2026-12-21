@@ -1349,6 +1349,7 @@
       "atribuido": "Avenida Cel. Fernando Barbosa",
       "anterior": "Avenida J",
       "trecho": "Entre a residência do DERGO e o bairro da Vila Bela",
+      "vinculo_postal": {"nome": "Avenida Genoveva Rezende Carneiro", "bairro": "Setor Aeroporto", "cep": "75654-050"},
       "nota_ato": "A Lei nº 561/1984 revoga expressamente esta denominação e atribui ao trecho o nome Avenida Genoveva Rezende Carneiro. Vila Bela é referência de limite. A Avenida J também aparece na Lei nº 27/1971.",
       "tipo_alteracao": "Alteração de denominação"
     },
@@ -1672,7 +1673,7 @@
       "atribuido": "Avenida Genoveva Rezende Carneiro",
       "trecho": "Antiga Avenida J, entre a Avenida Dr. Gumercindo Otero e a antiga Avenida 250, acesso à BR-153",
       "trecho_ato": "lei-121-1973",
-      "nota_ato": "O art. 1º revoga a Lei nº 121, de 21 de maio de 1973, e descreve o trecho. O art. 2º atribui o nome Genoveva Rezende Carneiro. A antiga Avenida 250 é o limite da antiga Avenida J, e a Lei nº 545/1984 se refere à Avenida 250. Duas outras cópias na pasta reproduzem o mesmo ato.",
+      "nota_ato": "O art. 1º revoga a Lei nº 121/1973 e o art. 2º atribui o nome Genoveva Rezende Carneiro. A Lei nº 545/1984 identifica a antiga Avenida 250 como Avenida Coronel Fernando Barbosa. A planta urbana de 2000 localiza a antiga CRISA na Genoveva, entre o encontro com a Coronel Fernando Barbosa e o da Gumercindo Otero. O endereço público da Cooper Morrinhos no antigo imóvel, no Setor Aeroporto, usa 75654-050. O vínculo documenta esse ponto do trecho da lei. A cobertura por face, os limites postais e a relação com os CEPs de Vila Bela e Vila Nunes seguem em aberto. Duas outras cópias na pasta reproduzem o mesmo ato.",
       "tipo_alteracao": "Nova denominação com revogação expressa"
     },
     {

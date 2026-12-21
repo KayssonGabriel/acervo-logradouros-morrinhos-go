@@ -204,7 +204,7 @@ Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-12
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Novo | Avenida J | Avenida Cel. Fernando Barbosa | Setor Oeste · Entre a residência do DERGO e o bairro da Vila Bela | CEP a confirmar |
+| Novo | Avenida J | Avenida Cel. Fernando Barbosa | Setor Oeste · Entre a residência do DERGO e o bairro da Vila Bela | Avenida Genoveva Rezende Carneiro · Setor Aeroporto · 75654-050 no ponto da antiga CRISA |
 
 A Lei nº 561/1984 revoga expressamente esta denominação e atribui ao trecho o nome Avenida Genoveva Rezende Carneiro. Vila Bela é referência de limite. A Avenida J também aparece na Lei nº 27/1971.
 
@@ -420,9 +420,9 @@ Nova denominação com revogação expressa. Art. 1º e 2º, p. 1. [PDF do acerv
 
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
-| Novo | Avenida Cel. Fernando Barbosa | Avenida Genoveva Rezende Carneiro | Antiga Avenida J, entre a Avenida Dr. Gumercindo Otero e a antiga Avenida 250, acesso à BR-153 | CEP a confirmar |
+| Novo | Avenida Cel. Fernando Barbosa | Avenida Genoveva Rezende Carneiro | Antiga Avenida J, entre a Avenida Dr. Gumercindo Otero e a antiga Avenida 250, acesso à BR-153 | Avenida Genoveva Rezende Carneiro · Setor Aeroporto · 75654-050 no ponto da antiga CRISA |
 
-O art. 1º revoga a Lei nº 121, de 21 de maio de 1973, e descreve o trecho. O art. 2º atribui o nome Genoveva Rezende Carneiro. A antiga Avenida 250 é o limite da antiga Avenida J, e a Lei nº 545/1984 se refere à Avenida 250. Duas outras cópias na pasta reproduzem o mesmo ato.
+O art. 1º revoga a Lei nº 121, de 21 de maio de 1973, e descreve o trecho. O art. 2º atribui o nome Genoveva Rezende Carneiro. A antiga Avenida 250 é o limite da antiga Avenida J, e a Lei nº 545/1984 se refere à Avenida 250. Duas outras cópias na pasta reproduzem o mesmo ato. A planta urbana de 2000 localiza a antiga CRISA na Avenida Genoveva, entre a Coronel Fernando Barbosa, identificada como a antiga Avenida 250 na Lei nº 545/1984, e a Gumercindo Otero. A Prefeitura situa a Cooper Morrinhos no antigo imóvel. O Sistema OCB/GO identifica o nº 400 no Setor Aeroporto, e o cadastro público da cooperativa informa o CEP 75654-050, que coincide com a lista municipal e a consulta arquivada dos Correios. O acervo vincula os atos de 1973 e 1984 à ficha do Setor Aeroporto com base nesse ponto. A cobertura por face e os vínculos de Vila Bela e Vila Nunes seguem em aberto. [Mapa e fontes](pesquisa-cartografica/trechos-em-pesquisa.html#genoveva-macom)
 
 Documentos do inventário 56, 57, 58.
 
