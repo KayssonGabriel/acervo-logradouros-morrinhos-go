@@ -276,7 +276,7 @@
       "anterior": "Rua 02",
       "atribuido": "Rua Engenheiro Ovídio S. Tannus",
       "nota": "CEP e identificação do trecho nas subdivisões atuais do Jardim Santa Terezinha a confirmar.",
-      "nota_ato": "CEP e identificação do trecho nas subdivisões atuais do Jardim Santa Terezinha a confirmar. A ficha da Câmara informa publicação em 19/03/1998. O exemplar examinado não traz certidão de publicação.",
+      "nota_ato": "O memorial municipal de 2016 usa Rua 2 como limite de duas obras. No IBGE de 2022, a Rua 4 chega à Avenida 2 e Antônio Lopes Gomes chega à esquina da Avenida 2 com a Rua 2. A extensão da via denominada em 1998 e seu CEP seguem em aberto. A ficha da Câmara informa publicação em 19/03/1998. O exemplar examinado não traz certidão de publicação.",
       "tipo_alteracao": "Alteração de denominação"
     },
     {
@@ -3156,6 +3156,8 @@
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/935385eb44e487f13bd3c8ee5f8c83aa.pdf",
       "pdf_prefeitura_assinado": true,
       "referencia": "2020-07-16",
+      "data_publicacao": "2020-07-20",
+      "vigencia_desde": "2020-07-20",
       "numero": "3.554",
       "artigo": "1º",
       "pagina": 1,
