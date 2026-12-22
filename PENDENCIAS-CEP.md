@@ -278,6 +278,23 @@ O CEP 75656-514 corresponde à VC-14 em Jardim Vera Cruz. A via já existia junt
 
 O CEP 75650-150 é a referência da rua no Centro. A Lei nº 500/1983 substitui o nome Rua Uberlândia sem informar cruzamentos. Os registros posteriores não delimitam a rua de 1983 nem excluem o Jardim América. [Lei nº 500/1983](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/e4c58dbbe008a53274a39402dc3ca5e397a7efbe/fontes/leis/lei-500-1983.pdf) · [Correios, consulta arquivada](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/e4c58dbbe008a53274a39402dc3ca5e397a7efbe/fontes/ceps/correios-2026-11-25-consolidado.csv#L829)
 
+#### Comparação dos traçados de 2010, 2022 e 2025
+
+Laranja tracejado indica o eixo esquemático de 2010. Azul indica as faces do IBGE de 2022 sobre a planta municipal de 2025. O alinhamento visual pelos cruzamentos é aproximado e não define divisas ou cobertura postal. A comparação usa o [mapa municipal](https://morrinhos.go.gov.br/mapa-da-cidade-de-morrinhos/), as [faces de 2022](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) e a folha de 2010 identificada abaixo. O eixo antigo foi redesenhado entre os cruzamentos visíveis. Os pequenos desvios entre linhas não indicam deslocamento da rua.
+
+**[Rua GA-15A](pesquisa-cartografica/ga-15a-comparacao.png)**. A partir da GA-16 em direção à Jacarandá, as faces 064/001 e 065/003 do setor 0068P identificam a GA-15A em 2022. A planta de 2025 mostra a ligação entre as quadras 05 e 06, mas escreve GA-15 tanto nela quanto na transversal ao sul. O traçado é compatível com o prolongamento. A planta não identifica o lote A nem demonstra que 05 e 06 correspondam integralmente a E e D. Manter a GA-15 de Genoveva Alves (75656-578) separada.
+
+**[Rua VC-14](pesquisa-cartografica/vc-14-comparacao.png)**. A planta de 2025 mostra a VC-14 entre as quadras 19 e 20, da Avenida Álvaro Teixeira de Camargo à VC-13, como na folha de 2010 e nas faces de 2022. Do outro lado da VC-13, a planta indica área municipal. O desenho não individualiza o lote C nem mostra uma continuação identificada como VC-14 nessa área.
+
+**Outros cruzamentos conferidos na malha de 2022.** Foram comparados os vértices inicial e final de cada face com os das faces vizinhas da mesma malha. Uma esquina sem coincidência exata pode existir no terreno.
+
+| Via investigada | Resultado e limite da comparação |
+|---|---|
+| Minervino Quintino Martins | Além do par entre Rio de Janeiro e Porto Alegre, as faces 0018P/001/004 e 0103P/002/002 chegam à Porto Alegre. No outro extremo aparecem Rua 3 e 13 de Maio, respectivamente. Falta delimitar a antiga Uberlândia. |
+| Paulo de Souza | Nenhuma das 14 faces da Alagoas apresentou vizinha com o nome Paulo de Souza no vértice. Na 0090P/019/003 aparece a Rua 10 em uma extremidade e falta o nome da vizinha na outra. |
+| Porto Alegre | Entre as 26 faces com nome PORTO ALEGRE, a 0017P/001/006 liga Pedro II à Avenida A. Nenhum desses 26 pares de extremos identificou Minas Gerais. O dado não permite estender o CEP do Centro até o JK. |
+| FC-05 | No setor 0024P, as faces 015/001 e 026/003 vão de BV-1 a BV-2. A 020/003 liga BV-2 a Salvador A. Costa. O ponto comum na BV-2 não determina o CEP da face seguinte. |
+
 #### Traçado anterior às leis de 2019
 
 O [mapa e o descritivo do IBGE de 2010](<https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip>) estão na pasta MSU/521380605000033/A3 do arquivo de Morrinhos. O perímetro do setor segue a VC-13, a VC-10 e a GA-16 até a Avenida Antônio Tito. A linha amarela indica o limite censitário. O mapa não delimita CEPs nem lotes.
