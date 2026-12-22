@@ -4,28 +4,28 @@
     "fonte": "lei-64-1961",
     "situacao": "cep_candidato",
     "rotulo": "4 CEPs para o nome da via",
-    "fundamento": "Em 2010, Vicente José Vieira já aparecia no Centro, no Noroeste e em São Francisco de Assis. O endereço da serventia confirma um ponto no Centro. Falta delimitar a antiga Rua Belo Horizonte. CNEFE 2022. Na Rua Maestro Vicente José Vieira, o setor 0031P registra Centro nas faces 007/004 e 008/002 e Noroeste na 009/002. A sequência dos números das quadras não define a divisa postal."
+    "fundamento": "Em 2010, Vicente José Vieira já aparecia no Centro, no Noroeste e em São Francisco de Assis. O endereço da serventia confirma um ponto no Centro. Falta delimitar a antiga Rua Belo Horizonte. CNEFE 2022. Na Rua Maestro Vicente José Vieira, o setor 0031P registra Centro nas faces 007/004 e 008/002 e Noroeste na 009/002. A sequência dos números das quadras não define a divisa postal. Entre Pedro Nunes e Pernambuco, a face 0011P/004/003 sem registro associado no CNEFE tem par no Centro. Entre Ceará e Rua 1, a 0031P/010/004 tem par no Noroeste. Nenhum dos pares delimita a antiga Rua Belo Horizonte."
   },
   "03aea3a4-dc5d-5065-ae39-dea9dc82af65": {
     "nome": "Rua Major Evaristo Frauzino",
     "fonte": "lei-95-1973",
     "situacao": "cep_candidato",
     "rotulo": "3 CEPs para o nome da via",
-    "fundamento": "O IBGE já registrava Evaristo Frauzino no Centro, em São Francisco e no Noroeste em 2010. A mudança de bairro junto à Porto Alegre orienta a pesquisa. Falta delimitar a antiga Rua São Miguel. CNEFE 2022. Na Rua Major Evaristo Frauzino, o setor 0030P registra Noroeste e o 0020P, São Francisco. Nenhuma dessas indicações delimita a antiga São Miguel."
+    "fundamento": "O IBGE já registrava Evaristo Frauzino no Centro, em São Francisco e no Noroeste em 2010. A mudança de bairro junto à Porto Alegre orienta a pesquisa. Falta delimitar a antiga Rua São Miguel. CNEFE 2022. Na Rua Major Evaristo Frauzino, o setor 0030P registra Noroeste e o 0020P, São Francisco. Nenhuma dessas indicações delimita a antiga São Miguel. Entre Paraná e Pedro Nunes, a face 0117P/002/003 sem registro associado no CNEFE tem par na 0117P/001/003, no Centro. A posição não demonstra o alcance da antiga Rua São Miguel."
   },
   "e3086b63-de0e-5e1d-ba51-86972b46f28e": {
     "nome": "Rua Minervino Quintino Martins",
     "fonte": "lei-500-1983",
     "situacao": "cep_candidato",
     "rotulo": "2 CEPs para o nome da via",
-    "fundamento": "Em 2010, o IBGE registrou Minervino Quintino e formas que também citam a Avenida B no Centro. Entre Rio de Janeiro e Porto Alegre, investigar primeiro a face do Centro. Falta localizar a antiga Rua Uberlândia. CNEFE 2022. As quatro faces com Minervino Quintino ficam no Centro. A busca inclui as formas com Avenida B. O levantamento não situa a antiga Uberlândia no Jardim América."
+    "fundamento": "Em 2010, o IBGE registrou Minervino Quintino e formas que também citam a Avenida B no Centro. Entre Rio de Janeiro e Porto Alegre, investigar primeiro a face do Centro. Falta localizar a antiga Rua Uberlândia. CNEFE 2022. As quatro faces com Minervino Quintino ficam no Centro. A busca inclui as formas com Avenida B. O levantamento não situa a antiga Uberlândia no Jardim América. Entre Rio de Janeiro e Porto Alegre, as duas faces registram Centro. O CEP 75650-150 é o primeiro a investigar nesse intervalo. Não há prova de que a antiga Rua Uberlândia ocupasse todo esse trecho."
   },
   "9f90f5b4-b224-5f0a-84a1-ad33b65defe8": {
     "nome": "Rua Paulo de Souza",
     "fonte": "lei-1502-1997",
     "situacao": "cep_candidato",
     "rotulo": "2 CEPs para o nome da via",
-    "fundamento": "A busca por Paulo de Souza, Paulo de Sousa e Matadouro no campo de nome do IBGE de 2010 não localizou a ligação com a Rua Alagoas. Falta situar a esquina de 1997 entre as duas etapas do Morro da Saudade. CNEFE 2022. Na Rua Alagoas, o setor 0017P registra Centro na face 003/003 e Jardim JK na 004/001. Nenhuma das duas situa a esquina da Rua Paulo de Souza no Morro da Saudade."
+    "fundamento": "A busca por Paulo de Souza, Paulo de Sousa e Matadouro no campo de nome do IBGE de 2010 não localizou a ligação com a Rua Alagoas. Falta situar a esquina de 1997 entre as duas etapas do Morro da Saudade. CNEFE 2022. Na Rua Alagoas, o setor 0017P registra Centro na face 003/003 e Jardim JK na 004/001. Nenhuma das duas situa a esquina da Rua Paulo de Souza no Morro da Saudade. A face 0090P/019/003 da Alagoas junto à Rua 10 não tem endereço no CNEFE. A melhor aproximação na Alagoas tem extremos a cerca de 35 e 56 m. Não é possível escolher entre os CEPs 75650-562 e 75650-587."
   },
   "2891030e-57c7-5dc6-97b7-923bca10d1a8": {
     "nome": "Avenida Eurípedes Batista de Oliveira",
@@ -44,28 +44,28 @@
     "fonte": "lei-3462-2019",
     "situacao": "cep_candidato",
     "rotulo": "2 CEPs para o nome da via",
-    "fundamento": "O IBGE já registrava VC14 em Vera Cruz em 2010, antes do prolongamento. As faces entre VC-13 e Álvaro Teixeira de Camargo orientam a busca pelo lote C. Falta situar sua frente. CNEFE 2022. As quatro faces da VC-14 registram Vera Cruz. Na quadra censitária 005 do setor 0082P também constam VC-13 e Álvaro Teixeira de Camargo. Falta identificar o lote C nesse traçado."
+    "fundamento": "O IBGE já registrava VC14 em Vera Cruz em 2010, antes do prolongamento. As faces entre VC-13 e Álvaro Teixeira de Camargo orientam a busca pelo lote C. Falta situar sua frente. CNEFE 2022. As quatro faces da VC-14 registram Vera Cruz. Na quadra censitária 005 do setor 0082P também constam VC-13 e Álvaro Teixeira de Camargo. Falta identificar o lote C nesse traçado. Entre VC-13 e Álvaro Teixeira de Camargo, as duas faces do setor 0082P registram Vera Cruz. Priorizar o 75656-514 ali. As chaves 0068P/045/007 e 0068P/062/004 do cadastro de endereços não aparecem na geometria consultada. Falta situar o lote C."
   },
   "1c56af5f-dc6e-5c62-a863-9ade685d72be": {
     "nome": "Rua BV-1",
     "fonte": "lei-4113-2025",
     "situacao": "cep_candidato",
     "rotulo": "8 CEPs para o nome da via",
-    "fundamento": "O registro BV 1 de 2010 indica Jardim Bela Vista sem distinguir a etapa. Falta a planta que delimite a parte do lote 01-B destinada à BV-1. A esquina com a FC-5 não identifica o CEP. CNEFE 2022. Na BV-1, o setor 0092P registra Cordeiro na face 001/004 e Jardim Bela Vista na 004/002, sem identificar a etapa. O levantamento antecede a lei de 2025."
+    "fundamento": "O registro BV 1 de 2010 indica Jardim Bela Vista sem distinguir a etapa. Falta a planta que delimite a parte do lote 01-B destinada à BV-1. A esquina com a FC-5 não identifica o CEP. CNEFE 2022. Na BV-1, o setor 0092P registra Cordeiro na face 001/004 e Jardim Bela Vista na 004/002, sem identificar a etapa. O levantamento antecede a lei de 2025. As faces 0024P/015/004 e 0024P/026/004 chegam à FC-5 e não têm endereços no CNEFE. Nenhuma tem par com as mesmas transversais e extremos próximos. A esquina não permite escolher a etapa de Bela Vista ou transferir o CEP do Cordeiro."
   },
   "bcf7a5f0-3d41-5cec-a475-846d7236c02f": {
     "nome": "Rua FC-05",
     "fonte": "lei-4113-2025",
     "situacao": "cep_candidato",
     "rotulo": "7 CEPs para o nome da via",
-    "fundamento": "Em 2010, FC 5 já aparecia em Felício Chaves e Bela Vista. As faces de Irinéia junto à Salvador A. Costa não comprovam a cobertura até a BV-1. Falta a planta pública do prolongamento. CNEFE 2022. Na FC-05, as faces 020/003 e 024/003 do setor 0024P registram Irineia Chaves. O levantamento antecede a lei de 2025 e não comprova a extensão do CEP até a BV-1."
+    "fundamento": "Em 2010, FC 5 já aparecia em Felício Chaves e Bela Vista. As faces de Irinéia junto à Salvador A. Costa não comprovam a cobertura até a BV-1. Falta a planta pública do prolongamento. CNEFE 2022. Na FC-05, as faces 020/003 e 024/003 do setor 0024P registram Irineia Chaves. O levantamento antecede a lei de 2025 e não comprova a extensão do CEP até a BV-1. Entre BV-1 e BV-2, a face 0024P/015/001 registra Jardim Bela Vista e a 0024P/026/003, Felício Chaves. As faces com Irinéia começam junto à BV-2 e seguem pela Salvador A. Costa. Não estender o 75652-486 até a BV-1 por continuidade."
   },
   "75401ad3-faa2-5477-be5e-a2a76f69cd61": {
     "nome": "Rua GA-15A",
     "fonte": "lei-3403-2019",
     "situacao": "cep_candidato",
     "rotulo": "4 CEPs para o nome da via",
-    "fundamento": "O IBGE já registrava GA 15A em Genoveva Alves em 2010. Para situar o prolongamento de 2019, falta localizar o lote A da quadra D em relação à GA-16 e esclarecer a diferença entre o caput e o parágrafo. CNEFE 2022. Na GA-15A, as faces 064/001 e 065/003 do setor 0068P registram Vera Cruz. A face 024/004 do setor 0083P registra Genoveva Alves. As três quadras também têm registros da GA-16. Essa via, sozinha, não distingue os bairros."
+    "fundamento": "O IBGE já registrava GA 15A em Genoveva Alves em 2010. Para situar o prolongamento de 2019, falta localizar o lote A da quadra D em relação à GA-16 e esclarecer a diferença entre o caput e o parágrafo. CNEFE 2022. Na GA-15A, as faces 064/001 e 065/003 do setor 0068P registram Vera Cruz. A face 024/004 do setor 0083P registra Genoveva Alves. As três quadras também têm registros da GA-16. Essa via, sozinha, não distingue os bairros. Entre GA-16 e Jacarandá, as duas faces registram Vera Cruz. Priorizar o 75656-483 nesse intervalo. No setor 0083P, as faces próximas citam GA-15 e GA-13 em extremos diferentes. Falta localizar o lote A da quadra D para distinguir o prolongamento."
   },
   "f27a1927-e7c9-5cc8-b197-d23feae12cf9": {
     "nome": "Rua América",
