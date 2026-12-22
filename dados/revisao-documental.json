@@ -37,7 +37,7 @@
     "nome": "Pedro Elias Neto",
     "fonte": "lei-2025-2003",
     "situacao": "investigar_local",
-    "fundamento": "Confirmar o marco inicial no Morro do Ovo, o percurso contínuo até a GO-147 e eventual CEP próprio. Próxima pista pública — projeto de acesso à GO-147 com o marco da Serrinha."
+    "fundamento": "A Secretaria de Obras usa o nome Rodovia Pedro Elias Neto na recuperação da via. A notícia não indica a estaca inicial na Serrinha nem o CEP do percurso. Próxima pista pública — projeto de acesso à GO-147 com o marco da Serrinha."
   },
   "c85868d8-e8da-5ce4-bffc-87036b9edd7f": {
     "nome": "Rua VC-14",
@@ -104,13 +104,13 @@
     "nome": "Praça Professor José Cândido",
     "fonte": "lei-234-1976",
     "situacao": "investigar_local",
-    "fundamento": "Localizar os limites da antiga Praça 24 de Outubro em frente ao fórum da época e verificar se a praça tem CEP próprio. Próxima pista pública — fotografia ou planta do antigo fórum com a Praça 24 de Outubro."
+    "fundamento": "A planilha de 2016 identifica a Praça Professor José Cândido pelo nome e prevê 272,02 m² de manutenção. Falta a planta que delimite a antiga Praça 24 de Outubro. Próxima pista pública — fotografia ou planta do antigo fórum com a Praça 24 de Outubro."
   },
   "8d479db8-3e18-5dda-851e-2933514875ba": {
     "nome": "Praça Rotary",
     "fonte": "lei-216-1975",
     "situacao": "investigar_local",
-    "fundamento": "Confirmar o perímetro da praça do antigo Estádio João Vilela e consultar pelo nome e endereço da praça. Próxima pista pública — projeto do entorno do Estádio João Vilela com a antiga praça."
+    "fundamento": "A Federação Goiana de Futebol indicou a Praça Rotary, Setor Oeste, como endereço do Estádio João Vilela em 2011. A referência histórica não fixa o perímetro nem o CEP atual da praça. Próxima pista pública — projeto do entorno do Estádio João Vilela com a antiga praça."
   },
   "aeb98b56-6d37-596d-9181-8d0fc1af5756": {
     "nome": "Praça Sady Carnt",
@@ -197,19 +197,19 @@
     "nome": "Pista de Caminhada Mozart Vieira",
     "fonte": "lei-3489-2019",
     "situacao": "investigar_local",
-    "fundamento": "Confirmar a passagem pedonal entre Dante Costa e Alameda Goiás e a existência de CEP próprio da pista. Próxima pista pública — projeto do passeio entre Dante Costa e Alameda Goiás."
+    "fundamento": "O balanço de 2015 menciona uma pista no Lago Recanto das Araras. A planilha de 2016 cita a Dante Costa. Nenhum dos dois documentos define a passagem para a Alameda Goiás da pista nomeada em 2019. Próxima pista pública — projeto do passeio entre Dante Costa e Alameda Goiás."
   },
   "c3fdcbaf-6ad3-5368-b51b-5c3e4b9b2f0e": {
     "nome": "Pista de Caminhada Pedro Carlota de Azevedo",
     "fonte": "lei-2991-2013",
     "situacao": "investigar_local",
-    "fundamento": "Extremos legais localizados. Identificar a posição do passeio e eventual endereço postal próprio, separado dos CEPs da avenida. Próxima pista pública — projeto de urbanização da Genoveva entre a Praça do Maçom e a Gumercindo Otero."
+    "fundamento": "A planilha separa a Praça do Maçom da Avenida Genoveva Rezende Carneiro. A área de manutenção da avenida não identifica o lado do passeio até a Gumercindo Otero. Próxima pista pública — projeto de urbanização da Genoveva entre a Praça do Maçom e a Gumercindo Otero."
   },
   "d8005068-77ad-5027-89a1-fcdc3a3b15bd": {
     "nome": "Ponte João Gonçalves Leite",
     "fonte": "lei-2106-2004",
     "situacao": "investigar_local",
-    "fundamento": "Confirmar o nome da travessia candidata na Rua Alagoas com placa, projeto ou cadastro público e verificar eventual CEP próprio. Próxima pista pública — inventário de pontes ou placa na travessia da Alagoas."
+    "fundamento": "O termo de aquisição para pontes e mata-burros não identifica a travessia da Alagoas. O projeto da ponte do SIM descreve outra referência, no anel viário. Falta identificar a ponte entre JK e Morro da Saudade. Próxima pista pública — inventário de pontes ou placa na travessia da Alagoas."
   },
   "63148c31-ab17-577c-bc8c-6132642560e1": {
     "nome": "Praça Lucicílio Frauzino Pereira",
@@ -221,7 +221,7 @@
     "nome": "Praça Léo Clube de Morrinhos",
     "fonte": "lei-1638-1998",
     "situacao": "investigar_local",
-    "fundamento": "Confirmar o nome da praça na rotatória candidata a oeste, no acesso à Vila Santos Dumont, e consultar eventual CEP próprio. Próxima pista pública — projeto do trevo ou placa na rotatória de acesso a Santos Dumont."
+    "fundamento": "A planilha identifica uma rotatória na Vila Santos Dumont e o calçadão da Coronel Fernando Barbosa em itens separados. Não atribui o nome Léo Clube à rotatória do acesso a Monte Verde. Próxima pista pública — projeto do trevo ou placa na rotatória de acesso a Santos Dumont."
   },
   "2a51cab3-3c7a-5b79-b35b-6e6af2835ac4": {
     "nome": "Praça Vereador Cecílio Faria Arantes",
@@ -275,13 +275,13 @@
     "nome": "Praça do Produtor Rural",
     "fonte": "lei-1644-1998",
     "situacao": "investigar_local",
-    "fundamento": "O CNEFE situa o Parque de Exposições Sylvio de Mello e o Sindicato Rural na face 003 da quadra 002 do setor 0015P. Essa face da Rua Um encontra a GO-213 (face 002). Falta delimitar a praça em frente ao parque e verificar se possui CEP próprio. Próxima pista pública — projeto do acesso ao Parque de Exposições na GO-213."
+    "fundamento": "A Prefeitura situa o Parque de Exposições na saída para Caldas Novas. A manutenção do parque não delimita a Praça do Produtor Rural no lado oposto da GO-213. Próxima pista pública — projeto do acesso ao Parque de Exposições na GO-213."
   },
   "b48106b6-0315-5599-9bda-9b6b2f314f1a": {
     "nome": "Praça de Esportes Professor Paulo Antônio de Lima",
     "fonte": "lei-1793-2001",
     "situacao": "investigar_local",
-    "fundamento": "Conferir se a praça junto à MV-18 corresponde à praça de esportes da lei e buscar CEP próprio. Próxima pista pública — projeto esportivo que identifique a área junto à MV-18."
+    "fundamento": "A reforma de 2026 identifica a quadra na Viela MV-17, CEP 75652-420. Em 2016, a quadra e a praça do Monte Verde eram itens distintos de manutenção. Falta identificar qual área recebeu o nome Professor Paulo Antônio de Lima. O CEP da quadra não foi atribuído à praça. Próxima pista pública — projeto esportivo que identifique a área junto à MV-18."
   },
   "4c2ae6af-97ce-5a71-9088-8693ba414723": {
     "nome": "Praça Mauro Mendonça",
@@ -499,7 +499,7 @@
     "nome": "Praça de Esportes José Divino da Silva",
     "fonte": "lei-1356-1995",
     "situacao": "investigar_local",
-    "fundamento": "A quadra esportiva foi localizada entre as ruas 1, 2 e Coronel João Lopes Zedes. O IBGE já desenhava a Perimetral mais ao norte em 2010. Falta esclarecer a confrontação citada na lei de 1995 e eventual CEP próprio. Próxima pista pública — projeto da quadra esportiva junto à Coronel João Lopes Zedes."
+    "fundamento": "A planilha distingue a Praça José Divino da Silva (2.310,83 m² de manutenção) da Praça Setor Noroeste (1.648,96 m²). Os itens não indicam se a quadra junto à Coronel João Lopes Zedes integra a primeira área. Próxima pista pública — projeto da quadra esportiva junto à Coronel João Lopes Zedes."
   },
   "78016e2b-1fe2-5f25-b84a-d1151467a69e": {
     "nome": "Praça Belino Gonçalves Damaceno",
@@ -565,7 +565,7 @@
     "nome": "Praça dos Nordestinos",
     "fonte": "lei-2322-2007",
     "situacao": "investigar_local",
-    "fundamento": "O memorial da reforma indica o Ramal A. O edital de internet de 2020 situa a Escola Infância Protegida no Ramal B do Sol Nascente. Os editais de 2024 e 2026 repetem Ramal B, quadra N, com o bairro Morro da Saudade. No Sol Nascente, os Correios registram 75650-644 no B e 75650-646 no A. Falta identificar a frente da creche na época da lei e o CEP da praça. Próxima pista pública — edital da creche Infância Protegida com a frente do imóvel na época da lei."
+    "fundamento": "A demanda nº 15/2026 situa a quadra esportiva na Rua 2, Ramal A, CEP 75650-646. O endereço da quadra não identifica a frente da creche em 2007 nem a Praça dos Nordestinos. Próxima pista pública — edital da creche Infância Protegida com a frente do imóvel na época da lei."
   },
   "e35bbe1e-a8e1-5462-a094-ed657971941b": {
     "nome": "Praça José Vieira da Silva",
@@ -619,19 +619,19 @@
     "nome": "Praça Clovis Cruvinel da Silva — Voluntários da Vila Bela",
     "fonte": "lei-3805-2022",
     "situacao": "investigar_local",
-    "fundamento": "O encontro com a antiga Rua 19 foi localizado no setor censitário 0010P. A lei prevê emplacamento no art. 2º. Falta comprovar a área pública, seu acesso e eventual CEP próprio. Publicação em 26/09/2022. Próxima pista pública — registro do emplacamento previsto na lei junto à antiga Rua 19."
+    "fundamento": "O edital de 2016 registra a Praça da Vila Bela com 1.625 m² de manutenção, sem indicar as ruas. A referência é anterior à lei de 2022 e não comprova que seja a área junto à antiga Rua 19. Próxima pista pública — registro do emplacamento previsto na lei junto à antiga Rua 19."
   },
   "40bf4a5b-3f89-53ec-aae9-d7761e2eeefc": {
     "nome": "Pista de Caminhada Luiz Nunes de Melo",
     "fonte": "lei-3563-2020",
     "situacao": "investigar_local",
-    "fundamento": "As vias se encontram junto à AABB. Falta projeto ou sinalização com o percurso da pista e confirmação de eventual CEP próprio. Próxima pista pública — projeto da pista ou placa do percurso junto à AABB."
+    "fundamento": "O balanço municipal de 2015 menciona a rua de acesso à AABB. Não delimita a pista nomeada em 2020 na Avenida Firmo Antônio de Freitas e na Alameda Jonas Inocêncio de Oliveira. Próxima pista pública — projeto da pista ou placa do percurso junto à AABB."
   },
   "e4a9c1fb-29ad-598c-9ca1-4400f7f086ab": {
     "nome": "Praça Eulício Rodrigues Moreira",
     "fonte": "lei-3333-2018",
     "situacao": "investigar_local",
-    "fundamento": "O IBGE localiza a quadra 006 do setor 0024P entre MV-03 e FC-05. O CNEFE registra o complexo esportivo e de lazer na face 003 da MV-3, no Felício Chaves, sem nomear a praça. A escola na Avenida Central é outra referência. Os CEPs da FC-05 identificam trechos da rua. O CEP próprio da praça segue em aberto. A certidão registra publicação em 14/06/2018. Próxima pista pública — projeto do complexo entre MV-03 e FC-05 que identifique a praça."
+    "fundamento": "O projeto da MV-17 identifica uma quadra esportiva. Não há fundamento para levar seu CEP à praça entre MV-03 e FC-05. O edital de 2016 distingue a praça e a quadra sem identificar a praça por patrono. Próxima pista pública — projeto do complexo entre MV-03 e FC-05 que identifique a praça."
   },
   "05262963-623a-5ce3-a306-39662e0d2d7d": {
     "nome": "Praça Dejanira Maria de Jesus",
@@ -663,7 +663,7 @@
     "fonte": "lei-3933-2023",
     "situacao": "investigar_local",
     "rotulo": "Lei nº 3.933/2023 · 1ª etapa",
-    "fundamento": "A praça de 2023 fica entre Jaime Vilela e as ruas 10, 01 e 12. A rotatória que recebeu o mesmo nome em 2007 passou a se chamar Praça Antônio Rosa Ribeiro – Falcão em 2013. Próxima pista pública — projeto da praça da primeira etapa entre Jaime Vilela e as ruas 10, 01 e 12."
+    "fundamento": "O edital de 2016 distingue a rotatória da Vila Santos Dumont da praça da creche. Nenhum item identifica a quadra da primeira etapa descrita em 2023. A rotatória não deve ser usada como endereço da praça. Próxima pista pública — projeto da praça da primeira etapa entre Jaime Vilela e as ruas 10, 01 e 12."
   },
   "6be2dd30-8bc0-522c-b9db-2e9064c39b7b": {
     "nome": "Avenida José Fernandes Machado",
@@ -759,36 +759,36 @@
     "nome": "Praça Delfino Marcelino de Paula",
     "fonte": "lei-1731-2000",
     "situacao": "investigar_local",
-    "fundamento": "Confirmar o equipamento que corresponde à praça da lei e conferir eventual CEP próprio. Próxima pista pública — projeto ou placa que identifique a Praça Delfino em Marcelânia."
+    "fundamento": "A linha Marcelânia–Chapadão parte do povoado sem indicar a praça de partida. A lei da quadra esportiva cita Francisco de Paula e Silva. Esses documentos não demonstram que a Praça do Cruzeiro seja a Praça Delfino. Próxima pista pública — projeto ou placa que identifique a Praça Delfino em Marcelânia."
   },
   "0d41a324-b487-57d9-986d-99c9c4c01d5b": {
     "nome": "Praça Osvaldo de Paula e Silva",
     "fonte": "lei-4034-2024",
     "situacao": "investigar_local",
-    "fundamento": "Conferir a área pública diante do marco comercial citado na lei, junto à GO-213, e eventual CEP próprio. Próxima pista pública — projeto da área pública junto à GO-213 em Marcelânia."
+    "fundamento": "O itinerário de Marcelânia de 2014 parte do povoado e não localiza o terreno em frente à mercearia na GO-213. A denominação da praça é de 2024. Próxima pista pública — projeto da área pública junto à GO-213 em Marcelânia."
   },
   "09786092-9fb8-5696-bd80-d35d7251beae": {
     "nome": "Rua Dona Etelvina Rosa de Jesus",
     "fonte": "lei-1732-2000",
     "situacao": "investigar_local",
-    "fundamento": "Rua Central é candidata. Buscar placa ou documento que vincule o nome da lei à via principal e verificar CEP específico. Próxima pista pública — edital ou placa que identifique a via principal de Marcelânia como Rua Central e Dona Etelvina."
+    "fundamento": "A Lei nº 1.732/2000 usa a expressão via principal. O itinerário escolar indica o povoado como origem, sem mencionar a Rua Central. A equivalência continua sem prova. Próxima pista pública — edital ou placa que identifique a via principal de Marcelânia como Rua Central e Dona Etelvina."
   },
   "30c876af-55c0-5c85-abce-db2cb0bbd2af": {
     "nome": "Ponte Ovídio José dos Santos",
     "fonte": "lei-3280-2017",
     "situacao": "investigar_local",
-    "fundamento": "Identificar o curso d’água e a estrutura no acesso a Vertente Rica. O viaduto federal de mesmo nome é uma referência distinta. Próxima pista pública — inventário de pontes da Servânia com indicação do curso de água."
+    "fundamento": "O itinerário de Vertente Rica descreve um circuito com retorno ao povoado. O termo municipal de 2026 trata de materiais para pontes, sem inventariar as travessias. Falta identificar o curso de água da ponte da Servânia. Próxima pista pública — inventário de pontes da Servânia com indicação do curso de água."
   },
   "b31ea253-d651-5d6f-a15b-d302bfe11be5": {
     "nome": "Estrada José Machado da Silva",
     "fonte": "lei-2192-2005",
     "situacao": "investigar_local",
-    "fundamento": "Localizar o ramal que passa por Vertente Rica e o ponto da divisa com Aloândia. Verificar se há CEP específico além da referência rural. Próxima pista pública — mapa rodoviário com o ramal de Vertente Rica até a divisa com Aloândia."
+    "fundamento": "O circuito escolar de Vertente Rica retorna ao povoado. Não representa o trajeto completo da BR-153 à divisa com Aloândia. A extensão escolar não pode delimitar a estrada da lei. Próxima pista pública — mapa rodoviário com o ramal de Vertente Rica até a divisa com Aloândia."
   },
   "a006c704-c383-5a0c-92a5-941a76aad58f": {
     "nome": "Estrada Waldiney Rodrigues Serafim",
     "fonte": "lei-2451-2008",
     "situacao": "investigar_local",
-    "fundamento": "Fixar o percurso da estrada principal, usando a ponte e as capelas como referências, e verificar eventual CEP próprio. Próxima pista pública — projeto de conservação da estrada de Santa Rosa com ponte e capelas."
+    "fundamento": "O projeto da ponte do SIM situa a obra no eixo entre a GO-213 e a GO-476. A linha escolar Areia/Santa Rosa indica a região, sem delimitar toda a estrada Waldiney Rodrigues Serafim. Próxima pista pública — projeto de conservação da estrada de Santa Rosa com ponte e capelas."
   }
 }
