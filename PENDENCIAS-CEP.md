@@ -51,6 +51,27 @@ Dos 39 casos, nenhum teve correspondência direta pelo nome nas duas bases compa
 
 A [certidão municipal da Lei nº 3.933/2023](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9a46a614cae48cc301d2aaf170583bc1.pdf#page=1) registra a publicação por afixação em 06/09/2023. Pelo art. 3º, a vigência das denominações das praças Sargento Baltazar e Rotary Cidade dos Pomares começou nessa data.
 
+### Oito ruas e quatro equipamentos no Street View
+
+Os links abrem o panorama mais próximo do centro do retângulo de cada face do IBGE ou, na Praça Renato, da esquina. As datas são opções do menu **Confira mais datas** ou a única captura exibida. Não houve leitura de placas em todas as imagens. O ponto de pesquisa pode ficar fora do trecho procurado.
+
+| Ficha | Setor / quadra / face | Mês e ano | Resultado |
+| --- | --- | --- | --- |
+| [Rua Paulo de Souza](pesquisa-cartografica/trechos-em-pesquisa.html#paulo-de-souza) | [0090P/019/003](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.735049,-49.096390) | 05/2023, 02/2012 | Vista da Alagoas, sem identificação da ligação de 1997. |
+| [Rua VC-14](pesquisa-cartografica/trechos-em-pesquisa.html#vc-14) | [0082P/004/003](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.712880,-49.111027) | 03/2024, 05/2023 | O rótulo VC-14 não delimita o lote C. |
+| [Rua GA-15A](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) | [0068P/064/001](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.714542,-49.106342) | 05/2023 | O panorama indica apenas Morrinhos. Falta localizar o lote A. |
+| [Rua FC-05](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) | [0024P/020/003](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.736330,-49.136043) | 04/2024 | O panorama indica apenas Morrinhos. Falta situar o prolongamento. |
+| [Rua BV-1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) | [0024P/015/004](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.736523,-49.138269) | 04/2024, 04/2023 | A indicação BV 1 não delimita a área incorporada em 2025. |
+| [Rua Major Evaristo Frauzino](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) | [0081P/009/004](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.738654,-49.108477) | 03/2024, 04/2023, 11/2018, 02/2012 | A série começa depois da mudança de São Miguel em 1973. |
+| [Rua Maestro Vicente José Vieira](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | [0081P/007/004](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.737776,-49.106358) | 03/2024, 02/2012 | A série começa depois da mudança de Belo Horizonte em 1961. |
+| [Rua Minervino Quintino Martins](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | [0004P/005/004](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.736804,-49.104011) | 03/2024, 04/2023, 02/2012 | O rótulo Minervino Quintino não delimita a antiga Uberlândia. |
+| [Quadra Poliesportiva Rosália Ribeiro da Silva](pesquisa-cartografica/trechos-em-pesquisa.html#quadra-rosalia) | [0015P/004/001](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.729172,-49.092451) | 02/2012 | A captura da Rua Sete antecede o edital de 2015. |
+| [Praça Eulício Rodrigues Moreira](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) | [0024P/006/003](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.736816,-49.132223) | 04/2024, 02/2012 | O rótulo MV 3 identifica a via, sem confirmar o nome do complexo. |
+| [Praça Sargento Baltazar José de Menezes](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) | [0120P/011/001](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.732305,-49.130796) | 04/2024, 02/2012 | A vista de 2012 na Rua Doze antecede a denominação de 2023. Falta confirmar o acesso postal. |
+| [Praça Renato Antônio Fernandes](pesquisa-cartografica/trechos-em-pesquisa.html#praca-renato-arca) | [0121P/010/003](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-17.72463,-49.13424) | 03/2024, 04/2023 | A vista abre pela Rua Maria Rosa. Ambas as datas antecedem a inauguração de 2026. |
+
+O [edital da quadra Rosália, p. 20](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/04-15-EDITAL-TP-Construcao-Quadra-Poliesportiva-St.-Morro-da-Saudade1.pdf#page=20) permite comparar o lote cadastral com a face da Rua 7. Na [planta da praça do Arca de Noé](https://pncp.gov.br/pncp-api/v1/orgaos/01789551000149/compras/2024/221/arquivos/2), o endereço da obra indica Avenida Francisco Rosa Campos, quadra 9-A, lote 01. Os dois endereços continuam como referências. Nenhum dos 12 pontos comprovou novo vínculo postal.
+
 ### C · Revisão das 13 fichas originais
 
 Restam 12 fichas após a reunião das duas redações da avenida de Espraiado. Nenhum CEP novo foi atribuído. Os dois pares de ruas do povoado continuam em quatro fichas. As fontes individuais estão nas tabelas abaixo.
