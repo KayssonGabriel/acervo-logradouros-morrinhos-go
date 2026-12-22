@@ -278,6 +278,18 @@ O CEP 75656-514 corresponde à VC-14 em Jardim Vera Cruz. A via já existia junt
 
 O CEP 75650-150 é a referência da rua no Centro. A Lei nº 500/1983 substitui o nome Rua Uberlândia sem informar cruzamentos. Os registros posteriores não delimitam a rua de 1983 nem excluem o Jardim América. [Lei nº 500/1983](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/e4c58dbbe008a53274a39402dc3ca5e397a7efbe/fontes/leis/lei-500-1983.pdf) · [Correios, consulta arquivada](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/e4c58dbbe008a53274a39402dc3ca5e397a7efbe/fontes/ceps/correios-2026-11-25-consolidado.csv#L829)
 
+#### GA-15A · Busca pelo lote A da quadra D
+
+[Confronto das faces no mapa](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) · Setor 0068P do IBGE. Em verde, a face 065/003. Em laranja, a 064/001. As letras D e E vêm dos complementos de endereço na GA-15A. Os contornos representam quadras censitárias e não delimitam lotes.
+
+Na GA-15A, entre GA-16 e Jacarandá, a face leste tem quadra D nos endereços e a oeste, quadra E. O trecho da GA-16 com quadra D segue da GA-15A em direção à Avenida Antônio Tito. O título do arquivo municipal menciona Fernando Azzi, mas o art. 1º identifica Jardim Vera Cruz. A indicação do doador não comprova o bairro postal do lote.
+
+O exemplar assinado e a transcrição municipal têm uma página cada. Ambos citam a matrícula 25.250, sem medidas dos lados ou confrontações. A busca no catálogo de arquivos da Prefeitura por Azzi, GA-15, GA-16, 25.250 e Vera Cruz não revelou o desenho do lote. A Lei nº 3.155 descreve a área pública 06 da quadra 24 e a nº 3.391 trata dos lotes B e C da quadra A-1. Nenhuma delimita o lote A da quadra D.
+
+O CEP 75656-483 identifica a GA-15A no Jardim Vera Cruz. Para atribuí-lo ao prolongamento, falta uma planta ou um memorial que situe o lote A de 375 m² na face atendida. O CEP 75656-596 corresponde ao Desmembramento Fernando Azzi Teixeira.
+
+[Lei nº 3.403/2019 assinada](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0c413cfd595811b1f55c628df73fee72.pdf) · [Índice de 2019](https://morrinhos.go.gov.br/leis-2019/) · [Transcrição municipal](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.403-Afetacao-de-Rua-Doador-Fernando-Azzi.pdf) · [Lei nº 3.155](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.155-Desafetacao.-APM-Vera-Cruz.pdf) · [Lei nº 3.391](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.391-Afeta-area-Lotes.-Vera-Cruz.pdf) · [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Correios, consulta arquivada](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/8baa151779ec6b73ec4aae5eca20ed56ca30e889/fontes/ceps/correios-2026-11-25-consolidado.csv#L668-L671)
+
 #### Limites observados nas faces de quadra de 2022
 
 O [CNEFE de Morrinhos (IBGE, 2022)](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) usa o CEP geral em todos os registros selecionados. Cada face representa um lado de quadra com endereço recenseado. O mapa detalha setor, quadra e face. A ausência de registros em um bairro não exclui a cobertura postal atual. Os números das quadras censitárias não equivalem aos das plantas de loteamento.
