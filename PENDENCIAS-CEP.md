@@ -79,6 +79,77 @@ Comparei os nomes atribuídos e anteriores cadastrados nos atos, incluindo refer
 - **Avenida J e Rua 10.** Os limites da Lei nº 121/1973 não bastam para delimitar a avenida da Lei nº 27/1971. A referência à Rua 10 na ficha da Rua 10-A também encontra uma via de outro bairro. Só essa ficha e a da antiga Rua 02 do Jardim Santa Terezinha retornaram CEPs por nome, com nove e 22 códigos, respectivamente.
 - **Espraiado.** A [Lei nº 3.045/2014](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/75c602eb12ce5219278d99ccc07a2d5b.pdf) substituiu o art. 1º da Lei nº 2.475/2008. Joaquim Beija e Joaquim Beijo, assim como Luzia e Luíza, ocupam posições correspondentes nas duas redações. Falta a planta para identificar cada rua. Edma Ramos e a única avenida já têm uma ficha por via com as duas redações.
 
+### Próxima fonte para cada uma das 53 fichas
+
+**21 fichas têm uma pista pública para investigar primeiro.** Projetos de obras, editais, inventários e placas podem identificar o local. **32 dependem prioritariamente de planta ou cadastro municipal.** A classificação indica onde procurar a prova territorial. Uma planta já publicada também serve. Não foi feito pedido à Prefeitura. A localização, por si só, não comprova o CEP.
+
+A triagem comparou os nomes e números dos atos com 3.199 ementas do [portal municipal](https://acessoainformacao.morrinhos.go.gov.br/cidadao/legislacao/leis), até a Lei nº 4.392/2026, e com os registros legislativos do acervo. Ementas genéricas e digitalizações sem texto pesquisável impedem descartar outras mudanças. A Lei nº 3.430/2019 trata da biblioteca Professor José Cândido. As Leis nº 3.452/2019 e nº 3.803/2022 tratam da entidade Rotary. Essas ocorrências não identificam as praças homônimas.
+
+O art. 1º da [Lei nº 2.468/2008](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.468-Ponto-de-Txi.-Rancho-Alegre.pdf) distingue dois pontos de táxi, um no Trevo de Pontalina e outro em Rancho Alegre, sem indicar ruas. O art. 1º da [Lei nº 1.730/2000](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/LEI-N-1.730-DE-21-DE-FEVEREIRO-DE-2000.pdf) nomeia a quadra Francisco de Paula e Silva em Marcelânia, sem identificar a Praça Delfino nem a via principal. Os dois textos municipais são transcrições complementares.
+
+#### Pesquisa em fontes públicas
+
+| Ficha e mapa | Documento ou marco a procurar |
+|---|---|
+| [Pedro Elias Neto](pesquisa-cartografica/trechos-em-pesquisa.html#rodovia-pedro-elias-neto) | Projeto de acesso à GO-147 com o marco da Serrinha |
+| [Praça Professor José Cândido](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) | Fotografia ou planta do antigo fórum com a Praça 24 de Outubro |
+| [Praça Rotary](pesquisa-cartografica/trechos-em-pesquisa.html#praca-rotary-estadio) | Projeto do entorno do Estádio João Vilela com a antiga praça |
+| [Pista de Caminhada Mozart Vieira](pesquisa-cartografica/trechos-em-pesquisa.html#pista-mozart-vieira) | Projeto do passeio entre Dante Costa e Alameda Goiás |
+| [Pista de Caminhada Pedro Carlota de Azevedo](pesquisa-cartografica/trechos-em-pesquisa.html#pista-pedro-carlota) | Projeto de urbanização da Genoveva entre a Praça do Maçom e a Gumercindo Otero |
+| [Ponte João Gonçalves Leite](pesquisa-cartografica/trechos-em-pesquisa.html#ponte-joao-goncalves) | Inventário de pontes ou placa na travessia da Alagoas |
+| [Praça Léo Clube de Morrinhos](pesquisa-cartografica/trechos-em-pesquisa.html#praca-leo-clube) | Projeto do trevo ou placa na rotatória de acesso a Santos Dumont |
+| [Praça do Produtor Rural](pesquisa-cartografica/trechos-em-pesquisa.html#praca-produtor) | Projeto do acesso ao Parque de Exposições na GO-213 |
+| [Praça de Esportes Professor Paulo Antônio de Lima](pesquisa-cartografica/trechos-em-pesquisa.html#praca-paulo-antonio) | Projeto esportivo que identifique a área junto à MV-18 |
+| [Praça de Esportes José Divino da Silva](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-divino) | Projeto da quadra esportiva junto à Coronel João Lopes Zedes |
+| [Praça dos Nordestinos](pesquisa-cartografica/trechos-em-pesquisa.html#praca-nordestinos) | Edital da creche Infância Protegida com a frente do imóvel na época da lei |
+| [Praça Clovis Cruvinel da Silva — Voluntários da Vila Bela](pesquisa-cartografica/trechos-em-pesquisa.html#praca-clovis) | Registro do emplacamento previsto na lei junto à antiga Rua 19 |
+| [Pista de Caminhada Luiz Nunes de Melo](pesquisa-cartografica/trechos-em-pesquisa.html#pista-luiz-nunes-de-melo) | Projeto da pista ou placa do percurso junto à AABB |
+| [Praça Eulício Rodrigues Moreira](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) | Projeto do complexo entre MV-03 e FC-05 que identifique a praça |
+| [Praça Sargento Baltazar José de Menezes](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) | Projeto da praça da primeira etapa entre Jaime Vilela e as ruas 10, 01 e 12 |
+| [Praça Delfino Marcelino de Paula](pesquisa-cartografica/trechos-em-pesquisa.html#praca-delfino-marcelania) | Projeto ou placa que identifique a Praça Delfino em Marcelânia |
+| [Praça Osvaldo de Paula e Silva](pesquisa-cartografica/trechos-em-pesquisa.html#praca-osvaldo-marcelania) | Projeto da área pública junto à GO-213 em Marcelânia |
+| [Rua Dona Etelvina Rosa de Jesus](pesquisa-cartografica/trechos-em-pesquisa.html#marcelania-dona-etelvina) | Edital ou placa que identifique a via principal de Marcelânia como Rua Central e Dona Etelvina |
+| [Ponte Ovídio José dos Santos](pesquisa-cartografica/trechos-em-pesquisa.html#ponte-ovidio-servania) | Inventário de pontes da Servânia com indicação do curso de água |
+| [Estrada José Machado da Silva](pesquisa-cartografica/trechos-em-pesquisa.html#estrada-jose-machado-aloandia) | Mapa rodoviário com o ramal de Vertente Rica até a divisa com Aloândia |
+| [Estrada Waldiney Rodrigues Serafim](pesquisa-cartografica/trechos-em-pesquisa.html#estrada-santa-rosa) | Projeto de conservação da estrada de Santa Rosa com ponte e capelas |
+
+#### Planta ou cadastro da Prefeitura
+
+| Ficha e mapa | Documento ou marco a procurar |
+|---|---|
+| [Avenida Eurípedes Batista de Oliveira](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-parque-jatoba) | Projeto da sede do Parque Jatobá em 2003 e ligação com a Avenida Ângelo Aurichio |
+| [Rua América](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) | Planta original das quadras A e B do loteamento da Praça Rui Barbosa |
+| [Rua Engenheiro Ovídio S. Tannus](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) | Planta de numeração da Rua 02 do Jardim Santa Terezinha |
+| [Avenida Dr. Alfredo Lopes de Morais](pesquisa-cartografica/trechos-em-pesquisa.html#genoveva-macom) | Planta histórica da Avenida J entre o DERGO e a Vila Bela |
+| [Rua Esperança](pesquisa-cartografica/trechos-em-pesquisa.html#rua-esperanca-sao-francisco) | Cadastro da antiga Chácara do Negrinho Carneiro junto à Rua X |
+| [Rua 10-A](pesquisa-cartografica/trechos-em-pesquisa.html#rua-10a-santos-dumont) | Memorial da área 01-A da quadra que recebeu o prolongamento |
+| [Praça Lucicílio Frauzino Pereira](pesquisa-cartografica/trechos-em-pesquisa.html#praca-lucicilio-catraca) | Termo de implantação da praça prevista na Serrinha |
+| [Praça Mauro Mendonça](pesquisa-cartografica/trechos-em-pesquisa.html#praca-mauro-genoveva) | Cadastro que relacione a Praça 03 de Genoveva Alves ao homenageado |
+| [Praça Rotary Club Cidade dos Pomares](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) | Planta da quadra V da segunda etapa e limites anteriores |
+| [Praça Manoel de Freitas](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) | Planta de 2008 com a confluência das ruas CR-02 e CR-05 |
+| [Praça Hygor Romano](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) | Cadastro da área destinada à praça na Rua 02 |
+| [Praça de Heloísa Ferreira Mendes Silva](pesquisa-cartografica/trechos-em-pesquisa.html#praca-heloisa) | Memorial da esquina com Joaquim Quitério que distinga os dois terrenos |
+| [Praça Manoel Agostinho Vieira](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-agostinho) | Termo de destinação da área verde junto à Rua X |
+| [Praça Jair Luiz Ferreira](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jair) | Planta antiga da Praça A entre a Gumercindo Otero e a Saturnino Azeredo |
+| [Praça Dejanira Maria de Jesus](pesquisa-cartografica/trechos-em-pesquisa.html#praca-dejanira) | Planta que explique a posição da Rua 19 em relação às ruas 13 e 02 |
+| [Praça Abel Hanum](pesquisa-cartografica/trechos-em-pesquisa.html#praca-abel-hanum) | Planta da área ajardinada na confluência das ruas 1 e 15 |
+| [Praça Pública](pesquisa-cartografica/trechos-em-pesquisa.html#praca-area-01-b-santos-dumont) | Memorial da área 01-B de 2.351,75 m² da quadra 22-B |
+| [Praça Rotary Club Cidade dos Pomares](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) | Planta de 2007 com as ruas 1 e 10 e as avenidas Jaime Vilela e A |
+| [Avenida José Fernandes Machado](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-espraiado) | Planta do Espraiado com a única avenida das duas redações |
+| [Rua Edma Ramos](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-espraiado) | Planta da Rua Edma Ramos no Espraiado |
+| [Rua Joaquim Beija](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-espraiado) | Planta comparando a alínea a de 2008 ao inciso I de 2014 |
+| [Rua Joaquim Beijo](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-espraiado) | Planta comparando o inciso I de 2014 à alínea a de 2008 |
+| [Rua Luzia Cândido M. dos Santos](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-espraiado) | Planta comparando a alínea b de 2008 ao inciso II de 2014 |
+| [Rua Luíza Mesquita dos Santos](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-espraiado) | Planta comparando o inciso II de 2014 à alínea b de 2008 |
+| [Avenida Celso Arantes Cunha](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) | Planta de Rancho Alegre com o traçado da Avenida Celso Arantes Cunha |
+| [Avenida Sebastião Cândido Castilho](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) | Planta de Rancho Alegre com o traçado da Avenida Sebastião Cândido Castilho |
+| [Rua Deusdete Damacena](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) | Planta de Rancho Alegre com o traçado da Rua Deusdete Damacena |
+| [Rua José Jerônimo Sobrinho](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) | Planta de Rancho Alegre com o traçado da Rua José Jerônimo Sobrinho |
+| [Rua João Tassara](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) | Planta de Rancho Alegre com o traçado da Rua João Tassara |
+| [Rua Maria Francisca](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) | Planta de Rancho Alegre com o traçado da Rua Maria Francisca |
+| [Rua Padre João Batista Irias dos Santos](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) | Planta de Rancho Alegre com o traçado da Rua Padre João Batista Irias dos Santos |
+| [Rua Vicente Júlio Peixoto](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) | Planta de Rancho Alegre com o traçado da Rua Vicente Júlio Peixoto |
+
 ### A · Quais códigos investigar primeiro
 
 #### Oito fichas com mais de uma possibilidade postal
