@@ -206,8 +206,8 @@
     "nome": "Praça Renato Antônio Fernandes",
     "fonte": "lei-4301-2026",
     "situacao": "local_documentado",
-    "fundamento": "A planta da obra e a inauguração situam a praça na Avenida Francisco Rosa Campos, junto à Rua Maria Rosa. No Arca de Noé, 75654-384 identifica a Avenida Francisco Rosa Campos e 75654-392 a Rua Maria Rosa. A planta situa a área pública entre essas referências.",
-    "rotulo": "CEPs do entorno"
+    "fundamento": "O item 5.2 do termo de referência indica a Avenida Francisco Rosa Campos como endereço da obra. A implantação mostra sete rebaixamentos de calçada, três em cada lateral e um na frente voltada para a avenida. O projeto não identifica uma entrada principal. O CEP 75654-384 é da avenida e o 75654-392 é da Rua Maria Rosa. Nenhum foi confirmado para entrega na praça.",
+    "rotulo": "Endereço da obra na avenida"
   },
   "60f8e7d4-9577-5134-a607-fedbc61ed3fa": {
     "nome": "Parque Municipal Solar dos Buritis",
