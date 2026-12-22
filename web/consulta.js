@@ -253,12 +253,16 @@ function exibirTrecho(trecho, botao, interacao) {
   referencias.replaceChildren();
   referencias.hidden = !trecho.referencias_vias?.length;
   if (!referencias.hidden) {
-    const entorno = trecho.referencias_vias.every(ref => ref.tipo === 'entorno');
-    referencias.append(elemento('strong', entorno ? 'CEPs das ruas do entorno' : 'CEP de referência'));
-    for (const ref of trecho.referencias_vias) {
-      referencias.append(elemento('div', `${ref.via} · ${ref.cep}`));
+    for (const entorno of [false, true]) {
+      const vias = trecho.referencias_vias.filter(ref => (ref.tipo === 'entorno') === entorno);
+      if (!vias.length) continue;
+      const titulo = vias.length === 1 ? 'CEP da via do entorno' : 'CEPs das ruas do entorno';
+      referencias.append(elemento('strong', entorno ? titulo : 'CEP de referência'));
+      for (const ref of vias) {
+        const via = ref.bairro ? `${ref.via} (${ref.bairro})` : ref.via;
+        referencias.append(elemento('div', `${via} · ${ref.cep}`));
+      }
     }
-    referencias.append(elemento('small', 'A entrega neste local ainda não foi confirmada.'));
   }
   porId('referencia-via').textContent = dataFormatada(trecho.referencia_postal);
   const nomesHistoricos = trecho.nomes_historicos || [];

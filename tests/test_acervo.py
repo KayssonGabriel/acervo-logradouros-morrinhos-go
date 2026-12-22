@@ -36,6 +36,24 @@ class TestAcervo(unittest.TestCase):
                     self.assertTrue(ids)
                     self.assertNotIn(ficha['trecho_id'], ids)
 
+    def test_referencias_e_entorno_dos_locais_documentados(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            fichas = acervo.consultar(db, '', None, pendencia_cep='local_documentado')['resultados']
+            referencias = {}
+            for ficha in fichas:
+                vias = ficha['referencias_vias']
+                self.assertTrue(vias)
+                for via in vias:
+                    if via['tipo'] != 'entorno':
+                        referencias[ficha['fonte_municipal_id']] = via['cep']
+                    postais = acervo.consultar(db, via['cep'], None)['resultados']
+                    self.assertNotIn(ficha['trecho_id'], {p['trecho_id'] for p in postais})
+                    self.assertTrue(any(p['cep_publicado'] == via['cep'] for p in postais))
+            self.assertEqual(referencias, {
+                'lei-3267-2017': '75650-532', 'lei-4301-2026': '75654-384',
+                'lei-1437-1996': '75650-094', 'lei-4072-2024': '75656-574',
+            })
+
     def test_revisao_documental_separa_sem_atribuir_cep(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             ids = set()
