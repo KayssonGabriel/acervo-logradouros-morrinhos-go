@@ -2,22 +2,30 @@
   "97261db3-2d77-51d5-b133-ce8317d8f806": {
     "nome": "Rua Maestro Vicente José Vieira",
     "fonte": "lei-64-1961",
-    "situacao": "cep_candidato"
+    "situacao": "cep_candidato",
+    "rotulo": "4 CEPs para o nome da via",
+    "fundamento": "Em 2010, Vicente José Vieira já aparecia no Centro, no Noroeste e em São Francisco de Assis. O endereço da serventia confirma um ponto no Centro. Falta delimitar a antiga Rua Belo Horizonte."
   },
   "03aea3a4-dc5d-5065-ae39-dea9dc82af65": {
     "nome": "Rua Major Evaristo Frauzino",
     "fonte": "lei-95-1973",
-    "situacao": "cep_candidato"
+    "situacao": "cep_candidato",
+    "rotulo": "3 CEPs para o nome da via",
+    "fundamento": "O IBGE já registrava Evaristo Frauzino no Centro, em São Francisco e no Noroeste em 2010. A mudança de bairro junto à Porto Alegre orienta a pesquisa. Falta delimitar a antiga Rua São Miguel."
   },
   "e3086b63-de0e-5e1d-ba51-86972b46f28e": {
     "nome": "Rua Minervino Quintino Martins",
     "fonte": "lei-500-1983",
-    "situacao": "cep_candidato"
+    "situacao": "cep_candidato",
+    "rotulo": "2 CEPs para o nome da via",
+    "fundamento": "Em 2010, o IBGE registrou Minervino Quintino e formas que também citam a Avenida B no Centro. Entre Rio de Janeiro e Porto Alegre, investigar primeiro a face do Centro. Falta localizar a antiga Rua Uberlândia."
   },
   "9f90f5b4-b224-5f0a-84a1-ad33b65defe8": {
     "nome": "Rua Paulo de Souza",
     "fonte": "lei-1502-1997",
-    "situacao": "cep_candidato"
+    "situacao": "cep_candidato",
+    "rotulo": "2 CEPs para o nome da via",
+    "fundamento": "A busca por Paulo de Souza, Paulo de Sousa e Matadouro no campo de nome do IBGE de 2010 não localizou a ligação com a Rua Alagoas. Falta situar a esquina de 1997 entre as duas etapas do Morro da Saudade."
   },
   "2891030e-57c7-5dc6-97b7-923bca10d1a8": {
     "nome": "Avenida Eurípedes Batista de Oliveira",
@@ -32,22 +40,30 @@
   "c85868d8-e8da-5ce4-bffc-87036b9edd7f": {
     "nome": "Rua VC-14",
     "fonte": "lei-3462-2019",
-    "situacao": "cep_candidato"
+    "situacao": "cep_candidato",
+    "rotulo": "2 CEPs para o nome da via",
+    "fundamento": "O IBGE já registrava VC14 em Vera Cruz em 2010, antes do prolongamento. As faces entre VC-13 e Álvaro Teixeira de Camargo orientam a busca pelo lote C. Falta situar sua frente."
   },
   "1c56af5f-dc6e-5c62-a863-9ade685d72be": {
     "nome": "Rua BV-1",
     "fonte": "lei-4113-2025",
-    "situacao": "cep_candidato"
+    "situacao": "cep_candidato",
+    "rotulo": "8 CEPs para o nome da via",
+    "fundamento": "O registro BV 1 de 2010 indica Jardim Bela Vista sem distinguir a etapa. Falta a planta que delimite a parte do lote 01-B destinada à BV-1. A esquina com a FC-5 não identifica o CEP."
   },
   "bcf7a5f0-3d41-5cec-a475-846d7236c02f": {
     "nome": "Rua FC-05",
     "fonte": "lei-4113-2025",
-    "situacao": "cep_candidato"
+    "situacao": "cep_candidato",
+    "rotulo": "7 CEPs para o nome da via",
+    "fundamento": "Em 2010, FC 5 já aparecia em Felício Chaves e Bela Vista. As faces de Irinéia junto à Salvador A. Costa não comprovam a cobertura até a BV-1. Falta a planta pública do prolongamento."
   },
   "75401ad3-faa2-5477-be5e-a2a76f69cd61": {
     "nome": "Rua GA-15A",
     "fonte": "lei-3403-2019",
-    "situacao": "cep_candidato"
+    "situacao": "cep_candidato",
+    "rotulo": "4 CEPs para o nome da via",
+    "fundamento": "O IBGE já registrava GA 15A em Genoveva Alves em 2010. Para situar o prolongamento de 2019, falta localizar o lote A da quadra D em relação à GA-16 e esclarecer a diferença entre o caput e o parágrafo."
   },
   "f27a1927-e7c9-5cc8-b197-d23feae12cf9": {
     "nome": "Rua América",

@@ -268,7 +268,9 @@ function exibirTrecho(trecho, botao, interacao) {
   const situacaoVia = porId('situacao-via');
   if (trecho.revisao_documental) {
     avisoPostal = [trecho.rotulo_revisao ? trecho.rotulo_revisao + '.' : null,
-      trecho.fundamento_revisao, pendenciasCep[trecho.revisao_documental]].filter(Boolean).join(' ');
+      trecho.fundamento_revisao,
+      trecho.revisao_documental === 'cep_candidato' && trecho.rotulo_revisao
+        ? 'CEP do trecho ainda em análise.' : pendenciasCep[trecho.revisao_documental]].filter(Boolean).join(' ');
   }
   situacaoVia.textContent = avisoPostal;
   const divergencias = trecho.ceps_municipais_divergentes || [];
