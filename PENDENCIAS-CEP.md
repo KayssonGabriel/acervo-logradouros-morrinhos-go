@@ -526,6 +526,26 @@ A [referência comercial à quadra 06](https://www.solutudo.com.br/empresas/go/m
 
 ## Povoados e zona rural (18 fichas)
 
+### Espraiado · consultas de 22/12/2026
+
+No [Busca CEP dos Correios](https://buscacepinter.correios.com.br/app/endereco/index.php), as pesquisas nacionais por endereço usaram a opção “Todos”. A conferência considerou a coluna Localidade/UF. Para Espraiado, foram verificadas as duas páginas, de 1 a 50 e de 51 a 56. Os totais incluem resultados por palavras semelhantes em outras cidades.
+
+| Termo pesquisado | Resultados nacionais | Morrinhos/GO |
+|---|---:|---:|
+| Espraiado | 56 | 0 |
+| Trevo de Pontalina | 0 | 0 |
+| Joaquim Beija | 3 | 0 |
+| Joaquim Beijo | 4 | 0 |
+| Luzia Cândido M. dos Santos | 0 | 0 |
+| Luíza Mesquita dos Santos | 0 | 0 |
+| Edma Ramos | 0 | 0 |
+| José Ferreira Machado | 21 | 0 |
+| José Fernandes Machado | 10 | 0 |
+
+[Consultas transcritas](fontes/ceps/correios-2026-12-22-espraiado.csv). A pesquisa por nome não confirmou CEP próprio nem um código comum para as quatro vias. O 75658-899 identifica a Área Rural de Morrinhos. A abrangência sobre o Trevo de Pontalina não foi demonstrada. As quatro fichas continuam sem CEP associado.
+
+### Inventário das localidades
+
 | Ficha | Grupo | Revisão | Bairro ou localidade no acervo | Lei e artigo | Evidência e próximo passo |
 | --- | --- | --- | --- | --- | --- |
 | [Avenida José Fernandes Machado](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-espraiado) | C · Revisar nomes | Revisar nome ou localização | Povoado Espraiado | [3.045/2014](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/75c602eb12ce5219278d99ccc07a2d5b.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=776), art. 1º, inciso IV · [2.475/2008](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/65c50729f62fac92b2b988e88e5042d9.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1480), art. 1º, alínea d | A única avenida do art. 1º aparece como José Ferreira Machado em 2008 e José Fernandes Machado em 2014. As duas buscas abrem uma ficha com ambos os atos. Falta o protótipo para traçar a avenida. |

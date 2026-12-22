@@ -2,6 +2,8 @@
 
 Para a relação atualizada das fichas sem CEP associado e dos trechos com cobertura parcial, consulte o [relatório de pendências](PENDENCIAS-CEP.md).
 
+**Atualização do Espraiado em 22/12/2026.** As linhas de 2008 e 2014 abaixo correspondem a quatro fichas no acervo atual. As [nove consultas diretas aos Correios](fontes/ceps/correios-2026-12-22-espraiado.csv) pelos nomes do povoado e das vias não retornaram endereços em Morrinhos/GO. O CEP das quatro vias segue em aberto.
+
 A consulta foi realizada diretamente no Busca CEP dos Correios. A pesquisa ampla por município teve limite de 1.000 resultados e incluiu ocorrências de outras cidades. Foram arquivados 738 endereços distintos identificados como Morrinhos/GO nessa pesquisa. As consultas posteriores por bairro complementaram a cobertura. A tabela consolidada reúne 1.050 endereços oficiais distintos com referência aos arquivos de origem. [Tabela consolidada](fontes/ceps/correios-2026-11-25-consolidado.csv) · [Busca CEP](https://buscacepinter.correios.com.br/app/logradouro_bairro/index.php)
 
 Dos 1.063 trechos com CEP atual ou complementar na cópia de trabalho, 1.046 tiveram endereço coincidente, quatro tiveram divergência de nome e 13 tiveram resultado não localizado. Nenhum permanece sem conferência registrada nesse conjunto. A cópia local recebeu 42 observações postais adicionais ao longo desta revisão, acompanhadas de sua evidência. As conferências são locais e a base inicial distribuída continua sem conferências diretas.
