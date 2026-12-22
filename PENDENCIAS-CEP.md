@@ -542,7 +542,11 @@ No [Busca CEP dos Correios](https://buscacepinter.correios.com.br/app/endereco/i
 | José Ferreira Machado | 21 | 0 |
 | José Fernandes Machado | 10 | 0 |
 
-[Consultas transcritas](fontes/ceps/correios-2026-12-22-espraiado.csv). A pesquisa por nome não confirmou CEP próprio nem um código comum para as quatro vias. O 75658-899 identifica a Área Rural de Morrinhos. A abrangência sobre o Trevo de Pontalina não foi demonstrada. As quatro fichas continuam sem CEP associado.
+[Consultas transcritas](fontes/ceps/correios-2026-12-22-espraiado.csv). A pesquisa por nome não confirmou CEP próprio nem um código comum para as quatro vias. O 75658-899 identifica a Área Rural de Morrinhos. Há evidência de uso no povoado pela escola municipal. As quatro fichas continuam sem CEP associado.
+
+**CEP de referência da escola.** A Prefeitura situa a Escola Municipal José Cândido da Silva no Trevo de Pontalina. Os cadastros escolares que reproduzem o Censo Escolar de 2025 (INEP 52093751) informam 75658-899 para a escola, com endereço rural genérico. Ambos usam a mesma fonte. Os Correios explicam que o CEP rural serve ao cadastro de endereços rurais da respectiva localidade. Falta identificar quais vias internas integram essa área postal.
+
+[Prefeitura](https://morrinhos.go.gov.br/estrutura/secretaria-de-educacao/escola-municipal-jose-candido-da-silva-zona-rural/) · [Cadastro escolar no Prospectei](https://prospectei.app.br/escolas/escola/52093751-escola-municipal-jose-candido-da-silva/) · [Escolas Brasil](https://escolasbrasil.org/goias/morrinhos/52093751) · [Correios, CEP para áreas rurais](https://www.correios.com.br/enviar/precisa-de-ajuda/tudo-sobre-cep)
 
 ### Inventário das localidades
 
