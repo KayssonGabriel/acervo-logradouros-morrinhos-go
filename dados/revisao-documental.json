@@ -110,19 +110,22 @@
     "nome": "Praça Sady Carnt",
     "fonte": "lei-109-1973",
     "situacao": "local_documentado",
-    "fundamento": "A praça registrada como Sady Carnot de Ávila nos editais corresponde à quadra 002 do setor 0117P, entre Paraná e Major Evaristo Frauzino."
+    "fundamento": "A praça registrada como Sady Carnot de Ávila nos editais corresponde à quadra 002 do setor 0117P, entre Paraná e Major Evaristo Frauzino. Na Avenida Coronel Pedro Nunes, 75650-072 identifica o Centro e 75656-172 o Setor Noroeste. Os registros da quadra indicam a avenida no Centro.",
+    "rotulo": "CEPs do entorno"
   },
   "5c8397be-ba9a-510f-8c57-9e1fd68de97a": {
     "nome": "Praça do Estudante",
     "fonte": "lei-202-1975",
     "situacao": "local_documentado",
-    "fundamento": "O edital de 2021 e a posição entre Castro Alves e Coronel João Lopes Zedes identificam a praça na quadra 012 do setor 0011P."
+    "fundamento": "O edital de 2021 e a posição entre Castro Alves e Coronel João Lopes Zedes identificam a praça na quadra 012 do setor 0011P. No Centro, a Rua Castro Alves tem 75650-098 e a Coronel João Lopes Zedes tem 75650-084. Falta identificar um endereço de entrega da praça.",
+    "rotulo": "CEPs do entorno"
   },
   "55c5b780-6e57-5daf-bc7f-570723473096": {
     "nome": "Praça Lindolfo Cândido Ribeiro",
     "fonte": "lei-112-1973",
     "situacao": "local_documentado",
-    "fundamento": "A praça citada nos editais fica entre Pernambuco e Maestro Vicente José Vieira, na quadra 004 do setor 0011P."
+    "fundamento": "A praça citada nos editais fica entre Pernambuco e Maestro Vicente José Vieira, na quadra 004 do setor 0011P. A Rua Pernambuco tem 75650-096 no Centro e 75650-050 no Setor Oeste. A referência ao Bairro do Açude não permite escolher um deles.",
+    "rotulo": "CEPs do entorno"
   },
   "55a8735e-9793-5ec2-afec-76033dd35c8f": {
     "nome": "Pista de Caminhada Mozart Vieira",
@@ -153,13 +156,15 @@
     "nome": "Praça Vereador Cecílio Faria Arantes",
     "fonte": "lei-1759-2000",
     "situacao": "local_documentado",
-    "fundamento": "A lei e as duas faces da Rua Ceará identificam a rotatória no fim da rua, no acesso ao Jardim Romano e ao Genoveva Alves."
+    "fundamento": "A lei e as duas faces da Rua Ceará identificam a rotatória no fim da rua, no acesso ao Jardim Romano e ao Genoveva Alves. A Rua Ceará chega à rotatória com referências no Centro (75650-080) e no Setor Noroeste (75656-190). As faces não determinam uma entrada.",
+    "rotulo": "CEPs do entorno"
   },
   "794d3917-c95f-5fbe-b085-184e0229ebee": {
     "nome": "Praça do Maçom",
     "fonte": "lei-1464-1996",
     "situacao": "local_documentado",
-    "fundamento": "A confluência da Lei nº 1.464/1996 também aparece como marco da pista na Lei nº 2.991/2013."
+    "fundamento": "A confluência da Lei nº 1.464/1996 também aparece como marco da pista na Lei nº 2.991/2013. A Rua 213 tem três CEPs, no Aeroporto (75654-121), na Vila Santos Dumont (75654-212) e na segunda etapa (75654-320). A confluência não identifica uma entrega.",
+    "rotulo": "CEPs do entorno"
   },
   "cd7ce199-cb84-5274-ab0a-7491582d872a": {
     "nome": "Praça do Produtor Rural",
@@ -180,7 +185,8 @@
     "nome": "Praça Walter de Aquino",
     "fonte": "lei-1437-1996",
     "situacao": "local_documentado",
-    "fundamento": "As leis de 1995 e 1996 e os registros de inauguração ligam a Praça W.A. à Praça Walter de Aquino no Jardim América."
+    "fundamento": "As leis de 1995 e 1996 e os registros de inauguração ligam a Praça W.A. à Praça Walter de Aquino no Jardim América. A Avenida Romeu Romano, uma das vias que delimitam a Praça W.A., tem 75650-296 no Jardim América. A referência não identifica a entrada da praça.",
+    "rotulo": "CEP da via vizinha"
   },
   "68fee748-0e20-56bd-9783-6068395a9a93": {
     "nome": "Praça Rotary Club Cidade dos Pomares",
@@ -193,19 +199,22 @@
     "nome": "Praça Antônio Rosa Ribeiro – Falcão",
     "fonte": "lei-2980-2013",
     "situacao": "local_documentado",
-    "fundamento": "Os atos encadeados identificam a rotatória da Praça Falcão. A praça com o nome de Sargento Baltazar mencionada em 2023 fica em outra quadra."
+    "fundamento": "Os atos encadeados identificam a rotatória da Praça Falcão. A praça com o nome de Sargento Baltazar mencionada em 2023 fica em outra quadra. Os códigos 75652-096 e 75652-004 identificam a Rua Antônio Rosa Ribeiro Falcão em outros bairros. Nenhum deles corresponde ao nome da rotatória no cadastro postal.",
+    "rotulo": "Rua com o mesmo homenageado"
   },
   "b01a1b5c-4df1-5d92-82eb-9980305b9878": {
     "nome": "Praça Renato Antônio Fernandes",
     "fonte": "lei-4301-2026",
     "situacao": "local_documentado",
-    "fundamento": "A planta da obra e a inauguração situam a praça na Avenida Francisco Rosa Campos, junto à Rua Maria Rosa."
+    "fundamento": "A planta da obra e a inauguração situam a praça na Avenida Francisco Rosa Campos, junto à Rua Maria Rosa. No Arca de Noé, 75654-384 identifica a Avenida Francisco Rosa Campos e 75654-392 a Rua Maria Rosa. A planta situa a área pública entre essas referências.",
+    "rotulo": "CEPs do entorno"
   },
   "60f8e7d4-9577-5134-a607-fedbc61ed3fa": {
     "nome": "Parque Municipal Solar dos Buritis",
     "fonte": "lei-3554-2020",
     "situacao": "local_documentado",
-    "fundamento": "A lei e o mapa identificam o encontro da Alameda Jonas com a Rua Felicidade. A entrada e a divisão postal entre bairros continuam em aberto."
+    "fundamento": "A lei e o mapa identificam o encontro da Alameda Jonas com a Rua Felicidade. A entrada e a divisão postal entre bairros continuam em aberto. A Rua Felicidade Estrela de Godoy tem 75652-710 no Cristina Park, 75652-720 no Cristina Park 2 e 75652-740 no Cordeiro II. Falta identificar o portão de acesso.",
+    "rotulo": "CEPs do entorno"
   },
   "6aa13f59-d983-5309-acaf-4745b1e0e9fb": {
     "nome": "Praça Manoel de Freitas",
@@ -216,13 +225,15 @@
     "nome": "Praça Joana Darc dos Santos Silva",
     "fonte": "lei-4072-2024",
     "situacao": "local_documentado",
-    "fundamento": "A planta e as fotos da urbanização situam a praça no triângulo da quadra 027. O limite cadastral permanece em aberto."
+    "fundamento": "A planta e as fotos da urbanização situam a praça no triângulo da quadra 027. O limite cadastral permanece em aberto. A GA-15A tem 75656-580 no Genoveva Alves. A face junto ao triângulo não comprova uma entrada por essa rua.",
+    "rotulo": "CEP da via vizinha"
   },
   "400207d1-d249-56b5-92fc-f3f335e67d39": {
     "nome": "Praça Mario Estevão Prudente",
     "fonte": "lei-3975-2024",
     "situacao": "local_documentado",
-    "fundamento": "As vias da lei e o memorial identificam a quadra 022 no Jardim Goiás. O ponto divergente do edital não foi usado para definir a entrada."
+    "fundamento": "As vias da lei e o memorial identificam a quadra 022 no Jardim Goiás. O ponto divergente do edital não foi usado para definir a entrada. Na quadra do Jardim Goiás, os códigos pertencem à Alameda Goiás (75656-140) e às ruas JG-I (75656-144), JG-II (75656-142) e JG-VI (75656-146).",
+    "rotulo": "CEPs do entorno"
   },
   "b9a9acde-5cf4-51b9-9325-eefde01bbf67": {
     "nome": "Praça Hygor Romano",
@@ -233,7 +244,8 @@
     "nome": "Quadra Poliesportiva Rosália Ribeiro da Silva",
     "fonte": "lei-3267-2017",
     "situacao": "local_documentado",
-    "fundamento": "A lei e o edital identificam o lote 1 da quadra 03. O IBGE registra o equipamento pelo nome na Rua 7."
+    "fundamento": "A lei e o edital identificam o lote 1 da quadra 03. O IBGE registrou a quadra pelo nome na Rua 7, primeira etapa, face 004-001, com o CEP geral da época. O CEP da rua no Morro da Saudade é 75650-532. O 75650-576 pertence à segunda etapa.",
+    "rotulo": "Equipamento identificado na Rua 7"
   },
   "d4c6a9ea-5eb3-5389-8da3-613992d0514a": {
     "nome": "Praça de Heloísa Ferreira Mendes Silva",
@@ -244,7 +256,8 @@
     "nome": "Praça Benedito Ferreira dos Santos",
     "fonte": "lei-3266-2017",
     "situacao": "local_documentado",
-    "fundamento": "A esquina das ruas 5 e 10 e o edital da obra identificam a quadra 018 do setor 0090P."
+    "fundamento": "A esquina das ruas 5 e 10 e o edital da obra identificam a quadra 018 do setor 0090P. No Morro da Saudade II, a esquina reúne a Rua 5 (75650-572) e a Rua 10 (75650-588). O 75650-540 da Rua 5 pertence à outra etapa.",
+    "rotulo": "CEPs do entorno"
   },
   "ab9ce38d-ff20-5910-8003-1be1371c7c5a": {
     "nome": "Praça Manoel Agostinho Vieira",
@@ -260,7 +273,8 @@
     "nome": "Praça Belino Gonçalves Damaceno",
     "fonte": "lei-1735-2000",
     "situacao": "local_documentado",
-    "fundamento": "As vias da lei e a imagem aérea identificam o triângulo da quadra 003 do setor 0028P. Falta delimitar o perímetro cadastral."
+    "fundamento": "As vias da lei e a imagem aérea identificam o triângulo da quadra 003 do setor 0028P. Falta delimitar o perímetro cadastral. O 75650-058 identifica a Rua Pastor Belino Gonçalves Damaceno no Setor Oeste. A coincidência do homenageado não vincula a praça a esse código.",
+    "rotulo": "Rua com o mesmo homenageado"
   },
   "92849eb0-74ca-5441-8dca-e126986bf4d9": {
     "nome": "Praça Jair Luiz Ferreira",
@@ -271,7 +285,8 @@
     "nome": "Praça do Trabalhador",
     "fonte": "lei-215-1975",
     "situacao": "local_documentado",
-    "fundamento": "As antigas ruas 11 e 17 e a avenida citada na lei delimitam a quadra triangular 001 do setor 0078P. A parcela destinada ao teatro continua em aberto."
+    "fundamento": "As antigas ruas 11 e 17 e a avenida citada na lei delimitam a quadra triangular 001 do setor 0078P. A parcela destinada ao teatro continua em aberto. No Setor Oeste, as antigas ruas 11 e 17 correspondem a Prefeito Felício Chaves (75650-026) e Prefeito Manoel Lemos de Mendonça (75650-042). Falta uma referência de entrega na praça.",
+    "rotulo": "CEPs do entorno"
   },
   "e5f449d6-0502-5d66-92f7-aafc162e882b": {
     "nome": "Praça dos Nordestinos",
@@ -282,13 +297,15 @@
     "nome": "Praça José Vieira da Silva",
     "fonte": "lei-1707-1999",
     "situacao": "local_documentado",
-    "fundamento": "O mapa de 2010 e a imagem da ilha com bancos identificam a confluência do Ramal B com a Viela Porto Alegre. O perímetro cadastral segue em aberto."
+    "fundamento": "O mapa de 2010 e a imagem da ilha com bancos identificam a confluência do Ramal B com a Viela Porto Alegre. O perímetro cadastral segue em aberto. O 75650-210 identifica a Viela Porto Alegre em São Francisco de Assis. O 75650-200 identifica outra praça, a da Lavanderia.",
+    "rotulo": "CEPs do entorno"
   },
   "13497330-9786-571d-9282-16cacf66ef8f": {
     "nome": "Praça Sargento Marcos Pedro",
     "fonte": "lei-3550-2020",
     "situacao": "local_documentado",
-    "fundamento": "As faces das ruas VC-12, VC-11 e VC-8 fecham o triângulo da quadra 007 do setor 0082P."
+    "fundamento": "As faces das ruas VC-12, VC-11 e VC-8 fecham o triângulo da quadra 007 do setor 0082P. No Jardim Vera Cruz, as faces 001, 002 e 003 correspondem à VC-12 (75656-510), à VC-11 (75656-496) e à VC-8 (75656-504). Falta identificar a entrada.",
+    "rotulo": "CEPs do entorno"
   },
   "1b107428-0aa5-57b9-b753-307eca7d1ffc": {
     "nome": "Praça Clovis Cruvinel da Silva — Voluntários da Vila Bela",
