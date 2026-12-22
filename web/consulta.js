@@ -267,7 +267,8 @@ function exibirTrecho(trecho, botao, interacao) {
   }
   const situacaoVia = porId('situacao-via');
   if (trecho.revisao_documental) {
-    avisoPostal = [trecho.fundamento_revisao, pendenciasCep[trecho.revisao_documental]].filter(Boolean).join(' ');
+    avisoPostal = [trecho.rotulo_revisao ? trecho.rotulo_revisao + '.' : null,
+      trecho.fundamento_revisao, pendenciasCep[trecho.revisao_documental]].filter(Boolean).join(' ');
   }
   situacaoVia.textContent = avisoPostal;
   const divergencias = trecho.ceps_municipais_divergentes || [];
@@ -367,6 +368,7 @@ async function buscar(novaPagina = 1, moverFoco = false, selecionarId = null) {
       const cep = trecho.cep_publicado || 'CEP a confirmar';
       const aviso = filtro.pendencia_cep === 'sem_cep_atual' && trecho.cep_publicado ? 'Lista anterior' : null;
       rotulo.append(elemento('strong', nome(trecho)));
+      if (trecho.rotulo_revisao) rotulo.append(elemento('small', trecho.rotulo_revisao, 'resultado-historico'));
       const postal = descricaoNomePostal(trecho);
       if (postal) rotulo.append(elemento('small', postal));
       const variante = descricaoVariantes(trecho);

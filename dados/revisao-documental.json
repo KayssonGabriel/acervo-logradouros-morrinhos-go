@@ -57,12 +57,16 @@
   "b6550bbe-3902-5bed-80f4-b1e88eccc2d7": {
     "nome": "Rua Engenheiro Ovídio S. Tannus",
     "fonte": "lei-1574-1998",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Rua 02 na lei de 1998",
+    "fundamento": "A consulta arquivada dos Correios traz 22 CEPs de Rua 2 em Morrinhos. Nenhum deles identifica a Rua 02 do Jardim Santa Terezinha. A Avenida 2 segue outro eixo."
   },
   "fd3e2599-7831-5e1c-8719-14c4ff9773dc": {
     "nome": "Avenida Dr. Alfredo Lopes de Morais",
     "fonte": "lei-27-1971",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Avenida J na lei de 1971",
+    "fundamento": "A Lei nº 121/1973 também cita Avenida J, com limites entre o DERGO e a Vila Bela. A revogação dessa denominação em 1984 não delimita o alcance da Lei nº 27/1971."
   },
   "04822f5b-a909-5dac-bf04-b1796b8db0f6": {
     "nome": "Rua Esperança",
@@ -72,7 +76,9 @@
   "b8f44c54-4483-56ff-9252-01dbb12528ee": {
     "nome": "Rua 10-A",
     "fonte": "lei-3339-2018",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Área 01-A · Vila Santos Dumont",
+    "fundamento": "As leis de 2018 tratam da mesma área. O CEP 75654-268 identifica a Rua 10. O prolongamento da Rua 10 da Lei nº 4.385/2026 fica no Morro da Saudade II, em outro bairro."
   },
   "13146a8a-6a36-59b7-b60c-d15c933beefb": {
     "nome": "Praça Professor José Cândido",
@@ -163,7 +169,9 @@
   "68fee748-0e20-56bd-9783-6068395a9a93": {
     "nome": "Praça Rotary Club Cidade dos Pomares",
     "fonte": "lei-3933-2023",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Lei nº 3.933/2023 · 2ª etapa",
+    "fundamento": "O art. 2º situa a praça na quadra V, entre Jaime Vilela, A e H. O art. 3º revoga a lei de 2007, sem declarar que as duas descrições abrangem o mesmo terreno."
   },
   "b17bb701-f54d-5e27-a682-bcef64828345": {
     "nome": "Praça Antônio Rosa Ribeiro – Falcão",
@@ -299,42 +307,58 @@
   "3e73d16b-553f-5c42-9f16-3fd8bf7442af": {
     "nome": "Praça Rotary Club Cidade dos Pomares",
     "fonte": "lei-2328-2007",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Lei nº 2.328/2007 · revogada em 06/09/2023",
+    "fundamento": "Registro histórico entre as avenidas Jaime Vilela e A e as ruas 1 e 10. O art. 3º da Lei nº 3.933/2023 revogou o ato. A descrição da 2ª etapa não permite transferir o endereço."
   },
   "8f3b1350-9182-5afe-b35c-75feb87b48a9": {
     "nome": "Praça Sargento Baltazar José de Menezes",
     "fonte": "lei-3933-2023",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Lei nº 3.933/2023 · 1ª etapa",
+    "fundamento": "A praça de 2023 fica entre Jaime Vilela e as ruas 10, 01 e 12. A rotatória que recebeu o mesmo nome em 2007 passou a se chamar Praça Antônio Rosa Ribeiro – Falcão em 2013."
   },
   "6be2dd30-8bc0-522c-b9db-2e9064c39b7b": {
     "nome": "Avenida José Fernandes Machado",
     "fonte": "lei-3045-2014",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Duas redações · uma avenida",
+    "fundamento": "O art. 1º lista uma única avenida em cada redação. José Ferreira Machado e José Fernandes Machado já estão na mesma ficha. Falta o traçado."
   },
   "5c41bf07-c8c0-558a-89cb-a528c6418918": {
     "nome": "Rua Edma Ramos",
     "fonte": "lei-3045-2014",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Nome mantido em 2014",
+    "fundamento": "O nome Edma Ramos consta da alínea c de 2008 e do inciso III de 2014. Os dois atos estão na mesma ficha."
   },
   "403c57ba-de1b-5be3-963d-03f5f6ea9f7d": {
     "nome": "Rua Joaquim Beija",
     "fonte": "lei-2475-2008",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Redação de 2008 · substituída em 26/05/2014",
+    "fundamento": "A alínea a traz Joaquim Beija. O inciso I da nova redação traz Joaquim Beijo. Falta identificar a rua na planta para reunir as fichas."
   },
   "909cfb0b-e890-5f36-8f18-0f2611e6d86e": {
     "nome": "Rua Joaquim Beijo",
     "fonte": "lei-3045-2014",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Redação de 2014 · inciso I",
+    "fundamento": "A lei de 2014 substituiu o art. 1º de 2008. A grafia anterior Joaquim Beija permanece em ficha histórica separada até a identificação do trecho."
   },
   "567fad03-9944-5412-bd13-43dd122b3883": {
     "nome": "Rua Luzia Cândido M. dos Santos",
     "fonte": "lei-2475-2008",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Redação de 2008 · substituída em 26/05/2014",
+    "fundamento": "A alínea b traz Luzia Cândido M. dos Santos. O inciso II de 2014 traz Luíza Mesquita dos Santos. A ordem na lista não comprova a identidade da via."
   },
   "f595422f-03e7-5426-b602-10c49a95f2e0": {
     "nome": "Rua Luíza Mesquita dos Santos",
     "fonte": "lei-3045-2014",
-    "situacao": "investigar_local"
+    "situacao": "investigar_local",
+    "rotulo": "Redação de 2014 · inciso II",
+    "fundamento": "A redação anterior traz Luzia Cândido M. dos Santos. A mudança de prenome e sobrenome exige conferir a planta antes de reunir as fichas."
   },
   "f61a5026-920e-5902-9189-9cd725e5b6a6": {
     "nome": "Avenida Celso Arantes Cunha",

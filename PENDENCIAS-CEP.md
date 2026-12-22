@@ -53,6 +53,16 @@ Cada ficha aparece em um grupo, conforme a principal pergunta que ainda precisa 
 | C · Revisar nomes | 12 | Conferir denominações anteriores, redações sucessivas e possíveis mudanças. Comparar o traçado antes de reunir fichas. Em Espraiado, as alterações já documentadas ajudam a buscar os dois nomes de cada via. |
 | D · Falta documento | 19 | A identificação depende principalmente de planta, memorial, delimitação de área ou comprovação de cobertura da localidade. Inclui equipamentos cuja localização ainda precisa ser resolvida antes da busca postal. |
 
+### Revisão das 53 fichas por nome e por ato
+
+[Comparação por ficha e referência ao mapa](pesquisa-cartografica/revisao-53.csv) · [Consultas arquivadas dos Correios](CONFERENCIA-CEPS.md) · [Faces de quadra do IBGE de 2022](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip)
+
+Comparei os nomes atribuídos e anteriores cadastrados nos atos, incluindo referências territoriais, após uniformizar acentos, caixa, pontuação e zeros à esquerda. Cinco fichas têm coincidência com atos de outras fichas. Nas outras 48, a comparação exata ainda pode deixar passar variantes. Uma célula vazia indica ausência de correspondência nesse cruzamento. Nenhum CEP novo pôde ser atribuído.
+
+- **Vila Santos Dumont.** A [Lei nº 3.933/2023](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9a46a614cae48cc301d2aaf170583bc1.pdf) revogou a Lei nº 2.328/2007. As duas fichas da Praça Rotary Cidade dos Pomares preservam limites diferentes. Falta uma planta que compare os perímetros. A Praça Sargento Baltazar da primeira etapa também tem homônima histórica na rotatória hoje denominada Falcão.
+- **Avenida J e Rua 10.** Os limites da Lei nº 121/1973 não bastam para delimitar a avenida da Lei nº 27/1971. A referência à Rua 10 na ficha da Rua 10-A também encontra uma via de outro bairro. Só essa ficha e a da antiga Rua 02 do Jardim Santa Terezinha retornaram CEPs por nome, com nove e 22 códigos, respectivamente.
+- **Espraiado.** A [Lei nº 3.045/2014](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/75c602eb12ce5219278d99ccc07a2d5b.pdf) substituiu o art. 1º da Lei nº 2.475/2008. Joaquim Beija e Joaquim Beijo, assim como Luzia e Luíza, ocupam posições correspondentes nas duas redações. Falta a planta para identificar cada rua. Edma Ramos e a única avenida já têm uma ficha por via com as duas redações.
+
 ### A · Quais códigos investigar primeiro
 
 Começar pela **Rua Paulo de Souza**. A lei identifica a ligação do Morro da Saudade II com a Rua Alagoas. O 75650-587 corresponde ao bairro citado. Para distinguir esse trecho do 75650-562, procurar um endereço público que situe a esquina no mesmo lado do limite postal. Na **Rua FC-05**, conferir a frente do prolongamento no Setor Irinéia de Freitas antes de associar o 75652-486.

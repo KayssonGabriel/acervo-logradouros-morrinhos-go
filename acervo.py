@@ -584,6 +584,7 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
             if revisao:
                 resultado['revisao_documental'] = revisao['situacao']
                 resultado['fundamento_revisao'] = revisao.get('fundamento')
+                resultado['rotulo_revisao'] = revisao.get('rotulo')
         resultado.pop('bairro_chave')
         resultado.pop('peso')
         resultado['divergencia_postal'] = bool(resultado['divergencia_postal'])
