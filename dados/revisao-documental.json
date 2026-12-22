@@ -18,7 +18,7 @@
     "fonte": "lei-500-1983",
     "situacao": "cep_candidato",
     "rotulo": "2 CEPs para o nome da via",
-    "fundamento": "Em 2010, o IBGE registrou Minervino Quintino e formas que também citam a Avenida B no Centro. Entre Rio de Janeiro e Porto Alegre, investigar primeiro a face do Centro. Falta localizar a antiga Rua Uberlândia. CNEFE 2022. As quatro faces com Minervino Quintino ficam no Centro. A busca inclui as formas com Avenida B. O levantamento não situa a antiga Uberlândia no Jardim América. Entre Rio de Janeiro e Porto Alegre, as duas faces registram Centro. O CEP 75650-150 é o primeiro a investigar nesse intervalo. Não há prova de que a antiga Rua Uberlândia ocupasse todo esse trecho."
+    "fundamento": "Entre Rio de Janeiro e Porto Alegre, as duas faces registram Centro e medem cerca de 159 e 158 m. Uma usa Minervino Quintino e a outra inclui Avenida B. Em 2010, os 35 registros encontrados com Minervino Quintino já indicavam Centro, 18 deles com Avenida B no nome. O CEP 75650-150 é a referência da rua no Centro. A Lei nº 500/1983 substitui o nome Rua Uberlândia sem informar cruzamentos. Os registros posteriores não delimitam a rua de 1983 nem excluem o Jardim América."
   },
   "9f90f5b4-b224-5f0a-84a1-ad33b65defe8": {
     "nome": "Rua Paulo de Souza",
@@ -44,7 +44,7 @@
     "fonte": "lei-3462-2019",
     "situacao": "cep_candidato",
     "rotulo": "2 CEPs para o nome da via",
-    "fundamento": "O IBGE já registrava VC14 em Vera Cruz em 2010, antes do prolongamento. As faces entre VC-13 e Álvaro Teixeira de Camargo orientam a busca pelo lote C. Falta situar sua frente. CNEFE 2022. As quatro faces da VC-14 registram Vera Cruz. Na quadra censitária 005 do setor 0082P também constam VC-13 e Álvaro Teixeira de Camargo. Falta identificar o lote C nesse traçado. Entre VC-13 e Álvaro Teixeira de Camargo, as duas faces do setor 0082P registram Vera Cruz. Priorizar o 75656-514 ali. As chaves 0068P/045/007 e 0068P/062/004 do cadastro de endereços não aparecem na geometria consultada. Falta situar o lote C."
+    "fundamento": "Em 2010, três dos cinco registros da VC-14 em Vera Cruz já indicavam a quadra 20. Em 2022, entre Álvaro Teixeira de Camargo e VC-13, 21 registros indicam a quadra 20 e 18 indicam a 19. As faces medem cerca de 238 e 236 m. A referência à quadra C perto da avenida não identifica o lote C. O CEP 75656-514 corresponde à VC-14 em Jardim Vera Cruz. A via já existia junto à quadra 20 antes de 2019. Falta localizar a reserva de 161,67 m² para saber onde começa a continuação prevista no art. 1º."
   },
   "1c56af5f-dc6e-5c62-a863-9ade685d72be": {
     "nome": "Rua BV-1",
@@ -65,7 +65,7 @@
     "fonte": "lei-3403-2019",
     "situacao": "cep_candidato",
     "rotulo": "4 CEPs para o nome da via",
-    "fundamento": "O IBGE já registrava GA 15A em Genoveva Alves em 2010. Para situar o prolongamento de 2019, falta localizar o lote A da quadra D em relação à GA-16 e esclarecer a diferença entre o caput e o parágrafo. CNEFE 2022. Na GA-15A, as faces 064/001 e 065/003 do setor 0068P registram Vera Cruz. A face 024/004 do setor 0083P registra Genoveva Alves. As três quadras também têm registros da GA-16. Essa via, sozinha, não distingue os bairros. Entre GA-16 e Jacarandá, as duas faces registram Vera Cruz. Priorizar o 75656-483 nesse intervalo. No setor 0083P, as faces próximas citam GA-15 e GA-13 em extremos diferentes. Falta localizar o lote A da quadra D para distinguir o prolongamento."
+    "fundamento": "Em Vera Cruz, a quadra D aparece em 28 registros da GA-16 e em um da GA-15A. As faces se encontram na mesma esquina. O lado da quadra D segue da GA-16 à Jacarandá por cerca de 49 m. A face oposta registra quadra E. Em 2010, os cinco registros encontrados da GA-15A indicavam quadra Z, em Genoveva Alves. O CEP 75656-483 é a referência postal da GA-15A em Jardim Vera Cruz. O cruzamento explica como a quadra D pode confrontar as duas ruas citadas no art. 1º. Falta localizar o lote A de 375 m² para atribuir o CEP à área afetada."
   },
   "f27a1927-e7c9-5cc8-b197-d23feae12cf9": {
     "nome": "Rua América",
