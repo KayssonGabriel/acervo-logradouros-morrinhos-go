@@ -290,6 +290,20 @@ O CEP 75656-483 identifica a GA-15A no Jardim Vera Cruz. Para atribuí-lo ao pro
 
 [Lei nº 3.403/2019 assinada](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0c413cfd595811b1f55c628df73fee72.pdf) · [Índice de 2019](https://morrinhos.go.gov.br/leis-2019/) · [Transcrição municipal](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.403-Afetacao-de-Rua-Doador-Fernando-Azzi.pdf) · [Lei nº 3.155](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.155-Desafetacao.-APM-Vera-Cruz.pdf) · [Lei nº 3.391](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.391-Afeta-area-Lotes.-Vera-Cruz.pdf) · [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Correios, consulta arquivada](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/8baa151779ec6b73ec4aae5eca20ed56ca30e889/fontes/ceps/correios-2026-11-25-consolidado.csv#L668-L671)
 
+#### Fernando Azzi Teixeira e Jardim Vera Cruz
+
+A Lei nº 3.403/2019 situa o lote A da quadra D no Jardim Vera Cruz. Na quadra E, a referência a Vera Cruz vem do IBGE. Falta o ato de aprovação ou a planta original para delimitar o Desmembramento Fernando Azzi Teixeira. As buscas por “Azzi”, “Vera Cruz” e “desmembramento” no [portal de decretos](https://acessoainformacao.morrinhos.go.gov.br/cidadao/legislacao/decretos) não retornaram resultados. A origem das quadras permanece em aberto.
+
+No [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip), setor terminado em 0068P, estas faces trazem a localidade Vera Cruz. As letras são as quadras informadas nos endereços. Os números identificam a quadra censitária e a face.
+
+| Quadra | GA-15A | GA-16 | Mogno | VC-10 |
+|---|---|---|---|---|
+| D | 065/003 | 065/002 | — | — |
+| E | 064/001 | 064/002 | 064/003 | — |
+| F | — | 062/001 | — | 062/002 |
+
+A Rua Mogno ajuda a comparar as fontes. O IBGE registra a quadra E em Vera Cruz nessa rua. Os Correios listam a Mogno no Desmembramento Fernando Azzi Teixeira, no Residencial Mirante do Bosque e no Jardim Colibri. Por isso, a indicação de Vera Cruz no censo não basta para escolher entre 75656-483 e 75656-596 na GA-15A. A VC-10 também aparece nos dois bairros postais. A quadra F é uma referência para procurar a planta. [Consulta consolidada dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv)
+
 #### Limites observados nas faces de quadra de 2022
 
 O [CNEFE de Morrinhos (IBGE, 2022)](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) usa o CEP geral em todos os registros selecionados. Cada face representa um lado de quadra com endereço recenseado. O mapa detalha setor, quadra e face. A ausência de registros em um bairro não exclui a cobertura postal atual. Os números das quadras censitárias não equivalem aos das plantas de loteamento.
