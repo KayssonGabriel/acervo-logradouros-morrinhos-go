@@ -97,6 +97,21 @@ O [cadastro de 2010 do IBGE](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Endere
 | [Rua GA-15A](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) | Desmembramento Fernando Azzi Teixeira (75656-596)<br>Genoveva Alves (75656-580)<br>Jardim Vera Cruz (75656-483)<br>Residencial Mirante do Bosque (75656-602) | O IBGE já registrava GA 15A em Genoveva Alves em 2010. Para situar o prolongamento de 2019, falta localizar o lote A da quadra D em relação à GA-16 e esclarecer a diferença entre o caput e o parágrafo. |
 
 
+#### Limites observados nas faces de quadra de 2022
+
+O [CNEFE de Morrinhos (IBGE, 2022)](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) usa o CEP geral em todos os registros selecionados. Cada face representa um lado de quadra com endereço recenseado. O mapa detalha setor, quadra e face. A ausência de registros em um bairro não exclui a cobertura postal atual. Os números das quadras censitárias não equivalem aos das plantas de loteamento.
+
+| Ficha | Faces com registros | Limite da evidência |
+|---|---:|---|
+| [Rua Maestro Vicente José Vieira](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | 39 | Na Rua Maestro Vicente José Vieira, o setor 0031P registra Centro nas faces 007/004 e 008/002 e Noroeste na 009/002. A sequência dos números das quadras não define a divisa postal. |
+| [Rua Major Evaristo Frauzino](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) | 34 | Na Rua Major Evaristo Frauzino, o setor 0030P registra Noroeste e o 0020P, São Francisco. Nenhuma dessas indicações delimita a antiga São Miguel. |
+| [Rua Minervino Quintino Martins](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | 4 | As quatro faces com Minervino Quintino ficam no Centro. A busca inclui as formas com Avenida B. O levantamento não situa a antiga Uberlândia no Jardim América. |
+| [Rua Paulo de Souza](pesquisa-cartografica/trechos-em-pesquisa.html#paulo-de-souza) | 0 pelo nome da via e 11 na Alagoas | Na Rua Alagoas, o setor 0017P registra Centro na face 003/003 e Jardim JK na 004/001. Nenhuma das duas situa a esquina da Rua Paulo de Souza no Morro da Saudade. |
+| [Rua VC-14](pesquisa-cartografica/trechos-em-pesquisa.html#vc-14) | 4 | As quatro faces da VC-14 registram Vera Cruz. Na quadra censitária 005 do setor 0082P também constam VC-13 e Álvaro Teixeira de Camargo. Falta identificar o lote C nesse traçado. |
+| [Rua BV-1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) | 11 | Na BV-1, o setor 0092P registra Cordeiro na face 001/004 e Jardim Bela Vista na 004/002, sem identificar a etapa. O levantamento antecede a lei de 2025. |
+| [Rua FC-05](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) | 11 | Na FC-05, as faces 020/003 e 024/003 do setor 0024P registram Irineia Chaves. O levantamento antecede a lei de 2025 e não comprova a extensão do CEP até a BV-1. |
+| [Rua GA-15A](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) | 3 | Na GA-15A, as faces 064/001 e 065/003 do setor 0068P registram Vera Cruz. A face 024/004 do setor 0083P registra Genoveva Alves. As três quadras também têm registros da GA-16. Essa via, sozinha, não distingue os bairros. |
+
 Começar pela **Rua Paulo de Souza**. A lei identifica a ligação do Morro da Saudade II com a Rua Alagoas. O 75650-587 corresponde ao bairro citado. Para distinguir esse trecho do 75650-562, procurar um endereço público que situe a esquina no mesmo lado do limite postal. Na **Rua FC-05**, conferir a frente do prolongamento no Setor Irinéia de Freitas antes de associar o 75652-486.
 
 A comparação usou as observações da última lista integral e dos complementos em [consulta_v1](dados/base-inicial.sqlite3) e as [consultas arquivadas dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv). Para os oito nomes, as duas bases retornaram os mesmos pares de bairro e CEP. A comparação manteve o tipo da via, ignorou acentos, espaços, hífens, caixa e zeros à esquerda dos números. A tabela inclui todos os resultados por nome, mesmo em bairros distantes do trecho investigado.
