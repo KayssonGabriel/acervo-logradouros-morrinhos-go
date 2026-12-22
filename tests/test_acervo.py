@@ -57,7 +57,7 @@ class TestAcervo(unittest.TestCase):
     def test_revisao_documental_separa_sem_atribuir_cep(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             ids = set()
-            for filtro, total in [('local_documentado', 17), ('cep_candidato', 8), ('investigar_local', 53)]:
+            for filtro, total in [('local_documentado', 17), ('cep_candidato', 8), ('investigar_local', 51)]:
                 fichas = acervo.consultar(db, '', None, pendencia_cep=filtro)['resultados']
                 self.assertEqual(len(fichas), total)
                 for ficha in fichas:
@@ -421,9 +421,19 @@ class TestAcervo(unittest.TestCase):
         self.assertEqual(atual['nome_municipal_documentado'], 'Avenida José Fernandes Machado')
         self.assertIsNone(atual['cep_publicado'])
         self.assertEqual([a['numero'] for a in atual['historico_nomes']], ['2.475', '3.045'])
-        for nome in ('Rua Joaquim Beija', 'Rua Joaquim Beijo', 'Rua Luzia Cândido M. dos Santos', 'Rua Luíza Mesquita dos Santos'):
-            ficha, = self.consultar(nome, '--bairro', 'Povoado Espraiado')
-            self.assertEqual(len(ficha['historico_nomes']), 1)
+
+    def test_espraiado_redacoes_da_mesma_lista_sem_cep_inferido(self):
+        ids = set()
+        for antes, depois in [('Rua Joaquim Beija', 'Rua Joaquim Beijo'),
+                              ('Rua Luzia Cândido M. dos Santos', 'Rua Luíza Mesquita dos Santos')]:
+            for nome in (antes, depois):
+                ficha, = self.consultar(nome, '--bairro', 'Povoado Espraiado')
+                ids.add(ficha['trecho_id'])
+                self.assertEqual(ficha['nome_municipal_documentado'], depois)
+                self.assertIsNone(ficha['cep_publicado'])
+                self.assertEqual([a['numero'] for a in ficha['historico_nomes']], ['2.475', '3.045'])
+                self.assertEqual(ficha['revisao_documental'], 'investigar_local')
+        self.assertEqual(len(ids), 2)
 
     def test_renomeacao_parcial_da_perimetral_preserva_os_limites(self):
         resultados = self.consultar('Avenida Perimetral')
