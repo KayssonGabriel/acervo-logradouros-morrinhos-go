@@ -213,8 +213,8 @@
     "nome": "Parque Municipal Solar dos Buritis",
     "fonte": "lei-3554-2020",
     "situacao": "local_documentado",
-    "fundamento": "A lei e o mapa identificam o encontro da Alameda Jonas com a Rua Felicidade. A entrada e a divisão postal entre bairros continuam em aberto. A Rua Felicidade Estrela de Godoy tem 75652-710 no Cristina Park, 75652-720 no Cristina Park 2 e 75652-740 no Cordeiro II. Falta identificar o portão de acesso.",
-    "rotulo": "CEPs do entorno"
+    "fundamento": "O IBGE registrou o parque pelo nome na Rua CR-8, no Setor Cristo Redentor, com o CEP geral de 2022. Na face oposta aparece a Rua Felicidade Estrela de Godoy, citada na lei junto à Alameda Jonas. Os Correios registram 75652-162 para a CR-8 na II Etapa. O cadastro do parque não especifica a etapa nem confirma o CEP de entrega.",
+    "rotulo": "Parque identificado na face da CR-8"
   },
   "6aa13f59-d983-5309-acaf-4745b1e0e9fb": {
     "nome": "Praça Manoel de Freitas",
