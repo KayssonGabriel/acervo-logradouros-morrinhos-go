@@ -31,7 +31,7 @@
     "nome": "Avenida Eurípedes Batista de Oliveira",
     "fonte": "lei-2041-2003",
     "situacao": "investigar_local",
-    "fundamento": "Entrada e complexo do parque localizados. O perfil estadual de 2005 documenta as salas de aula e de vídeo. Identificar a sede de 2003 e o eixo entre ela e a Avenida Ângelo Aurichio, depois conferir o endereço postal. Documento municipal a consultar — projeto da sede do Parque Jatobá em 2003 e ligação com a Avenida Ângelo Aurichio."
+    "fundamento": "Entrada e complexo do parque localizados. O perfil estadual de 2005 documenta as salas de aula e de vídeo. Identificar a sede de 2003 e o eixo entre ela e a Avenida Ângelo Aurichio, depois conferir o endereço postal. O IBGE registra o complexo do Parque Ecológico na Avenida dos Trabalhadores, setor 0120P, quadra 001, face 015. Esse ponto não identifica a sede administrativa de 2003 nem a frente do acesso na Ângelo Aurichio. Documento municipal a consultar — projeto da sede do Parque Jatobá em 2003 e ligação com a Avenida Ângelo Aurichio."
   },
   "69048030-8eaf-5ce0-8770-0b2a169cbc9f": {
     "nome": "Pedro Elias Neto",
@@ -71,34 +71,34 @@
     "nome": "Rua América",
     "fonte": "lei-38-1965",
     "situacao": "investigar_local",
-    "fundamento": "Localizar as quadras A e B da planta histórica ligada à Praça Rui Barbosa para identificar a Rua América e o endereço atual. Documento municipal a consultar — planta original das quadras A e B do loteamento da Praça Rui Barbosa."
+    "fundamento": "Localizar as quadras A e B da planta histórica ligada à Praça Rui Barbosa para identificar a Rua América e o endereço atual. A tabela fiscal do Centro não identifica as quadras A e B da antiga Praça Rui Barbosa. A antiga Escola Rui Barbosa do CNEFE fica na região do Vinagre e não serve como referência urbana. Documento municipal a consultar — planta original das quadras A e B do loteamento da Praça Rui Barbosa."
   },
   "b6550bbe-3902-5bed-80f4-b1e88eccc2d7": {
     "nome": "Rua Engenheiro Ovídio S. Tannus",
     "fonte": "lei-1574-1998",
     "situacao": "investigar_local",
     "rotulo": "Rua 02 na lei de 1998",
-    "fundamento": "A consulta arquivada dos Correios traz 22 CEPs de Rua 2 em Morrinhos. Nenhum deles identifica a Rua 02 do Jardim Santa Terezinha. A Avenida 2 segue outro eixo. Documento municipal a consultar — planta de numeração da Rua 02 do Jardim Santa Terezinha."
+    "fundamento": "A consulta arquivada dos Correios traz 22 CEPs de Rua 2 em Morrinhos. Nenhum deles identifica a Rua 02 do Jardim Santa Terezinha. A Avenida 2 segue outro eixo. O cadastro fiscal de 2005 agrupa as vias do Jardim Santa Terezinha. Em 2013, as ruas 1, 3, 7 e 8 aparecem em separado. A Rua 02 não é individualizada. Não há base para transferir o CEP da Avenida 2. Documento municipal a consultar — planta de numeração da Rua 02 do Jardim Santa Terezinha."
   },
   "fd3e2599-7831-5e1c-8719-14c4ff9773dc": {
     "nome": "Avenida Dr. Alfredo Lopes de Morais",
     "fonte": "lei-27-1971",
     "situacao": "investigar_local",
     "rotulo": "Avenida J na lei de 1971",
-    "fundamento": "A Lei nº 121/1973 também cita Avenida J, com limites entre o DERGO e a Vila Bela. A revogação dessa denominação em 1984 não delimita o alcance da Lei nº 27/1971. Documento municipal a consultar — planta histórica da Avenida J entre o DERGO e a Vila Bela."
+    "fundamento": "A Lei nº 121/1973 também cita Avenida J, com limites entre o DERGO e a Vila Bela. A revogação dessa denominação em 1984 não delimita o alcance da Lei nº 27/1971. O código fiscal 007 reúne os logradouros do Setor Oeste. Nem a tabela nem o edital de regularização consultado delimitam a Avenida J entre DERGO e Vila Bela. Documento municipal a consultar — planta histórica da Avenida J entre o DERGO e a Vila Bela."
   },
   "04822f5b-a909-5dac-bf04-b1796b8db0f6": {
     "nome": "Rua Esperança",
     "fonte": "lei-1939-2002",
     "situacao": "investigar_local",
-    "fundamento": "Rua X localizada, CEP 75650-204. Localizar a confrontação da antiga chácara para saber de onde sai a Rua Esperança e pesquisar CEP próprio. No setor 0020P, de oeste para leste, a Rua X tem cinco registros entre a Rua 25 e o ramal B, treze entre os ramais B e A e cinco entre o ramal A e Vicente José Vieira. Os 23 registros do CNEFE identificam a Rua X. Nenhum identifica a saída da Rua Esperança. Faces do IBGE. Documento municipal a consultar — cadastro da antiga Chácara do Negrinho Carneiro junto à Rua X."
+    "fundamento": "Rua X localizada, CEP 75650-204. Localizar a confrontação da antiga chácara para saber de onde sai a Rua Esperança e pesquisar CEP próprio. No setor 0020P, de oeste para leste, a Rua X tem cinco registros entre a Rua 25 e o ramal B, treze entre os ramais B e A e cinco entre o ramal A e Vicente José Vieira. Os 23 registros do CNEFE identificam a Rua X. Nenhum identifica a saída da Rua Esperança. Faces do IBGE. A decisão de regularização de São Francisco de Assis não identifica a antiga chácara junto à Rua X. O nome do setor não basta para delimitar a Rua Esperança. Documento municipal a consultar — cadastro da antiga Chácara do Negrinho Carneiro junto à Rua X."
   },
   "b8f44c54-4483-56ff-9252-01dbb12528ee": {
     "nome": "Rua 10-A",
     "fonte": "lei-3339-2018",
     "situacao": "investigar_local",
     "rotulo": "Área 01-A · Vila Santos Dumont",
-    "fundamento": "As leis de 2018 tratam da mesma área. O CEP 75654-268 identifica a Rua 10. O prolongamento da Rua 10 da Lei nº 4.385/2026 fica no Morro da Saudade II, em outro bairro. Documento municipal a consultar — memorial da área 01-A da quadra que recebeu o prolongamento."
+    "fundamento": "As leis de 2018 tratam da mesma área. O CEP 75654-268 identifica a Rua 10. O prolongamento da Rua 10 da Lei nº 4.385/2026 fica no Morro da Saudade II, em outro bairro. O projeto do posto municipal identifica a quadra 19, na esquina da Coronel Fernando Barbosa com Jaime Vilela. Não identifica a área 01-A de 1.164,45 m² da Rua 10-A. Documento municipal a consultar — memorial da área 01-A da quadra que recebeu o prolongamento."
   },
   "13146a8a-6a36-59b7-b60c-d15c933beefb": {
     "nome": "Praça Professor José Cândido",
@@ -215,7 +215,7 @@
     "nome": "Praça Lucicílio Frauzino Pereira",
     "fonte": "lei-2463-2008",
     "situacao": "investigar_local",
-    "fundamento": "Localizar a área implantada da praça prevista para a Catraca e consultar eventual CEP próprio. Documento municipal a consultar — termo de implantação da praça prevista na Serrinha."
+    "fundamento": "Localizar a área implantada da praça prevista para a Catraca e consultar eventual CEP próprio. A tabela fiscal distingue Jardim Romano (003) e Genoveva Alves (009). Não identifica a divisa física nem a área da praça da Serrinha. Documento municipal a consultar — termo de implantação da praça prevista na Serrinha."
   },
   "1e610724-39fa-563f-8299-e101799c78ce": {
     "nome": "Praça Léo Clube de Morrinhos",
@@ -287,7 +287,7 @@
     "nome": "Praça Mauro Mendonça",
     "fonte": "lei-2507-2009",
     "situacao": "investigar_local",
-    "fundamento": "Na quadra 013 do setor 0083P, o IBGE identifica a face 002 como Praça 03. Ela vai da GA-9 à GA-8. A GA-1 fecha o contorno a noroeste. Falta confirmar o uso do nome Mauro Mendonça nessa área e eventual CEP próprio. A face da GA-8 liga a Praça 03 à GA-1. A identificação da Praça 03 como Mauro Mendonça ainda depende de fonte municipal. Documento municipal a consultar — cadastro que relacione a Praça 03 de Genoveva Alves ao homenageado."
+    "fundamento": "Na quadra 013 do setor 0083P, o IBGE identifica a face 002 como Praça 03. Ela vai da GA-9 à GA-8. A GA-1 fecha o contorno a noroeste. Falta confirmar o uso do nome Mauro Mendonça nessa área e eventual CEP próprio. A face da GA-8 liga a Praça 03 à GA-1. A identificação da Praça 03 como Mauro Mendonça ainda depende de fonte municipal. A tabela fiscal de Genoveva Alves reúne todos os logradouros no código 009. A numeração fiscal não comprova que a Praça 03 do IBGE seja a Praça Mauro Mendonça. Documento municipal a consultar — cadastro que relacione a Praça 03 de Genoveva Alves ao homenageado."
   },
   "ca0f26e3-bb64-5c69-b8f6-81c20e03ec70": {
     "nome": "Praça Walter de Aquino",
@@ -309,7 +309,7 @@
     "fonte": "lei-3933-2023",
     "situacao": "investigar_local",
     "rotulo": "Lei nº 3.933/2023 · 2ª etapa",
-    "fundamento": "O art. 2º situa a praça na quadra V, entre Jaime Vilela, A e H. O art. 3º revoga a lei de 2007, sem declarar que as duas descrições abrangem o mesmo terreno. Documento municipal a consultar — planta da quadra V da segunda etapa e limites anteriores."
+    "fundamento": "O art. 2º situa a praça na quadra V, entre Jaime Vilela, A e H. O art. 3º revoga a lei de 2007, sem declarar que as duas descrições abrangem o mesmo terreno. O posto de saúde na Jaime Vilela tem endereço na quadra 19. Não serve para localizar a quadra V da segunda etapa nem para equiparar a praça de 2023 à de 2007. Documento municipal a consultar — planta da quadra V da segunda etapa e limites anteriores."
   },
   "b17bb701-f54d-5e27-a682-bcef64828345": {
     "nome": "Praça Antônio Rosa Ribeiro – Falcão",
@@ -371,7 +371,7 @@
     "nome": "Praça Manoel de Freitas",
     "fonte": "lei-2478-2008",
     "situacao": "investigar_local",
-    "fundamento": "Nas quadras censitárias 003 e 004 do setor 0062P e 001 do setor 0096P, a CR-02 e a CR-05 ocupam faces opostas. A planta de 2008 ainda é necessária para localizar o encontro citado na lei e verificar o CEP da praça. Documento municipal a consultar — planta de 2008 com a confluência das ruas CR-02 e CR-05."
+    "fundamento": "Nas quadras censitárias 003 e 004 do setor 0062P e 001 do setor 0096P, a CR-02 e a CR-05 ocupam faces opostas. A planta de 2008 ainda é necessária para localizar o encontro citado na lei e verificar o CEP da praça. O memorial de meio-fio de 2020 descreve a Rua 2 entre a Rua 1 e a Francisco Vinuto Alves em lotes doados. Não identifica essa via como CR-02 nem demonstra o encontro com a CR-05. Documento municipal a consultar — planta de 2008 com a confluência das ruas CR-02 e CR-05."
   },
   "df66cd73-f3de-54d3-97fe-efd6e6c9a515": {
     "nome": "Praça Joana Darc dos Santos Silva",
@@ -443,7 +443,7 @@
     "nome": "Praça Hygor Romano",
     "fonte": "lei-3291-2017",
     "situacao": "investigar_local",
-    "fundamento": "A lei situa a praça na Rua 02. A Avenida 2, que tem registros postais, segue outro eixo no IBGE. Falta identificar a área específica e eventual CEP próprio. Publicação em 01/12/2017. Documento municipal a consultar — cadastro da área destinada à praça na Rua 02."
+    "fundamento": "A lei situa a praça na Rua 02. A Avenida 2, que tem registros postais, segue outro eixo no IBGE. Falta identificar a área específica e eventual CEP próprio. Publicação em 01/12/2017. A Rua 02 mencionada na lei da praça também aparece na lei de Ovídio S. Tannus. A planta de valores não distingue a Rua 02. Os registros do IBGE não delimitam o terreno da praça nos dois ramos. Documento municipal a consultar — cadastro da área destinada à praça na Rua 02."
   },
   "108a55a0-3f33-53c4-b217-1d6f52fec5da": {
     "nome": "Quadra Poliesportiva Rosália Ribeiro da Silva",
@@ -463,7 +463,7 @@
     "nome": "Praça de Heloísa Ferreira Mendes Silva",
     "fonte": "lei-3946-2023",
     "situacao": "investigar_local",
-    "fundamento": "A travessa identificada pelo IBGE como Joaquim Critério liga a Rua 2 à Rua 1. Na esquina da lei, as faces 004 e 005 da quadra 006 e as faces 001 e 002 da quadra 007 formam dois cantos distintos no setor 0015P. Falta identificar o terreno da praça e seu endereço postal. Documento municipal a consultar — memorial da esquina com Joaquim Quitério que distinga os dois terrenos."
+    "fundamento": "A travessa identificada pelo IBGE como Joaquim Critério liga a Rua 2 à Rua 1. Na esquina da lei, as faces 004 e 005 da quadra 006 e as faces 001 e 002 da quadra 007 formam dois cantos distintos no setor 0015P. Falta identificar o terreno da praça e seu endereço postal. O código fiscal 033 agrupa Morro I, Morro II e Sol Nascente. Não distingue as duas esquinas candidatas na Rua 02 junto à Joaquim Quitério. Documento municipal a consultar — memorial da esquina com Joaquim Quitério que distinga os dois terrenos."
   },
   "fe812c94-2d12-5ac7-b9e8-164a001f5160": {
     "nome": "Praça Benedito Ferreira dos Santos",
@@ -493,7 +493,7 @@
     "nome": "Praça Manoel Agostinho Vieira",
     "fonte": "lei-1712-1999",
     "situacao": "investigar_local",
-    "fundamento": "O art. 1º identifica o homenageado como Sr. Neca, apelido pesquisável na ficha. A área verde junto à Rua X aparece separada da quadra esportiva nos mapas. Falta confirmar se o terreno candidato corresponde à praça da lei e se tem CEP próprio. Documento municipal a consultar — termo de destinação da área verde junto à Rua X."
+    "fundamento": "O art. 1º identifica o homenageado como Sr. Neca, apelido pesquisável na ficha. A área verde junto à Rua X aparece separada da quadra esportiva nos mapas. Falta confirmar se o terreno candidato corresponde à praça da lei e se tem CEP próprio. A tabela fiscal separa Setor Noroeste (008) de Vila Noroeste (017). A regularização inclui o setor, mas não identifica a área verde junto à Rua X como Praça Manoel Agostinho Vieira. Documento municipal a consultar — termo de destinação da área verde junto à Rua X."
   },
   "38a9f8e2-6da8-5682-9076-98e1142699d1": {
     "nome": "Praça de Esportes José Divino da Silva",
@@ -532,7 +532,7 @@
     "nome": "Praça Jair Luiz Ferreira",
     "fonte": "lei-1402-1996",
     "situacao": "investigar_local",
-    "fundamento": "As duas avenidas da lei margeiam tanto a quadra 010 quanto a 011. A Rua Melanias Vieira de Melo fecha a quadra 010. A 011 é triangular. As faces opostas 010-002 e 011-003 trazem Praça 03. O 75650-060 consta na ficha da Praça III. Falta demonstrar onde ficava a Praça A antes de atribuir um CEP à Praça Jair Luiz Ferreira. Documento municipal a consultar — planta antiga da Praça A entre a Gumercindo Otero e a Saturnino Azeredo."
+    "fundamento": "As duas avenidas da lei margeiam tanto a quadra 010 quanto a 011. A Rua Melanias Vieira de Melo fecha a quadra 010. A 011 é triangular. As faces opostas 010-002 e 011-003 trazem Praça 03. O 75650-060 consta na ficha da Praça III. Falta demonstrar onde ficava a Praça A antes de atribuir um CEP à Praça Jair Luiz Ferreira. A tabela do Setor Oeste não discrimina as praças. O edital consultado não liga a antiga Praça A à Praça III. As duas quadras junto às avenidas permanecem candidatas. Documento municipal a consultar — planta antiga da Praça A entre a Gumercindo Otero e a Saturnino Azeredo."
   },
   "30db089d-b72a-56b7-9c7d-95a97c7542a3": {
     "nome": "Praça do Trabalhador",
@@ -637,26 +637,26 @@
     "nome": "Praça Dejanira Maria de Jesus",
     "fonte": "lei-4077-2024",
     "situacao": "investigar_local",
-    "fundamento": "A planta municipal situa a Rua 19 entre as quadras 3 e 4. A Rua 20 separa esse cruzamento do encontro entre as ruas 13 e 02. Os CEPs 75650-362 e 75650-370 identificam as ruas 13 e 19 na Vila Nova III. O terreno e o CEP próprio da praça seguem em aberto. Documento municipal a consultar — planta que explique a posição da Rua 19 em relação às ruas 13 e 02."
+    "fundamento": "A planta municipal situa a Rua 19 entre as quadras 3 e 4. A Rua 20 separa esse cruzamento do encontro entre as ruas 13 e 02. Os CEPs 75650-362 e 75650-370 identificam as ruas 13 e 19 na Vila Nova III. O terreno e o CEP próprio da praça seguem em aberto. O edital do muro cita a Rua 13, quadra 05, Vila Nova. A coordenada impressa fica perto da Rua 25 do Jardim Santa Fé, a cerca de 1,9 km do registro mais próximo da Rua 13 nos setores 0074P e 0105P. Não usei esse ponto para localizar a praça da Vila Nova III. Documento municipal a consultar — planta que explique a posição da Rua 19 em relação às ruas 13 e 02."
   },
   "ff3562e3-1ed5-5301-a446-db20eb8cb6b9": {
     "nome": "Praça Abel Hanum",
     "fonte": "lei-1301-1994",
     "situacao": "investigar_local",
-    "fundamento": "A oeste da Rua 1, as faces 005-002 e 006-004 da Rua 15 chegam ao cruzamento. A leste, o IBGE registra Antenor Nunes nas faces 016-005 e 017-002 e volta a usar Rua 15 nas faces 016-004 e 017-003. Falta identificar qual área ajardinada recebeu o nome da lei e se há CEP próprio. Documento municipal a consultar — planta da área ajardinada na confluência das ruas 1 e 15."
+    "fundamento": "A oeste da Rua 1, as faces 005-002 e 006-004 da Rua 15 chegam ao cruzamento. A leste, o IBGE registra Antenor Nunes nas faces 016-005 e 017-002 e volta a usar Rua 15 nas faces 016-004 e 017-003. Falta identificar qual área ajardinada recebeu o nome da lei e se há CEP próprio. A tabela fiscal de Vila Nunes destaca a Avenida B e agrupa as demais vias. Não distingue as áreas ajardinadas junto às ruas 1 e 15. Documento municipal a consultar — planta da área ajardinada na confluência das ruas 1 e 15."
   },
   "4ca5a9cc-8f5f-599e-a1bd-1dc82869560f": {
     "nome": "Praça Pública",
     "fonte": "lei-3340-2018",
     "situacao": "investigar_local",
-    "fundamento": "Localizar a área pública de 2.351,75 m² na planta da quadra 22-B e distinguir do outro imóvel citado como 01-B. Verificar CEP próprio da praça. Documento municipal a consultar — memorial da área 01-B de 2.351,75 m² da quadra 22-B."
+    "fundamento": "Localizar a área pública de 2.351,75 m² na planta da quadra 22-B e distinguir do outro imóvel citado como 01-B. Verificar CEP próprio da praça. A Vila Santos Dumont aparece agrupada no código fiscal 013. O projeto do posto é da quadra 19 e não delimita a área 01-B de 2.351,75 m² da quadra 22-B. Documento municipal a consultar — memorial da área 01-B de 2.351,75 m² da quadra 22-B."
   },
   "3e73d16b-553f-5c42-9f16-3fd8bf7442af": {
     "nome": "Praça Rotary Club Cidade dos Pomares",
     "fonte": "lei-2328-2007",
     "situacao": "investigar_local",
     "rotulo": "Lei nº 2.328/2007 · revogada em 06/09/2023",
-    "fundamento": "Registro histórico entre as avenidas Jaime Vilela e A e as ruas 1 e 10. O art. 3º da Lei nº 3.933/2023 revogou o ato. A descrição da 2ª etapa não permite transferir o endereço. Documento municipal a consultar — planta de 2007 com as ruas 1 e 10 e as avenidas Jaime Vilela e A."
+    "fundamento": "Registro histórico entre as avenidas Jaime Vilela e A e as ruas 1 e 10. O art. 3º da Lei nº 3.933/2023 revogou o ato. A descrição da 2ª etapa não permite transferir o endereço. O endereço do posto na Jaime Vilela não reproduz o perímetro da praça de 2007. A tabela fiscal também não separa as etapas. Mantido o registro histórico revogado. Documento municipal a consultar — planta de 2007 com as ruas 1 e 10 e as avenidas Jaime Vilela e A."
   },
   "8f3b1350-9182-5afe-b35c-75feb87b48a9": {
     "nome": "Praça Sargento Baltazar José de Menezes",
@@ -670,90 +670,90 @@
     "fonte": "lei-3045-2014",
     "situacao": "investigar_local",
     "rotulo": "Duas redações · uma avenida",
-    "fundamento": "O art. 1º lista uma única avenida em cada redação. José Ferreira Machado e José Fernandes Machado já estão na mesma ficha. Falta o traçado. Documento municipal a consultar — planta do Espraiado com a única avenida das duas redações."
+    "fundamento": "O art. 1º lista uma única avenida em cada redação. José Ferreira Machado e José Fernandes Machado já estão na mesma ficha. Falta o traçado. A única avenida mudou de José Ferreira Machado para José Fernandes Machado. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta do Espraiado com a única avenida das duas redações."
   },
   "5c41bf07-c8c0-558a-89cb-a528c6418918": {
     "nome": "Rua Edma Ramos",
     "fonte": "lei-3045-2014",
     "situacao": "investigar_local",
     "rotulo": "Nome mantido em 2014",
-    "fundamento": "O nome Edma Ramos consta da alínea c de 2008 e do inciso III de 2014. Os dois atos estão na mesma ficha. Documento municipal a consultar — planta da Rua Edma Ramos no Espraiado."
+    "fundamento": "O nome Edma Ramos consta da alínea c de 2008 e do inciso III de 2014. Os dois atos estão na mesma ficha. Edma Ramos permanece nas duas redações. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta da Rua Edma Ramos no Espraiado."
   },
   "403c57ba-de1b-5be3-963d-03f5f6ea9f7d": {
     "nome": "Rua Joaquim Beija",
     "fonte": "lei-2475-2008",
     "situacao": "investigar_local",
     "rotulo": "Redação de 2008 · substituída em 26/05/2014",
-    "fundamento": "A alínea a traz Joaquim Beija. O inciso I da nova redação traz Joaquim Beijo. Falta identificar a rua na planta para reunir as fichas. Documento municipal a consultar — planta comparando a alínea a de 2008 ao inciso I de 2014."
+    "fundamento": "A alínea a traz Joaquim Beija. O inciso I da nova redação traz Joaquim Beijo. Falta identificar a rua na planta para reunir as fichas. A grafia Beija é da redação de 2008. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta comparando a alínea a de 2008 ao inciso I de 2014."
   },
   "909cfb0b-e890-5f36-8f18-0f2611e6d86e": {
     "nome": "Rua Joaquim Beijo",
     "fonte": "lei-3045-2014",
     "situacao": "investigar_local",
     "rotulo": "Redação de 2014 · inciso I",
-    "fundamento": "A lei de 2014 substituiu o art. 1º de 2008. A grafia anterior Joaquim Beija permanece em ficha histórica separada até a identificação do trecho. Documento municipal a consultar — planta comparando o inciso I de 2014 à alínea a de 2008."
+    "fundamento": "A lei de 2014 substituiu o art. 1º de 2008. A grafia anterior Joaquim Beija permanece em ficha histórica separada até a identificação do trecho. A grafia Beijo é da redação de 2014. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta comparando o inciso I de 2014 à alínea a de 2008."
   },
   "567fad03-9944-5412-bd13-43dd122b3883": {
     "nome": "Rua Luzia Cândido M. dos Santos",
     "fonte": "lei-2475-2008",
     "situacao": "investigar_local",
     "rotulo": "Redação de 2008 · substituída em 26/05/2014",
-    "fundamento": "A alínea b traz Luzia Cândido M. dos Santos. O inciso II de 2014 traz Luíza Mesquita dos Santos. A ordem na lista não comprova a identidade da via. Documento municipal a consultar — planta comparando a alínea b de 2008 ao inciso II de 2014."
+    "fundamento": "A alínea b traz Luzia Cândido M. dos Santos. O inciso II de 2014 traz Luíza Mesquita dos Santos. A ordem na lista não comprova a identidade da via. Luzia Cândido M. dos Santos consta na redação de 2008. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta comparando a alínea b de 2008 ao inciso II de 2014."
   },
   "f595422f-03e7-5426-b602-10c49a95f2e0": {
     "nome": "Rua Luíza Mesquita dos Santos",
     "fonte": "lei-3045-2014",
     "situacao": "investigar_local",
     "rotulo": "Redação de 2014 · inciso II",
-    "fundamento": "A redação anterior traz Luzia Cândido M. dos Santos. A mudança de prenome e sobrenome exige conferir a planta antes de reunir as fichas. Documento municipal a consultar — planta comparando o inciso II de 2014 à alínea b de 2008."
+    "fundamento": "A redação anterior traz Luzia Cândido M. dos Santos. A mudança de prenome e sobrenome exige conferir a planta antes de reunir as fichas. Luíza Mesquita dos Santos consta na redação de 2014. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta comparando o inciso II de 2014 à alínea b de 2008."
   },
   "f61a5026-920e-5902-9189-9cd725e5b6a6": {
     "nome": "Avenida Celso Arantes Cunha",
     "fonte": "lei-2474-2008",
     "situacao": "investigar_local",
-    "fundamento": "O 75659-100 atende a localidade inteira. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Avenida Celso Arantes Cunha."
+    "fundamento": "O 75659-100 atende a localidade inteira. O IBGE distingue Avenida Central e Avenida Federal. A existência de duas avenidas na lei não define qual é Celso Arantes Cunha. A decisão de regularização inclui Rancho Alegre sem individualizar essa via. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Avenida Celso Arantes Cunha."
   },
   "35875dee-c898-5b1e-9423-c651a9b0ecea": {
     "nome": "Avenida Sebastião Cândido Castilho",
     "fonte": "lei-2474-2008",
     "situacao": "investigar_local",
-    "fundamento": "Um cadastro comercial histórico usa Rua 1 e o nome abreviado da avenida no mesmo endereço, perto da BR-153. O IBGE registra três faces com o nome Rua Um. O 75659-100 é da localidade. Falta delimitar a avenida e verificar se tem CEP próprio. Verificar a quadra 06 na planta de regularização. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Avenida Sebastião Cândido Castilho."
+    "fundamento": "Um cadastro comercial histórico usa Rua 1 e o nome abreviado da avenida no mesmo endereço, perto da BR-153. O IBGE registra três faces com o nome Rua Um. O 75659-100 é da localidade. Falta delimitar a avenida e verificar se tem CEP próprio. Verificar a quadra 06 na planta de regularização. A Rua Um aparece em três faces. A referência comercial abreviada não permite estender o nome da avenida às três. A decisão de regularização inclui Rancho Alegre sem individualizar essa via. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Avenida Sebastião Cândido Castilho."
   },
   "d6bef2e3-9b65-57ef-86e7-23431e7c5d62": {
     "nome": "Rua Deusdete Damacena",
     "fonte": "lei-2474-2008",
     "situacao": "investigar_local",
-    "fundamento": "Escola homônima localizada. Verificar se a Rua C ou Rua 5 dos registros do IBGE é a rua da lei e se há código próprio. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua Deusdete Damacena."
+    "fundamento": "Escola homônima localizada. Verificar se a Rua C ou Rua 5 dos registros do IBGE é a rua da lei e se há código próprio. A escola homônima está na Rua C, face 014/006. O nome do prédio não determina o da rua. A decisão de regularização inclui Rancho Alegre sem individualizar essa via. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua Deusdete Damacena."
   },
   "c11e7a6c-a3f1-5473-9d57-a993657a5655": {
     "nome": "Rua José Jerônimo Sobrinho",
     "fonte": "lei-2474-2008",
     "situacao": "investigar_local",
-    "fundamento": "O 75659-100 atende a localidade inteira. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua José Jerônimo Sobrinho."
+    "fundamento": "O 75659-100 atende a localidade inteira. A Rua C e as ruas Um, 3 e 7 aparecem no cadastro censitário. Não há correspondência documentada com Rua José Jerônimo Sobrinho. A decisão de regularização inclui Rancho Alegre sem individualizar essa via. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua José Jerônimo Sobrinho."
   },
   "c52f4a6f-0fe9-5148-99ec-2aa39435fabb": {
     "nome": "Rua João Tassara",
     "fonte": "lei-2474-2008",
     "situacao": "investigar_local",
-    "fundamento": "O 75659-100 atende a localidade inteira. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua João Tassara."
+    "fundamento": "O 75659-100 atende a localidade inteira. A Rua C e as ruas Um, 3 e 7 aparecem no cadastro censitário. Não há correspondência documentada com Rua João Tassara. A decisão de regularização inclui Rancho Alegre sem individualizar essa via. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua João Tassara."
   },
   "af06829f-6067-5414-b44d-03cb9ba754fe": {
     "nome": "Rua Maria Francisca",
     "fonte": "lei-2474-2008",
     "situacao": "investigar_local",
-    "fundamento": "O 75659-100 atende a localidade inteira. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua Maria Francisca."
+    "fundamento": "O 75659-100 atende a localidade inteira. A Rua C e as ruas Um, 3 e 7 aparecem no cadastro censitário. Não há correspondência documentada com Rua Maria Francisca. A decisão de regularização inclui Rancho Alegre sem individualizar essa via. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua Maria Francisca."
   },
   "cc6977cd-f5d9-5e73-873d-0a70869516cc": {
     "nome": "Rua Padre João Batista Irias dos Santos",
     "fonte": "lei-2474-2008",
     "situacao": "investigar_local",
-    "fundamento": "O 75659-100 atende a localidade inteira. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua Padre João Batista Irias dos Santos."
+    "fundamento": "O 75659-100 atende a localidade inteira. A Rua C e as ruas Um, 3 e 7 aparecem no cadastro censitário. Não há correspondência documentada com Rua Padre João Batista Irias dos Santos. A decisão de regularização inclui Rancho Alegre sem individualizar essa via. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua Padre João Batista Irias dos Santos."
   },
   "2eac9a48-f634-5e92-8e4f-853d91094f8a": {
     "nome": "Rua Vicente Júlio Peixoto",
     "fonte": "lei-2474-2008",
     "situacao": "investigar_local",
-    "fundamento": "O 75659-100 atende a localidade inteira. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua Vicente Júlio Peixoto."
+    "fundamento": "O 75659-100 atende a localidade inteira. A Rua C e as ruas Um, 3 e 7 aparecem no cadastro censitário. Não há correspondência documentada com Rua Vicente Júlio Peixoto. A decisão de regularização inclui Rancho Alegre sem individualizar essa via. Documento municipal a consultar — planta de Rancho Alegre com o traçado da Rua Vicente Júlio Peixoto."
   },
   "44d4954c-be22-5b2c-88c6-709f219c1f30": {
     "nome": "Praça Delfino Marcelino de Paula",
