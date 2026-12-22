@@ -213,8 +213,8 @@
     "nome": "Parque Municipal Solar dos Buritis",
     "fonte": "lei-3554-2020",
     "situacao": "local_documentado",
-    "fundamento": "O IBGE registrou o parque pelo nome na Rua CR-8, no Setor Cristo Redentor, com o CEP geral de 2022. Na face oposta aparece a Rua Felicidade Estrela de Godoy, citada na lei junto à Alameda Jonas. Os Correios registram 75652-162 para a CR-8 na II Etapa. O cadastro do parque não especifica a etapa nem confirma o CEP de entrega.",
-    "rotulo": "Parque identificado na face da CR-8"
+    "fundamento": "Em abril de 2024, o Street View mostrou uma passagem do estacionamento para a pista junto ao parquinho e identificou a via como Rua Felicidade Estrela de Godoy. A planta municipal de 2025 indica CR-8 do lado do parque e Felicidade na margem oposta. O IBGE registrou o parque na CR-8, no Cristo Redentor, sem especificar a etapa. O CEP 75652-162 da CR-8 na II Etapa permanece sem confirmação para entrega no parque.",
+    "rotulo": "Acesso de pedestres pelo estacionamento"
   },
   "6aa13f59-d983-5309-acaf-4745b1e0e9fb": {
     "nome": "Praça Manoel de Freitas",
