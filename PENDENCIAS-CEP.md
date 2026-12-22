@@ -278,6 +278,18 @@ O CEP 75656-514 corresponde à VC-14 em Jardim Vera Cruz. A via já existia junt
 
 O CEP 75650-150 é a referência da rua no Centro. A Lei nº 500/1983 substitui o nome Rua Uberlândia sem informar cruzamentos. Os registros posteriores não delimitam a rua de 1983 nem excluem o Jardim América. [Lei nº 500/1983](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/e4c58dbbe008a53274a39402dc3ca5e397a7efbe/fontes/leis/lei-500-1983.pdf) · [Correios, consulta arquivada](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/e4c58dbbe008a53274a39402dc3ca5e397a7efbe/fontes/ceps/correios-2026-11-25-consolidado.csv#L829)
 
+#### Traçado anterior às leis de 2019
+
+O [mapa e o descritivo do IBGE de 2010](<https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip>) estão na pasta MSU/521380605000033/A3 do arquivo de Morrinhos. O perímetro do setor segue a VC-13, a VC-10 e a GA-16 até a Avenida Antônio Tito. A linha amarela indica o limite censitário. O mapa não delimita CEPs nem lotes.
+
+**[Rua GA-15A](pesquisa-cartografica/ga-15a-ibge-2010.png)**. Em 2010, o IBGE já desenhava a GA-15A da confluência da GA-13 com a GA-15 até a GA-16. A folha termina o traçado da via na GA-16 e não identifica o lote A do outro lado. O cruzamento, por si só, não localiza a reserva de 375 m².
+
+**[Rua VC-14](pesquisa-cartografica/vc-14-ibge-2010.png)**. Em 2010, o IBGE já desenhava toda a ligação entre a Avenida Álvaro Teixeira de Camargo e a VC-13, entre as ruas VC-12 e VC-15. Esse trecho já existia antes da Lei nº 3.462/2019. A folha não indica em qual extremidade fica o lote C de 161,67 m².
+
+A [Planta de Valores de 2013](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf) agrupa todos os logradouros do Jardim Vera Cruz no item 022, sem discriminar quadras. Nas buscas em jornais digitalizados e editais indexados por Fernando Azzi Teixeira, desmembramento, GA-15A e GA-16, não localizamos a aprovação nem a planta. A pesquisa por VC-14 e lote C também não revelou o memorial. A cobertura dos arquivos digitais é parcial.
+
+SHA-256 da folha cartográfica de 2010, página única de Morrinhos (GO) — `69c7eb2929a13bb94117a565d82d16bcc198f4ad079f000d21f8f534c22c2447`.
+
 #### GA-15A · Busca pelo lote A da quadra D
 
 [Confronto das faces no mapa](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) · Setor 0068P do IBGE. Em verde, a face 065/003. Em laranja, a 064/001. As letras D e E vêm dos complementos de endereço na GA-15A. Os contornos representam quadras censitárias e não delimitam lotes.
