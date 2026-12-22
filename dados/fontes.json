@@ -351,13 +351,21 @@
     },
     {
       "id": "lei-2478-2008",
-      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1483", "arquivo": "fontes/leis/lei-2478-2008.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1483",
+      "arquivo": "fontes/leis/lei-2478-2008.pdf",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d6e31e0755b12cd80792902b988fba7f.pdf",
       "pdf_prefeitura_assinado": true,
-      "referencia": "2008-12-12", "numero": "2.478", "artigo": "1º", "pagina": 1,
-      "bairro": "Setor Cristo Redentor", "anterior": null, "atribuido": "Praça Manoel de Freitas",
+      "referencia": "2008-12-12",
+      "numero": "2.478",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "Setor Cristo Redentor",
+      "anterior": null,
+      "atribuido": "Praça Manoel de Freitas",
       "trecho": "Confluência das ruas CR-02 e CR-05",
-      "nota": "O cabeçalho do ato indica 12/12/2008 e o fecho indica 15/12/2008. A certidão no PDF está sem data. CEP da praça a confirmar."
+      "nota": "O cabeçalho indica 12/12/2008. O fecho e a certidão de publicação no placar municipal registram 15/12/2008. As ruas CR-02 e CR-05 aparecem paralelas nas quadras examinadas no mapa do IBGE de 2022. Falta localizar a confluência indicada na lei.",
+      "data_publicacao": "2008-12-15",
+      "vigencia_desde": "2008-12-15"
     },
     {
       "id": "lei-1448-1996",
@@ -393,12 +401,21 @@
     },
     {
       "id": "lei-1939-2002",
-      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1897", "arquivo": "fontes/leis/lei-1939-2002.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1897",
+      "arquivo": "fontes/leis/lei-1939-2002.pdf",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f678afba341aa1edae1afb3b4ff4d7a9.pdf",
       "pdf_prefeitura_assinado": true,
-      "referencia": "2002-11-20", "numero": "1.939", "artigo": "1º", "pagina": 1,
-      "bairro": "São Francisco de Assis", "anterior": null, "atribuido": "Rua Esperança",
-      "trecho": "Via então recém-criada, junto à Chácara do Negrinho Carneiro e iniciada na confluência da Rua X"
+      "referencia": "2002-11-20",
+      "numero": "1.939",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "São Francisco de Assis",
+      "anterior": null,
+      "atribuido": "Rua Esperança",
+      "trecho": "Via então recém-criada, junto à Chácara do Negrinho Carneiro e iniciada na confluência da Rua X",
+      "data_publicacao": "2002-11-20",
+      "vigencia_desde": "2002-11-20",
+      "nota": "A Rua X indica o início da Rua Esperança. O CEP da Rua X não comprova o da via que parte dela."
     },
     {
       "id": "lei-2295-2007",
@@ -465,7 +482,8 @@
       "bairro": "Povoado Rancho Alegre",
       "anterior": null,
       "atribuido": "Rua João Tassara",
-      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar."
+      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar.",
+      "nota_ato": "O protótipo citado na lei não acompanha o PDF da Prefeitura. A consulta dos Correios identifica o povoado de Rancho Alegre sem discriminar as vias. Falta confirmar a cobertura postal deste trecho."
     },
     {
       "id": "lei-2474-2008",
@@ -483,7 +501,8 @@
       "bairro": "Povoado Rancho Alegre",
       "anterior": null,
       "atribuido": "Rua José Jerônimo Sobrinho",
-      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar."
+      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar.",
+      "nota_ato": "O protótipo citado na lei não acompanha o PDF da Prefeitura. A consulta dos Correios identifica o povoado de Rancho Alegre sem discriminar as vias. Falta confirmar a cobertura postal deste trecho."
     },
     {
       "id": "lei-2474-2008",
@@ -501,7 +520,8 @@
       "bairro": "Povoado Rancho Alegre",
       "anterior": null,
       "atribuido": "Rua Deusdete Damacena",
-      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar."
+      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar.",
+      "nota_ato": "O protótipo citado na lei não acompanha o PDF da Prefeitura. A consulta dos Correios identifica o povoado de Rancho Alegre sem discriminar as vias. Falta confirmar a cobertura postal deste trecho."
     },
     {
       "id": "lei-2474-2008",
@@ -519,7 +539,8 @@
       "bairro": "Povoado Rancho Alegre",
       "anterior": null,
       "atribuido": "Rua Maria Francisca",
-      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar."
+      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar.",
+      "nota_ato": "O protótipo citado na lei não acompanha o PDF da Prefeitura. A consulta dos Correios identifica o povoado de Rancho Alegre sem discriminar as vias. Falta confirmar a cobertura postal deste trecho."
     },
     {
       "id": "lei-2474-2008",
@@ -537,7 +558,8 @@
       "bairro": "Povoado Rancho Alegre",
       "anterior": null,
       "atribuido": "Rua Vicente Júlio Peixoto",
-      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar."
+      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar.",
+      "nota_ato": "O protótipo citado na lei não acompanha o PDF da Prefeitura. A consulta dos Correios identifica o povoado de Rancho Alegre sem discriminar as vias. Falta confirmar a cobertura postal deste trecho."
     },
     {
       "id": "lei-2474-2008",
@@ -555,7 +577,8 @@
       "bairro": "Povoado Rancho Alegre",
       "anterior": null,
       "atribuido": "Rua Padre João Batista Irias dos Santos",
-      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar."
+      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar.",
+      "nota_ato": "O protótipo citado na lei não acompanha o PDF da Prefeitura. A consulta dos Correios identifica o povoado de Rancho Alegre sem discriminar as vias. Falta confirmar a cobertura postal deste trecho."
     },
     {
       "id": "lei-2474-2008",
@@ -592,7 +615,8 @@
       "bairro": "Povoado Rancho Alegre",
       "anterior": null,
       "atribuido": "Avenida Celso Arantes Cunha",
-      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar."
+      "nota": "A lei remete a um protótipo anexo. O PDF disponível contém o texto do ato. CEP individual a confirmar.",
+      "nota_ato": "O protótipo citado na lei não acompanha o PDF da Prefeitura. A consulta dos Correios identifica o povoado de Rancho Alegre sem discriminar as vias. Falta confirmar a cobertura postal deste trecho."
     },
     {
       "id": "lei-2475-2008",
@@ -731,7 +755,8 @@
       "atribuido": "Rua Edma Ramos",
       "trecho": "Trevo de Pontalina",
       "trecho_ato": "lei-2475-2008-c",
-      "nota": "Nova redação do art. 1º da Lei nº 2.475/2008."
+      "nota": "Nova redação do art. 1º da Lei nº 2.475/2008.",
+      "nota_ato": "A alínea c do art. 1º da Lei nº 2.475/2008 já trazia Rua Edma Ramos. O inciso III mantém o nome. Falta localizar a rua na planta do povoado."
     },
     {
       "id": "lei-3045-2014",
@@ -2723,7 +2748,10 @@
       "anterior": null,
       "atribuido": "Pedro Elias Neto",
       "tipo_alteracao": "Denominação",
-      "trecho": "Do Morro do Ovo (Serrinha) até o encontro com a GO-147"
+      "trecho": "Do Morro do Ovo (Serrinha) até o encontro com a GO-147",
+      "data_publicacao": "2003-09-09",
+      "vigencia_desde": "2003-09-09",
+      "nota": "A GO-147 é o limite da ligação que parte do Morro do Ovo. A denominação se aplica à estrada de ligação."
     },
     {
       "id": "lei-2041-2003",
@@ -2739,7 +2767,10 @@
       "anterior": null,
       "atribuido": "Avenida Eurípedes Batista de Oliveira",
       "tipo_alteracao": "Denominação",
-      "trecho": "Da confrontação com a Avenida Ângelo Aurichio até a sede administrativa do Parque Ecológico Jatobá Centenário"
+      "trecho": "Da confrontação com a Avenida Ângelo Aurichio até a sede administrativa do Parque Ecológico Jatobá Centenário",
+      "data_publicacao": "2003-11-26",
+      "vigencia_desde": "2003-11-26",
+      "nota": "O trecho termina na sede administrativa do parque. O memorial do parque na Lei nº 3.128/2015 delimita o perímetro externo, sem identificar o percurso interno de 2003."
     },
     {
       "id": "lei-2106-2004",
@@ -2788,7 +2819,10 @@
       "anterior": null,
       "atribuido": "Estrada José Machado da Silva",
       "tipo_alteracao": "Denominação",
-      "trecho": "Do viaduto sobre a BR-153, pela Vertente Rica, até a divisa com Aloândia"
+      "trecho": "Do viaduto sobre a BR-153, pela Vertente Rica, até a divisa com Aloândia",
+      "data_publicacao": "2005-09-29",
+      "vigencia_desde": "2005-09-29",
+      "nota": "A passagem por Vertente Rica não basta para identificar a ponte da Lei nº 3.280/2017 neste percurso. Falta o traçado da estrada até a divisa com Aloândia."
     },
     {
       "id": "lei-2322-2007",
@@ -2860,7 +2894,10 @@
       "anterior": null,
       "atribuido": "Estrada Waldiney Rodrigues Serafim",
       "tipo_alteracao": "Denominação",
-      "trecho": "Estrada de acesso à Região Santa Rosa em toda a extensão"
+      "trecho": "Estrada de acesso à Região Santa Rosa em toda a extensão",
+      "data_publicacao": "2008-08-25",
+      "vigencia_desde": "2008-08-25",
+      "nota": "O art. 2º cita a Lei nº 2.086/2004, cujo exemplar trata da feira coberta. Essa remissão não comprova nome anterior da estrada."
     },
     {
       "id": "lei-2463-2008",
@@ -2876,7 +2913,10 @@
       "anterior": null,
       "atribuido": "Praça Lucicílio Frauzino Pereira",
       "tipo_alteracao": "Denominação",
-      "trecho": "Praça prevista no Morro da Serrinha (Morro da Catraca), na confluência dos setores Jardim Romano e Genoveva Alves"
+      "trecho": "Praça prevista no Morro da Serrinha (Morro da Catraca), na confluência dos setores Jardim Romano e Genoveva Alves",
+      "data_publicacao": "2008-09-23",
+      "vigencia_desde": "2008-09-23",
+      "nota": "O Morro da Serrinha também aparece nos atos sobre o acesso à GO-147. Essa referência localiza o entorno, mas a lei não define o perímetro da praça."
     },
     {
       "id": "lei-2507-2009",
@@ -2979,7 +3019,10 @@
       "anterior": null,
       "atribuido": "Ponte Ovídio José dos Santos",
       "tipo_alteracao": "Denominação",
-      "trecho": "Estrada de acesso ao Povoado da Vertente Rica"
+      "trecho": "Estrada de acesso ao Povoado da Vertente Rica",
+      "data_publicacao": "2017-10-19",
+      "vigencia_desde": "2017-10-19",
+      "nota": "O acesso a Vertente Rica é a referência da lei. O ato não identifica o curso de água nem a distância até o povoado."
     },
     {
       "id": "lei-3291-2017",
@@ -2997,7 +3040,8 @@
       "anterior": null,
       "atribuido": "Praça Hygor Romano",
       "tipo_alteracao": "Denominação",
-      "trecho": "Rua 02"
+      "trecho": "Rua 02",
+      "nota": "O ato indica a Rua 02, sem especificar quadra ou esquina. A localização da praça ao longo dessa rua ainda precisa de confirmação."
     },
     {
       "id": "lei-3316-2018",
@@ -3070,7 +3114,10 @@
       "anterior": null,
       "atribuido": "Praça Pública",
       "tipo_alteracao": "Afetação de trecho para circulação pública",
-      "trecho": "Área 01-B, com 2.351,75 m²"
+      "trecho": "Área 01-B, com 2.351,75 m²",
+      "data_publicacao": "2018-08-24",
+      "vigencia_desde": "2018-08-24",
+      "nota": "A praça ocupa a área 01-B, com 2.351,75 m². A área 01-A, destinada à Rua 10-A pela Lei nº 3.339/2018, é distinta."
     },
     {
       "id": "lei-3391-2018",

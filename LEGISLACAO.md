@@ -108,6 +108,22 @@ O Diário Oficial da União já usava Rua João Ferreira de Macedo no Setor Aero
 
 O CNEFE de 2010 registra no Setor Aeroporto o tipo `RUA` e o nome `214 OU JOAO F MACEDO`. Isso documenta o uso conjunto das duas formas em 2010. A lei de denominação, seus limites e a confirmação postal do trecho ainda estão em pesquisa. [CNEFE de Morrinhos, 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) · [Como reproduzir o cruzamento](PESQUISA.md)
 
+## Certidões do grupo D
+
+A página 1 dos nove exemplares assinados da Prefeitura traz a certidão de publicação no placar municipal. Em cada ato, o artigo indicado fixa o início da vigência na data da publicação. As datas do cabeçalho foram preservadas. Na Lei nº 2.478/2008, o fecho e a certidão registram 15/12/2008. A anotação anterior de certidão sem data foi corrigida. [Pendências de localização e CEP](PENDENCIAS-CEP.md#d--revisão-das-19-fichas-que-dependem-de-documentos)
+
+| Lei e exemplar assinado | Via ou equipamento | Cabeçalho | Publicação e vigência | Artigo de vigência |
+| --- | --- | --- | --- | --- |
+| [1.939/2002](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f678afba341aa1edae1afb3b4ff4d7a9.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1897) | Rua Esperança | 20/11/2002 | 20/11/2002 | 3º |
+| [2.025/2003](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/48322bc688522ee485d93de80d4b4f56.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1822) | Pedro Elias Neto | 21/08/2003 | 09/09/2003 | 3º |
+| [2.041/2003](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/4a16a3c0a31f48ae066db4deda76c51c.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1838) | Avenida Eurípedes Batista de Oliveira | 20/11/2003 | 26/11/2003 | 3º |
+| [2.192/2005](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d595975a08d67343073f0c7bdcd47a7c.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1674) | Estrada José Machado da Silva | 28/09/2005 | 29/09/2005 | 3º |
+| [2.451/2008](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/81bd2a871c23bb1e6364b251c8b790a1.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1457) | Estrada Waldiney Rodrigues Serafim | 21/08/2008 | 25/08/2008 | 2º |
+| [2.463/2008](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/42cf31133e341638a50e1bdb3dab2e0a.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1469) | Praça Lucicílio Frauzino Pereira | 20/09/2008 | 23/09/2008 | 2º |
+| [2.478/2008](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d6e31e0755b12cd80792902b988fba7f.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1483) | Praça Manoel de Freitas | 12/12/2008 | 15/12/2008 | 2º |
+| [3.280/2017](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/89f7f6e27bba6907372b5c5ff16c9c64.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=587) | Ponte Ovídio José dos Santos | 16/10/2017 | 19/10/2017 | 2º |
+| [3.340/2018](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0aeb77432978c41b3fb5fb48e3b27fb7.pdf#page=1) · [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=456) | Praça Pública | 24/08/2018 | 24/08/2018 | 3º |
+
 ## Como acrescentar um ato
 
 1. Guarde o PDF original em `fontes/leis/` e anote o link público, o número e a data do ato, a página e o artigo pertinente.

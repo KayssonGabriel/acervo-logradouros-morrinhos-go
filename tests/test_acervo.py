@@ -295,6 +295,35 @@ class TestAcervo(unittest.TestCase):
             origens = db.execute("SELECT count(*) FROM observacao_postal WHERE cep = '75652-396'").fetchone()[0]
             self.assertEqual(origens, 5)
 
+    def test_certidoes_grupo_d_preservam_trechos_sem_cep(self):
+        datas = {
+            '1.939': '2002-11-20', '2.025': '2003-09-09', '2.041': '2003-11-26',
+            '2.192': '2005-09-29', '2.451': '2008-08-25', '2.463': '2008-09-23',
+            '2.478': '2008-12-15', '3.280': '2017-10-19', '3.340': '2018-08-24',
+        }
+        with closing(sqlite3.connect(self.banco)) as db:
+            for numero, data in datas.items():
+                with self.subTest(numero=numero):
+                    linhas = db.execute('''
+                        SELECT a.data_publicacao, a.vigencia_desde, c.situacao_postal
+                        FROM ato_nome a JOIN consulta_v1 c ON c.trecho_id = a.trecho_id
+                        WHERE a.numero = ?
+                    ''', (numero,)).fetchall()
+                    self.assertEqual(linhas, [(data, data, 'sem_cep_nas_fontes')])
+
+    def test_reimportacao_corrige_nota_do_mesmo_exemplar_assinado(self):
+        caminho = Path(self.pasta.name) / 'certidao.sqlite3'
+        self.assertEqual(self.cli('backup', str(caminho)).returncode, 0)
+        dados = json.loads((ROOT / 'dados/fontes.json').read_text(encoding='utf-8'))
+        ato = next(a for a in dados['atos'] if a['id'] == 'lei-2478-2008')
+        with closing(acervo.abrir_banco(caminho, escrita=True)) as db, db:
+            db.execute("UPDATE fonte SET nota = 'Sem data' WHERE id = ?", (ato['id'],))
+            acervo.importar_ato(db, ato)
+            nota = db.execute('SELECT nota FROM fonte WHERE id = ?', (ato['id'],)).fetchone()[0]
+            self.assertEqual(nota, ato['nota'])
+            with self.assertRaisesRegex(ValueError, 'Mantenha a fonte original'):
+                acervo.importar_ato(db, ato | {'referencia': '2008-12-15', 'nota': 'Outra edição'})
+
     def test_importacao_recusa_mudar_origem_de_fonte_existente(self):
         caminho = Path(self.pasta.name) / 'fontes.sqlite3'
         self.assertEqual(self.cli('backup', str(caminho)).returncode, 0)

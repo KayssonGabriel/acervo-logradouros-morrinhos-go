@@ -113,6 +113,13 @@ def fonte_ja_registrada(db, fonte_id, campos):
 def registrar_fonte(db, fonte_id, campos, *, exemplar_assinado=False):
     if exemplar_assinado and campos[0] == 'lei_municipal':
         tipo, referencia, arquivo, url, sha256, prioridade, nota, abrangencia = campos
+        # Uma correção da nota editorial não cria nova edição do mesmo PDF assinado.
+        db.execute('''
+            UPDATE fonte SET nota = ?
+            WHERE id = ? AND tipo = ? AND referencia = ? AND arquivo = ?
+                AND url = ? AND sha256 = ? AND prioridade = ? AND abrangencia IS ?
+                AND nota IS NOT ?
+        ''', (nota, fonte_id, tipo, referencia, arquivo, url, sha256, prioridade, abrangencia, nota))
         # Atualiza a reprodução do mesmo ato e preserva a identidade da fonte.
         db.execute('''
             UPDATE fonte SET url = ?, sha256 = ?
