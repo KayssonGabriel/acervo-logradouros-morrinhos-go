@@ -22,7 +22,16 @@ RAIZ = Path(__file__).resolve().parent
 BANCO = RAIZ / 'morrinhos.sqlite3'
 BASE_INICIAL = RAIZ / 'dados' / 'base-inicial.sqlite3'
 CEP = r'[0-9]{5}-?[0-9]{3}'
-PENDENCIAS_CEP = ('sem_cep_atual', 'cadastro_a_confirmar', 'correios_a_conferir')
+REVISOES = json.loads((RAIZ / 'dados/revisao-documental.json').read_text(encoding='utf-8'))
+FILTROS_REVISAO = ('local_documentado', 'cep_candidato', 'investigar_local')
+PENDENCIAS_CEP = ('sem_cep_atual', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
+
+
+def revisao_documental(trecho_id, fonte_id):
+    revisao = REVISOES.get(trecho_id)
+    return revisao if revisao and revisao['fonte'] == fonte_id else {}
+
+
 LINHA_PADRAO = re.compile(rf'\s*(.+?)\s+({CEP})(?:\s+(.+?))?\s*')
 LINHA_NUMERADA = re.compile(rf'\s*(\d+)\s{{2,}}(.+?)\s{{2,}}(.+?)\s{{2,}}({CEP})\s*')
 
@@ -483,6 +492,11 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
     sem_cep_atual = "c.situacao_postal IN ('sem_cep_nas_fontes', 'publicado_lista_anterior')"
     if pendencia_cep == 'sem_cep_atual':
         filtros.append(sem_cep_atual)
+    elif pendencia_cep in FILTROS_REVISAO:
+        db.create_function('revisao_documental', 2,
+                           lambda t, f: revisao_documental(t, f).get('situacao'), deterministic=True)
+        filtros.append("c.situacao_postal = 'sem_cep_nas_fontes' AND revisao_documental(c.trecho_id, c.fonte_municipal_id) = ?")
+        parametros.append(pendencia_cep)
     elif pendencia_cep == 'correios_a_conferir':
         filtros.append("""c.situacao_postal IN ('publicado_ultima_lista', 'publicado_lista_complementar')
                             AND c.conferencia_correios <> 'confirmado'""")
@@ -565,6 +579,11 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
     campos_fonte_historica = 'data_uso, tipo_fonte' if versao >= 6 else 'NULL AS data_uso, NULL AS tipo_fonte'
     for linha in registros:
         resultado = dict(linha)
+        if linha['situacao_postal'] == 'sem_cep_nas_fontes':
+            revisao = revisao_documental(linha['trecho_id'], linha['fonte_municipal_id'])
+            if revisao:
+                resultado['revisao_documental'] = revisao['situacao']
+                resultado['fundamento_revisao'] = revisao.get('fundamento')
         resultado.pop('bairro_chave')
         resultado.pop('peso')
         resultado['divergencia_postal'] = bool(resultado['divergencia_postal'])

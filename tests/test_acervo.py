@@ -20,6 +20,23 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestAcervo(unittest.TestCase):
+    def test_revisao_documental_separa_sem_atribuir_cep(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            ids = set()
+            for filtro, total in [('local_documentado', 17), ('cep_candidato', 8), ('investigar_local', 53)]:
+                fichas = acervo.consultar(db, '', None, pendencia_cep=filtro)['resultados']
+                self.assertEqual(len(fichas), total)
+                for ficha in fichas:
+                    self.assertEqual(ficha['revisao_documental'], filtro)
+                    self.assertFalse(ficha['cep_publicado'])
+                    self.assertNotIn(ficha['trecho_id'], ids)
+                    ids.add(ficha['trecho_id'])
+                    if filtro == 'local_documentado':
+                        self.assertTrue(ficha['fundamento_revisao'])
+            self.assertEqual(ids, set(acervo.REVISOES))
+            self.assertEqual(ids, {r[0] for r in db.execute(
+                "SELECT trecho_id FROM consulta_v1 WHERE situacao_postal = 'sem_cep_nas_fontes'")})
+
     @classmethod
     def setUpClass(cls):
         cls.pasta = tempfile.TemporaryDirectory()

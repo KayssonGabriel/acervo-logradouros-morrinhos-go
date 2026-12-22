@@ -103,6 +103,9 @@ def resultados_publicos(db, params):
     resultados = []
     for trecho in dados['resultados']:
         resumo = {campo: trecho[campo] for campo in CAMPOS_CONSULTA}
+        if 'revisao_documental' in trecho:
+            resumo['revisao_documental'] = trecho['revisao_documental']
+            resumo['fundamento_revisao'] = trecho['fundamento_revisao']
         nome_municipal = trecho['nome_municipal_documentado']
         for ato in reversed(trecho['historico_nomes']):
             if ato['nome_atribuido'] == nome_municipal:

@@ -35,6 +35,9 @@ const historicos = {
   denominacao_documentada: 'Nome documentado', cep_geral_historico: 'CEP geral histórico',
 };
 const pendenciasCep = {
+  local_documentado: 'O local está identificado. O CEP próprio ou de entrega ainda precisa de confirmação.',
+  cep_candidato: 'Há mais de um CEP para o nome da via. Falta identificar qual atende o trecho da lei.',
+  investigar_local: 'Antes de associar um CEP, falta confirmar o nome, a localização ou os limites do trecho.',
   sem_cep_atual: 'Trechos sem CEP identificado nas fontes oficiais atuais.',
   cadastro_a_confirmar: 'O trecho está sem CEP atual e sem CEP específico lançado, ou o último cadastro deixou o CEP a confirmar.',
   correios_a_conferir: 'O CEP consta da lista atual ou complementar. A conferência nos Correios está pendente ou precisa de revisão.',
@@ -263,6 +266,9 @@ function exibirTrecho(trecho, botao, interacao) {
     avisoPostal = 'Registro encontrado em uma edição anterior da lista postal.';
   }
   const situacaoVia = porId('situacao-via');
+  if (trecho.revisao_documental) {
+    avisoPostal = [trecho.fundamento_revisao, pendenciasCep[trecho.revisao_documental]].filter(Boolean).join(' ');
+  }
   situacaoVia.textContent = avisoPostal;
   const divergencias = trecho.ceps_municipais_divergentes || [];
   for (const fonte of divergencias) {

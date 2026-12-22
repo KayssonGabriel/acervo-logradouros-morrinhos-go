@@ -1,0 +1,409 @@
+{
+  "97261db3-2d77-51d5-b133-ce8317d8f806": {
+    "nome": "Rua Maestro Vicente José Vieira",
+    "fonte": "lei-64-1961",
+    "situacao": "cep_candidato"
+  },
+  "03aea3a4-dc5d-5065-ae39-dea9dc82af65": {
+    "nome": "Rua Major Evaristo Frauzino",
+    "fonte": "lei-95-1973",
+    "situacao": "cep_candidato"
+  },
+  "e3086b63-de0e-5e1d-ba51-86972b46f28e": {
+    "nome": "Rua Minervino Quintino Martins",
+    "fonte": "lei-500-1983",
+    "situacao": "cep_candidato"
+  },
+  "9f90f5b4-b224-5f0a-84a1-ad33b65defe8": {
+    "nome": "Rua Paulo de Souza",
+    "fonte": "lei-1502-1997",
+    "situacao": "cep_candidato"
+  },
+  "2891030e-57c7-5dc6-97b7-923bca10d1a8": {
+    "nome": "Avenida Eurípedes Batista de Oliveira",
+    "fonte": "lei-2041-2003",
+    "situacao": "investigar_local"
+  },
+  "69048030-8eaf-5ce0-8770-0b2a169cbc9f": {
+    "nome": "Pedro Elias Neto",
+    "fonte": "lei-2025-2003",
+    "situacao": "investigar_local"
+  },
+  "c85868d8-e8da-5ce4-bffc-87036b9edd7f": {
+    "nome": "Rua VC-14",
+    "fonte": "lei-3462-2019",
+    "situacao": "cep_candidato"
+  },
+  "1c56af5f-dc6e-5c62-a863-9ade685d72be": {
+    "nome": "Rua BV-1",
+    "fonte": "lei-4113-2025",
+    "situacao": "cep_candidato"
+  },
+  "bcf7a5f0-3d41-5cec-a475-846d7236c02f": {
+    "nome": "Rua FC-05",
+    "fonte": "lei-4113-2025",
+    "situacao": "cep_candidato"
+  },
+  "75401ad3-faa2-5477-be5e-a2a76f69cd61": {
+    "nome": "Rua GA-15A",
+    "fonte": "lei-3403-2019",
+    "situacao": "cep_candidato"
+  },
+  "f27a1927-e7c9-5cc8-b197-d23feae12cf9": {
+    "nome": "Rua América",
+    "fonte": "lei-38-1965",
+    "situacao": "investigar_local"
+  },
+  "b6550bbe-3902-5bed-80f4-b1e88eccc2d7": {
+    "nome": "Rua Engenheiro Ovídio S. Tannus",
+    "fonte": "lei-1574-1998",
+    "situacao": "investigar_local"
+  },
+  "fd3e2599-7831-5e1c-8719-14c4ff9773dc": {
+    "nome": "Avenida Dr. Alfredo Lopes de Morais",
+    "fonte": "lei-27-1971",
+    "situacao": "investigar_local"
+  },
+  "04822f5b-a909-5dac-bf04-b1796b8db0f6": {
+    "nome": "Rua Esperança",
+    "fonte": "lei-1939-2002",
+    "situacao": "investigar_local"
+  },
+  "b8f44c54-4483-56ff-9252-01dbb12528ee": {
+    "nome": "Rua 10-A",
+    "fonte": "lei-3339-2018",
+    "situacao": "investigar_local"
+  },
+  "13146a8a-6a36-59b7-b60c-d15c933beefb": {
+    "nome": "Praça Professor José Cândido",
+    "fonte": "lei-234-1976",
+    "situacao": "investigar_local"
+  },
+  "8d479db8-3e18-5dda-851e-2933514875ba": {
+    "nome": "Praça Rotary",
+    "fonte": "lei-216-1975",
+    "situacao": "investigar_local"
+  },
+  "aeb98b56-6d37-596d-9181-8d0fc1af5756": {
+    "nome": "Praça Sady Carnt",
+    "fonte": "lei-109-1973",
+    "situacao": "local_documentado",
+    "fundamento": "A praça registrada como Sady Carnot de Ávila nos editais corresponde à quadra 002 do setor 0117P, entre Paraná e Major Evaristo Frauzino."
+  },
+  "5c8397be-ba9a-510f-8c57-9e1fd68de97a": {
+    "nome": "Praça do Estudante",
+    "fonte": "lei-202-1975",
+    "situacao": "local_documentado",
+    "fundamento": "O edital de 2021 e a posição entre Castro Alves e Coronel João Lopes Zedes identificam a praça na quadra 012 do setor 0011P."
+  },
+  "55c5b780-6e57-5daf-bc7f-570723473096": {
+    "nome": "Praça Lindolfo Cândido Ribeiro",
+    "fonte": "lei-112-1973",
+    "situacao": "local_documentado",
+    "fundamento": "A praça citada nos editais fica entre Pernambuco e Maestro Vicente José Vieira, na quadra 004 do setor 0011P."
+  },
+  "55a8735e-9793-5ec2-afec-76033dd35c8f": {
+    "nome": "Pista de Caminhada Mozart Vieira",
+    "fonte": "lei-3489-2019",
+    "situacao": "investigar_local"
+  },
+  "c3fdcbaf-6ad3-5368-b51b-5c3e4b9b2f0e": {
+    "nome": "Pista de Caminhada Pedro Carlota de Azevedo",
+    "fonte": "lei-2991-2013",
+    "situacao": "investigar_local"
+  },
+  "d8005068-77ad-5027-89a1-fcdc3a3b15bd": {
+    "nome": "Ponte João Gonçalves Leite",
+    "fonte": "lei-2106-2004",
+    "situacao": "investigar_local"
+  },
+  "63148c31-ab17-577c-bc8c-6132642560e1": {
+    "nome": "Praça Lucicílio Frauzino Pereira",
+    "fonte": "lei-2463-2008",
+    "situacao": "investigar_local"
+  },
+  "1e610724-39fa-563f-8299-e101799c78ce": {
+    "nome": "Praça Léo Clube de Morrinhos",
+    "fonte": "lei-1638-1998",
+    "situacao": "investigar_local"
+  },
+  "2a51cab3-3c7a-5b79-b35b-6e6af2835ac4": {
+    "nome": "Praça Vereador Cecílio Faria Arantes",
+    "fonte": "lei-1759-2000",
+    "situacao": "local_documentado",
+    "fundamento": "A lei e as duas faces da Rua Ceará identificam a rotatória no fim da rua, no acesso ao Jardim Romano e ao Genoveva Alves."
+  },
+  "794d3917-c95f-5fbe-b085-184e0229ebee": {
+    "nome": "Praça do Maçom",
+    "fonte": "lei-1464-1996",
+    "situacao": "local_documentado",
+    "fundamento": "A confluência da Lei nº 1.464/1996 também aparece como marco da pista na Lei nº 2.991/2013."
+  },
+  "cd7ce199-cb84-5274-ab0a-7491582d872a": {
+    "nome": "Praça do Produtor Rural",
+    "fonte": "lei-1644-1998",
+    "situacao": "investigar_local"
+  },
+  "b48106b6-0315-5599-9bda-9b6b2f314f1a": {
+    "nome": "Praça de Esportes Professor Paulo Antônio de Lima",
+    "fonte": "lei-1793-2001",
+    "situacao": "investigar_local"
+  },
+  "4c2ae6af-97ce-5a71-9088-8693ba414723": {
+    "nome": "Praça Mauro Mendonça",
+    "fonte": "lei-2507-2009",
+    "situacao": "investigar_local"
+  },
+  "ca0f26e3-bb64-5c69-b8f6-81c20e03ec70": {
+    "nome": "Praça Walter de Aquino",
+    "fonte": "lei-1437-1996",
+    "situacao": "local_documentado",
+    "fundamento": "As leis de 1995 e 1996 e os registros de inauguração ligam a Praça W.A. à Praça Walter de Aquino no Jardim América."
+  },
+  "68fee748-0e20-56bd-9783-6068395a9a93": {
+    "nome": "Praça Rotary Club Cidade dos Pomares",
+    "fonte": "lei-3933-2023",
+    "situacao": "investigar_local"
+  },
+  "b17bb701-f54d-5e27-a682-bcef64828345": {
+    "nome": "Praça Antônio Rosa Ribeiro – Falcão",
+    "fonte": "lei-2980-2013",
+    "situacao": "local_documentado",
+    "fundamento": "Os atos encadeados identificam a rotatória da Praça Falcão. A praça com o nome de Sargento Baltazar mencionada em 2023 fica em outra quadra."
+  },
+  "b01a1b5c-4df1-5d92-82eb-9980305b9878": {
+    "nome": "Praça Renato Antônio Fernandes",
+    "fonte": "lei-4301-2026",
+    "situacao": "local_documentado",
+    "fundamento": "A planta da obra e a inauguração situam a praça na Avenida Francisco Rosa Campos, junto à Rua Maria Rosa."
+  },
+  "60f8e7d4-9577-5134-a607-fedbc61ed3fa": {
+    "nome": "Parque Municipal Solar dos Buritis",
+    "fonte": "lei-3554-2020",
+    "situacao": "local_documentado",
+    "fundamento": "A lei e o mapa identificam o encontro da Alameda Jonas com a Rua Felicidade. A entrada e a divisão postal entre bairros continuam em aberto."
+  },
+  "6aa13f59-d983-5309-acaf-4745b1e0e9fb": {
+    "nome": "Praça Manoel de Freitas",
+    "fonte": "lei-2478-2008",
+    "situacao": "investigar_local"
+  },
+  "df66cd73-f3de-54d3-97fe-efd6e6c9a515": {
+    "nome": "Praça Joana Darc dos Santos Silva",
+    "fonte": "lei-4072-2024",
+    "situacao": "local_documentado",
+    "fundamento": "A planta e as fotos da urbanização situam a praça no triângulo da quadra 027. O limite cadastral permanece em aberto."
+  },
+  "400207d1-d249-56b5-92fc-f3f335e67d39": {
+    "nome": "Praça Mario Estevão Prudente",
+    "fonte": "lei-3975-2024",
+    "situacao": "local_documentado",
+    "fundamento": "As vias da lei e o memorial identificam a quadra 022 no Jardim Goiás. O ponto divergente do edital não foi usado para definir a entrada."
+  },
+  "b9a9acde-5cf4-51b9-9325-eefde01bbf67": {
+    "nome": "Praça Hygor Romano",
+    "fonte": "lei-3291-2017",
+    "situacao": "investigar_local"
+  },
+  "108a55a0-3f33-53c4-b217-1d6f52fec5da": {
+    "nome": "Quadra Poliesportiva Rosália Ribeiro da Silva",
+    "fonte": "lei-3267-2017",
+    "situacao": "local_documentado",
+    "fundamento": "A lei e o edital identificam o lote 1 da quadra 03. O IBGE registra o equipamento pelo nome na Rua 7."
+  },
+  "d4c6a9ea-5eb3-5389-8da3-613992d0514a": {
+    "nome": "Praça de Heloísa Ferreira Mendes Silva",
+    "fonte": "lei-3946-2023",
+    "situacao": "investigar_local"
+  },
+  "fe812c94-2d12-5ac7-b9e8-164a001f5160": {
+    "nome": "Praça Benedito Ferreira dos Santos",
+    "fonte": "lei-3266-2017",
+    "situacao": "local_documentado",
+    "fundamento": "A esquina das ruas 5 e 10 e o edital da obra identificam a quadra 018 do setor 0090P."
+  },
+  "ab9ce38d-ff20-5910-8003-1be1371c7c5a": {
+    "nome": "Praça Manoel Agostinho Vieira",
+    "fonte": "lei-1712-1999",
+    "situacao": "investigar_local"
+  },
+  "38a9f8e2-6da8-5682-9076-98e1142699d1": {
+    "nome": "Praça de Esportes José Divino da Silva",
+    "fonte": "lei-1356-1995",
+    "situacao": "investigar_local"
+  },
+  "78016e2b-1fe2-5f25-b84a-d1151467a69e": {
+    "nome": "Praça Belino Gonçalves Damaceno",
+    "fonte": "lei-1735-2000",
+    "situacao": "local_documentado",
+    "fundamento": "As vias da lei e a imagem aérea identificam o triângulo da quadra 003 do setor 0028P. Falta delimitar o perímetro cadastral."
+  },
+  "92849eb0-74ca-5441-8dca-e126986bf4d9": {
+    "nome": "Praça Jair Luiz Ferreira",
+    "fonte": "lei-1402-1996",
+    "situacao": "investigar_local"
+  },
+  "30db089d-b72a-56b7-9c7d-95a97c7542a3": {
+    "nome": "Praça do Trabalhador",
+    "fonte": "lei-215-1975",
+    "situacao": "local_documentado",
+    "fundamento": "As antigas ruas 11 e 17 e a avenida citada na lei delimitam a quadra triangular 001 do setor 0078P. A parcela destinada ao teatro continua em aberto."
+  },
+  "e5f449d6-0502-5d66-92f7-aafc162e882b": {
+    "nome": "Praça dos Nordestinos",
+    "fonte": "lei-2322-2007",
+    "situacao": "investigar_local"
+  },
+  "e35bbe1e-a8e1-5462-a094-ed657971941b": {
+    "nome": "Praça José Vieira da Silva",
+    "fonte": "lei-1707-1999",
+    "situacao": "local_documentado",
+    "fundamento": "O mapa de 2010 e a imagem da ilha com bancos identificam a confluência do Ramal B com a Viela Porto Alegre. O perímetro cadastral segue em aberto."
+  },
+  "13497330-9786-571d-9282-16cacf66ef8f": {
+    "nome": "Praça Sargento Marcos Pedro",
+    "fonte": "lei-3550-2020",
+    "situacao": "local_documentado",
+    "fundamento": "As faces das ruas VC-12, VC-11 e VC-8 fecham o triângulo da quadra 007 do setor 0082P."
+  },
+  "1b107428-0aa5-57b9-b753-307eca7d1ffc": {
+    "nome": "Praça Clovis Cruvinel da Silva — Voluntários da Vila Bela",
+    "fonte": "lei-3805-2022",
+    "situacao": "investigar_local"
+  },
+  "40bf4a5b-3f89-53ec-aae9-d7761e2eeefc": {
+    "nome": "Pista de Caminhada Luiz Nunes de Melo",
+    "fonte": "lei-3563-2020",
+    "situacao": "investigar_local"
+  },
+  "e4a9c1fb-29ad-598c-9ca1-4400f7f086ab": {
+    "nome": "Praça Eulício Rodrigues Moreira",
+    "fonte": "lei-3333-2018",
+    "situacao": "investigar_local"
+  },
+  "05262963-623a-5ce3-a306-39662e0d2d7d": {
+    "nome": "Praça Dejanira Maria de Jesus",
+    "fonte": "lei-4077-2024",
+    "situacao": "investigar_local"
+  },
+  "ff3562e3-1ed5-5301-a446-db20eb8cb6b9": {
+    "nome": "Praça Abel Hanum",
+    "fonte": "lei-1301-1994",
+    "situacao": "investigar_local"
+  },
+  "4ca5a9cc-8f5f-599e-a1bd-1dc82869560f": {
+    "nome": "Praça Pública",
+    "fonte": "lei-3340-2018",
+    "situacao": "investigar_local"
+  },
+  "3e73d16b-553f-5c42-9f16-3fd8bf7442af": {
+    "nome": "Praça Rotary Club Cidade dos Pomares",
+    "fonte": "lei-2328-2007",
+    "situacao": "investigar_local"
+  },
+  "8f3b1350-9182-5afe-b35c-75feb87b48a9": {
+    "nome": "Praça Sargento Baltazar José de Menezes",
+    "fonte": "lei-3933-2023",
+    "situacao": "investigar_local"
+  },
+  "6be2dd30-8bc0-522c-b9db-2e9064c39b7b": {
+    "nome": "Avenida José Fernandes Machado",
+    "fonte": "lei-3045-2014",
+    "situacao": "investigar_local"
+  },
+  "5c41bf07-c8c0-558a-89cb-a528c6418918": {
+    "nome": "Rua Edma Ramos",
+    "fonte": "lei-3045-2014",
+    "situacao": "investigar_local"
+  },
+  "403c57ba-de1b-5be3-963d-03f5f6ea9f7d": {
+    "nome": "Rua Joaquim Beija",
+    "fonte": "lei-2475-2008",
+    "situacao": "investigar_local"
+  },
+  "909cfb0b-e890-5f36-8f18-0f2611e6d86e": {
+    "nome": "Rua Joaquim Beijo",
+    "fonte": "lei-3045-2014",
+    "situacao": "investigar_local"
+  },
+  "567fad03-9944-5412-bd13-43dd122b3883": {
+    "nome": "Rua Luzia Cândido M. dos Santos",
+    "fonte": "lei-2475-2008",
+    "situacao": "investigar_local"
+  },
+  "f595422f-03e7-5426-b602-10c49a95f2e0": {
+    "nome": "Rua Luíza Mesquita dos Santos",
+    "fonte": "lei-3045-2014",
+    "situacao": "investigar_local"
+  },
+  "f61a5026-920e-5902-9189-9cd725e5b6a6": {
+    "nome": "Avenida Celso Arantes Cunha",
+    "fonte": "lei-2474-2008",
+    "situacao": "investigar_local"
+  },
+  "35875dee-c898-5b1e-9423-c651a9b0ecea": {
+    "nome": "Avenida Sebastião Cândido Castilho",
+    "fonte": "lei-2474-2008",
+    "situacao": "investigar_local"
+  },
+  "d6bef2e3-9b65-57ef-86e7-23431e7c5d62": {
+    "nome": "Rua Deusdete Damacena",
+    "fonte": "lei-2474-2008",
+    "situacao": "investigar_local"
+  },
+  "c11e7a6c-a3f1-5473-9d57-a993657a5655": {
+    "nome": "Rua José Jerônimo Sobrinho",
+    "fonte": "lei-2474-2008",
+    "situacao": "investigar_local"
+  },
+  "c52f4a6f-0fe9-5148-99ec-2aa39435fabb": {
+    "nome": "Rua João Tassara",
+    "fonte": "lei-2474-2008",
+    "situacao": "investigar_local"
+  },
+  "af06829f-6067-5414-b44d-03cb9ba754fe": {
+    "nome": "Rua Maria Francisca",
+    "fonte": "lei-2474-2008",
+    "situacao": "investigar_local"
+  },
+  "cc6977cd-f5d9-5e73-873d-0a70869516cc": {
+    "nome": "Rua Padre João Batista Irias dos Santos",
+    "fonte": "lei-2474-2008",
+    "situacao": "investigar_local"
+  },
+  "2eac9a48-f634-5e92-8e4f-853d91094f8a": {
+    "nome": "Rua Vicente Júlio Peixoto",
+    "fonte": "lei-2474-2008",
+    "situacao": "investigar_local"
+  },
+  "44d4954c-be22-5b2c-88c6-709f219c1f30": {
+    "nome": "Praça Delfino Marcelino de Paula",
+    "fonte": "lei-1731-2000",
+    "situacao": "investigar_local"
+  },
+  "0d41a324-b487-57d9-986d-99c9c4c01d5b": {
+    "nome": "Praça Osvaldo de Paula e Silva",
+    "fonte": "lei-4034-2024",
+    "situacao": "investigar_local"
+  },
+  "09786092-9fb8-5696-bd80-d35d7251beae": {
+    "nome": "Rua Dona Etelvina Rosa de Jesus",
+    "fonte": "lei-1732-2000",
+    "situacao": "investigar_local"
+  },
+  "30c876af-55c0-5c85-abce-db2cb0bbd2af": {
+    "nome": "Ponte Ovídio José dos Santos",
+    "fonte": "lei-3280-2017",
+    "situacao": "investigar_local"
+  },
+  "b31ea253-d651-5d6f-a15b-d302bfe11be5": {
+    "nome": "Estrada José Machado da Silva",
+    "fonte": "lei-2192-2005",
+    "situacao": "investigar_local"
+  },
+  "a006c704-c383-5a0c-92a5-941a76aad58f": {
+    "nome": "Estrada Waldiney Rodrigues Serafim",
+    "fonte": "lei-2451-2008",
+    "situacao": "investigar_local"
+  }
+}
