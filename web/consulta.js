@@ -248,6 +248,18 @@ function exibirTrecho(trecho, botao, interacao) {
   variante.hidden = !variante.textContent;
   porId('local-via').querySelector('span').textContent = [trecho.bairro, 'Morrinhos (GO)'].filter(Boolean).join(', ');
   porId('cep-via').textContent = trecho.cep_publicado || 'A confirmar';
+  porId('titulo-cep').textContent = trecho.revisao_documental === 'local_documentado' ? 'CEP próprio' : 'CEP publicado';
+  const referencias = porId('referencias-vias');
+  referencias.replaceChildren();
+  referencias.hidden = !trecho.referencias_vias?.length;
+  if (!referencias.hidden) {
+    const entorno = trecho.referencias_vias.every(ref => ref.tipo === 'entorno');
+    referencias.append(elemento('strong', entorno ? 'CEPs das ruas do entorno' : 'CEP de referência'));
+    for (const ref of trecho.referencias_vias) {
+      referencias.append(elemento('div', `${ref.via} · ${ref.cep}`));
+    }
+    referencias.append(elemento('small', 'A entrega neste local ainda não foi confirmada.'));
+  }
   porId('referencia-via').textContent = dataFormatada(trecho.referencia_postal);
   const nomesHistoricos = trecho.nomes_historicos || [];
   const historicoEmFonte = trecho.situacao_historico === 'historico_a_confirmar' && nomesHistoricos.length;

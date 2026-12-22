@@ -206,8 +206,15 @@
     "nome": "Praça Renato Antônio Fernandes",
     "fonte": "lei-4301-2026",
     "situacao": "local_documentado",
-    "fundamento": "O item 5.2 do termo de referência indica a Avenida Francisco Rosa Campos como endereço da obra. A implantação mostra sete rebaixamentos de calçada, três em cada lateral e um na frente voltada para a avenida. O projeto não identifica uma entrada principal. O CEP 75654-384 é da avenida e o 75654-392 é da Rua Maria Rosa. Nenhum foi confirmado para entrega na praça.",
-    "rotulo": "Endereço da obra na avenida"
+    "fundamento": "O item 5.2 do termo de referência indica a Avenida Francisco Rosa Campos como endereço da obra. A implantação mostra sete rebaixamentos de calçada, três em cada lateral e um na frente voltada para a avenida. O projeto não identifica uma entrada principal.",
+    "rotulo": "Endereço da obra na avenida",
+    "referencias_vias": [
+      {
+        "tipo": "obra",
+        "via": "Avenida Francisco Rosa Campos",
+        "cep": "75654-384"
+      }
+    ]
   },
   "60f8e7d4-9577-5134-a607-fedbc61ed3fa": {
     "nome": "Parque Municipal Solar dos Buritis",
@@ -244,8 +251,15 @@
     "nome": "Quadra Poliesportiva Rosália Ribeiro da Silva",
     "fonte": "lei-3267-2017",
     "situacao": "local_documentado",
-    "fundamento": "A lei e o edital identificam o lote 1 da quadra 03. O IBGE registrou a quadra pelo nome na Rua 7, primeira etapa, face 004-001, com o CEP geral da época. O CEP da rua no Morro da Saudade é 75650-532. O 75650-576 pertence à segunda etapa.",
-    "rotulo": "Equipamento identificado na Rua 7"
+    "fundamento": "A lei e o edital identificam o lote 1 da quadra 03. O IBGE registrou a quadra pelo nome na Rua 7, primeira etapa, face 004-001, com o CEP geral da época.",
+    "rotulo": "Equipamento identificado na Rua 7",
+    "referencias_vias": [
+      {
+        "tipo": "cnefe",
+        "via": "Rua 7",
+        "cep": "75650-532"
+      }
+    ]
   },
   "d4c6a9ea-5eb3-5389-8da3-613992d0514a": {
     "nome": "Praça de Heloísa Ferreira Mendes Silva",
@@ -256,8 +270,25 @@
     "nome": "Praça Benedito Ferreira dos Santos",
     "fonte": "lei-3266-2017",
     "situacao": "local_documentado",
-    "fundamento": "A esquina das ruas 5 e 10 e o edital da obra identificam a quadra 018 do setor 0090P. No Morro da Saudade II, a esquina reúne a Rua 5 (75650-572) e a Rua 10 (75650-588). O 75650-540 da Rua 5 pertence à outra etapa.",
-    "rotulo": "CEPs do entorno"
+    "fundamento": "O edital de 2015 situa a praça entre as ruas 1, 5 e 10 no Morro da Saudade II. As imagens mostram uma abertura na mureta da quadra pela Rua 5 em 2012 e caminhos pelo lado da Rua 1 em 2023. Nenhuma das vistas identifica uma entrada principal.",
+    "rotulo": "CEPs do entorno",
+    "referencias_vias": [
+      {
+        "tipo": "entorno",
+        "via": "Rua 1",
+        "cep": "75650-570"
+      },
+      {
+        "tipo": "entorno",
+        "via": "Rua 5",
+        "cep": "75650-572"
+      },
+      {
+        "tipo": "entorno",
+        "via": "Rua 10",
+        "cep": "75650-588"
+      }
+    ]
   },
   "ab9ce38d-ff20-5910-8003-1be1371c7c5a": {
     "nome": "Praça Manoel Agostinho Vieira",

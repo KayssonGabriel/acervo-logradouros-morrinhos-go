@@ -20,6 +20,22 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestAcervo(unittest.TestCase):
+    def test_referencias_de_vias_nao_atribuem_cep_ao_equipamento(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            for nome, tipo, ceps in [
+                ('Praça Benedito Ferreira dos Santos', 'entorno', ['75650-570', '75650-572', '75650-588']),
+                ('Praça Renato Antônio Fernandes', 'obra', ['75654-384']),
+                ('Quadra Poliesportiva Rosália Ribeiro da Silva', 'cnefe', ['75650-532']),
+            ]:
+                ficha, = acervo.consultar(db, nome, None)['resultados']
+                self.assertFalse(ficha['cep_publicado'])
+                self.assertEqual([(r['tipo'], r['cep']) for r in ficha['referencias_vias']],
+                                 [(tipo, cep) for cep in ceps])
+                for cep in ceps:
+                    ids = {r['trecho_id'] for r in acervo.consultar(db, cep, None)['resultados']}
+                    self.assertTrue(ids)
+                    self.assertNotIn(ficha['trecho_id'], ids)
+
     def test_revisao_documental_separa_sem_atribuir_cep(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             ids = set()
