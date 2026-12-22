@@ -20,6 +20,8 @@ A coluna **Revisão** classifica cada uma das 78 linhas das três tabelas. O gru
 
 ### Locais documentados e fundamento da decisão
 
+**Parque Solar dos Buritis — limite da II Etapa.** Na [planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf), a CR-8 passa entre as quadras 37 e 41 e segue junto às quadras 38 e 39 em direção ao córrego. A [lista municipal, página 16](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16) e os [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L563) registram 75652-162 para a CR-8 na II Etapa. Nenhuma dessas referências delimita a cobertura postal até o estacionamento. O memorial do loteamento não foi localizado. Para confirmar o vínculo, procurar uma referência de entrega do parque ou uma delimitação postal por face.
+
 Os nomes abrem o mapa com as fontes. Os CEPs das vias vizinhas continuam apenas como referências.
 
 Nos [resultados arquivados dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv), nenhuma das 17 denominações aparece com CEP próprio. O [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) permite situar equipamentos por face. Os registros de Morrinhos classificados como praça nesse censo usam o código geral da época.
