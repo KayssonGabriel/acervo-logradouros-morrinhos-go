@@ -565,6 +565,14 @@ No [Busca CEP dos Correios](https://buscacepinter.correios.com.br/app/endereco/i
 
 [Prefeitura](https://morrinhos.go.gov.br/estrutura/secretaria-de-educacao/escola-municipal-jose-candido-da-silva-zona-rural/) · [Cadastro escolar no Prospectei](https://prospectei.app.br/escolas/escola/52093751-escola-municipal-jose-candido-da-silva/) · [Escolas Brasil](https://escolasbrasil.org/goias/morrinhos/52093751) · [Correios, CEP para áreas rurais](https://www.correios.com.br/enviar/precisa-de-ajuda/tudo-sobre-cep)
 
+### Marcelânia · três fichas sem CEP confirmado
+
+Em 23/12/2026, os Correios não retornaram endereço em Morrinhos/GO nas buscas por Marcelânia, Delfino Marcelino de Paula, Osvaldo de Paula e Silva e Etelvina Rosa de Jesus. O único resultado para Etelvina foi em Gália/SP.
+
+A Escola Municipal Lindolfo Alves Pinto, na GO-213, km 22, usa o CEP rural 75658-899 no cadastro escolar. Essa referência não comprova a cobertura das duas praças nem da rua principal.
+
+[Buscas transcritas](fontes/ceps/correios-2026-12-23-marcelania.csv) · [Prefeitura, p. 13](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL-CHAMADA-PUBLICA-01.pdf#page=13) · [Cadastro escolar, INEP 52060675](https://escolasbrasil.org/goias/morrinhos/52060675)
+
 ### Inventário das localidades
 
 | Ficha | Grupo | Revisão | Bairro ou localidade no acervo | Lei e artigo | Evidência e próximo passo |
