@@ -24,7 +24,7 @@ BASE_INICIAL = RAIZ / 'dados' / 'base-inicial.sqlite3'
 CEP = r'[0-9]{5}-?[0-9]{3}'
 REVISOES = json.loads((RAIZ / 'dados/revisao-documental.json').read_text(encoding='utf-8'))
 FILTROS_REVISAO = ('local_documentado', 'cep_candidato', 'investigar_local')
-PENDENCIAS_CEP = ('sem_cep_atual', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
+PENDENCIAS_CEP = ('sem_cep_atual', 'referencia_rural', 'pendencia_postal', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
 
 
 def revisao_documental(trecho_id, fonte_id):
@@ -492,6 +492,14 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
     sem_cep_atual = "c.situacao_postal IN ('sem_cep_nas_fontes', 'publicado_lista_anterior')"
     if pendencia_cep == 'sem_cep_atual':
         filtros.append(sem_cep_atual)
+    elif pendencia_cep in ('referencia_rural', 'pendencia_postal'):
+        def tem_referencia_rural(trecho_id, fonte_id):
+            refs = revisao_documental(trecho_id, fonte_id).get('referencias_vias', [])
+            return any(ref['tipo'] == 'rural' for ref in refs)
+
+        db.create_function('tem_referencia_rural', 2, tem_referencia_rural, deterministic=True)
+        filtros.append("c.situacao_postal = 'sem_cep_nas_fontes' AND tem_referencia_rural(c.trecho_id, c.fonte_municipal_id) = ?")
+        parametros.append(pendencia_cep == 'referencia_rural')
     elif pendencia_cep in FILTROS_REVISAO:
         db.create_function('revisao_documental', 2,
                            lambda t, f: revisao_documental(t, f).get('situacao'), deterministic=True)

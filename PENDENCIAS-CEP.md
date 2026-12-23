@@ -1,6 +1,8 @@
 # Pendências de CEP e de delimitação de trechos em Morrinhos (GO)
 
-A auditoria de `dados/base-inicial.sqlite3` encontrou **68 fichas com ato municipal e sem CEP associado**. Dessas, 59 registram uma denominação e 9 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
+**58 pendências postais e 10 fichas com referência rural.** No buscador, use “Pendências sem referência rural” para investigar as 58 fichas. “Com CEP rural de referência” reúne os dez casos com o 75658-899. Neles, a referência regional já está registrada. A localização e a confirmação individual continuam separadas. Rancho Alegre tem CEP compartilhado próprio e fica fora desses dois grupos.
+
+A auditoria de `dados/base-inicial.sqlite3` encontrou **68 fichas com ato municipal sem CEP individual**. Dessas, 59 registram uma denominação e 9 registram uma mudança de nome. O caderno cartográfico reúne 153 fichas, incluindo casos com vínculo já documentado, referências geográficas e investigações em andamento. [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html) · [Conferência postal](CONFERENCIA-CEPS.md)
 
 **Como ler.** Cada linha abaixo corresponde a uma ficha do buscador e aponta o documento ou a evidência que falta. Um CEP citado é uma referência para pesquisa, salvo quando o texto identifica o ponto já comprovado. As listas e consultas postais podem identificar a via e o bairro. Para ligar o código ao trecho da lei, procure uma referência comum, como quadra, face, cruzamento ou intervalo de números. Para praças, pontes, pistas e estradas, a pesquisa também pode concluir que o equipamento usa o endereço da via de acesso ou o CEP geral da localidade, se houver fonte que documente isso.
 

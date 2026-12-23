@@ -38,7 +38,9 @@ const pendenciasCep = {
   local_documentado: 'O local está identificado. O CEP próprio ou de entrega ainda precisa de confirmação.',
   cep_candidato: 'Há mais de um CEP para o nome da via. Falta identificar qual atende o trecho da lei.',
   investigar_local: 'Antes de associar um CEP, falta confirmar o nome, a localização ou os limites do trecho.',
-  sem_cep_atual: 'Trechos sem CEP identificado nas fontes oficiais atuais.',
+  pendencia_postal: 'Fichas sem CEP individual nas fontes e sem referência rural. O endereço de acesso pode estar documentado.',
+  referencia_rural: 'O CEP identifica a área rural. A localização exata pode continuar em revisão.',
+  sem_cep_atual: 'Inclui as fichas com CEP rural de referência e os trechos sem CEP atual nas fontes.',
   cadastro_a_confirmar: 'O trecho está sem CEP atual e sem CEP específico lançado, ou o último cadastro deixou o CEP a confirmar.',
   correios_a_conferir: 'O CEP consta da lista atual ou complementar. A conferência nos Correios está pendente ou precisa de revisão.',
 };
@@ -388,7 +390,8 @@ async function buscar(novaPagina = 1, moverFoco = false, selecionarId = null) {
       botao.type = 'button';
       botao.setAttribute('aria-pressed', 'false');
       botao.setAttribute('aria-controls', 'detalhe');
-      const cep = trecho.cep_publicado || 'CEP a confirmar';
+      const referenciaRural = trecho.referencias_vias?.find(ref => ref.tipo === 'rural');
+      const cep = trecho.cep_publicado || (referenciaRural ? 'Referência rural · ' + referenciaRural.cep : 'CEP a confirmar');
       const aviso = filtro.pendencia_cep === 'sem_cep_atual' && trecho.cep_publicado ? 'Lista anterior' : null;
       rotulo.append(elemento('strong', nome(trecho)));
       if (trecho.rotulo_revisao) rotulo.append(elemento('small', trecho.rotulo_revisao, 'resultado-historico'));
