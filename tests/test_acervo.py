@@ -24,7 +24,9 @@ class TestAcervo(unittest.TestCase):
         with closing(acervo.abrir_banco(self.banco)) as db:
             pendentes = acervo.consultar(db, '', None, pendencia_cep='sem_cep_atual')['resultados']
             rurais = [f for f in pendentes if any(r['tipo'] == 'rural' for r in f.get('referencias_vias', []))]
-            self.assertEqual(len(rurais), 8)
+            self.assertEqual(len(rurais), 10)
+            estradas = {f['fonte_municipal_id'] for f in rurais if f['bairro'] == 'Zona rural'}
+            self.assertEqual(estradas, {'lei-2192-2005', 'lei-2451-2008'})
             ponte, = [f for f in rurais if f['fonte_municipal_id'] == 'lei-3280-2017']
             self.assertEqual(ponte['nome_municipal_documentado'], 'Ponte Ovídio José dos Santos')
             self.assertEqual(ponte['bairro'], 'Região da Servânia')

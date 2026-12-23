@@ -785,12 +785,28 @@
     "nome": "Estrada José Machado da Silva",
     "fonte": "lei-2192-2005",
     "situacao": "investigar_local",
-    "fundamento": "O circuito escolar de Vertente Rica retorna ao povoado. Não representa o trajeto completo da BR-153 à divisa com Aloândia. A extensão escolar não pode delimitar a estrada da lei. Próxima pista pública — mapa rodoviário com o ramal de Vertente Rica até a divisa com Aloândia."
+    "fundamento": "A Lei nº 2.192/2005 descreve o acesso à Serra, do viaduto da BR-153 até a divisa com Aloândia, por Vertente Rica. O CNEFE registra nove endereços com a localidade Vertente Rica no setor rural 521380605000047. A referência se limita ao lado de Morrinhos e não identifica a ponte da Servânia. O 75658-899 é referência da área rural de Morrinhos. Os Correios não confirmaram CEP individual para esta estrada. O circuito escolar de Vertente Rica retorna ao povoado. Não representa o trajeto completo da BR-153 à divisa com Aloândia. A extensão escolar não pode delimitar a estrada da lei. Próxima pista pública — mapa rodoviário com o ramal de Vertente Rica até a divisa com Aloândia.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "a006c704-c383-5a0c-92a5-941a76aad58f": {
     "nome": "Estrada Waldiney Rodrigues Serafim",
     "fonte": "lei-2451-2008",
     "situacao": "investigar_local",
-    "fundamento": "O projeto da ponte do SIM situa a obra no eixo entre a GO-213 e a GO-476. A linha escolar Areia/Santa Rosa indica a região, sem delimitar toda a estrada Waldiney Rodrigues Serafim. Próxima pista pública — projeto de conservação da estrada de Santa Rosa com ponte e capelas."
+    "fundamento": "A Lei nº 2.451/2008 denomina a estrada rural de acesso a Santa Rosa. Os registros do CNEFE com localidade Santa Rosa ou Região Santa Rosa estão nos setores rurais 0044, 0054, 0057 e 0119 de Morrinhos. A Vila Santa Rosa, no setor urbano 0060, fica fora dessa referência. O 75658-899 é referência da área rural de Morrinhos. Os Correios não confirmaram CEP individual para esta estrada. O projeto da ponte do SIM situa a obra no eixo entre a GO-213 e a GO-476. A linha escolar Areia/Santa Rosa indica a região, sem delimitar toda a estrada Waldiney Rodrigues Serafim. Próxima pista pública — projeto de conservação da estrada de Santa Rosa com ponte e capelas.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   }
 }
