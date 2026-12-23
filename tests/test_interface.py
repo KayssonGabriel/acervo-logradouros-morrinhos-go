@@ -63,6 +63,11 @@ class TestInterface(unittest.TestCase):
         for cep in ['75650-270', '75650-276', '75650-016']:
             ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
             self.assertFalse(ficha['historico_da_via'])
+            self.assertEqual(ficha['cep_publicado'], cep)
+            if cep == '75650-016':
+                self.assertNotIn('nota_trecho', ficha)
+            else:
+                self.assertIn('IBGE', ficha['nota_trecho'])
 
     def test_praca_sady_exibe_grafia_municipal_e_preserva_o_ato(self):
         ids = set()

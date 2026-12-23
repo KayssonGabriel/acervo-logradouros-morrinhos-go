@@ -125,6 +125,8 @@ def resultados_publicos(db, params):
              **fonte_legal_publica(ato['fonte_id'], ato['url'])}
             for ato in trecho['historico_nomes']
         ]
+        if 'nota_trecho' in trecho:
+            resumo['nota_trecho'] = trecho['nota_trecho']
         resumo['historico_da_via'] = [
             {**{campo: ato[campo] for campo in ('data_ato', 'numero', 'artigo', 'pagina', 'nome_anterior', 'nome_atribuido')},
              **fonte_legal_publica(ato['fonte_id'], ato['url'])}

@@ -17,7 +17,8 @@
         "tipo": "candidato",
         "via": "Rua Maestro Vicente José Vieira",
         "bairro": "Jardim América",
-        "cep": "75650-270"
+        "cep": "75650-270",
+        "nota_trecho": "Os Correios registram a Maestro no Jardim América. Perto da Rua 13 de Maio, o IBGE registra Centro e São Francisco de Assis em lados opostos da Maestro. Falta delimitar o trecho do Jardim América e verificar se fazia parte da antiga Rua Belo Horizonte."
       },
       {
         "tipo": "candidato",
@@ -83,7 +84,8 @@
         "tipo": "candidato",
         "via": "Rua Minervino Quintino Martins",
         "bairro": "Jardim América",
-        "cep": "75650-276"
+        "cep": "75650-276",
+        "nota_trecho": "Os Correios registram a Minervino no Jardim América. Entre as ruas 13 de Maio e 3, o IBGE usa Avenida B de um lado e registra os dois nomes no lado oposto. A extensão da antiga Rua Uberlândia nessa área continua em análise."
       }
     ]
   },

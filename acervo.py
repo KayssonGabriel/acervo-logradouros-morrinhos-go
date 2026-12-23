@@ -27,6 +27,13 @@ FILTROS_REVISAO = ('local_documentado', 'cep_candidato', 'investigar_local')
 PENDENCIAS_CEP = ('sem_cep_atual', 'referencia_rural', 'pendencia_postal', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
 
 
+NOTAS_DE_TRECHO = {
+    (ref['via'], ref['bairro'], ref['cep']): ref['nota_trecho']
+    for revisao in REVISOES.values()
+    for ref in revisao.get('referencias_vias', [])
+    if ref.get('nota_trecho')
+}
+
 HISTORICO_DA_VIA = {
     (ref['via'], ref['bairro'], ref['cep']): (tid, revisao['fonte'])
     for tid, revisao in REVISOES.items()
@@ -611,6 +618,8 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
         resultado['divergencia_postal'] = bool(resultado['divergencia_postal'])
         resultado['historico_nomes'] = atos(db, linha['trecho_id'])
         endereco = (linha['nome_postal_publicado'], linha['bairro'], linha['cep_publicado'])
+        if endereco in NOTAS_DE_TRECHO:
+            resultado['nota_trecho'] = NOTAS_DE_TRECHO[endereco]
         if endereco in HISTORICO_DA_VIA:
             tid, fonte = HISTORICO_DA_VIA[endereco]
             resultado['historico_da_via'] = [

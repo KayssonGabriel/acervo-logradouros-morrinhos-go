@@ -281,6 +281,14 @@ Na Minervino, a lei aparece apenas na ficha do Centro. Na região da Praça W.A.
 
 Nas sete fichas, a lei documenta o nome da via. O sistema não atribui o nome anterior a cada quadra nem altera o CEP. A busca pelo nome antigo continua apontando para a ficha do ato. [Planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [Google Maps](https://www.google.com/maps/search/Rua+Minervino+Quintino+Martins+Morrinhos+GO)
 
+#### Jardim América · conferência por lado da rua
+
+Na Maestro, a face 0103P/014/004 reúne 22 registros do Centro, e a face oposta 0020P/006/002 reúne 27 de São Francisco de Assis. Na esquina, a face 0103P/001/003 tem 14 registros do Jardim América pela Rua 13 de Maio. Esses endereços da transversal não delimitam o CEP 75650-270.
+
+Na Minervino, a face 0018P/001/004 tem sete registros do Centro com os dois nomes. Do outro lado, a 0103P/002/002 registra Minervino no Centro até a Rua 13 de Maio. A partir dali, a 0103P/003/002 registra Avenida B no Jardim América até a Rua 3, com 12 ocorrências. O CEP 75650-276 continua associado ao nome postal Minervino, sem equiparar toda a Avenida B à antiga Uberlândia.
+
+[Mapa das faces do IBGE](pesquisa-cartografica/faces-jardim-america.png)
+
 #### Três mudanças de nome e a continuidade das vias
 
 Os três artigos de denominação referem-se à rua então existente, sem fixar bairros ou extremos. A busca pelos nomes antigos e atuais nas 3.199 ementas arquivadas e nos textos extraídos das 968 fichas do inventário não revelou outra mudança expressa dessas denominações. A cobertura do inventário e a qualidade do reconhecimento de texto limitam essa conclusão. A Lei nº 19 de agosto de 1966 continua sem exemplar localizado nesta revisão.

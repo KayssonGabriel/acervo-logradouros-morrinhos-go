@@ -315,6 +315,7 @@ function exibirTrecho(trecho, botao, interacao) {
         ? 'CEP do trecho ainda em análise.' : pendenciasCep[trecho.revisao_documental]].filter(Boolean).join(' ');
   }
   situacaoVia.textContent = avisoPostal;
+  if (trecho.nota_trecho) situacaoVia.append(elemento('p', trecho.nota_trecho));
   const divergencias = trecho.ceps_municipais_divergentes || [];
   for (const fonte of divergencias) {
     if (situacaoVia.hasChildNodes()) situacaoVia.append(document.createElement('br'));
