@@ -567,7 +567,7 @@ No [Busca CEP dos Correios](https://buscacepinter.correios.com.br/app/endereco/i
 
 ### Marcelânia · três fichas sem CEP confirmado
 
-Na malha definitiva do Censo 2022, o IBGE registra o setor 521380605000115 como rural, no distrito de Morrinhos, com o nome de aglomerado “Marcelândia” (521380600003). Em 23/12/2026, a busca por essa grafia retornou 24 resultados nacionais e nenhum em Morrinhos/GO. A classificação rural não define o CEP. Rancho Alegre também consta como rural nessa malha e tem código próprio. [Malha do IBGE, Goiás](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/setores/gpkg/UF/GO/GO_setores_CD2022.gpkg).
+Na malha definitiva do Censo 2022, o IBGE registra o setor 521380605000115 como rural, no distrito de Morrinhos, com o nome de aglomerado “Marcelândia” (521380600003). Em 23/12/2026, a busca por essa grafia retornou 24 resultados nacionais e nenhum em Morrinhos/GO. A consulta por “marcelandia”, sem acento e em minúsculas, também retornou 24 resultados nacionais e nenhum no município. A classificação rural não define o CEP. Rancho Alegre também consta como rural nessa malha e tem código próprio. [Malha do IBGE, Goiás](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/setores/gpkg/UF/GO/GO_setores_CD2022.gpkg).
 
 Em 23/12/2026, os Correios não retornaram endereço em Morrinhos/GO nas buscas por Marcelânia, Delfino Marcelino de Paula, Osvaldo de Paula e Silva e Etelvina Rosa de Jesus. O único resultado para Etelvina foi em Gália/SP.
 
