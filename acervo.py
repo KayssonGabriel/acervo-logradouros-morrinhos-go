@@ -24,7 +24,7 @@ BASE_INICIAL = RAIZ / 'dados' / 'base-inicial.sqlite3'
 CEP = r'[0-9]{5}-?[0-9]{3}'
 REVISOES = json.loads((RAIZ / 'dados/revisao-documental.json').read_text(encoding='utf-8'))
 FILTROS_REVISAO = ('local_documentado', 'cep_candidato', 'investigar_local')
-PENDENCIAS_CEP = ('sem_cep_atual', 'referencia_rural', 'pendencia_postal', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
+PENDENCIAS_CEP = ('marco_postal', 'sem_cep_atual', 'referencia_rural', 'pendencia_postal', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
 
 
 NOTAS_DE_TRECHO = {
@@ -534,7 +534,15 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
             ) ultimo ON ultimo.trecho_canonico_id = c.trecho_id AND ultimo.ordem = 1'''
             filtros.append(f'''(ultimo.situacao_cep = 'desconhecido' OR
                                ({sem_cep_atual} AND (ultimo.cep_novo IS NULL OR ultimo.cep_novo = '75650-000')))''')
-    if cep or bairros:
+    if pendencia_cep == 'marco_postal':
+        def tem_marco(trecho_id, fonte_id):
+            refs = revisao_documental(trecho_id, fonte_id).get('referencias_vias', [])
+            return any(ref['tipo'] == 'marco' and (not cep or ref['cep'] == cep)
+                       and (not bairros or chave(ref['bairro']) in bairros) for ref in refs)
+
+        db.create_function('tem_marco', 2, tem_marco, deterministic=True)
+        filtros.append("c.situacao_postal = 'sem_cep_nas_fontes' AND tem_marco(c.trecho_id, c.fonte_municipal_id)")
+    elif cep or bairros:
         def referencia_compativel(trecho_id, fonte_id):
             revisao = revisao_documental(trecho_id, fonte_id)
             return revisao.get('situacao') == 'cep_candidato' and any(
@@ -545,10 +553,10 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
 
         db.create_function('referencia_compativel', 2, referencia_compativel, deterministic=True)
         referencia = "c.situacao_postal = 'sem_cep_nas_fontes' AND referencia_compativel(c.trecho_id, c.fonte_municipal_id)"
-    if cep:
+    if cep and pendencia_cep != 'marco_postal':
         filtros.append(f'(c.cep_publicado = ? OR ({referencia}))')
         parametros.append(cep)
-    if bairros:
+    if bairros and pendencia_cep != 'marco_postal':
         marcadores = ', '.join('?' for _ in bairros)
         filtros.append(f'''(c.trecho_id IN (
             SELECT t.id FROM trecho t JOIN bairro b ON b.id = t.bairro_id WHERE b.chave IN ({marcadores})
@@ -622,6 +630,8 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
                 resultado['revisao_documental'] = revisao['situacao']
                 resultado['fundamento_revisao'] = revisao.get('fundamento')
                 resultado['rotulo_revisao'] = revisao.get('rotulo')
+                if revisao.get('revisao_nomes'):
+                    resultado['revisao_nomes'] = revisao['revisao_nomes']
                 if revisao.get('pendencia_trecho'):
                     resultado['pendencia_trecho'] = revisao['pendencia_trecho']
                     resultado['cep_consultado'] = entrada.cep

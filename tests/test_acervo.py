@@ -63,6 +63,27 @@ class TestAcervo(unittest.TestCase):
             self.assertFalse(buscar('Marcelândia', 'Centro'))
             self.assertFalse(buscar('Marcelândia 75658-899'))
 
+    def test_marcos_postais_so_aparecem_pelo_cep_com_filtro_proprio(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            fichas = acervo.consultar(db, '', None, pendencia_cep='marco_postal')['resultados']
+            self.assertEqual(len(fichas), 20)
+            self.assertEqual(sum(len(f['referencias_vias']) for f in fichas), 41)
+            for f in fichas:
+                self.assertTrue(f['revisao_nomes'])
+                self.assertFalse(f['cep_publicado'])
+                for ref in f['referencias_vias']:
+                    self.assertEqual(ref['tipo'], 'marco')
+                    self.assertTrue(db.execute(
+                        'SELECT 1 FROM consulta_atual WHERE nome_postal_publicado=? AND bairro=? AND cep_publicado=?',
+                        (ref['via'], ref['bairro'], ref['cep'])).fetchone())
+            for cep, nome in [('75654-268', 'Rua 10-A'), ('75650-204', 'Rua Esperança')]:
+                def nomes(filtro):
+                    return {v['nome_municipal_documentado'] for v in
+                            acervo.consultar(db, cep, None, pendencia_cep=filtro)['resultados']}
+                self.assertNotIn(nome, nomes(None))
+                self.assertIn(nome, nomes('marco_postal'))
+            self.assertFalse(acervo.localizar(db, '', 'Centro', '75650-204', pendencia_cep='marco_postal'))
+
     def test_ceps_de_referencia_por_bairro(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             fichas = acervo.consultar(db, '', None, pendencia_cep='cep_candidato')['resultados']

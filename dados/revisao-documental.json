@@ -118,12 +118,14 @@
     "nome": "Avenida Eurípedes Batista de Oliveira",
     "fonte": "lei-2041-2003",
     "situacao": "investigar_local",
+    "revisao_nomes": "A lei cita Ângelo Aurichio, grafada Angelo Auricchio na lista. A Avenida dos Trabalhadores aparece no IBGE como endereço do parque. Falta identificar a frente de acesso à sede de 2003 entre os vários bairros da Auricchio.",
     "fundamento": "Entrada e complexo do parque localizados. O perfil estadual de 2005 documenta as salas de aula e de vídeo. Identificar a sede de 2003 e o eixo entre ela e a Avenida Ângelo Aurichio, depois conferir o endereço postal. O IBGE registra o complexo do Parque Ecológico na Avenida dos Trabalhadores, setor 0120P, quadra 001, face 015. Esse ponto não identifica a sede administrativa de 2003 nem a frente do acesso na Ângelo Aurichio. Documento municipal a consultar — projeto da sede do Parque Jatobá em 2003 e ligação com a Avenida Ângelo Aurichio."
   },
   "69048030-8eaf-5ce0-8770-0b2a169cbc9f": {
     "nome": "Pedro Elias Neto",
     "fonte": "lei-2025-2003",
     "situacao": "investigar_local",
+    "revisao_nomes": "Rodovia Pedro Elias Neto é a forma usada pela Secretaria de Obras. A GO-147 é um extremo do percurso. Falta identificar a via desde a Serrinha antes de escolher uma referência rural.",
     "fundamento": "A Secretaria de Obras usa o nome Rodovia Pedro Elias Neto na recuperação da via. A notícia não indica a estaca inicial na Serrinha nem o CEP do percurso. Próxima pista pública — projeto de acesso à GO-147 com o marco da Serrinha."
   },
   "c85868d8-e8da-5ce4-bffc-87036b9edd7f": {
@@ -296,6 +298,22 @@
     "nome": "Rua América",
     "fonte": "lei-38-1965",
     "situacao": "investigar_local",
+    "revisao_nomes": "A Prefeitura identifica a Praça Rui Barbosa como Praça da Rodoviária. A obra de 2020 cita Minas Gerais e Dom Pedro II. Falta situar as quadras A e B de 1965. Nenhuma dessas ruas está comprovada como novo nome da Rua América.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua Minas Gerais",
+        "bairro": "Centro",
+        "cep": "75650-130"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua Dom Pedro II",
+        "bairro": "Centro",
+        "cep": "75650-120"
+      }
+    ],
     "fundamento": "Localizar as quadras A e B da planta histórica ligada à Praça Rui Barbosa para identificar a Rua América e o endereço atual. A tabela fiscal do Centro não identifica as quadras A e B da antiga Praça Rui Barbosa. A antiga Escola Rui Barbosa do CNEFE fica na região do Vinagre e não serve como referência urbana. Documento municipal a consultar — planta original das quadras A e B do loteamento da Praça Rui Barbosa."
   },
   "b6550bbe-3902-5bed-80f4-b1e88eccc2d7": {
@@ -303,6 +321,16 @@
     "fonte": "lei-1574-1998",
     "situacao": "investigar_local",
     "rotulo": "Rua 02 na lei de 1998",
+    "revisao_nomes": "A lei renomeou a Rua 02. A Avenida Antonio L Gomes chega ao encontro da Rua 2 com a Avenida 2 no mapa do IBGE. O código indica apenas a transversal. A Rua Ovidio José dos Santos é outra via.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Antonio L Gomes",
+        "bairro": "Jardim Santa Terezinha II",
+        "cep": "75654-624"
+      }
+    ],
     "fundamento": "A consulta arquivada dos Correios traz 22 CEPs de Rua 2 em Morrinhos. Nenhum deles identifica a Rua 02 do Jardim Santa Terezinha. A Avenida 2 segue outro eixo. O cadastro fiscal de 2005 agrupa as vias do Jardim Santa Terezinha. Em 2013, as ruas 1, 3, 7 e 8 aparecem em separado. A Rua 02 não é individualizada. Não há base para transferir o CEP da Avenida 2. Documento municipal a consultar — planta de numeração da Rua 02 do Jardim Santa Terezinha."
   },
   "fd3e2599-7831-5e1c-8719-14c4ff9773dc": {
@@ -310,12 +338,23 @@
     "fonte": "lei-27-1971",
     "situacao": "investigar_local",
     "rotulo": "Avenida J na lei de 1971",
+    "revisao_nomes": "Avenida J é o nome anterior na Lei nº 27/1971. O uso de Avenida Alfredo Lopes em 1981 e os limites diferentes dos atos de 1973 e 1984 impedem assumir que toda a via virou Fernando Barbosa ou Genoveva. Falta a planta do Setor Oeste.",
     "fundamento": "A Lei nº 121/1973 também cita Avenida J, com limites entre o DERGO e a Vila Bela. A revogação dessa denominação em 1984 não delimita o alcance da Lei nº 27/1971. O código fiscal 007 reúne os logradouros do Setor Oeste. Nem a tabela nem o edital de regularização consultado delimitam a Avenida J entre DERGO e Vila Bela. Documento municipal a consultar — planta histórica da Avenida J entre o DERGO e a Vila Bela."
   },
   "04822f5b-a909-5dac-bf04-b1796b8db0f6": {
     "nome": "Rua Esperança",
     "fonte": "lei-1939-2002",
     "situacao": "investigar_local",
+    "revisao_nomes": "A Rua Esperança começa na Rua X segundo a lei. O código pertence à Rua X de São Francisco de Assis. Falta localizar a saída junto à antiga chácara. A Rua X do Noroeste é distinta.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua X",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-204"
+      }
+    ],
     "fundamento": "Rua X localizada, CEP 75650-204. Localizar a confrontação da antiga chácara para saber de onde sai a Rua Esperança e pesquisar CEP próprio. No setor 0020P, de oeste para leste, a Rua X tem cinco registros entre a Rua 25 e o ramal B, treze entre os ramais B e A e cinco entre o ramal A e Vicente José Vieira. Os 23 registros do CNEFE identificam a Rua X. Nenhum identifica a saída da Rua Esperança. Faces do IBGE. A decisão de regularização de São Francisco de Assis não identifica a antiga chácara junto à Rua X. O nome do setor não basta para delimitar a Rua Esperança. Documento municipal a consultar — cadastro da antiga Chácara do Negrinho Carneiro junto à Rua X."
   },
   "b8f44c54-4483-56ff-9252-01dbb12528ee": {
@@ -323,18 +362,30 @@
     "fonte": "lei-3339-2018",
     "situacao": "investigar_local",
     "rotulo": "Área 01-A · Vila Santos Dumont",
+    "revisao_nomes": "A Lei nº 3.316/2018 situa a área 01-A na Rua 10. A nº 3.339/2018 identifica a mesma área como Rua 10-A. O código da Rua 10 serve de referência documental. A cobertura da área 01-A permanece pendente.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 10",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-268"
+      }
+    ],
     "fundamento": "As leis de 2018 tratam da mesma área. O CEP 75654-268 identifica a Rua 10. O prolongamento da Rua 10 da Lei nº 4.385/2026 fica no Morro da Saudade II, em outro bairro. O projeto do posto municipal identifica a quadra 19, na esquina da Coronel Fernando Barbosa com Jaime Vilela. Não identifica a área 01-A de 1.164,45 m² da Rua 10-A. Documento municipal a consultar — memorial da área 01-A da quadra que recebeu o prolongamento."
   },
   "13146a8a-6a36-59b7-b60c-d15c933beefb": {
     "nome": "Praça Professor José Cândido",
     "fonte": "lei-234-1976",
     "situacao": "investigar_local",
+    "revisao_nomes": "Praça 24 de Outubro é o nome anterior. Rua Professor José Cândido é outro tipo de logradouro. Falta identificar a frente do antigo fórum e o perímetro da praça.",
     "fundamento": "A planilha de 2016 identifica a Praça Professor José Cândido pelo nome e prevê 272,02 m² de manutenção. Falta a planta que delimite a antiga Praça 24 de Outubro. Próxima pista pública — fotografia ou planta do antigo fórum com a Praça 24 de Outubro. A agenda municipal de 21/05/2020 cita as praças José Cândido e do Estudante na programação de pintura de meios-fios. A programação não informa endereço de entrega nem CEP próprio."
   },
   "8d479db8-3e18-5dda-851e-2933514875ba": {
     "nome": "Praça Rotary",
     "fonte": "lei-216-1975",
     "situacao": "investigar_local",
+    "revisao_nomes": "O estádio identifica a região da Praça Rotary. O nome abreviado não comprova identidade com a Praça Rotary Club Cidade dos Pomares da Vila Santos Dumont.",
     "fundamento": "A Federação Goiana de Futebol indicou a Praça Rotary, Setor Oeste, como endereço do Estádio João Vilela em 2011. A referência histórica não fixa o perímetro nem o CEP atual da praça. Próxima pista pública — projeto do entorno do Estádio João Vilela com a antiga praça."
   },
   "aeb98b56-6d37-596d-9181-8d0fc1af5756": {
@@ -422,30 +473,65 @@
     "nome": "Pista de Caminhada Mozart Vieira",
     "fonte": "lei-3489-2019",
     "situacao": "investigar_local",
+    "revisao_nomes": "A ementa usa Mozart José Vieira. A lei menciona Alameda Goiás e Antônio Tito. O cadastro postal usa Antônio Gonçalves Leite. As referências são da alameda e da avenida, sem definição do passeio.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Alameda Goiás",
+        "bairro": "Jardim Goiás",
+        "cep": "75656-140"
+      },
+      {
+        "tipo": "marco",
+        "via": "Avenida Antônio Gonçalves Leite",
+        "bairro": "Genoveva Alves",
+        "cep": "75656-542"
+      }
+    ],
     "fundamento": "O balanço de 2015 menciona uma pista no Lago Recanto das Araras. A planilha de 2016 cita a Dante Costa. Nenhum dos dois documentos define a passagem para a Alameda Goiás da pista nomeada em 2019. Próxima pista pública — projeto do passeio entre Dante Costa e Alameda Goiás."
   },
   "c3fdcbaf-6ad3-5368-b51b-5c3e4b9b2f0e": {
     "nome": "Pista de Caminhada Pedro Carlota de Azevedo",
     "fonte": "lei-2991-2013",
     "situacao": "investigar_local",
+    "revisao_nomes": "A lei usa Genoveva Rezende Carneiro. Os cadastros de Vila Bela e Aeroporto identificam a avenida. Falta localizar o lado da pista entre a Praça do Maçom e a Gumercindo Otero.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Genoveva Rezende Carneiro",
+        "bairro": "Vila Bela",
+        "cep": "75654-042"
+      },
+      {
+        "tipo": "marco",
+        "via": "Avenida Genoveva Rezende Carneiro",
+        "bairro": "Setor Aeroporto",
+        "cep": "75654-050"
+      }
+    ],
     "fundamento": "A planilha separa a Praça do Maçom da Avenida Genoveva Rezende Carneiro. A área de manutenção da avenida não identifica o lado do passeio até a Gumercindo Otero. Próxima pista pública — projeto de urbanização da Genoveva entre a Praça do Maçom e a Gumercindo Otero."
   },
   "d8005068-77ad-5027-89a1-fcdc3a3b15bd": {
     "nome": "Ponte João Gonçalves Leite",
     "fonte": "lei-2106-2004",
     "situacao": "investigar_local",
+    "revisao_nomes": "Há mais de uma travessia do ribeirão. A ligação da Alagoas entre JK e Morro da Saudade é uma hipótese. Falta identificar a ponte pelo nome.",
     "fundamento": "O termo de aquisição para pontes e mata-burros não identifica a travessia da Alagoas. O projeto da ponte do SIM descreve outra referência, no anel viário. Falta identificar a ponte entre JK e Morro da Saudade. Próxima pista pública — inventário de pontes ou placa na travessia da Alagoas."
   },
   "63148c31-ab17-577c-bc8c-6132642560e1": {
     "nome": "Praça Lucicílio Frauzino Pereira",
     "fonte": "lei-2463-2008",
     "situacao": "investigar_local",
+    "revisao_nomes": "Serrinha e Catraca designam a região. A previsão de uma praça na divisa não comprova a implantação nem a frente postal.",
     "fundamento": "Localizar a área implantada da praça prevista para a Catraca e consultar eventual CEP próprio. A tabela fiscal distingue Jardim Romano (003) e Genoveva Alves (009). Não identifica a divisa física nem a área da praça da Serrinha. Documento municipal a consultar — termo de implantação da praça prevista na Serrinha."
   },
   "1e610724-39fa-563f-8299-e101799c78ce": {
     "nome": "Praça Léo Clube de Morrinhos",
     "fonte": "lei-1638-1998",
     "situacao": "investigar_local",
+    "revisao_nomes": "O trevo da Coronel Fernando Barbosa é uma pista. Falta distinguir a rotatória de acesso a Monte Verde e Santos Dumont das demais na avenida.",
     "fundamento": "A planilha identifica uma rotatória na Vila Santos Dumont e o calçadão da Coronel Fernando Barbosa em itens separados. Não atribui o nome Léo Clube à rotatória do acesso a Monte Verde. Próxima pista pública — projeto do trevo ou placa na rotatória de acesso a Santos Dumont."
   },
   "2a51cab3-3c7a-5b79-b35b-6e6af2835ac4": {
@@ -500,18 +586,42 @@
     "nome": "Praça do Produtor Rural",
     "fonte": "lei-1644-1998",
     "situacao": "investigar_local",
+    "revisao_nomes": "A GO-213 tem vários códigos. A saída para Caldas Novas situa o parque de exposições, mas falta localizar a praça do outro lado da rodovia.",
     "fundamento": "A Prefeitura situa o Parque de Exposições na saída para Caldas Novas. A manutenção do parque não delimita a Praça do Produtor Rural no lado oposto da GO-213. Próxima pista pública — projeto do acesso ao Parque de Exposições na GO-213."
   },
   "b48106b6-0315-5599-9bda-9b6b2f314f1a": {
     "nome": "Praça de Esportes Professor Paulo Antônio de Lima",
     "fonte": "lei-1793-2001",
     "situacao": "investigar_local",
+    "revisao_nomes": "Praça de esportes e quadra aparecem separadamente na manutenção municipal. O endereço da obra na MV-17 não basta para identificá-las como um só equipamento.",
     "fundamento": "A reforma de 2026 identifica a quadra na Viela MV-17, CEP 75652-420. Em 2016, a quadra e a praça do Monte Verde eram itens distintos de manutenção. Falta identificar qual área recebeu o nome Professor Paulo Antônio de Lima. O CEP da quadra não foi atribuído à praça. Próxima pista pública — projeto esportivo que identifique a área junto à MV-18."
   },
   "4c2ae6af-97ce-5a71-9088-8693ba414723": {
     "nome": "Praça Mauro Mendonça",
     "fonte": "lei-2507-2009",
     "situacao": "investigar_local",
+    "revisao_nomes": "A lei identifica as três ruas GA. Praça 03 no IBGE é uma pista local. A Praça III postal no Setor Oeste fica em outro bairro.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua GA-1",
+        "bairro": "Genoveva Alves",
+        "cep": "75656-544"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua GA-8",
+        "bairro": "Genoveva Alves",
+        "cep": "75656-564"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua GA-9",
+        "bairro": "Genoveva Alves",
+        "cep": "75656-566"
+      }
+    ],
     "fundamento": "Na quadra 013 do setor 0083P, o IBGE identifica a face 002 como Praça 03. Ela vai da GA-9 à GA-8. A GA-1 fecha o contorno a noroeste. Falta confirmar o uso do nome Mauro Mendonça nessa área e eventual CEP próprio. A face da GA-8 liga a Praça 03 à GA-1. A identificação da Praça 03 como Mauro Mendonça ainda depende de fonte municipal. A tabela fiscal de Genoveva Alves reúne todos os logradouros no código 009. A numeração fiscal não comprova que a Praça 03 do IBGE seja a Praça Mauro Mendonça. Documento municipal a consultar — cadastro que relacione a Praça 03 de Genoveva Alves ao homenageado."
   },
   "ca0f26e3-bb64-5c69-b8f6-81c20e03ec70": {
@@ -534,6 +644,16 @@
     "fonte": "lei-3933-2023",
     "situacao": "investigar_local",
     "rotulo": "Lei nº 3.933/2023 · 2ª etapa",
+    "revisao_nomes": "A Avenida A da segunda etapa é um limite da quadra V. A lei revogou o ato de 2007. Os perímetros não estão comprovados como idênticos.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida A",
+        "bairro": "Vila Santos Dumont II",
+        "cep": "75654-322"
+      }
+    ],
     "fundamento": "O art. 2º situa a praça na quadra V, entre Jaime Vilela, A e H. O art. 3º revoga a lei de 2007, sem declarar que as duas descrições abrangem o mesmo terreno. O posto de saúde na Jaime Vilela tem endereço na quadra 19. Não serve para localizar a quadra V da segunda etapa nem para equiparar a praça de 2023 à de 2007. Documento municipal a consultar — planta da quadra V da segunda etapa e limites anteriores."
   },
   "b17bb701-f54d-5e27-a682-bcef64828345": {
@@ -596,6 +716,22 @@
     "nome": "Praça Manoel de Freitas",
     "fonte": "lei-2478-2008",
     "situacao": "investigar_local",
+    "revisao_nomes": "CR-02 e CR-05 aparecem sem o zero inicial no cadastro postal. As faces opostas no IBGE não identificam uma esquina única. A Rua Manoel de Freitas não é a praça.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua CR-2",
+        "bairro": "Setor Cristo Redentor",
+        "cep": "75652-206"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua CR-5",
+        "bairro": "Setor Cristo Redentor",
+        "cep": "75652-208"
+      }
+    ],
     "fundamento": "Nas quadras censitárias 003 e 004 do setor 0062P e 001 do setor 0096P, a CR-02 e a CR-05 ocupam faces opostas. A planta de 2008 ainda é necessária para localizar o encontro citado na lei e verificar o CEP da praça. O memorial de meio-fio de 2020 descreve a Rua 2 entre a Rua 1 e a Francisco Vinuto Alves em lotes doados. Não identifica essa via como CR-02 nem demonstra o encontro com a CR-05. Documento municipal a consultar — planta de 2008 com a confluência das ruas CR-02 e CR-05."
   },
   "df66cd73-f3de-54d3-97fe-efd6e6c9a515": {
@@ -668,6 +804,7 @@
     "nome": "Praça Hygor Romano",
     "fonte": "lei-3291-2017",
     "situacao": "investigar_local",
+    "revisao_nomes": "A lei ainda usa Rua 02 em 2017. A denominação Ovídio S. Tannus consta do ato de 1998. Falta situar a praça nesse eixo. A Avenida 2 é distinta.",
     "fundamento": "A lei situa a praça na Rua 02. A Avenida 2, que tem registros postais, segue outro eixo no IBGE. Falta identificar a área específica e eventual CEP próprio. Publicação em 01/12/2017. A Rua 02 mencionada na lei da praça também aparece na lei de Ovídio S. Tannus. A planta de valores não distingue a Rua 02. Os registros do IBGE não delimitam o terreno da praça nos dois ramos. Documento municipal a consultar — cadastro da área destinada à praça na Rua 02."
   },
   "108a55a0-3f33-53c4-b217-1d6f52fec5da": {
@@ -688,6 +825,22 @@
     "nome": "Praça de Heloísa Ferreira Mendes Silva",
     "fonte": "lei-3946-2023",
     "situacao": "investigar_local",
+    "revisao_nomes": "A lei e o cadastro postal usam Joaquim Quitério. O IBGE registra Joaquim Critério na travessa. A esquina com a Rua 2 localiza o entorno, sem definir a entrada.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 2",
+        "bairro": "Morro da Saudade",
+        "cep": "75650-520"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua Joaquim Quitério",
+        "bairro": "Morro da Saudade",
+        "cep": "75650-524"
+      }
+    ],
     "fundamento": "A travessa identificada pelo IBGE como Joaquim Critério liga a Rua 2 à Rua 1. Na esquina da lei, as faces 004 e 005 da quadra 006 e as faces 001 e 002 da quadra 007 formam dois cantos distintos no setor 0015P. Falta identificar o terreno da praça e seu endereço postal. O código fiscal 033 agrupa Morro I, Morro II e Sol Nascente. Não distingue as duas esquinas candidatas na Rua 02 junto à Joaquim Quitério. Documento municipal a consultar — memorial da esquina com Joaquim Quitério que distinga os dois terrenos."
   },
   "fe812c94-2d12-5ac7-b9e8-164a001f5160": {
@@ -718,12 +871,50 @@
     "nome": "Praça Manoel Agostinho Vieira",
     "fonte": "lei-1712-1999",
     "situacao": "investigar_local",
+    "revisao_nomes": "Sr. Neca é o apelido indicado no ato. Os códigos identificam as ruas do cruzamento no Noroeste. Falta distinguir a área verde da quadra esportiva.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua X",
+        "bairro": "Setor Noroeste",
+        "cep": "75656-194"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua Coronel João Lopes Zedes",
+        "bairro": "Setor Noroeste",
+        "cep": "75656-198"
+      }
+    ],
     "fundamento": "O art. 1º identifica o homenageado como Sr. Neca, apelido pesquisável na ficha. A área verde junto à Rua X aparece separada da quadra esportiva nos mapas. Falta confirmar se o terreno candidato corresponde à praça da lei e se tem CEP próprio. A tabela fiscal separa Setor Noroeste (008) de Vila Noroeste (017). A regularização inclui o setor, mas não identifica a área verde junto à Rua X como Praça Manoel Agostinho Vieira. Documento municipal a consultar — termo de destinação da área verde junto à Rua X."
   },
   "38a9f8e2-6da8-5682-9076-98e1142699d1": {
     "nome": "Praça de Esportes José Divino da Silva",
     "fonte": "lei-1356-1995",
     "situacao": "investigar_local",
+    "revisao_nomes": "Os códigos identificam as três confrontações da lei no Noroeste. O inventário separa a praça esportiva da Praça Setor Noroeste.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 2",
+        "bairro": "Setor Noroeste",
+        "cep": "75656-178"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua Coronel João Lopes Zedes",
+        "bairro": "Setor Noroeste",
+        "cep": "75656-198"
+      },
+      {
+        "tipo": "marco",
+        "via": "Avenida Perimetral",
+        "bairro": "Setor Noroeste",
+        "cep": "75656-182"
+      }
+    ],
     "fundamento": "A planilha distingue a Praça José Divino da Silva (2.310,83 m² de manutenção) da Praça Setor Noroeste (1.648,96 m²). Os itens não indicam se a quadra junto à Coronel João Lopes Zedes integra a primeira área. Próxima pista pública — projeto da quadra esportiva junto à Coronel João Lopes Zedes."
   },
   "78016e2b-1fe2-5f25-b84a-d1151467a69e": {
@@ -757,6 +948,22 @@
     "nome": "Praça Jair Luiz Ferreira",
     "fonte": "lei-1402-1996",
     "situacao": "investigar_local",
+    "revisao_nomes": "A lei renomeia a Praça A. As duas avenidas ladeiam duas quadras. A Praça III já está vinculada à Praça 08 de Março e não foi usada como sinônimo.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Doutor Gumercindo Otero",
+        "bairro": "Setor Oeste",
+        "cep": "75650-062"
+      },
+      {
+        "tipo": "marco",
+        "via": "Avenida Saturnino Azeredo",
+        "bairro": "Setor Oeste",
+        "cep": "75650-016"
+      }
+    ],
     "fundamento": "As duas avenidas da lei margeiam tanto a quadra 010 quanto a 011. A Rua Melanias Vieira de Melo fecha a quadra 010. A 011 é triangular. As faces opostas 010-002 e 011-003 trazem Praça 03. O 75650-060 consta na ficha da Praça III. Falta demonstrar onde ficava a Praça A antes de atribuir um CEP à Praça Jair Luiz Ferreira. A tabela do Setor Oeste não discrimina as praças. O edital consultado não liga a antiga Praça A à Praça III. As duas quadras junto às avenidas permanecem candidatas. Documento municipal a consultar — planta antiga da Praça A entre a Gumercindo Otero e a Saturnino Azeredo."
   },
   "30db089d-b72a-56b7-9c7d-95a97c7542a3": {
@@ -790,6 +997,7 @@
     "nome": "Praça dos Nordestinos",
     "fonte": "lei-2322-2007",
     "situacao": "investigar_local",
+    "revisao_nomes": "A quadra esportiva na Rua 2, Ramal A, não comprova a localização da frente da creche de 2007. Falta situar a praça.",
     "fundamento": "A demanda nº 15/2026 situa a quadra esportiva na Rua 2, Ramal A, CEP 75650-646. O endereço da quadra não identifica a frente da creche em 2007 nem a Praça dos Nordestinos. Próxima pista pública — edital da creche Infância Protegida com a frente do imóvel na época da lei."
   },
   "e35bbe1e-a8e1-5462-a094-ed657971941b": {
@@ -844,36 +1052,123 @@
     "nome": "Praça Clovis Cruvinel da Silva — Voluntários da Vila Bela",
     "fonte": "lei-3805-2022",
     "situacao": "investigar_local",
+    "revisao_nomes": "A antiga Rua 19 aparece como Padre Samuel George na Vila Bela. Melanias Vieira de Mello aparece com um só L no sobrenome postal. A esquina indica o entorno, sem fixar o perímetro.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua Padre Samuel George",
+        "bairro": "Vila Bela",
+        "cep": "75654-000"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua Melanias Vieira de Melo",
+        "bairro": "Setor Oeste",
+        "cep": "75650-046"
+      }
+    ],
     "fundamento": "O edital de 2016 registra a Praça da Vila Bela com 1.625 m² de manutenção, sem indicar as ruas. A referência é anterior à lei de 2022 e não comprova que seja a área junto à antiga Rua 19. Próxima pista pública — registro do emplacamento previsto na lei junto à antiga Rua 19."
   },
   "40bf4a5b-3f89-53ec-aae9-d7761e2eeefc": {
     "nome": "Pista de Caminhada Luiz Nunes de Melo",
     "fonte": "lei-3563-2020",
     "situacao": "investigar_local",
+    "revisao_nomes": "A avenida e a alameda constam do ato. Os códigos identificam o lado do Cristo Redentor no cadastro postal. Falta delimitar o percurso da pista em direção ao Cristina Park.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Firmo Antônio de Freitas",
+        "bairro": "Setor Cristo Redentor",
+        "cep": "75652-180"
+      },
+      {
+        "tipo": "marco",
+        "via": "Alameda Jonas Inocêncio de Oliveira",
+        "bairro": "Setor Cristo Redentor",
+        "cep": "75652-190"
+      }
+    ],
     "fundamento": "O balanço municipal de 2015 menciona a rua de acesso à AABB. Não delimita a pista nomeada em 2020 na Avenida Firmo Antônio de Freitas e na Alameda Jonas Inocêncio de Oliveira. Próxima pista pública — projeto da pista ou placa do percurso junto à AABB."
   },
   "e4a9c1fb-29ad-598c-9ca1-4400f7f086ab": {
     "nome": "Praça Eulício Rodrigues Moreira",
     "fonte": "lei-3333-2018",
     "situacao": "investigar_local",
+    "revisao_nomes": "A lei usa Rua MV 03 e FC 05. A lista traz Viela MV-3 e Rua FC-5. Falta confirmar a equivalência entre rua e viela e identificar a frente da praça na divisa.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Viela MV-3",
+        "bairro": "Conjunto Residencial Monte Verde",
+        "cep": "75652-392"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua FC-5",
+        "bairro": "Conjunto Residencial Monte Verde",
+        "cep": "75652-390"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua FC-5",
+        "bairro": "Setor Felício Chaves",
+        "cep": "75652-448"
+      }
+    ],
     "fundamento": "O projeto da MV-17 identifica uma quadra esportiva. Não há fundamento para levar seu CEP à praça entre MV-03 e FC-05. O edital de 2016 distingue a praça e a quadra sem identificar a praça por patrono. Próxima pista pública — projeto do complexo entre MV-03 e FC-05 que identifique a praça."
   },
   "05262963-623a-5ce3-a306-39662e0d2d7d": {
     "nome": "Praça Dejanira Maria de Jesus",
     "fonte": "lei-4077-2024",
     "situacao": "investigar_local",
+    "revisao_nomes": "A planta situa a Rua 19 entre as quadras 3 e 4. A Rua 20 separa os encontros descritos. Os códigos das ruas 13 e 19 não comprovam uma esquina tripla.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 13",
+        "bairro": "Vila Nova III",
+        "cep": "75650-362"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua 19",
+        "bairro": "Vila Nova III",
+        "cep": "75650-370"
+      }
+    ],
     "fundamento": "A planta municipal situa a Rua 19 entre as quadras 3 e 4. A Rua 20 separa esse cruzamento do encontro entre as ruas 13 e 02. Os CEPs 75650-362 e 75650-370 identificam as ruas 13 e 19 na Vila Nova III. O terreno e o CEP próprio da praça seguem em aberto. O edital do muro cita a Rua 13, quadra 05, Vila Nova. A coordenada impressa fica perto da Rua 25 do Jardim Santa Fé, a cerca de 1,9 km do registro mais próximo da Rua 13 nos setores 0074P e 0105P. Não usei esse ponto para localizar a praça da Vila Nova III. Documento municipal a consultar — planta que explique a posição da Rua 19 em relação às ruas 13 e 02."
   },
   "ff3562e3-1ed5-5301-a446-db20eb8cb6b9": {
     "nome": "Praça Abel Hanum",
     "fonte": "lei-1301-1994",
     "situacao": "investigar_local",
+    "revisao_nomes": "A Rua 15 aparece também como Antenor Nunes em faces do IBGE. Os códigos identificam as vias da lei na Vila Nunes. Falta delimitar a área da praça.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 1",
+        "bairro": "Vila Nunes",
+        "cep": "75650-009"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua 15",
+        "bairro": "Vila Nunes",
+        "cep": "75650-012"
+      }
+    ],
     "fundamento": "A oeste da Rua 1, as faces 005-002 e 006-004 da Rua 15 chegam ao cruzamento. A leste, o IBGE registra Antenor Nunes nas faces 016-005 e 017-002 e volta a usar Rua 15 nas faces 016-004 e 017-003. Falta identificar qual área ajardinada recebeu o nome da lei e se há CEP próprio. A tabela fiscal de Vila Nunes destaca a Avenida B e agrupa as demais vias. Não distingue as áreas ajardinadas junto às ruas 1 e 15. Documento municipal a consultar — planta da área ajardinada na confluência das ruas 1 e 15."
   },
   "4ca5a9cc-8f5f-599e-a1bd-1dc82869560f": {
     "nome": "Praça Pública",
     "fonte": "lei-3340-2018",
     "situacao": "investigar_local",
+    "revisao_nomes": "A praça ocupa a área 01-B. A Rua 10-A corresponde à área 01-A. A semelhança das designações e a grafia Dummont não autorizam transferir o CEP da Rua 10.",
     "fundamento": "Localizar a área pública de 2.351,75 m² na planta da quadra 22-B e distinguir do outro imóvel citado como 01-B. Verificar CEP próprio da praça. A Vila Santos Dumont aparece agrupada no código fiscal 013. O projeto do posto é da quadra 19 e não delimita a área 01-B de 2.351,75 m² da quadra 22-B. Documento municipal a consultar — memorial da área 01-B de 2.351,75 m² da quadra 22-B."
   },
   "3e73d16b-553f-5c42-9f16-3fd8bf7442af": {
@@ -881,6 +1176,22 @@
     "fonte": "lei-2328-2007",
     "situacao": "investigar_local",
     "rotulo": "Lei nº 2.328/2007 · revogada em 06/09/2023",
+    "revisao_nomes": "Os códigos das ruas 1 e 10 ajudam a localizar a descrição de 2007. A lei foi revogada em 2023. A referência é histórica e não se estende à quadra V da segunda etapa.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 1",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-238"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua 10",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-268"
+      }
+    ],
     "fundamento": "Registro histórico entre as avenidas Jaime Vilela e A e as ruas 1 e 10. O art. 3º da Lei nº 3.933/2023 revogou o ato. A descrição da 2ª etapa não permite transferir o endereço. O endereço do posto na Jaime Vilela não reproduz o perímetro da praça de 2007. A tabela fiscal também não separa as etapas. Mantido o registro histórico revogado. Documento municipal a consultar — planta de 2007 com as ruas 1 e 10 e as avenidas Jaime Vilela e A."
   },
   "8f3b1350-9182-5afe-b35c-75feb87b48a9": {
@@ -888,6 +1199,34 @@
     "fonte": "lei-3933-2023",
     "situacao": "investigar_local",
     "rotulo": "Lei nº 3.933/2023 · 1ª etapa",
+    "revisao_nomes": "Jaime e Janhyme Vilela aparecem nas fontes postais. As ruas 1, 10 e 12 delimitam a área com a avenida. A rotatória da homenagem anterior recebeu o nome Falcão em 2013.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 1",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-238"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua 10",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-268"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua 12",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-208"
+      },
+      {
+        "tipo": "marco",
+        "via": "Avenida Janhyme Vilela",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-206"
+      }
+    ],
     "fundamento": "O edital de 2016 distingue a rotatória da Vila Santos Dumont da praça da creche. Nenhum item identifica a quadra da primeira etapa descrita em 2023. A rotatória não deve ser usada como endereço da praça. Próxima pista pública — projeto da praça da primeira etapa entre Jaime Vilela e as ruas 10, 01 e 12."
   },
   "6be2dd30-8bc0-522c-b9db-2e9064c39b7b": {

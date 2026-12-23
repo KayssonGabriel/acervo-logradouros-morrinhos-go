@@ -107,6 +107,8 @@ def resultados_publicos(db, params):
             resumo['revisao_documental'] = trecho['revisao_documental']
             resumo['fundamento_revisao'] = trecho['fundamento_revisao']
             resumo['rotulo_revisao'] = trecho['rotulo_revisao']
+            if 'revisao_nomes' in trecho:
+                resumo['revisao_nomes'] = trecho['revisao_nomes']
             if 'pendencia_trecho' in trecho:
                 resumo['pendencia_trecho'] = trecho['pendencia_trecho']
                 resumo['cep_consultado'] = trecho['cep_consultado']
