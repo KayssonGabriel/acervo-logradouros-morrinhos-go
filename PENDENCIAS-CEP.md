@@ -258,6 +258,21 @@ O [cadastro de 2010 do IBGE](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Endere
 | [Rua GA-15A](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) | Desmembramento Fernando Azzi Teixeira (75656-596)<br>Genoveva Alves (75656-580)<br>Jardim Vera Cruz (75656-483)<br>Residencial Mirante do Bosque (75656-602) | O IBGE já registrava GA 15A em Genoveva Alves em 2010. Para situar o prolongamento de 2019, falta localizar o lote A da quadra D em relação à GA-16 e esclarecer a diferença entre o caput e o parágrafo. |
 
 
+#### Alcance dos sete atos sobre as oito ruas
+
+As três renomeações abrangem a via existente na data de cada lei. Os outros quatro atos tratam de uma ligação nova ou de prolongamentos. O buscador permite comparar 32 combinações de bairro e CEP sem atribuí-las ao trecho da lei.
+
+- Rua Maestro Vicente José Vieira. O art. 1º da Lei nº 64/1961 renomeia a Rua Belo Horizonte de então como um todo, sem limitar bairros. O CNEFE registra 333 ocorrências do nome atual em 2010 e 398 em 2022, distribuídas entre Centro, Noroeste e São Francisco de Assis. Ficaram fora da contagem 12 registros de 2010 com sufixo A. A cobertura histórica do Jardim América continua em aberto.
+- Rua Major Evaristo Frauzino. O art. 1º da Lei nº 95/1973 renomeia toda a Rua São Miguel então existente, sem recorte por bairro. Há 368 registros em 2010 e 411 em 2022, nos três bairros postais atuais. Isso comprova o uso posterior do nome, sem datar a abertura das quadras.
+- Rua Minervino Quintino Martins. O art. 1º da Lei nº 500/1983 renomeia a Rua Uberlândia então existente sem restringir bairros. Os 35 registros de 2010 e os 38 de 2022 com Minervino Quintino ficam no Centro. Desses, 18 e 19, respectivamente, também mencionam Avenida B. Falta demonstrar o alcance da antiga Uberlândia no Jardim América.
+- Rua Paulo de Souza. O art. 1º da Lei nº 1.502/1997 dá nome à ligação recém-aberta entre Morro da Saudade II e Rua Alagoas. A menção ao JK explica o acesso pela Alagoas. Não define qual dos dois CEPs atende à ligação.
+- Rua VC-14. O art. 1º da Lei nº 3.462/2019 destina o lote C de 161,67 m² à continuação da via. A lei não indica o bairro postal do lote.
+- Rua BV-1. O art. 1º, III, da Lei nº 4.113/2025 destina uma área ao prolongamento de duas vias. Não delimita a parcela da BV-1 nem identifica seu bairro postal.
+- Rua FC-05. O art. 1º, III, da Lei nº 4.113/2025 também cita a BV-1. A indicação do loteamento não demonstra que o CEP de Irinéia cubra o prolongamento da FC-05.
+- Rua GA-15A. O art. 1º da Lei nº 3.403/2019 identifica a área pela GA-16 no Jardim Vera Cruz. O parágrafo único destina a área à continuidade da GA-15A. A referência à GA-16 não renomeia a rua nem determina o CEP da nova extensão.
+
+A comparação conta registros de endereço, não imóveis distintos. Pesquisei o título e o nome de logradouros do tipo Rua. Belo Horizonte, São Miguel e Uberlândia não apareceram nesses campos. A ausência não estabelece o traçado antigo. [CNEFE 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) · [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip)
+
 #### Três mudanças de nome e a continuidade das vias
 
 Os três artigos de denominação referem-se à rua então existente, sem fixar bairros ou extremos. A busca pelos nomes antigos e atuais nas 3.199 ementas arquivadas e nos textos extraídos das 968 fichas do inventário não revelou outra mudança expressa dessas denominações. A cobertura do inventário e a qualidade do reconhecimento de texto limitam essa conclusão. A Lei nº 19 de agosto de 1966 continua sem exemplar localizado nesta revisão.

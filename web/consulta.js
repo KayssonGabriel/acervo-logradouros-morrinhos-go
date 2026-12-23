@@ -260,8 +260,16 @@ function exibirTrecho(trecho, botao, interacao) {
       referencias.append(elemento('strong', `CEP rural de referência — ${rural.cep}`));
       referencias.append(elemento('div', `${rural.via}. Os Correios não confirmaram o CEP individual deste logradouro.`));
     }
+    const candidatos = trecho.referencias_vias.filter(ref => ref.tipo === 'candidato');
+    if (candidatos.length) {
+      const lista = elemento('details');
+      lista.append(elemento('summary', 'Comparar CEPs por bairro'));
+      lista.append(elemento('p', 'Estes CEPs identificam a via atual. A cobertura do trecho da lei ainda precisa de confirmação.'));
+      for (const ref of candidatos) lista.append(elemento('div', ref.bairro + ' · ' + ref.cep));
+      referencias.append(lista);
+    }
     for (const entorno of [false, true]) {
-      const vias = trecho.referencias_vias.filter(ref => ref.tipo !== 'rural' && (ref.tipo === 'entorno') === entorno);
+      const vias = trecho.referencias_vias.filter(ref => !['rural', 'candidato'].includes(ref.tipo) && (ref.tipo === 'entorno') === entorno);
       if (!vias.length) continue;
       const titulo = vias.length === 1 ? 'CEP da via do entorno' : 'CEPs das ruas do entorno';
       referencias.append(elemento('strong', entorno ? titulo : 'CEP de referência'));

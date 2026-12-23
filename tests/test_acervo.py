@@ -108,6 +108,11 @@ class TestAcervo(unittest.TestCase):
                     self.assertFalse(ficha['cep_publicado'])
                     self.assertNotIn(ficha['trecho_id'], ids)
                     ids.add(ficha['trecho_id'])
+                    if filtro == 'cep_candidato':
+                        refs = ficha['referencias_vias']
+                        self.assertEqual(len(refs), int(ficha['rotulo_revisao'].split()[0]))
+                        self.assertTrue(all(r['tipo'] == 'candidato' and r['bairro'] and r['cep'] for r in refs))
+                        self.assertFalse(ficha['cep_publicado'])
                     if filtro == 'local_documentado':
                         self.assertTrue(ficha['fundamento_revisao'])
             self.assertEqual(ids, set(acervo.REVISOES))

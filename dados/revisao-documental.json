@@ -4,28 +4,102 @@
     "fonte": "lei-64-1961",
     "situacao": "cep_candidato",
     "rotulo": "4 CEPs para o nome da via",
-    "fundamento": "Em 2010, Vicente José Vieira já aparecia no Centro, no Noroeste e em São Francisco de Assis. O endereço da serventia confirma um ponto no Centro. Falta delimitar a antiga Rua Belo Horizonte. CNEFE 2022. Na Rua Maestro Vicente José Vieira, o setor 0031P registra Centro nas faces 007/004 e 008/002 e Noroeste na 009/002. A sequência dos números das quadras não define a divisa postal. Entre Pedro Nunes e Pernambuco, a face 0011P/004/003 sem registro associado no CNEFE tem par no Centro. Entre Ceará e Rua 1, a 0031P/010/004 tem par no Noroeste. Nenhum dos pares delimita a antiga Rua Belo Horizonte. As 41 faces da Maestro formam uma sequência no IBGE. O CNEFE identifica Noroeste, Centro e São Francisco de Assis nesse conjunto. Duas faces não têm registro associado. A quadra 80 do Setor Central aparece nas esquinas com Piauí e Castro Alves. Falta identificar a extensão da Rua Belo Horizonte de 1961, inclusive se alcançava o atual Jardim América. A Lei nº 1.876/2001 revogou a nº 1.417/1996 sobre a doação na esquina com Castro Alves e preservou a referência à Maestro."
+    "fundamento": "O art. 1º da Lei nº 64/1961 renomeia a Rua Belo Horizonte de então como um todo, sem limitar bairros. O CNEFE registra 333 ocorrências do nome atual em 2010 e 398 em 2022, distribuídas entre Centro, Noroeste e São Francisco de Assis. Ficaram fora da contagem 12 registros de 2010 com sufixo A. A cobertura histórica do Jardim América continua em aberto. Em 2010, Vicente José Vieira já aparecia no Centro, no Noroeste e em São Francisco de Assis. O endereço da serventia confirma um ponto no Centro. Falta delimitar a antiga Rua Belo Horizonte. CNEFE 2022. Na Rua Maestro Vicente José Vieira, o setor 0031P registra Centro nas faces 007/004 e 008/002 e Noroeste na 009/002. A sequência dos números das quadras não define a divisa postal. Entre Pedro Nunes e Pernambuco, a face 0011P/004/003 sem registro associado no CNEFE tem par no Centro. Entre Ceará e Rua 1, a 0031P/010/004 tem par no Noroeste. Nenhum dos pares delimita a antiga Rua Belo Horizonte. As 41 faces da Maestro formam uma sequência no IBGE. O CNEFE identifica Noroeste, Centro e São Francisco de Assis nesse conjunto. Duas faces não têm registro associado. A quadra 80 do Setor Central aparece nas esquinas com Piauí e Castro Alves. Falta identificar a extensão da Rua Belo Horizonte de 1961, inclusive se alcançava o atual Jardim América. A Lei nº 1.876/2001 revogou a nº 1.417/1996 sobre a doação na esquina com Castro Alves e preservou a referência à Maestro.",
+    "referencias_vias": [
+      {
+        "tipo": "candidato",
+        "via": "Rua Maestro Vicente José Vieira",
+        "bairro": "Centro",
+        "cep": "75650-082"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua Maestro Vicente José Vieira",
+        "bairro": "Jardim América",
+        "cep": "75650-270"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua Maestro Vicente José Vieira",
+        "bairro": "Setor Noroeste",
+        "cep": "75656-192"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua Maestro Vicente José Vieira",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-216"
+      }
+    ]
   },
   "03aea3a4-dc5d-5065-ae39-dea9dc82af65": {
     "nome": "Rua Major Evaristo Frauzino",
     "fonte": "lei-95-1973",
     "situacao": "cep_candidato",
     "rotulo": "3 CEPs para o nome da via",
-    "fundamento": "O IBGE já registrava Evaristo Frauzino no Centro, em São Francisco e no Noroeste em 2010. A mudança de bairro junto à Porto Alegre orienta a pesquisa. Falta delimitar a antiga Rua São Miguel. CNEFE 2022. Na Rua Major Evaristo Frauzino, o setor 0030P registra Noroeste e o 0020P, São Francisco. Nenhuma dessas indicações delimita a antiga São Miguel. Entre Paraná e Pedro Nunes, a face 0117P/002/003 sem registro associado no CNEFE tem par na 0117P/001/003, no Centro. A posição não demonstra o alcance da antiga Rua São Miguel. As 35 faces da Major formam uma sequência pelo Noroeste, Centro e São Francisco. A menor distância entre os dois grupos junto à Hermenegildo de Morais é de cerca de 15 m. A Lei nº 1.416/1996 situa a esquina com Rio de Janeiro na quadra 100 do Setor Central. A Lei nº 95/1973 revoga a nº 19 de agosto de 1966. O texto não identifica os limites da antiga São Miguel."
+    "fundamento": "O art. 1º da Lei nº 95/1973 renomeia toda a Rua São Miguel então existente, sem recorte por bairro. Há 368 registros em 2010 e 411 em 2022, nos três bairros postais atuais. Isso comprova o uso posterior do nome, sem datar a abertura das quadras. O IBGE já registrava Evaristo Frauzino no Centro, em São Francisco e no Noroeste em 2010. A mudança de bairro junto à Porto Alegre orienta a pesquisa. Falta delimitar a antiga Rua São Miguel. CNEFE 2022. Na Rua Major Evaristo Frauzino, o setor 0030P registra Noroeste e o 0020P, São Francisco. Nenhuma dessas indicações delimita a antiga São Miguel. Entre Paraná e Pedro Nunes, a face 0117P/002/003 sem registro associado no CNEFE tem par na 0117P/001/003, no Centro. A posição não demonstra o alcance da antiga Rua São Miguel. As 35 faces da Major formam uma sequência pelo Noroeste, Centro e São Francisco. A menor distância entre os dois grupos junto à Hermenegildo de Morais é de cerca de 15 m. A Lei nº 1.416/1996 situa a esquina com Rio de Janeiro na quadra 100 do Setor Central. A Lei nº 95/1973 revoga a nº 19 de agosto de 1966. O texto não identifica os limites da antiga São Miguel.",
+    "referencias_vias": [
+      {
+        "tipo": "candidato",
+        "via": "Rua Major Evaristo Frauzino",
+        "bairro": "Centro",
+        "cep": "75650-076"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua Major Evaristo Frauzino",
+        "bairro": "Setor Noroeste",
+        "cep": "75656-186"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua Major Evaristo Frauzino",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-202"
+      }
+    ]
   },
   "e3086b63-de0e-5e1d-ba51-86972b46f28e": {
     "nome": "Rua Minervino Quintino Martins",
     "fonte": "lei-500-1983",
     "situacao": "cep_candidato",
     "rotulo": "2 CEPs para o nome da via",
-    "fundamento": "Entre Rio de Janeiro e Porto Alegre, as duas faces registram Centro e medem cerca de 159 e 158 m. Uma usa Minervino Quintino e a outra inclui Avenida B. Em 2010, os 35 registros encontrados com Minervino Quintino já indicavam Centro, 18 deles com Avenida B no nome. O CEP 75650-150 é a referência da rua no Centro. A Lei nº 500/1983 substitui o nome Rua Uberlândia sem informar cruzamentos. Os registros posteriores não delimitam a rua de 1983 nem excluem o Jardim América. As quatro faces com Minervino Quintino têm registros do Centro. Duas também citam Avenida B. Entre 13 de Maio e Rua 3, a face oposta aparece como Avenida B no Jardim América. Há continuidade física aparente com a avenida, sem prova de que a antiga Uberlândia abrangia esse trecho. A Lei nº 1.611/1998, art. 1º, III, já usava Minervino Quintino no Centro."
+    "fundamento": "O art. 1º da Lei nº 500/1983 renomeia a Rua Uberlândia então existente sem restringir bairros. Os 35 registros de 2010 e os 38 de 2022 com Minervino Quintino ficam no Centro. Desses, 18 e 19, respectivamente, também mencionam Avenida B. Falta demonstrar o alcance da antiga Uberlândia no Jardim América. Entre Rio de Janeiro e Porto Alegre, as duas faces registram Centro e medem cerca de 159 e 158 m. Uma usa Minervino Quintino e a outra inclui Avenida B. Em 2010, os 35 registros encontrados com Minervino Quintino já indicavam Centro, 18 deles com Avenida B no nome. O CEP 75650-150 é a referência da rua no Centro. A Lei nº 500/1983 substitui o nome Rua Uberlândia sem informar cruzamentos. Os registros posteriores não delimitam a rua de 1983 nem excluem o Jardim América. As quatro faces com Minervino Quintino têm registros do Centro. Duas também citam Avenida B. Entre 13 de Maio e Rua 3, a face oposta aparece como Avenida B no Jardim América. Há continuidade física aparente com a avenida, sem prova de que a antiga Uberlândia abrangia esse trecho. A Lei nº 1.611/1998, art. 1º, III, já usava Minervino Quintino no Centro.",
+    "referencias_vias": [
+      {
+        "tipo": "candidato",
+        "via": "Rua Minervino Quintino Martins",
+        "bairro": "Centro",
+        "cep": "75650-150"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua Minervino Quintino Martins",
+        "bairro": "Jardim América",
+        "cep": "75650-276"
+      }
+    ]
   },
   "9f90f5b4-b224-5f0a-84a1-ad33b65defe8": {
     "nome": "Rua Paulo de Souza",
     "fonte": "lei-1502-1997",
     "situacao": "cep_candidato",
     "rotulo": "2 CEPs para o nome da via",
-    "fundamento": "A busca por Paulo de Souza, Paulo de Sousa e Matadouro no campo de nome do IBGE de 2010 não localizou a ligação com a Rua Alagoas. Falta situar a esquina de 1997 entre as duas etapas do Morro da Saudade. CNEFE 2022. Na Rua Alagoas, o setor 0017P registra Centro na face 003/003 e Jardim JK na 004/001. Nenhuma das duas situa a esquina da Rua Paulo de Souza no Morro da Saudade. A face 0090P/019/003 da Alagoas junto à Rua 10 não tem endereço no CNEFE. A melhor aproximação na Alagoas tem extremos a cerca de 35 e 56 m. Não é possível escolher entre os CEPs 75650-562 e 75650-587."
+    "fundamento": "O art. 1º da Lei nº 1.502/1997 dá nome à ligação recém-aberta entre Morro da Saudade II e Rua Alagoas. A menção ao JK explica o acesso pela Alagoas. Não define qual dos dois CEPs atende à ligação. A busca por Paulo de Souza, Paulo de Sousa e Matadouro no campo de nome do IBGE de 2010 não localizou a ligação com a Rua Alagoas. Falta situar a esquina de 1997 entre as duas etapas do Morro da Saudade. CNEFE 2022. Na Rua Alagoas, o setor 0017P registra Centro na face 003/003 e Jardim JK na 004/001. Nenhuma das duas situa a esquina da Rua Paulo de Souza no Morro da Saudade. A face 0090P/019/003 da Alagoas junto à Rua 10 não tem endereço no CNEFE. A melhor aproximação na Alagoas tem extremos a cerca de 35 e 56 m. Não é possível escolher entre os CEPs 75650-562 e 75650-587.",
+    "referencias_vias": [
+      {
+        "tipo": "candidato",
+        "via": "Rua Paulo de Souza",
+        "bairro": "Morro da Saudade",
+        "cep": "75650-562"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua Paulo de Souza",
+        "bairro": "Morro da Saudade II",
+        "cep": "75650-587"
+      }
+    ]
   },
   "2891030e-57c7-5dc6-97b7-923bca10d1a8": {
     "nome": "Avenida Eurípedes Batista de Oliveira",
@@ -44,28 +118,162 @@
     "fonte": "lei-3462-2019",
     "situacao": "cep_candidato",
     "rotulo": "2 CEPs para o nome da via",
-    "fundamento": "Em 2010, três dos cinco registros da VC-14 em Vera Cruz já indicavam a quadra 20. Em 2022, entre Álvaro Teixeira de Camargo e VC-13, 21 registros indicam a quadra 20 e 18 indicam a 19. As faces medem cerca de 238 e 236 m. A referência à quadra C perto da avenida não identifica o lote C. O CEP 75656-514 corresponde à VC-14 em Jardim Vera Cruz. A via já existia junto à quadra 20 antes de 2019. Falta localizar a reserva de 161,67 m² para saber onde começa a continuação prevista no art. 1º. Em 2010, o IBGE já desenhava toda a ligação entre a Avenida Álvaro Teixeira de Camargo e a VC-13, entre as ruas VC-12 e VC-15. Esse trecho já existia antes da Lei nº 3.462/2019. A folha não indica em qual extremidade fica o lote C de 161,67 m². A planta de 2025 mostra a VC-14 entre as quadras 19 e 20, da Avenida Álvaro Teixeira de Camargo à VC-13, como na folha de 2010 e nas faces de 2022. Do outro lado da VC-13, a planta indica área municipal. O desenho não individualiza o lote C nem mostra uma continuação identificada como VC-14 nessa área."
+    "fundamento": "O art. 1º da Lei nº 3.462/2019 destina o lote C de 161,67 m² à continuação da via. A lei não indica o bairro postal do lote. Em 2010, três dos cinco registros da VC-14 em Vera Cruz já indicavam a quadra 20. Em 2022, entre Álvaro Teixeira de Camargo e VC-13, 21 registros indicam a quadra 20 e 18 indicam a 19. As faces medem cerca de 238 e 236 m. A referência à quadra C perto da avenida não identifica o lote C. O CEP 75656-514 corresponde à VC-14 em Jardim Vera Cruz. A via já existia junto à quadra 20 antes de 2019. Falta localizar a reserva de 161,67 m² para saber onde começa a continuação prevista no art. 1º. Em 2010, o IBGE já desenhava toda a ligação entre a Avenida Álvaro Teixeira de Camargo e a VC-13, entre as ruas VC-12 e VC-15. Esse trecho já existia antes da Lei nº 3.462/2019. A folha não indica em qual extremidade fica o lote C de 161,67 m². A planta de 2025 mostra a VC-14 entre as quadras 19 e 20, da Avenida Álvaro Teixeira de Camargo à VC-13, como na folha de 2010 e nas faces de 2022. Do outro lado da VC-13, a planta indica área municipal. O desenho não individualiza o lote C nem mostra uma continuação identificada como VC-14 nessa área.",
+    "referencias_vias": [
+      {
+        "tipo": "candidato",
+        "via": "Rua VC-14",
+        "bairro": "Jardim Vera Cruz",
+        "cep": "75656-514"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua VC-14",
+        "bairro": "Residencial Hercílio Gomes de Melo",
+        "cep": "75656-468"
+      }
+    ]
   },
   "1c56af5f-dc6e-5c62-a863-9ade685d72be": {
     "nome": "Rua BV-1",
     "fonte": "lei-4113-2025",
     "situacao": "cep_candidato",
     "rotulo": "8 CEPs para o nome da via",
-    "fundamento": "O registro BV 1 de 2010 indica Jardim Bela Vista sem distinguir a etapa. Falta a planta que delimite a parte do lote 01-B destinada à BV-1. A esquina com a FC-5 não identifica o CEP. CNEFE 2022. Na BV-1, o setor 0092P registra Cordeiro na face 001/004 e Jardim Bela Vista na 004/002, sem identificar a etapa. O levantamento antecede a lei de 2025. As faces 0024P/015/004 e 0024P/026/004 chegam à FC-5 e não têm endereços no CNEFE. Nenhuma tem par com as mesmas transversais e extremos próximos. A esquina não permite escolher a etapa de Bela Vista ou transferir o CEP do Cordeiro."
+    "fundamento": "O art. 1º, III, da Lei nº 4.113/2025 destina uma área ao prolongamento de duas vias. Não delimita a parcela da BV-1 nem identifica seu bairro postal. O registro BV 1 de 2010 indica Jardim Bela Vista sem distinguir a etapa. Falta a planta que delimite a parte do lote 01-B destinada à BV-1. A esquina com a FC-5 não identifica o CEP. CNEFE 2022. Na BV-1, o setor 0092P registra Cordeiro na face 001/004 e Jardim Bela Vista na 004/002, sem identificar a etapa. O levantamento antecede a lei de 2025. As faces 0024P/015/004 e 0024P/026/004 chegam à FC-5 e não têm endereços no CNEFE. Nenhuma tem par com as mesmas transversais e extremos próximos. A esquina não permite escolher a etapa de Bela Vista ou transferir o CEP do Cordeiro.",
+    "referencias_vias": [
+      {
+        "tipo": "candidato",
+        "via": "Rua BV 1",
+        "bairro": "Setor Cordeiro",
+        "cep": "75652-500"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua BV-1",
+        "bairro": "Jardim Bela Vista II",
+        "cep": "75652-588"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua BV-1",
+        "bairro": "Jardim Bela Vista III",
+        "cep": "75652-620"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua BV-1",
+        "bairro": "Jardim Bela Vista IV",
+        "cep": "75652-630"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua BV-1",
+        "bairro": "Jardim Primavera",
+        "cep": "75652-490"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua BV-1",
+        "bairro": "Residencial Antônio Correia Bueno",
+        "cep": "75652-550"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua BV-1",
+        "bairro": "Residencial Califórnia",
+        "cep": "75652-610"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua BV-1",
+        "bairro": "Residencial dos Buritis",
+        "cep": "75652-640"
+      }
+    ]
   },
   "bcf7a5f0-3d41-5cec-a475-846d7236c02f": {
     "nome": "Rua FC-05",
     "fonte": "lei-4113-2025",
     "situacao": "cep_candidato",
     "rotulo": "7 CEPs para o nome da via",
-    "fundamento": "Em 2010, FC 5 já aparecia em Felício Chaves e Bela Vista. As faces de Irinéia junto à Salvador A. Costa não comprovam a cobertura até a BV-1. Falta a planta pública do prolongamento. CNEFE 2022. Na FC-05, as faces 020/003 e 024/003 do setor 0024P registram Irineia Chaves. O levantamento antecede a lei de 2025 e não comprova a extensão do CEP até a BV-1. Entre BV-1 e BV-2, a face 0024P/015/001 registra Jardim Bela Vista e a 0024P/026/003, Felício Chaves. As faces com Irinéia começam junto à BV-2 e seguem pela Salvador A. Costa. Não estender o 75652-486 até a BV-1 por continuidade."
+    "fundamento": "O art. 1º, III, da Lei nº 4.113/2025 também cita a BV-1. A indicação do loteamento não demonstra que o CEP de Irinéia cubra o prolongamento da FC-05. Em 2010, FC 5 já aparecia em Felício Chaves e Bela Vista. As faces de Irinéia junto à Salvador A. Costa não comprovam a cobertura até a BV-1. Falta a planta pública do prolongamento. CNEFE 2022. Na FC-05, as faces 020/003 e 024/003 do setor 0024P registram Irineia Chaves. O levantamento antecede a lei de 2025 e não comprova a extensão do CEP até a BV-1. Entre BV-1 e BV-2, a face 0024P/015/001 registra Jardim Bela Vista e a 0024P/026/003, Felício Chaves. As faces com Irinéia começam junto à BV-2 e seguem pela Salvador A. Costa. Não estender o 75652-486 até a BV-1 por continuidade.",
+    "referencias_vias": [
+      {
+        "tipo": "candidato",
+        "via": "Rua FC-5",
+        "bairro": "Conjunto Residencial Monte Verde",
+        "cep": "75652-390"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua FC-5",
+        "bairro": "Jardim Bela Vista II",
+        "cep": "75652-580"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua FC-5",
+        "bairro": "Jardim Portugal",
+        "cep": "75652-460"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua FC-5",
+        "bairro": "Setor Aeroporto II",
+        "cep": "75652-369"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua FC-5",
+        "bairro": "Setor Cordeiro",
+        "cep": "75652-348"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua FC-5",
+        "bairro": "Setor Felício Chaves",
+        "cep": "75652-448"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua FC-5",
+        "bairro": "Setor Irinéia de Freitas",
+        "cep": "75652-486"
+      }
+    ]
   },
   "75401ad3-faa2-5477-be5e-a2a76f69cd61": {
     "nome": "Rua GA-15A",
     "fonte": "lei-3403-2019",
     "situacao": "cep_candidato",
     "rotulo": "4 CEPs para o nome da via",
-    "fundamento": "Em Vera Cruz, a quadra D aparece em 28 registros da GA-16 e em um da GA-15A. As faces se encontram na mesma esquina. O lado da quadra D segue da GA-16 à Jacarandá por cerca de 49 m. A quadra D fica a leste da GA-15A e a E, a oeste. Em 2010, os cinco registros encontrados da GA-15A indicavam quadra Z, em Genoveva Alves. O trecho da GA-16 com quadra D segue da GA-15A em direção à Avenida Antônio Tito. O título do arquivo municipal menciona Fernando Azzi, mas o art. 1º identifica Jardim Vera Cruz. A indicação do doador não comprova o bairro postal do lote. O CEP 75656-483 identifica a GA-15A no Jardim Vera Cruz. Para atribuí-lo ao prolongamento, falta uma planta ou um memorial que situe o lote A de 375 m² na face atendida. O CEP 75656-596 corresponde ao Desmembramento Fernando Azzi Teixeira. O CNEFE 2022 também registra a quadra E em Vera Cruz nas ruas GA-15A, GA-16 e Mogno. A Mogno não consta como Jardim Vera Cruz na consulta postal consolidada. A localidade censitária, sozinha, não distingue os dois CEPs em análise. Em 2010, o IBGE já desenhava a GA-15A da confluência da GA-13 com a GA-15 até a GA-16. A folha termina o traçado da via na GA-16 e não identifica o lote A do outro lado. O cruzamento, por si só, não localiza a reserva de 375 m². A partir da GA-16 em direção à Jacarandá, as faces 064/001 e 065/003 do setor 0068P identificam a GA-15A em 2022. A planta de 2025 mostra a ligação entre as quadras 05 e 06, mas escreve GA-15 tanto nela quanto na transversal ao sul. O traçado é compatível com o prolongamento. A planta não identifica o lote A nem demonstra que 05 e 06 correspondam integralmente a E e D. Manter a GA-15 de Genoveva Alves (75656-578) separada."
+    "fundamento": "O art. 1º da Lei nº 3.403/2019 identifica a área pela GA-16 no Jardim Vera Cruz. O parágrafo único destina a área à continuidade da GA-15A. A referência à GA-16 não renomeia a rua nem determina o CEP da nova extensão. Em Vera Cruz, a quadra D aparece em 28 registros da GA-16 e em um da GA-15A. As faces se encontram na mesma esquina. O lado da quadra D segue da GA-16 à Jacarandá por cerca de 49 m. A quadra D fica a leste da GA-15A e a E, a oeste. Em 2010, os cinco registros encontrados da GA-15A indicavam quadra Z, em Genoveva Alves. O trecho da GA-16 com quadra D segue da GA-15A em direção à Avenida Antônio Tito. O título do arquivo municipal menciona Fernando Azzi, mas o art. 1º identifica Jardim Vera Cruz. A indicação do doador não comprova o bairro postal do lote. O CEP 75656-483 identifica a GA-15A no Jardim Vera Cruz. Para atribuí-lo ao prolongamento, falta uma planta ou um memorial que situe o lote A de 375 m² na face atendida. O CEP 75656-596 corresponde ao Desmembramento Fernando Azzi Teixeira. O CNEFE 2022 também registra a quadra E em Vera Cruz nas ruas GA-15A, GA-16 e Mogno. A Mogno não consta como Jardim Vera Cruz na consulta postal consolidada. A localidade censitária, sozinha, não distingue os dois CEPs em análise. Em 2010, o IBGE já desenhava a GA-15A da confluência da GA-13 com a GA-15 até a GA-16. A folha termina o traçado da via na GA-16 e não identifica o lote A do outro lado. O cruzamento, por si só, não localiza a reserva de 375 m². A partir da GA-16 em direção à Jacarandá, as faces 064/001 e 065/003 do setor 0068P identificam a GA-15A em 2022. A planta de 2025 mostra a ligação entre as quadras 05 e 06, mas escreve GA-15 tanto nela quanto na transversal ao sul. O traçado é compatível com o prolongamento. A planta não identifica o lote A nem demonstra que 05 e 06 correspondam integralmente a E e D. Manter a GA-15 de Genoveva Alves (75656-578) separada.",
+    "referencias_vias": [
+      {
+        "tipo": "candidato",
+        "via": "Rua GA-15A",
+        "bairro": "Desmembramento Fernando Azzi Teixeira",
+        "cep": "75656-596"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua GA-15A",
+        "bairro": "Genoveva Alves",
+        "cep": "75656-580"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua GA-15A",
+        "bairro": "Jardim Vera Cruz",
+        "cep": "75656-483"
+      },
+      {
+        "tipo": "candidato",
+        "via": "Rua GA-15A",
+        "bairro": "Residencial Mirante do Bosque",
+        "cep": "75656-602"
+      }
+    ]
   },
   "f27a1927-e7c9-5cc8-b197-d23feae12cf9": {
     "nome": "Rua América",
