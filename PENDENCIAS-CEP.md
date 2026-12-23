@@ -579,6 +579,14 @@ O CNEFE ainda traz o CEP geral antigo, 75650-000. Na busca nacional dos Correios
 
 [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Malha do IBGE](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/setores/gpkg/UF/GO/GO_setores_CD2022.gpkg) · [Consultas nos Correios](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-12-23-estradas-rurais.csv)
 
+#### Santa Rosa · estrada principal e transporte escolar
+
+A Lei nº 2.451/2008 denomina o acesso à região sem especificar o ramal. A Prefeitura distingue a estrada principal do acesso secundário pelo SIM. O projeto da ponte localiza a obra entre a GO-213 e a GO-476, sem vincular a travessia ao nome da lei.
+
+Os Contratos nº 37 e 45 de 2015 distinguem três linhas escolares. Areia/Santa Rosa (L01) prevê 160 km por dia, Paraíso/Santa Rosa (L16) prevê 206 km e Santa Rosa/Cerradão (L14) prevê 202 km. Na L14, o veículo sai de Morrinhos e retorna à sede no km 101. Essas distâncias medem o serviço escolar. Os itinerários não identificam a estrada principal pelo nome Waldiney Rodrigues Serafim.
+
+[Contrato nº 37/2015, pp. 1 e 2](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/pp-100.pdf#page=1) · [Contrato nº 45/2015, p. 49](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/pp-100.pdf#page=49) · [Memorial da ponte, p. 19](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL-1-2.pdf#page=19) · [Secretaria de Obras](https://morrinhos.go.gov.br/prefeitura-trabalhando-na-cidade-e-zona-rural-de-morrinhos/)
+
 ### Ponte Ovídio José dos Santos · Servânia
 
 A Lei nº 3.280/2017 situa a ponte na Servânia, na estrada de acesso a Vertente Rica. O IBGE classifica o setor 521380605000047 como rural. O CEP 75658-899 é referência da área rural de Morrinhos. Não houve confirmação individual para a ponte. O CNEFE 2022 traz quatro registros com menção a Servânia e nove com localidade Vertente Rica no setor 0047P, todos com o antigo CEP geral 75650-000. A associação regional não identifica o curso de água nem o ponto da travessia.
