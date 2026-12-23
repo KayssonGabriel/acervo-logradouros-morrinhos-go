@@ -248,13 +248,18 @@ function exibirTrecho(trecho, botao, interacao) {
   variante.hidden = !variante.textContent;
   porId('local-via').querySelector('span').textContent = [trecho.bairro, 'Morrinhos (GO)'].filter(Boolean).join(', ');
   porId('cep-via').textContent = trecho.cep_publicado || 'A confirmar';
-  porId('titulo-cep').textContent = trecho.situacao_postal === 'cep_localidade' ? 'CEP do povoado' : trecho.revisao_documental === 'local_documentado' ? 'CEP próprio' : 'CEP publicado';
+  const rural = trecho.referencias_vias?.find(ref => ref.tipo === 'rural');
+  porId('titulo-cep').textContent = trecho.situacao_postal === 'cep_localidade' ? 'CEP do povoado' : (rural || trecho.revisao_documental === 'local_documentado') ? 'CEP próprio' : 'CEP publicado';
   const referencias = porId('referencias-vias');
   referencias.replaceChildren();
   referencias.hidden = !trecho.referencias_vias?.length;
   if (!referencias.hidden) {
+    if (rural) {
+      referencias.append(elemento('strong', `CEP rural de referência — ${rural.cep}`));
+      referencias.append(elemento('div', `${rural.via}. Os Correios não confirmaram o CEP individual deste logradouro.`));
+    }
     for (const entorno of [false, true]) {
-      const vias = trecho.referencias_vias.filter(ref => (ref.tipo === 'entorno') === entorno);
+      const vias = trecho.referencias_vias.filter(ref => ref.tipo !== 'rural' && (ref.tipo === 'entorno') === entorno);
       if (!vias.length) continue;
       const titulo = vias.length === 1 ? 'CEP da via do entorno' : 'CEPs das ruas do entorno';
       referencias.append(elemento('strong', entorno ? titulo : 'CEP de referência'));

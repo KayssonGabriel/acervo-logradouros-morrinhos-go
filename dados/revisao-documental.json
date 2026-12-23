@@ -670,46 +670,102 @@
     "fonte": "lei-3045-2014",
     "situacao": "investigar_local",
     "rotulo": "Duas redações · uma avenida",
-    "fundamento": "O art. 1º lista uma única avenida em cada redação. José Ferreira Machado e José Fernandes Machado já estão na mesma ficha. Falta o traçado. A única avenida mudou de José Ferreira Machado para José Fernandes Machado. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta do Espraiado com a única avenida das duas redações. Em 22/12/2026, a busca dos Correios pelas grafias das duas leis, por Espraiado e por Trevo de Pontalina não retornou endereço em Morrinhos/GO. O CEP 75658-899 consta no cadastro da escola José Cândido da Silva, no Trevo de Pontalina. A cobertura desta via segue em aberto."
+    "fundamento": "O art. 1º lista uma única avenida em cada redação. José Ferreira Machado e José Fernandes Machado já estão na mesma ficha. Falta o traçado. A única avenida mudou de José Ferreira Machado para José Fernandes Machado. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta do Espraiado com a única avenida das duas redações. Em 22/12/2026, a busca dos Correios pelas grafias das duas leis, por Espraiado e por Trevo de Pontalina não retornou endereço em Morrinhos/GO. O CEP 75658-899 consta no cadastro da escola José Cândido da Silva, no Trevo de Pontalina. A cobertura desta via segue em aberto.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "5c41bf07-c8c0-558a-89cb-a528c6418918": {
     "nome": "Rua Edma Ramos",
     "fonte": "lei-3045-2014",
     "situacao": "investigar_local",
     "rotulo": "Nome mantido em 2014",
-    "fundamento": "O nome Edma Ramos consta da alínea c de 2008 e do inciso III de 2014. Os dois atos estão na mesma ficha. Edma Ramos permanece nas duas redações. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta da Rua Edma Ramos no Espraiado. Em 22/12/2026, a busca dos Correios pelas grafias das duas leis, por Espraiado e por Trevo de Pontalina não retornou endereço em Morrinhos/GO. O CEP 75658-899 consta no cadastro da escola José Cândido da Silva, no Trevo de Pontalina. A cobertura desta via segue em aberto."
+    "fundamento": "O nome Edma Ramos consta da alínea c de 2008 e do inciso III de 2014. Os dois atos estão na mesma ficha. Edma Ramos permanece nas duas redações. A quadra Rosimiro Fernandes e o posto Jesus Ribeiro são referências do Espraiado. As leis desses equipamentos não indicam a rua. A regularização inclui o Trevo de Pontalina, sem o desenho dos eixos. Documento municipal a consultar — planta da Rua Edma Ramos no Espraiado. Em 22/12/2026, a busca dos Correios pelas grafias das duas leis, por Espraiado e por Trevo de Pontalina não retornou endereço em Morrinhos/GO. O CEP 75658-899 consta no cadastro da escola José Cândido da Silva, no Trevo de Pontalina. A cobertura desta via segue em aberto.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "403c57ba-de1b-5be3-963d-03f5f6ea9f7d": {
     "nome": "Rua Joaquim Beijo",
     "fonte": "lei-3045-2014",
     "situacao": "investigar_local",
     "rotulo": "Redação de 2014 · inciso I",
-    "fundamento": "Rua Joaquim Beija (2008, alínea a) e Rua Joaquim Beijo (2014, inciso I) estão reunidas pela substituição do art. 1º da Lei nº 2.475/2008 pela Lei nº 3.045/2014 no Espraiado. A última vogal mudou. A lei não informa se houve erro de grafia. A correspondência entre os trechos é provável. Falta a planta citada em 2008 para confirmar o traçado. O CEP permanece em aberto. Em 22/12/2026, a busca dos Correios pelas grafias das duas leis, por Espraiado e por Trevo de Pontalina não retornou endereço em Morrinhos/GO. O CEP 75658-899 consta no cadastro da escola José Cândido da Silva, no Trevo de Pontalina. A cobertura desta via segue em aberto."
+    "fundamento": "Rua Joaquim Beija (2008, alínea a) e Rua Joaquim Beijo (2014, inciso I) estão reunidas pela substituição do art. 1º da Lei nº 2.475/2008 pela Lei nº 3.045/2014 no Espraiado. A última vogal mudou. A lei não informa se houve erro de grafia. A correspondência entre os trechos é provável. Falta a planta citada em 2008 para confirmar o traçado. O CEP permanece em aberto. Em 22/12/2026, a busca dos Correios pelas grafias das duas leis, por Espraiado e por Trevo de Pontalina não retornou endereço em Morrinhos/GO. O CEP 75658-899 consta no cadastro da escola José Cândido da Silva, no Trevo de Pontalina. A cobertura desta via segue em aberto.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "567fad03-9944-5412-bd13-43dd122b3883": {
     "nome": "Rua Luíza Mesquita dos Santos",
     "fonte": "lei-3045-2014",
     "situacao": "investigar_local",
     "rotulo": "Redação de 2014 · inciso II",
-    "fundamento": "Rua Luzia Cândido M. dos Santos (2008, alínea b) e Rua Luíza Mesquita dos Santos (2014, inciso II) estão reunidas pela substituição do art. 1º da Lei nº 2.475/2008 pela Lei nº 3.045/2014 no Espraiado. A lei não esclarece o significado de “M.” nem identifica a homenageada. A correspondência entre os trechos é provável. Falta a planta citada em 2008 para confirmar o traçado. O CEP permanece em aberto. Em 22/12/2026, a busca dos Correios pelas grafias das duas leis, por Espraiado e por Trevo de Pontalina não retornou endereço em Morrinhos/GO. O CEP 75658-899 consta no cadastro da escola José Cândido da Silva, no Trevo de Pontalina. A cobertura desta via segue em aberto."
+    "fundamento": "Rua Luzia Cândido M. dos Santos (2008, alínea b) e Rua Luíza Mesquita dos Santos (2014, inciso II) estão reunidas pela substituição do art. 1º da Lei nº 2.475/2008 pela Lei nº 3.045/2014 no Espraiado. A lei não esclarece o significado de “M.” nem identifica a homenageada. A correspondência entre os trechos é provável. Falta a planta citada em 2008 para confirmar o traçado. O CEP permanece em aberto. Em 22/12/2026, a busca dos Correios pelas grafias das duas leis, por Espraiado e por Trevo de Pontalina não retornou endereço em Morrinhos/GO. O CEP 75658-899 consta no cadastro da escola José Cândido da Silva, no Trevo de Pontalina. A cobertura desta via segue em aberto.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "44d4954c-be22-5b2c-88c6-709f219c1f30": {
     "nome": "Praça Delfino Marcelino de Paula",
     "fonte": "lei-1731-2000",
     "situacao": "investigar_local",
-    "fundamento": "A linha Marcelânia–Chapadão parte do povoado sem indicar a praça de partida. A lei da quadra esportiva cita Francisco de Paula e Silva. Esses documentos não demonstram que a Praça do Cruzeiro seja a Praça Delfino. Próxima pista pública — projeto ou placa que identifique a Praça Delfino em Marcelânia. Em 23/12/2026, as buscas pelo nome e por Marcelânia nos Correios não retornaram endereço em Morrinhos. O CEP rural 75658-899 consta no cadastro da escola Lindolfo Alves Pinto, sem vínculo comprovado com este logradouro."
+    "fundamento": "A linha Marcelânia–Chapadão parte do povoado sem indicar a praça de partida. A lei da quadra esportiva cita Francisco de Paula e Silva. Esses documentos não demonstram que a Praça do Cruzeiro seja a Praça Delfino. Próxima pista pública — projeto ou placa que identifique a Praça Delfino em Marcelânia. Em 23/12/2026, as buscas pelo nome e por Marcelânia nos Correios não retornaram endereço em Morrinhos. O CEP rural 75658-899 consta no cadastro da escola Lindolfo Alves Pinto, sem vínculo comprovado com este logradouro.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "0d41a324-b487-57d9-986d-99c9c4c01d5b": {
     "nome": "Praça Osvaldo de Paula e Silva",
     "fonte": "lei-4034-2024",
     "situacao": "investigar_local",
-    "fundamento": "O itinerário de Marcelânia de 2014 parte do povoado e não localiza o terreno em frente à mercearia na GO-213. A denominação da praça é de 2024. Próxima pista pública — projeto da área pública junto à GO-213 em Marcelânia. Em 23/12/2026, as buscas pelo nome e por Marcelânia nos Correios não retornaram endereço em Morrinhos. O CEP rural 75658-899 consta no cadastro da escola Lindolfo Alves Pinto, sem vínculo comprovado com este logradouro."
+    "fundamento": "O itinerário de Marcelânia de 2014 parte do povoado e não localiza o terreno em frente à mercearia na GO-213. A denominação da praça é de 2024. Próxima pista pública — projeto da área pública junto à GO-213 em Marcelânia. Em 23/12/2026, as buscas pelo nome e por Marcelânia nos Correios não retornaram endereço em Morrinhos. O CEP rural 75658-899 consta no cadastro da escola Lindolfo Alves Pinto, sem vínculo comprovado com este logradouro.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "09786092-9fb8-5696-bd80-d35d7251beae": {
     "nome": "Rua Dona Etelvina Rosa de Jesus",
     "fonte": "lei-1732-2000",
     "situacao": "investigar_local",
-    "fundamento": "A Lei nº 1.732/2000 usa a expressão via principal. O itinerário escolar indica o povoado como origem, sem mencionar a Rua Central. A equivalência continua sem prova. Próxima pista pública — edital ou placa que identifique a via principal de Marcelânia como Rua Central e Dona Etelvina. Em 23/12/2026, as buscas pelo nome e por Marcelânia nos Correios não retornaram endereço em Morrinhos. O CEP rural 75658-899 consta no cadastro da escola Lindolfo Alves Pinto, sem vínculo comprovado com este logradouro."
+    "fundamento": "A Lei nº 1.732/2000 usa a expressão via principal. O itinerário escolar indica o povoado como origem, sem mencionar a Rua Central. A equivalência continua sem prova. Próxima pista pública — edital ou placa que identifique a via principal de Marcelânia como Rua Central e Dona Etelvina. Em 23/12/2026, as buscas pelo nome e por Marcelânia nos Correios não retornaram endereço em Morrinhos. O CEP rural 75658-899 consta no cadastro da escola Lindolfo Alves Pinto, sem vínculo comprovado com este logradouro.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "30c876af-55c0-5c85-abce-db2cb0bbd2af": {
     "nome": "Ponte Ovídio José dos Santos",

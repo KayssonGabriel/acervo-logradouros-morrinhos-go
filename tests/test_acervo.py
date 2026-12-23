@@ -20,6 +20,20 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestAcervo(unittest.TestCase):
+    def test_cep_rural_de_referencia_sem_vinculo_individual(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            pendentes = acervo.consultar(db, '', None, pendencia_cep='sem_cep_atual')['resultados']
+            rurais = [f for f in pendentes if any(r['tipo'] == 'rural' for r in f.get('referencias_vias', []))]
+            self.assertEqual(len(rurais), 7)
+            self.assertEqual(sum(f['bairro'] == 'Povoado de Marcelânia' for f in rurais), 3)
+            self.assertEqual(sum(f['bairro'] == 'Povoado Espraiado' for f in rurais), 4)
+            postais = acervo.consultar(db, '75658-899', None)['resultados']
+            self.assertTrue(postais)
+            for f in rurais:
+                self.assertFalse(f['cep_publicado'])
+                self.assertEqual(f['referencias_vias'][0]['cep'], '75658-899')
+                self.assertNotIn(f['trecho_id'], {p['trecho_id'] for p in postais})
+
     def test_grafias_marcelania(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             def buscar(q, bairro=None):
