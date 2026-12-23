@@ -20,6 +20,23 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestAcervo(unittest.TestCase):
+    def test_grafias_marcelania(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            def buscar(q, bairro=None):
+                return acervo.consultar(db, q, bairro)['resultados']
+
+            fichas = buscar('Marcelânia')
+            self.assertEqual(len(fichas), 3)
+            ids = {f['trecho_id'] for f in fichas}
+            for grafia in ('Marcelândia', 'marcelandia', 'marcelania', 'Povoado de Marcelândia', 'Povoado Marcelânia'):
+                self.assertEqual({f['trecho_id'] for f in buscar(grafia)}, ids)
+            for ficha in fichas:
+                via = ficha['nome_municipal_documentado']
+                for resultados in (buscar(via + ' marcelandia'), buscar(via + ', Marcelândia'), buscar(via, 'Marcelândia')):
+                    self.assertEqual([r['trecho_id'] for r in resultados], [ficha['trecho_id']])
+            self.assertFalse(buscar('Marcelândia', 'Centro'))
+            self.assertFalse(buscar('Marcelândia 75658-899'))
+
     def test_referencias_de_vias_nao_atribuem_cep_ao_equipamento(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             for nome, tipo, ceps in [

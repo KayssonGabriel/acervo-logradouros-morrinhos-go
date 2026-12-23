@@ -118,8 +118,18 @@ def via_numerada(nome):
         return f'{tipo} {numero}'
 
 
+# O setor 521380605000115 do IBGE usa Marcelândia. As leis usam Marcelânia.
+GRAFIAS_MARCELANIA = {
+    prefixo + nome
+    for prefixo in ('', 'povoado ', 'povoado de ')
+    for nome in ('marcelania', 'marcelandia')
+}
+
+
 def variantes_bairro(bairro):
     bairro_chave = chave(bairro)
+    if bairro_chave in GRAFIAS_MARCELANIA:
+        return ['povoado de marcelania']
     if not bairro_chave:
         return []
     prefixo, _, resto = bairro_chave.partition(' ')
@@ -175,6 +185,8 @@ def separar_bairro(nome, bairros):
         if not chave_bairro:
             continue
         opcoes.add(chave_bairro)
+        if chave_bairro in GRAFIAS_MARCELANIA:
+            opcoes.update(GRAFIAS_MARCELANIA)
         prefixo, _, restante = chave_bairro.partition(' ')
         if prefixo in PREFIXOS_BAIRRO and restante:
             opcoes.add(restante)
