@@ -258,6 +258,14 @@ O [cadastro de 2010 do IBGE](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Endere
 | [Rua GA-15A](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) | Desmembramento Fernando Azzi Teixeira (75656-596)<br>Genoveva Alves (75656-580)<br>Jardim Vera Cruz (75656-483)<br>Residencial Mirante do Bosque (75656-602) | O IBGE já registrava GA 15A em Genoveva Alves em 2010. Para situar o prolongamento de 2019, falta localizar o lote A da quadra D em relação à GA-16 e esclarecer a diferença entre o caput e o parágrafo. |
 
 
+#### Rua Paulo de Souza · encontro da Alagoas com a Rua 10
+
+No CNEFE 2022, a Alagoas tem dois registros no Jardim JK na face 0017P/006/001. A face seguinte (0090P/019/003), sem registros, encontra a Rua 10. As duas faces da Rua 10 nesse encontro (0090P/019/001 e 020/005) somam 33 registros no Morro da Saudade 02. A localização é compatível com a ligação de 1997, mas falta comprovar que a Rua 10 nesse ponto corresponde à Rua Paulo de Souza.
+
+Na planta municipal, a Rua 9 passa ao norte da Rua 1 do Morro da Saudade II. O desenho não identifica a Rua Paulo de Souza nessa bifurcação. O CEP 75650-587 segue como hipótese para a ligação. O limite com o 75650-562 permanece em aberto.
+
+[Recorte das faces](pesquisa-cartografica/trechos-em-pesquisa.html#paulo-de-souza) · [Faces do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) · [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf)
+
 #### Alcance dos sete atos sobre as oito ruas
 
 As três renomeações abrangem a via existente na data de cada lei. Os outros quatro atos tratam de uma ligação nova ou de prolongamentos. O buscador permite comparar 32 combinações de bairro e CEP sem atribuí-las ao trecho da lei.
