@@ -1,5 +1,7 @@
 # Conferência dos CEPs de Morrinhos em 25/11/2026
 
+**Atualização de Rancho Alegre.** Em 23/12/2026, os Correios informaram a faixa municipal de 75650-000 a 75659-999 e a faixa exclusiva da sede de 75650-001 a 75658-999. A consulta pelo prefixo 75659 retornou um único registro, com Rancho Alegre em Bairro/Distrito e logradouro em branco. A busca de faixa pelo nome do povoado exibiu apenas a faixa estadual. A associação do CEP 75659-100 às oito vias decorre do resultado por prefixo e do art. 1º da Lei nº 2.474/2008. O código é comum ao povoado. A delimitação de cada via ainda depende da planta. A conclusão não se estende aos acessos rurais. [Consultas](fontes/ceps/correios-2026-12-23-rancho-alegre.csv). As pendências de novembro abaixo são históricas.
+
 Para a relação atualizada das fichas sem CEP associado e dos trechos com cobertura parcial, consulte o [relatório de pendências](PENDENCIAS-CEP.md).
 
 **Atualização do Espraiado em 22/12/2026.** As linhas de 2008 e 2014 abaixo correspondem a quatro fichas no acervo atual. As [nove consultas diretas aos Correios](fontes/ceps/correios-2026-12-22-espraiado.csv) pelos nomes do povoado e das vias não retornaram endereços em Morrinhos/GO. O CEP das quatro vias segue em aberto.

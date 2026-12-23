@@ -248,7 +248,7 @@ function exibirTrecho(trecho, botao, interacao) {
   variante.hidden = !variante.textContent;
   porId('local-via').querySelector('span').textContent = [trecho.bairro, 'Morrinhos (GO)'].filter(Boolean).join(', ');
   porId('cep-via').textContent = trecho.cep_publicado || 'A confirmar';
-  porId('titulo-cep').textContent = trecho.revisao_documental === 'local_documentado' ? 'CEP próprio' : 'CEP publicado';
+  porId('titulo-cep').textContent = trecho.situacao_postal === 'cep_localidade' ? 'CEP do povoado' : trecho.revisao_documental === 'local_documentado' ? 'CEP próprio' : 'CEP publicado';
   const referencias = porId('referencias-vias');
   referencias.replaceChildren();
   referencias.hidden = !trecho.referencias_vias?.length;
@@ -271,7 +271,7 @@ function exibirTrecho(trecho, botao, interacao) {
 
   const status = porId('status-postal');
   status.dataset.estado = trecho.conferencia_correios;
-  status.textContent = situacoes[trecho.conferencia_correios] || situacoes.pendente;
+  status.textContent = trecho.situacao_postal === 'cep_localidade' ? 'CEP compartilhado do povoado' : situacoes[trecho.conferencia_correios] || situacoes.pendente;
   if (trecho.conferido_em) status.textContent += ` · ${dataFormatada(trecho.conferido_em)}`;
   let avisoPostal = '';
   if (trecho.situacao_postal === 'cep_geral_historico') {

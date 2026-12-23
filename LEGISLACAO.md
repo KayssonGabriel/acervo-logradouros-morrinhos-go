@@ -90,7 +90,7 @@ A Rua 4 do **Jardim Santa Terezinha II** aparece com CEP próprio, 75654-616, na
 
 ### Povoado Rancho Alegre
 
-O art. 1º da Lei nº 2.474/2008 dá nome a oito vias. As denominações estão no banco com as alíneas de **a** a **h**. A certidão do exemplar assinado registra publicação e início da vigência em 15/12/2008. A lista de dezembro de 2025 tem um CEP para a localidade de Rancho Alegre. A atribuição dos CEPs por via e a localização do protótipo citado na lei continuam em pesquisa. [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3efdbfb837891f31578fa95da5f3debe.pdf#page=1) · [Cópia local](fontes/leis/lei-2474-2008.pdf) · [Lista postal](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf)
+O art. 1º da Lei nº 2.474/2008 dá nome a oito vias. As denominações estão no banco com as alíneas de **a** a **h**. A certidão do exemplar assinado registra publicação e início da vigência em 15/12/2008. As oito vias compartilham o CEP 75659-100 do povoado. Falta localizar o protótipo com os traçados. [Correios](fontes/ceps/correios-2026-12-23-rancho-alegre.csv). [PDF oficial, página 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3efdbfb837891f31578fa95da5f3debe.pdf#page=1) · [Cópia local](fontes/leis/lei-2474-2008.pdf) · [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1479)
 
 ### Povoado Espraiado
 

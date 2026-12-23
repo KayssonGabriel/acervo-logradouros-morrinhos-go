@@ -1,0 +1,4 @@
+data;consulta;localidade;uf;logradouro;bairro_distrito;cep_ou_faixa;situacao;tipo_de_faixa;total;url
+2026-12-23;Morrinhos;Morrinhos;GO;;;75650-000 a 75659-999;Codificado por logradouros;Total do município;2;https://buscacepinter.correios.com.br/app/faixa_cep_uf_localidade/index.php
+2026-12-23;Morrinhos;Morrinhos;GO;;;75650-001 a 75658-999;Codificada por logradouros;Exclusiva da sede urbana;2;https://buscacepinter.correios.com.br/app/faixa_cep_uf_localidade/index.php
+2026-12-23;75659;Morrinhos;GO;;Rancho Alegre;75659-100;;;1;https://buscacepinter.correios.com.br/app/cep/index.php

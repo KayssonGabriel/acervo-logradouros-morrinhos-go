@@ -9,7 +9,7 @@ import re
 import sqlite3
 from zipfile import BadZipFile, ZipFile
 
-from acervo import BANCO, abrir_banco
+from acervo import BANCO, abrir_banco, preparar_consulta_atual
 from busca import ABREVIACOES, chave
 
 
@@ -39,7 +39,8 @@ def cobertura(db, *, listar_pistas=False):
         if linha['divergencia_postal']:
             contagem['divergencia_em_fontes'] += 1
         contagem['conferidos_nos_correios'] += linha['conferencia_correios'] == 'confirmado' and linha['observacao_postal_id'] == linha['id']
-    estados = dict(db.execute('SELECT situacao_postal, count(*) FROM consulta_v1 GROUP BY situacao_postal'))
+    preparar_consulta_atual(db)
+    estados = dict(db.execute('SELECT situacao_postal, count(*) FROM consulta_atual GROUP BY situacao_postal'))
     por_bairro = [{"bairro": bairro, **contagem} for bairro, contagem in por_bairro.items()]
     por_bairro.sort(key=lambda linha: (-linha.get('historico_a_confirmar', 0), chave(linha['bairro'])))
     resumo = {'ultima_lista_integral': fonte['id'], 'registros_da_lista_integral': len(linhas),

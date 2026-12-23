@@ -613,9 +613,9 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
             SELECT o.id, o.fonte_id, f.referencia, o.pagina, o.linha, o.nome_original,
                 o.bairro_original, o.cep_original, o.cep, f.url, f.arquivo
             FROM observacoes_atuais o JOIN fonte f ON f.id = o.fonte_id
-            WHERE o.trecho_canonico_id = ? AND o.cep = ?
+            WHERE o.trecho_canonico_id = (SELECT trecho_canonico_id FROM observacao_postal_v1 WHERE id = ?) AND o.cep = ?
             ORDER BY f.referencia DESC, f.prioridade DESC, f.id, o.pagina, o.linha
-        ''', (linha['trecho_id'], linha['cep_publicado']))]
+        ''', (linha['observacao_postal_id'], linha['cep_publicado']))]
         resultado['ceps_municipais_divergentes'] = [dict(o) for o in db.execute('''
             SELECT cep, referencia, pagina, url FROM (
                 SELECT cep, referencia, pagina, url, row_number() OVER (

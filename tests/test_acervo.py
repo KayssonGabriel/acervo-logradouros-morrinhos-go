@@ -57,7 +57,7 @@ class TestAcervo(unittest.TestCase):
     def test_revisao_documental_separa_sem_atribuir_cep(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             ids = set()
-            for filtro, total in [('local_documentado', 17), ('cep_candidato', 8), ('investigar_local', 51)]:
+            for filtro, total in [('local_documentado', 17), ('cep_candidato', 8), ('investigar_local', 43)]:
                 fichas = acervo.consultar(db, '', None, pendencia_cep=filtro)['resultados']
                 self.assertEqual(len(fichas), total)
                 for ficha in fichas:
@@ -69,7 +69,7 @@ class TestAcervo(unittest.TestCase):
                         self.assertTrue(ficha['fundamento_revisao'])
             self.assertEqual(ids, set(acervo.REVISOES))
             self.assertEqual(ids, {r[0] for r in db.execute(
-                "SELECT trecho_id FROM consulta_v1 WHERE situacao_postal = 'sem_cep_nas_fontes'")})
+                "SELECT trecho_id FROM consulta_atual WHERE situacao_postal = 'sem_cep_nas_fontes'")})
 
     @classmethod
     def setUpClass(cls):
@@ -255,7 +255,17 @@ class TestAcervo(unittest.TestCase):
         self.assertEqual(self.consultar('75650-000'), [])
 
     def test_cep_de_rancho_alegre_preserva_fonte_anterior_sem_duplicar_o_povoado(self):
-        atual, = self.consultar('75659-100')
+        resultados = self.consultar('75659-100')
+        atual, = [r for r in resultados if not r['historico_nomes']]
+        vias = [r for r in resultados if r['historico_nomes']]
+        self.assertEqual(len(vias), 8)
+        self.assertEqual(len({r['trecho_id'] for r in resultados}), 9)
+        for via in vias:
+            self.assertEqual(via['situacao_postal'], 'cep_localidade')
+            self.assertEqual(via['bairro'], 'Povoado Rancho Alegre')
+            self.assertIsNone(via['nome_postal_publicado'])
+            self.assertFalse(via['divergencia_postal'])
+            self.assertEqual(via['observacoes_postais'], atual['observacoes_postais'])
         self.assertEqual(atual['nome_postal_publicado'], 'Rancho Alegre')
         self.assertEqual(atual['conferencia_correios'], 'confirmado')
         self.assertFalse(atual['bairro'])
@@ -269,7 +279,7 @@ class TestAcervo(unittest.TestCase):
                                '--resultado', 'confirmado', '--responsavel', 'Teste', '--endereco', 'Rancho Alegre',
                                '--evidencia', 'Consulta de teste', banco=banco)
             self.assertEqual(retorno.returncode, 0, retorno.stderr)
-            ficha, = self.consultar('75659-100', banco=banco)
+            ficha, = [r for r in self.consultar('75659-100', banco=banco) if not r['historico_nomes']]
             self.assertEqual(ficha['trecho_id'], atual['trecho_id'])
             self.assertIn('lista-2025-01', {obs['fonte_id'] for obs in ficha['observacoes_postais']})
 
