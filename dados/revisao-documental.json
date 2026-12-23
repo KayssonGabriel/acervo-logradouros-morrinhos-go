@@ -771,7 +771,15 @@
     "nome": "Ponte Ovídio José dos Santos",
     "fonte": "lei-3280-2017",
     "situacao": "investigar_local",
-    "fundamento": "O itinerário de Vertente Rica descreve um circuito com retorno ao povoado. O termo municipal de 2026 trata de materiais para pontes, sem inventariar as travessias. Falta identificar o curso de água da ponte da Servânia. Próxima pista pública — inventário de pontes da Servânia com indicação do curso de água."
+    "fundamento": "A Lei nº 3.280/2017 situa a ponte na Servânia, na estrada de acesso a Vertente Rica. O IBGE classifica o setor 521380605000047 como rural. O CEP 75658-899 é referência da área rural de Morrinhos. Não houve confirmação individual para a ponte. O itinerário de Vertente Rica descreve um circuito com retorno ao povoado. O termo municipal de 2026 trata de materiais para pontes, sem inventariar as travessias. Falta identificar o curso de água da ponte da Servânia. Próxima pista pública — inventário de pontes da Servânia com indicação do curso de água.",
+    "referencias_vias": [
+      {
+        "tipo": "rural",
+        "via": "Área Rural de Morrinhos",
+        "bairro": "",
+        "cep": "75658-899"
+      }
+    ]
   },
   "b31ea253-d651-5d6f-a15b-d302bfe11be5": {
     "nome": "Estrada José Machado da Silva",
