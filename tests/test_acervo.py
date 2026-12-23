@@ -66,8 +66,8 @@ class TestAcervo(unittest.TestCase):
     def test_marcos_postais_so_aparecem_pelo_cep_com_filtro_proprio(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             fichas = acervo.consultar(db, '', None, pendencia_cep='marco_postal')['resultados']
-            self.assertEqual(len(fichas), 20)
-            self.assertEqual(sum(len(f['referencias_vias']) for f in fichas), 41)
+            self.assertEqual(len(fichas), 25)
+            self.assertEqual(sum(len(f['referencias_vias']) for f in fichas), 47)
             for f in fichas:
                 self.assertTrue(f['revisao_nomes'])
                 self.assertFalse(f['cep_publicado'])
@@ -83,6 +83,15 @@ class TestAcervo(unittest.TestCase):
                 self.assertNotIn(nome, nomes(None))
                 self.assertIn(nome, nomes('marco_postal'))
             self.assertFalse(acervo.localizar(db, '', 'Centro', '75650-204', pendencia_cep='marco_postal'))
+
+    def test_rodovia_pedro_elias_tem_variantes_sem_cep_proprio(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            for termo in ('MIH-02', 'MIH 02', 'Rodovia Pedro Elias Neto', 'Rodovia Municipal Pedro Elias'):
+                ficha, = acervo.consultar(db, termo, None)['resultados']
+                self.assertEqual(ficha['fonte_municipal_id'], 'lei-2025-2003')
+                self.assertIsNone(ficha['cep_publicado'])
+                self.assertEqual(ficha['referencias_vias'][0]['cep'], '75656-124')
+            self.assertFalse(acervo.consultar(db, 'MIH-02 75658-899', None)['resultados'])
 
     def test_ceps_de_referencia_por_bairro(self):
         with closing(acervo.abrir_banco(self.banco)) as db:

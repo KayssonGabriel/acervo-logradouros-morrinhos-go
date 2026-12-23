@@ -125,7 +125,22 @@
     "nome": "Pedro Elias Neto",
     "fonte": "lei-2025-2003",
     "situacao": "investigar_local",
-    "revisao_nomes": "Rodovia Pedro Elias Neto é a forma usada pela Secretaria de Obras. A GO-147 é um extremo do percurso. Falta identificar a via desde a Serrinha antes de escolher uma referência rural.",
+    "revisao_nomes": "A Prefeitura usa Rodovia Pedro Elias Neto e a imprensa registra Rodovia Municipal Pedro Elias ou MIH-02, da Catraca à GO-147. A Rua Pavia, na quadra 67, orienta a chegada à Serrinha. Não há confirmação do 75658-899 para a rodovia.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua Pavia",
+        "bairro": "Jardim Romano",
+        "cep": "75656-124"
+      }
+    ],
+    "nomes_pesquisa": [
+      "MIH-02",
+      "Rodovia MIH 02",
+      "Rodovia Municipal Pedro Elias",
+      "Rodovia Pedro Elias Neto"
+    ],
     "fundamento": "A Secretaria de Obras usa o nome Rodovia Pedro Elias Neto na recuperação da via. A notícia não indica a estaca inicial na Serrinha nem o CEP do percurso. Próxima pista pública — projeto de acesso à GO-147 com o marco da Serrinha."
   },
   "c85868d8-e8da-5ce4-bffc-87036b9edd7f": {
@@ -338,7 +353,16 @@
     "fonte": "lei-27-1971",
     "situacao": "investigar_local",
     "rotulo": "Avenida J na lei de 1971",
-    "revisao_nomes": "Avenida J é o nome anterior na Lei nº 27/1971. O uso de Avenida Alfredo Lopes em 1981 e os limites diferentes dos atos de 1973 e 1984 impedem assumir que toda a via virou Fernando Barbosa ou Genoveva. Falta a planta do Setor Oeste.",
+    "revisao_nomes": "A Lei nº 27/1971 renomeou a Avenida J no Setor Oeste. A Gumercindo Otero é um limite da antiga J na Lei nº 561/1984. Falta provar a extensão comum com Fernando Barbosa e Genoveva. O código serve apenas para localizar esse limite.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Doutor Gumercindo Otero",
+        "bairro": "Setor Oeste",
+        "cep": "75650-062"
+      }
+    ],
     "fundamento": "A Lei nº 121/1973 também cita Avenida J, com limites entre o DERGO e a Vila Bela. A revogação dessa denominação em 1984 não delimita o alcance da Lei nº 27/1971. O código fiscal 007 reúne os logradouros do Setor Oeste. Nem a tabela nem o edital de regularização consultado delimitam a Avenida J entre DERGO e Vila Bela. Documento municipal a consultar — planta histórica da Avenida J entre o DERGO e a Vila Bela."
   },
   "04822f5b-a909-5dac-bf04-b1796b8db0f6": {
@@ -378,14 +402,32 @@
     "nome": "Praça Professor José Cândido",
     "fonte": "lei-234-1976",
     "situacao": "investigar_local",
-    "revisao_nomes": "Praça 24 de Outubro é o nome anterior. Rua Professor José Cândido é outro tipo de logradouro. Falta identificar a frente do antigo fórum e o perímetro da praça.",
+    "revisao_nomes": "A Lei nº 234/1976 renomeou a Praça 24 de Outubro. O boletim municipal situa o Centro Administrativo no prédio do antigo fórum, na Rua Dom Pedro II. O CEP é do endereço de referência. A Rua Professor José Cândido é distinta da praça.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua Dom Pedro II",
+        "bairro": "Centro",
+        "cep": "75650-120"
+      }
+    ],
     "fundamento": "A planilha de 2016 identifica a Praça Professor José Cândido pelo nome e prevê 272,02 m² de manutenção. Falta a planta que delimite a antiga Praça 24 de Outubro. Próxima pista pública — fotografia ou planta do antigo fórum com a Praça 24 de Outubro. A agenda municipal de 21/05/2020 cita as praças José Cândido e do Estudante na programação de pintura de meios-fios. A programação não informa endereço de entrega nem CEP próprio."
   },
   "8d479db8-3e18-5dda-851e-2933514875ba": {
     "nome": "Praça Rotary",
     "fonte": "lei-216-1975",
     "situacao": "investigar_local",
-    "revisao_nomes": "O estádio identifica a região da Praça Rotary. O nome abreviado não comprova identidade com a Praça Rotary Club Cidade dos Pomares da Vila Santos Dumont.",
+    "revisao_nomes": "A Avenida G no Centro orienta a busca junto ao Estádio João Vilela. A menção a Antenor Nunes em 2009 não comprova renomeação. A Praça Rotary Club Cidade dos Pomares fica em outra região. Falta delimitar a praça de 1975.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida G",
+        "bairro": "Centro",
+        "cep": "75650-124"
+      }
+    ],
     "fundamento": "A Federação Goiana de Futebol indicou a Praça Rotary, Setor Oeste, como endereço do Estádio João Vilela em 2011. A referência histórica não fixa o perímetro nem o CEP atual da praça. Próxima pista pública — projeto do entorno do Estádio João Vilela com a antiga praça."
   },
   "aeb98b56-6d37-596d-9181-8d0fc1af5756": {
@@ -517,7 +559,22 @@
     "nome": "Ponte João Gonçalves Leite",
     "fonte": "lei-2106-2004",
     "situacao": "investigar_local",
-    "revisao_nomes": "Há mais de uma travessia do ribeirão. A ligação da Alagoas entre JK e Morro da Saudade é uma hipótese. Falta identificar a ponte pelo nome.",
+    "revisao_nomes": "A Rua Alagoas cruza o ribeirão no mapa do IBGE. Os dois CEPs identificam a via nos bairros ligados pela ponte. Outra travessia aparece ao norte. Falta identificar a estrutura pelo nome e confirmar os limites postais.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua Alagoas",
+        "bairro": "JK",
+        "cep": "75650-414"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua Alagoas",
+        "bairro": "Morro da Saudade",
+        "cep": "75650-558"
+      }
+    ],
     "fundamento": "O termo de aquisição para pontes e mata-burros não identifica a travessia da Alagoas. O projeto da ponte do SIM descreve outra referência, no anel viário. Falta identificar a ponte entre JK e Morro da Saudade. Próxima pista pública — inventário de pontes ou placa na travessia da Alagoas."
   },
   "63148c31-ab17-577c-bc8c-6132642560e1": {

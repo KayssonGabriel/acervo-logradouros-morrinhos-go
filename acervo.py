@@ -502,6 +502,12 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
                 WHERE (' ' || nome_chave || ' ') LIKE ? OR (' ' || nome_chave || ' ') LIKE ?
                       {equivalencia_numerica}
         '''
+    if nome and not variantes:
+        for tid, revisao in REVISOES.items():
+            if any(chave(alias) == nome for alias in revisao.get('nomes_pesquisa', [])):
+                candidatos += ''' UNION SELECT trecho_id, 4 FROM consulta_atual
+                    WHERE trecho_id = ? AND fonte_municipal_id = ?'''
+                parametros.extend((tid, revisao['fonte']))
     filtros = []
     ultimo_cadastro = ''
     sem_cep_atual = "c.situacao_postal IN ('sem_cep_nas_fontes', 'publicado_lista_anterior')"
