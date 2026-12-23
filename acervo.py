@@ -27,6 +27,14 @@ FILTROS_REVISAO = ('local_documentado', 'cep_candidato', 'investigar_local')
 PENDENCIAS_CEP = ('sem_cep_atual', 'referencia_rural', 'pendencia_postal', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
 
 
+HISTORICO_DA_VIA = {
+    (ref['via'], ref['bairro'], ref['cep']): (tid, revisao['fonte'])
+    for tid, revisao in REVISOES.items()
+    for ref in revisao.get('referencias_vias', [])
+    if ref.get('historico_da_via')
+}
+
+
 def revisao_documental(trecho_id, fonte_id):
     revisao = REVISOES.get(trecho_id)
     return revisao if revisao and revisao['fonte'] == fonte_id else {}
@@ -602,6 +610,14 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
         resultado.pop('peso')
         resultado['divergencia_postal'] = bool(resultado['divergencia_postal'])
         resultado['historico_nomes'] = atos(db, linha['trecho_id'])
+        endereco = (linha['nome_postal_publicado'], linha['bairro'], linha['cep_publicado'])
+        if endereco in HISTORICO_DA_VIA:
+            tid, fonte = HISTORICO_DA_VIA[endereco]
+            resultado['historico_da_via'] = [
+                a for a in atos(db, tid) if a['fonte_id'] == fonte
+                and a['nome_atribuido'] == endereco[0]
+                and not any(h['fonte_id'] == fonte for h in resultado['historico_nomes'])
+            ]
         resultado['variantes_postais'] = [r[0] for r in db.execute('''
             SELECT min(o.nome_original) FROM equivalencia_trecho e
             JOIN observacao_postal o ON o.trecho_id = e.anterior_id

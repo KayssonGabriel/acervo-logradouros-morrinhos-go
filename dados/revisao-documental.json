@@ -10,7 +10,8 @@
         "tipo": "candidato",
         "via": "Rua Maestro Vicente José Vieira",
         "bairro": "Centro",
-        "cep": "75650-082"
+        "cep": "75650-082",
+        "historico_da_via": true
       },
       {
         "tipo": "candidato",
@@ -22,13 +23,15 @@
         "tipo": "candidato",
         "via": "Rua Maestro Vicente José Vieira",
         "bairro": "Setor Noroeste",
-        "cep": "75656-192"
+        "cep": "75656-192",
+        "historico_da_via": true
       },
       {
         "tipo": "candidato",
         "via": "Rua Maestro Vicente José Vieira",
         "bairro": "São Francisco de Assis",
-        "cep": "75650-216"
+        "cep": "75650-216",
+        "historico_da_via": true
       }
     ]
   },
@@ -43,19 +46,22 @@
         "tipo": "candidato",
         "via": "Rua Major Evaristo Frauzino",
         "bairro": "Centro",
-        "cep": "75650-076"
+        "cep": "75650-076",
+        "historico_da_via": true
       },
       {
         "tipo": "candidato",
         "via": "Rua Major Evaristo Frauzino",
         "bairro": "Setor Noroeste",
-        "cep": "75656-186"
+        "cep": "75656-186",
+        "historico_da_via": true
       },
       {
         "tipo": "candidato",
         "via": "Rua Major Evaristo Frauzino",
         "bairro": "São Francisco de Assis",
-        "cep": "75650-202"
+        "cep": "75650-202",
+        "historico_da_via": true
       }
     ]
   },
@@ -70,7 +76,8 @@
         "tipo": "candidato",
         "via": "Rua Minervino Quintino Martins",
         "bairro": "Centro",
-        "cep": "75650-150"
+        "cep": "75650-150",
+        "historico_da_via": true
       },
       {
         "tipo": "candidato",

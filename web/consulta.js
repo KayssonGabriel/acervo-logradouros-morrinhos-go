@@ -213,7 +213,15 @@ function exibirHistorico(trecho) {
         {url: mudanca.url_fonte}),
     };
   });
-  const eventos = [...atos, ...usos, ...mudancas];
+  const contexto = (trecho.historico_da_via || []).map(ato => ({
+    data: ato.data_ato,
+    rotulo: 'Histórico da via · limites antigos a confirmar',
+    registro: documento(ato.nome_atribuido, [
+      `Lei nº ${ato.numero} · Art. ${ato.artigo}`,
+      `A lei mudou o nome da então ${ato.nome_anterior}. Ainda não se sabe se este trecho já fazia parte dela naquela data.`,
+    ], ato, 'Abrir lei'),
+  }));
+  const eventos = [...atos, ...contexto, ...usos, ...mudancas];
   const painel = porId('painel-nomes');
   if (!eventos.length) {
     painel.replaceChildren(elemento('p', 'Histórico de nomes a confirmar nas fontes municipais.', 'vazio'));
@@ -283,6 +291,9 @@ function exibirTrecho(trecho, botao, interacao) {
   const nomesHistoricos = trecho.nomes_historicos || [];
   const historicoEmFonte = trecho.situacao_historico === 'historico_a_confirmar' && nomesHistoricos.length;
   porId('historico-via').textContent = historicoEmFonte ? 'Nome em fonte histórica' : (historicos[trecho.situacao_historico] || 'A confirmar');
+  if (trecho.historico_da_via?.length && !trecho.historico_nomes.length) {
+    porId('historico-via').textContent = 'Lei da via';
+  }
 
   const status = porId('status-postal');
   status.dataset.estado = trecho.conferencia_correios;

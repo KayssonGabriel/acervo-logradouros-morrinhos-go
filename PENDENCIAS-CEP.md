@@ -273,6 +273,14 @@ As três renomeações abrangem a via existente na data de cada lei. Os outros q
 
 A comparação conta registros de endereço, não imóveis distintos. Pesquisei o título e o nome de logradouros do tipo Rua. Belo Horizonte, São Miguel e Uberlândia não apareceram nesses campos. A ausência não estabelece o traçado antigo. [CNEFE 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) · [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip)
 
+#### Histórico da via nas fichas postais
+
+O buscador mostra a lei como histórico da via nos três CEPs da Major e nos três da Maestro no Centro, Setor Noroeste e São Francisco de Assis. A planta municipal e as faces do IBGE sustentam a continuidade atual. A visualização do Google Maps junto à Pernambuco e à Piauí não delimita os CEPs. O trecho da Maestro no Jardim América segue em análise.
+
+Na Minervino, a lei aparece apenas na ficha do Centro. Na região da Praça W.A., a imagem de abril de 2024 no Street View mostra a indicação de Avenida B no Jardim América onde o mapa usa Rua Minervino Quintino. A divergência também aparece nos registros do IBGE. Mantivemos separado o CEP 75650-276.
+
+Nas sete fichas, a lei documenta o nome da via. O sistema não atribui o nome anterior a cada quadra nem altera o CEP. A busca pelo nome antigo continua apontando para a ficha do ato. [Planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [Google Maps](https://www.google.com/maps/search/Rua+Minervino+Quintino+Martins+Morrinhos+GO)
+
 #### Três mudanças de nome e a continuidade das vias
 
 Os três artigos de denominação referem-se à rua então existente, sem fixar bairros ou extremos. A busca pelos nomes antigos e atuais nas 3.199 ementas arquivadas e nos textos extraídos das 968 fichas do inventário não revelou outra mudança expressa dessas denominações. A cobertura do inventário e a qualidade do reconhecimento de texto limitam essa conclusão. A Lei nº 19 de agosto de 1966 continua sem exemplar localizado nesta revisão.

@@ -47,6 +47,23 @@ class TestInterface(unittest.TestCase):
         self.assertNotIn('evidencia_conferencia', trecho)
         self.assertNotIn('arquivo', trecho['observacoes_postais'][0])
 
+    def test_lei_da_via_nao_atribui_nome_antigo_ao_trecho(self):
+        for nome, ceps in [
+            ('Rua São Miguel', ['75650-076', '75656-186', '75650-202']),
+            ('Rua Belo Horizonte', ['75650-082', '75656-192', '75650-216']),
+            ('Rua Uberlândia', ['75650-150']),
+        ]:
+            for cep in ceps:
+                ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+                ato, = ficha['historico_da_via']
+                self.assertEqual(ato['nome_anterior'], nome)
+                self.assertTrue(ato['url'])
+                self.assertNotIn('arquivo', ato)
+                self.assertFalse(ficha['historico_nomes'])
+        for cep in ['75650-270', '75650-276', '75650-016']:
+            ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+            self.assertFalse(ficha['historico_da_via'])
+
     def test_praca_sady_exibe_grafia_municipal_e_preserva_o_ato(self):
         ids = set()
         for nome in ('Sady Carnot', 'Praça Sady Carnot de Ávila', 'Praça Sady Carnt'):
