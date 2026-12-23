@@ -66,8 +66,8 @@ class TestAcervo(unittest.TestCase):
     def test_marcos_postais_so_aparecem_pelo_cep_com_filtro_proprio(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             fichas = acervo.consultar(db, '', None, pendencia_cep='marco_postal')['resultados']
-            self.assertEqual(len(fichas), 25)
-            self.assertEqual(sum(len(f['referencias_vias']) for f in fichas), 47)
+            self.assertEqual(len(fichas), 33)
+            self.assertEqual(sum(len(f['referencias_vias']) for f in fichas), 56)
             for f in fichas:
                 self.assertTrue(f['revisao_nomes'])
                 self.assertFalse(f['cep_publicado'])
@@ -83,6 +83,18 @@ class TestAcervo(unittest.TestCase):
                 self.assertNotIn(nome, nomes(None))
                 self.assertIn(nome, nomes('marco_postal'))
             self.assertFalse(acervo.localizar(db, '', 'Centro', '75650-204', pendencia_cep='marco_postal'))
+
+    def test_praca_da_catraca_e_marcos_dos_nordestinos(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            for termo in ('Praça do Morro do Catraca', 'Praça do Morro da Catraca'):
+                ficha, = acervo.consultar(db, termo, None)['resultados']
+                self.assertEqual(ficha['fonte_municipal_id'], 'lei-2463-2008')
+                self.assertIsNone(ficha['cep_publicado'])
+                self.assertEqual(ficha['referencias_vias'][0]['cep'], '75656-542')
+            for cep in ('75650-646', '75650-644'):
+                ficha, = acervo.consultar(db, cep, None, pendencia_cep='marco_postal')['resultados']
+                self.assertEqual(ficha['fonte_municipal_id'], 'lei-2322-2007')
+                self.assertIsNone(ficha['cep_publicado'])
 
     def test_rodovia_pedro_elias_tem_variantes_sem_cep_proprio(self):
         with closing(acervo.abrir_banco(self.banco)) as db:

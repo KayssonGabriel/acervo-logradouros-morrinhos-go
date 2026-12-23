@@ -118,7 +118,16 @@
     "nome": "Avenida Eurípedes Batista de Oliveira",
     "fonte": "lei-2041-2003",
     "situacao": "investigar_local",
-    "revisao_nomes": "A lei cita Ângelo Aurichio, grafada Angelo Auricchio na lista. A Avenida dos Trabalhadores aparece no IBGE como endereço do parque. Falta identificar a frente de acesso à sede de 2003 entre os vários bairros da Auricchio.",
+    "revisao_nomes": "A lei cita Ângelo Aurichio. No Arca de Noé, o mesmo CEP aparece como Avenida dos Trabalhadores em janeiro de 2025 e Angelo Auricchio em dezembro. A OAB situa o fórum vizinho nessa avenida. Falta localizar o acesso à sede de 2003.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Angelo Auricchio",
+        "bairro": "Setor Arca de Noé",
+        "cep": "75654-380"
+      }
+    ],
     "fundamento": "Entrada e complexo do parque localizados. O perfil estadual de 2005 documenta as salas de aula e de vídeo. Identificar a sede de 2003 e o eixo entre ela e a Avenida Ângelo Aurichio, depois conferir o endereço postal. O IBGE registra o complexo do Parque Ecológico na Avenida dos Trabalhadores, setor 0120P, quadra 001, face 015. Esse ponto não identifica a sede administrativa de 2003 nem a frente do acesso na Ângelo Aurichio. Documento municipal a consultar — projeto da sede do Parque Jatobá em 2003 e ligação com a Avenida Ângelo Aurichio."
   },
   "69048030-8eaf-5ce0-8770-0b2a169cbc9f": {
@@ -581,14 +590,38 @@
     "nome": "Praça Lucicílio Frauzino Pereira",
     "fonte": "lei-2463-2008",
     "situacao": "investigar_local",
-    "revisao_nomes": "Serrinha e Catraca designam a região. A previsão de uma praça na divisa não comprova a implantação nem a frente postal.",
+    "revisao_nomes": "A Prefeitura chama a Praça Lucicílio Frauzino Pereira de Praça do Morro do Catraca. O IBGE usa Antônio Tito para a avenida próxima à Serrinha. O CEP pertence à avenida. A frente da praça continua em pesquisa.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Antônio Gonçalves Leite",
+        "bairro": "Genoveva Alves",
+        "cep": "75656-542"
+      }
+    ],
+    "nomes_pesquisa": [
+      "Praça do Morro do Catraca",
+      "Praça do Morro da Catraca",
+      "Morro do Catraca",
+      "Morro da Catraca"
+    ],
     "fundamento": "Localizar a área implantada da praça prevista para a Catraca e consultar eventual CEP próprio. A tabela fiscal distingue Jardim Romano (003) e Genoveva Alves (009). Não identifica a divisa física nem a área da praça da Serrinha. Documento municipal a consultar — termo de implantação da praça prevista na Serrinha."
   },
   "1e610724-39fa-563f-8299-e101799c78ce": {
     "nome": "Praça Léo Clube de Morrinhos",
     "fonte": "lei-1638-1998",
     "situacao": "investigar_local",
-    "revisao_nomes": "O trevo da Coronel Fernando Barbosa é uma pista. Falta distinguir a rotatória de acesso a Monte Verde e Santos Dumont das demais na avenida.",
+    "revisao_nomes": "A Fernando Barbosa dá acesso a Monte Verde e Santos Dumont. O trevo oeste junto à Jaime Vilela já aparece em 2010. Falta distinguir pelo nome a rotatória de 1998 daquela próxima à Avenida Central.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Coronel Fernando Barbosa",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-204"
+      }
+    ],
     "fundamento": "A planilha identifica uma rotatória na Vila Santos Dumont e o calçadão da Coronel Fernando Barbosa em itens separados. Não atribui o nome Léo Clube à rotatória do acesso a Monte Verde. Próxima pista pública — projeto do trevo ou placa na rotatória de acesso a Santos Dumont."
   },
   "2a51cab3-3c7a-5b79-b35b-6e6af2835ac4": {
@@ -643,14 +676,32 @@
     "nome": "Praça do Produtor Rural",
     "fonte": "lei-1644-1998",
     "situacao": "investigar_local",
-    "revisao_nomes": "A GO-213 tem vários códigos. A saída para Caldas Novas situa o parque de exposições, mas falta localizar a praça do outro lado da rodovia.",
+    "revisao_nomes": "A Agrodefesa situa o parque de exposições no Morro da Saudade e o IBGE identifica a GO-213 na mesma quadra. O CEP indica a rodovia nesse bairro. Falta distinguir a praça do pátio e da ilha triangular.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rodovia GO-213",
+        "bairro": "Morro da Saudade",
+        "cep": "75650-535"
+      }
+    ],
     "fundamento": "A Prefeitura situa o Parque de Exposições na saída para Caldas Novas. A manutenção do parque não delimita a Praça do Produtor Rural no lado oposto da GO-213. Próxima pista pública — projeto do acesso ao Parque de Exposições na GO-213."
   },
   "b48106b6-0315-5599-9bda-9b6b2f314f1a": {
     "nome": "Praça de Esportes Professor Paulo Antônio de Lima",
     "fonte": "lei-1793-2001",
     "situacao": "investigar_local",
-    "revisao_nomes": "Praça de esportes e quadra aparecem separadamente na manutenção municipal. O endereço da obra na MV-17 não basta para identificá-las como um só equipamento.",
+    "revisao_nomes": "O IBGE registra uma praça na Rua MV-18. A correspondência com a Viela MV-18 postal é uma hipótese. A quadra esportiva da MV-17 fica em outro ponto. Falta identificar pelo nome a praça da lei de 2001.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Viela MV-18",
+        "bairro": "Conjunto Residencial Monte Verde",
+        "cep": "75652-414"
+      }
+    ],
     "fundamento": "A reforma de 2026 identifica a quadra na Viela MV-17, CEP 75652-420. Em 2016, a quadra e a praça do Monte Verde eram itens distintos de manutenção. Falta identificar qual área recebeu o nome Professor Paulo Antônio de Lima. O CEP da quadra não foi atribuído à praça. Próxima pista pública — projeto esportivo que identifique a área junto à MV-18."
   },
   "4c2ae6af-97ce-5a71-9088-8693ba414723": {
@@ -861,7 +912,16 @@
     "nome": "Praça Hygor Romano",
     "fonte": "lei-3291-2017",
     "situacao": "investigar_local",
-    "revisao_nomes": "A lei ainda usa Rua 02 em 2017. A denominação Ovídio S. Tannus consta do ato de 1998. Falta situar a praça nesse eixo. A Avenida 2 é distinta.",
+    "revisao_nomes": "A Rua 02 citada em 2017 recebeu o nome Ovídio S. Tannus em 1998. O código identifica apenas a transversal Antonio L Gomes junto ao encontro da Rua 2 com a Avenida 2. Falta localizar o terreno da praça.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Avenida Antonio L Gomes",
+        "bairro": "Jardim Santa Terezinha II",
+        "cep": "75654-624"
+      }
+    ],
     "fundamento": "A lei situa a praça na Rua 02. A Avenida 2, que tem registros postais, segue outro eixo no IBGE. Falta identificar a área específica e eventual CEP próprio. Publicação em 01/12/2017. A Rua 02 mencionada na lei da praça também aparece na lei de Ovídio S. Tannus. A planta de valores não distingue a Rua 02. Os registros do IBGE não delimitam o terreno da praça nos dois ramos. Documento municipal a consultar — cadastro da área destinada à praça na Rua 02."
   },
   "108a55a0-3f33-53c4-b217-1d6f52fec5da": {
@@ -1054,7 +1114,22 @@
     "nome": "Praça dos Nordestinos",
     "fonte": "lei-2322-2007",
     "situacao": "investigar_local",
-    "revisao_nomes": "A quadra esportiva na Rua 2, Ramal A, não comprova a localização da frente da creche de 2007. Falta situar a praça.",
+    "revisao_nomes": "O memorial indica o Ramal A. Editais da escola citam o B. Os códigos são dos ramais do Sol Nascente, na ordem indicada. Falta identificar a frente da creche em 2007 e o perímetro da praça.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 2 Ramal A",
+        "bairro": "Sol Nascente",
+        "cep": "75650-646"
+      },
+      {
+        "tipo": "marco",
+        "via": "Rua 2 Ramal B",
+        "bairro": "Sol Nascente",
+        "cep": "75650-644"
+      }
+    ],
     "fundamento": "A demanda nº 15/2026 situa a quadra esportiva na Rua 2, Ramal A, CEP 75650-646. O endereço da quadra não identifica a frente da creche em 2007 nem a Praça dos Nordestinos. Próxima pista pública — edital da creche Infância Protegida com a frente do imóvel na época da lei."
   },
   "e35bbe1e-a8e1-5462-a094-ed657971941b": {
@@ -1225,7 +1300,16 @@
     "nome": "Praça Pública",
     "fonte": "lei-3340-2018",
     "situacao": "investigar_local",
-    "revisao_nomes": "A praça ocupa a área 01-B. A Rua 10-A corresponde à área 01-A. A semelhança das designações e a grafia Dummont não autorizam transferir o CEP da Rua 10.",
+    "revisao_nomes": "A Rua 12 situa um complexo esportivo no IBGE, na quadra das ruas 1 e 10 e Avenida 101. É uma pista para investigar a área 01-B. Falta o memorial para comparar com a Praça Sargento Baltazar. A área 01-A é da Rua 10-A.",
+    "rotulo": "Referência de localização · sem CEP próprio confirmado",
+    "referencias_vias": [
+      {
+        "tipo": "marco",
+        "via": "Rua 12",
+        "bairro": "Vila Santos Dumont",
+        "cep": "75654-208"
+      }
+    ],
     "fundamento": "Localizar a área pública de 2.351,75 m² na planta da quadra 22-B e distinguir do outro imóvel citado como 01-B. Verificar CEP próprio da praça. A Vila Santos Dumont aparece agrupada no código fiscal 013. O projeto do posto é da quadra 19 e não delimita a área 01-B de 2.351,75 m² da quadra 22-B. Documento municipal a consultar — memorial da área 01-B de 2.351,75 m² da quadra 22-B."
   },
   "3e73d16b-553f-5c42-9f16-3fd8bf7442af": {
