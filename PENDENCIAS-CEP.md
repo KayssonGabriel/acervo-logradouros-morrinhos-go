@@ -579,6 +579,14 @@ O CNEFE ainda traz o CEP geral antigo, 75650-000. Na busca nacional dos Correios
 
 [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Malha do IBGE](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/setores/gpkg/UF/GO/GO_setores_CD2022.gpkg) · [Consultas nos Correios](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-12-23-estradas-rurais.csv)
 
+#### Divisa com Aloândia · GO-213
+
+A GO-213 cruza a divisa Morrinhos–Aloândia em −17,73673, −49,43141, a cerca de 29,8 km do entroncamento BR-153(B) pelo eixo estadual. Os nove registros da localidade Vertente Rica no CNEFE ficam entre 0,64 e 1,75 km do eixo em linha reta. Falta identificar o ramal da Lei nº 2.192/2005 e verificar se ele cruza a divisa nesse ponto.
+
+O trecho 213EGO0290 da Goinfra (setembro de 2026) intercepta uma única vez o limite comum dos dois municípios na malha de setores do IBGE de 2022. A distância estimada acompanha a linha do mapa em escala local. O ponto indica a passagem da rodovia estadual, sem definir a extensão do CEP rural.
+
+[Goinfra · KMZ](https://cdn.goinfra.go.gov.br/site/anexos/sre/2026/setembro/KMZ_09_2026.kmz) · [IBGE · setores](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/setores/gpkg/UF/GO/GO_setores_CD2022.gpkg) · [Ver a divisa](https://www.openstreetmap.org/?mlat=-17.73673&mlon=-49.43141#map=15/-17.73673/-49.43141)
+
 #### Santa Rosa · estrada principal e transporte escolar
 
 A Lei nº 2.451/2008 denomina o acesso à região sem especificar o ramal. A Prefeitura distingue a estrada principal do acesso secundário pelo SIM. O projeto da ponte localiza a obra entre a GO-213 e a GO-476, sem vincular a travessia ao nome da lei.
