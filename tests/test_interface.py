@@ -54,14 +54,17 @@ class TestInterface(unittest.TestCase):
             ('Rua Uberlândia', ['75650-150']),
         ]:
             for cep in ceps:
-                ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+                ficha, lei = self.ler_json('/api/consulta', q=cep)['resultados']
+                self.assertEqual(lei['cep_consultado'], cep)
+                self.assertTrue(lei['pendencia_trecho'])
+                self.assertFalse(lei['cep_publicado'])
                 ato, = ficha['historico_da_via']
                 self.assertEqual(ato['nome_anterior'], nome)
                 self.assertTrue(ato['url'])
                 self.assertNotIn('arquivo', ato)
                 self.assertFalse(ficha['historico_nomes'])
         for cep in ['75650-270', '75650-276', '75650-016']:
-            ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+            ficha = self.ler_json('/api/consulta', q=cep)['resultados'][0]
             self.assertFalse(ficha['historico_da_via'])
             self.assertEqual(ficha['cep_publicado'], cep)
             if cep == '75650-016':

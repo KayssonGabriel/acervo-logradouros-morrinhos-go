@@ -534,18 +534,29 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
             ) ultimo ON ultimo.trecho_canonico_id = c.trecho_id AND ultimo.ordem = 1'''
             filtros.append(f'''(ultimo.situacao_cep = 'desconhecido' OR
                                ({sem_cep_atual} AND (ultimo.cep_novo IS NULL OR ultimo.cep_novo = '75650-000')))''')
+    if cep or bairros:
+        def referencia_compativel(trecho_id, fonte_id):
+            revisao = revisao_documental(trecho_id, fonte_id)
+            return revisao.get('situacao') == 'cep_candidato' and any(
+                ref['tipo'] == 'candidato' and (not cep or ref['cep'] == cep)
+                and (not bairros or chave(ref['bairro']) in bairros)
+                for ref in revisao['referencias_vias']
+            )
+
+        db.create_function('referencia_compativel', 2, referencia_compativel, deterministic=True)
+        referencia = "c.situacao_postal = 'sem_cep_nas_fontes' AND referencia_compativel(c.trecho_id, c.fonte_municipal_id)"
     if cep:
-        filtros.append('c.cep_publicado = ?')
+        filtros.append(f'(c.cep_publicado = ? OR ({referencia}))')
         parametros.append(cep)
     if bairros:
         marcadores = ', '.join('?' for _ in bairros)
-        filtros.append(f'''c.trecho_id IN (
+        filtros.append(f'''(c.trecho_id IN (
             SELECT t.id FROM trecho t JOIN bairro b ON b.id = t.bairro_id WHERE b.chave IN ({marcadores})
             UNION
             SELECT trecho_id FROM ato_nome WHERE normalizar(bairro_no_ato) IN ({marcadores})
             UNION
             SELECT trecho_canonico_id FROM observacao_postal_v1 WHERE normalizar(bairro_original) IN ({marcadores})
-        )''')
+        ) OR ({referencia}))''')
         parametros.extend(bairros * 3)
     db.create_function('normalizar', 1, chave, deterministic=True)
     restricoes = 'WHERE ' + ' AND '.join(filtros) if filtros else ''
@@ -611,6 +622,9 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
                 resultado['revisao_documental'] = revisao['situacao']
                 resultado['fundamento_revisao'] = revisao.get('fundamento')
                 resultado['rotulo_revisao'] = revisao.get('rotulo')
+                if revisao.get('pendencia_trecho'):
+                    resultado['pendencia_trecho'] = revisao['pendencia_trecho']
+                    resultado['cep_consultado'] = entrada.cep
                 if revisao.get('referencias_vias'):
                     resultado['referencias_vias'] = revisao['referencias_vias']
         resultado.pop('bairro_chave')

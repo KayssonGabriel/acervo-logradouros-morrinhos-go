@@ -258,6 +258,21 @@ O [cadastro de 2010 do IBGE](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Endere
 | [Rua GA-15A](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) | Desmembramento Fernando Azzi Teixeira (75656-596)<br>Genoveva Alves (75656-580)<br>Jardim Vera Cruz (75656-483)<br>Residencial Mirante do Bosque (75656-602) | O IBGE já registrava GA 15A em Genoveva Alves em 2010. Para situar o prolongamento de 2019, falta localizar o lote A da quadra D em relação à GA-16 e esclarecer a diferença entre o caput e o parágrafo. |
 
 
+#### CEPs de referência pesquisáveis por bairro
+
+O buscador mostra 32 CEPs de referência em oito fichas. Pesquise pelo CEP para ver o cadastro postal e a ficha da lei. O filtro “CEPs de referência por bairro” reúne as oito fichas. Cada código identifica uma via e um bairro. A cobertura do trecho descrito na lei continua em análise.
+
+| Via e mapa | Bairro e CEP de referência | O que falta confirmar |
+|---|---|---|
+| [Rua Maestro Vicente José Vieira](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | Centro · 75650-082<br>Jardim América · 75650-270<br>Setor Noroeste · 75656-192<br>São Francisco de Assis · 75650-216 | Delimitar a antiga Rua Belo Horizonte em 1961 e verificar quais dos quatro bairros já faziam parte do percurso, especialmente no Jardim América. |
+| [Rua Major Evaristo Frauzino](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) | Centro · 75650-076<br>Setor Noroeste · 75656-186<br>São Francisco de Assis · 75650-202 | Identificar os extremos da antiga Rua São Miguel em 1973 e verificar quais trechos dos três bairros já existiam nessa data. |
+| [Rua Minervino Quintino Martins](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) | Centro · 75650-150<br>Jardim América · 75650-276 | Verificar até onde ia a Rua Uberlândia em 1983. No Jardim América, o IBGE identifica como Avenida B a face entre as ruas 13 de Maio e 3. |
+| [Rua Paulo de Souza](pesquisa-cartografica/trechos-em-pesquisa.html#paulo-de-souza) | Morro da Saudade · 75650-562<br>Morro da Saudade II · 75650-587 | Confirmar se a Rua 10 junto à Alagoas é a ligação descrita em 1997 e localizar a divisão postal entre as duas etapas do Morro da Saudade. |
+| [Rua VC-14](pesquisa-cartografica/trechos-em-pesquisa.html#vc-14) | Jardim Vera Cruz · 75656-514<br>Residencial Hercílio Gomes de Melo · 75656-468 | Localizar o lote C de 161,67 m² na planta do prolongamento e identificar qual dos dois bairros atende essa parte da VC-14. |
+| [Rua BV-1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) | Setor Cordeiro · 75652-500<br>Jardim Bela Vista II · 75652-588<br>Jardim Bela Vista III · 75652-620<br>Jardim Bela Vista IV · 75652-630<br>Jardim Primavera · 75652-490<br>Residencial Antônio Correia Bueno · 75652-550<br>Residencial Califórnia · 75652-610<br>Residencial dos Buritis · 75652-640 | Delimitar a parte do prolongamento destinada à BV-1, separá-la da FC-05 e identificar o bairro postal dessa parcela. |
+| [Rua FC-05](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) | Conjunto Residencial Monte Verde · 75652-390<br>Jardim Bela Vista II · 75652-580<br>Jardim Portugal · 75652-460<br>Setor Aeroporto II · 75652-369<br>Setor Cordeiro · 75652-348<br>Setor Felício Chaves · 75652-448<br>Setor Irinéia de Freitas · 75652-486 | Identificar a parcela da FC-05 no prolongamento conjunto com a BV-1 e verificar se o CEP do Setor Irinéia de Freitas chega até ela. |
+| [Rua GA-15A](pesquisa-cartografica/trechos-em-pesquisa.html#ga-15a) | Desmembramento Fernando Azzi Teixeira · 75656-596<br>Genoveva Alves · 75656-580<br>Jardim Vera Cruz · 75656-483<br>Residencial Mirante do Bosque · 75656-602 | Localizar o lote A de 375 m² da quadra D e confirmar qual face da GA-15A atende ao prolongamento. A GA-16 é a referência do lote. |
+
 #### Rua Paulo de Souza · encontro da Alagoas com a Rua 10
 
 No CNEFE 2022, a Alagoas tem dois registros no Jardim JK na face 0017P/006/001. A face seguinte (0090P/019/003), sem registros, encontra a Rua 10. As duas faces da Rua 10 nesse encontro (0090P/019/001 e 020/005) somam 33 registros no Morro da Saudade 02. A localização é compatível com a ligação de 1997, mas falta comprovar que a Rua 10 nesse ponto corresponde à Rua Paulo de Souza.

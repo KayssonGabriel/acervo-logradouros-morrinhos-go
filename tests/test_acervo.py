@@ -63,6 +63,24 @@ class TestAcervo(unittest.TestCase):
             self.assertFalse(buscar('Marcelândia', 'Centro'))
             self.assertFalse(buscar('Marcelândia 75658-899'))
 
+    def test_ceps_de_referencia_por_bairro(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            fichas = acervo.consultar(db, '', None, pendencia_cep='cep_candidato')['resultados']
+            ceps = set()
+            for ficha in fichas:
+                self.assertTrue(ficha['pendencia_trecho'])
+                for ref in ficha['referencias_vias']:
+                    cep = ref['cep']
+                    ceps.add(cep)
+                    with self.subTest(cep=cep):
+                        postal, lei = acervo.localizar(db, '', ref['bairro'], cep)
+                        self.assertEqual(postal['cep_publicado'], cep)
+                        self.assertEqual(lei['trecho_id'], ficha['trecho_id'])
+                        self.assertFalse(lei['cep_publicado'])
+            self.assertEqual(len(ceps), 32)
+            self.assertFalse(acervo.localizar(db, '', 'Morro da Saudade', '75650-587'))
+            self.assertFalse(acervo.localizar(db, '', 'Centro', '75650-270'))
+
     def test_referencias_de_vias_nao_atribuem_cep_ao_equipamento(self):
         with closing(acervo.abrir_banco(self.banco)) as db:
             for nome, tipo, ceps in [

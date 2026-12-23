@@ -257,9 +257,11 @@ function exibirTrecho(trecho, botao, interacao) {
   variante.textContent = descricaoVariantes(trecho);
   variante.hidden = !variante.textContent;
   porId('local-via').querySelector('span').textContent = [trecho.bairro, 'Morrinhos (GO)'].filter(Boolean).join(', ');
-  porId('cep-via').textContent = trecho.cep_publicado || 'A confirmar';
+  const candidatos = trecho.referencias_vias?.filter(ref => ref.tipo === 'candidato') || [];
+  porId('cep-via').textContent = trecho.cep_publicado || (candidatos.length ? 'Vínculo pendente' : 'A confirmar');
   const rural = trecho.referencias_vias?.find(ref => ref.tipo === 'rural');
   porId('titulo-cep').textContent = trecho.situacao_postal === 'cep_localidade' ? 'CEP do povoado' : (rural || trecho.revisao_documental === 'local_documentado') ? 'CEP próprio' : 'CEP publicado';
+  if (candidatos.length) porId('titulo-cep').textContent = 'CEP do trecho da lei';
   const referencias = porId('referencias-vias');
   referencias.replaceChildren();
   referencias.hidden = !trecho.referencias_vias?.length;
@@ -268,13 +270,17 @@ function exibirTrecho(trecho, botao, interacao) {
       referencias.append(elemento('strong', `CEP rural de referência — ${rural.cep}`));
       referencias.append(elemento('div', `${rural.via}. Os Correios não confirmaram o CEP individual deste logradouro.`));
     }
-    const candidatos = trecho.referencias_vias.filter(ref => ref.tipo === 'candidato');
     if (candidatos.length) {
-      const lista = elemento('details');
-      lista.append(elemento('summary', 'Comparar CEPs por bairro'));
-      lista.append(elemento('p', 'Estes CEPs identificam a via atual. A cobertura do trecho da lei ainda precisa de confirmação.'));
-      for (const ref of candidatos) lista.append(elemento('div', ref.bairro + ' · ' + ref.cep));
-      referencias.append(lista);
+      referencias.append(elemento('strong', 'CEPs de referência por bairro'));
+      referencias.append(elemento('p', 'A cobertura do trecho da lei ainda não foi confirmada.'));
+      for (const ref of candidatos) {
+        const linha = elemento('div');
+        const texto = ref.bairro + ' · ' + ref.cep;
+        if (ref.cep === trecho.cep_consultado) linha.append(elemento('strong', texto + ' (pesquisado)'));
+        else linha.textContent = texto;
+        referencias.append(linha);
+      }
+      referencias.append(elemento('p', 'O que falta confirmar — ' + trecho.pendencia_trecho));
     }
     for (const entorno of [false, true]) {
       const vias = trecho.referencias_vias.filter(ref => !['rural', 'candidato'].includes(ref.tipo) && (ref.tipo === 'entorno') === entorno);
@@ -411,7 +417,8 @@ async function buscar(novaPagina = 1, moverFoco = false, selecionarId = null) {
       botao.setAttribute('aria-pressed', 'false');
       botao.setAttribute('aria-controls', 'detalhe');
       const referenciaRural = trecho.referencias_vias?.find(ref => ref.tipo === 'rural');
-      const cep = trecho.cep_publicado || (referenciaRural ? 'Referência rural · ' + referenciaRural.cep : 'CEP a confirmar');
+      const referencia = trecho.cep_consultado ? 'Referência · ' + trecho.cep_consultado : 'Vínculo pendente';
+      const cep = trecho.pendencia_trecho ? referencia : trecho.cep_publicado || (referenciaRural ? 'Referência rural · ' + referenciaRural.cep : 'CEP a confirmar');
       const aviso = filtro.pendencia_cep === 'sem_cep_atual' && trecho.cep_publicado ? 'Lista anterior' : null;
       rotulo.append(elemento('strong', nome(trecho)));
       if (trecho.rotulo_revisao) rotulo.append(elemento('small', trecho.rotulo_revisao, 'resultado-historico'));

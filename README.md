@@ -55,7 +55,7 @@ Na consulta, selecione uma **Pendência de CEP**, escolha o **Bairro** se quiser
 | --- | --- |
 | **Sem CEP atual nas fontes** | Trechos documentados em lei para os quais falta um CEP nas fontes atuais. |
 | **Local documentado** | A lei e outra fonte identificam o local para consulta histórica. O endereço de entrega ou CEP próprio continua sem comprovação. |
-| **Confirmar trecho postal** | Há vários CEPs para o nome da via. Falta delimitar o trecho da lei. |
+| **CEPs de referência por bairro** | O buscador mostra 32 CEPs de referência em oito fichas. Pesquise pelo CEP para ver o cadastro postal e a ficha da lei. O filtro “CEPs de referência por bairro” reúne as oito fichas. Cada código identifica uma via e um bairro. A cobertura do trecho descrito na lei continua em análise. |
 | **Revisar nome ou localização** | A identificação do nome, da área ou do percurso ainda exige pesquisa antes da confirmação postal. |
 | **CEP a definir no cadastro** | Trechos sem CEP atual nas fontes e sem CEP específico lançado pela equipe, ou cujo último lançamento marcou **Ainda a confirmar**. Um novo lançamento com CEP específico retira o trecho desta fila. |
 | **CEP publicado sem confirmação** | Trechos com CEP na lista atual ou complementar, cuja conferência direta nos Correios ainda está pendente ou precisa de revisão. |
