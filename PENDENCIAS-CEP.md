@@ -554,6 +554,19 @@ Essas referências documentam o uso dos nomes. As duas publicações não indica
 
 **CEP rural de referência — 75658-899.** As três fichas de Marcelânia, as quatro do Espraiado (Trevo de Pontalina), a ponte da Servânia e as duas estradas rurais permanecem nas 68 pendências. O 75658-899 identifica a Área Rural de Morrinhos. A classificação rural do IBGE sustenta o uso regional do código. Nos dois povoados, os cadastros das escolas também registram esse CEP. Os Correios não confirmaram o CEP individual destes logradouros. [Lista municipal, p. 1](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=1) · [Critério dos Correios](https://www.correios.com.br/enviar/precisa-de-ajuda/tudo-sobre-cep)
 
+### Revisão territorial das 18 fichas rurais e dos povoados
+
+Comparei os registros georreferenciados do CNEFE 2022 com os polígonos definitivos do IBGE. As contagens são de registros, não de imóveis distintos. Todos os 31.384 registros municipais trazem o antigo CEP geral 75650-000. A comparação ajuda a localizar as vias, sem confirmar os CEPs atuais.
+
+- No Espraiado, 70 dos 74 registros com essa localidade no setor 0048P ficam dentro do setor definitivo 0131. Outros oito no limite do povoado trazem Formiga. O cruzamento da BR-153 com a GO-215 aparece em 52 registros, sem identificar as quatro vias da lei.
+- Em Marcelândia, os 74 registros do setor 0115P ficam dentro do setor definitivo 0115. Os 15 da Rua Central não identificam a Rua Dona Etelvina nem as duas praças.
+- Em Rancho Alegre, 105 dos 107 registros do setor 0043P ficam dentro do setor definitivo 0043. Os dois externos trazem Rua Um. O limite estatístico não altera o CEP compartilhado 75659-100 das oito vias.
+- As quatro menções a Servânia no setor 0047P são registros do tipo fazenda. Nenhuma localiza a ponte.
+- Dos dois registros de Estrada Vertente Rica no setor 0048P, um fica dentro do setor definitivo do Espraiado. O nome não delimita o percurso até Aloândia.
+- O setor 0044P reúne 121 registros de Estrada da Santa Rosa. Falta demonstrar que essa estrada corresponde à via nomeada pela Lei nº 2.451/2008.
+
+[CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Malha definitiva](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/setores/gpkg/UF/GO/GO_setores_CD2022.gpkg) · [Critério de CEP rural dos Correios](https://www.correios.com.br/enviar/precisa-de-ajuda/tudo-sobre-cep)
+
 ### Estradas rurais · 23/12/2026
 
 A Lei nº 2.192/2005 descreve o acesso à Serra, do viaduto da BR-153 até a divisa com Aloândia, por Vertente Rica. O CNEFE registra nove endereços com a localidade Vertente Rica no setor rural 521380605000047. A referência se limita ao lado de Morrinhos e não identifica a ponte da Servânia.
