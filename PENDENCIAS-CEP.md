@@ -495,6 +495,15 @@ A [referência comercial à quadra 06](https://www.solutudo.com.br/empresas/go/m
 
 ## Praças e outros espaços ou equipamentos públicos (43 fichas)
 
+### Nomes usados pela Secretaria de Obras
+
+O cronograma municipal de 15/02/2022 cita separadamente as praças Sadi Carnot e Lindolfo Cândido na programação de poda e limpeza. [Cronograma da Prefeitura](https://morrinhos.go.gov.br/cronograma-das-atividades-da-secretaria-de-obras/)
+
+A agenda municipal de 21/05/2020 cita as praças José Cândido e do Estudante na programação de pintura de meios-fios. [Agenda da Prefeitura](https://morrinhos.go.gov.br/agenda-da-secretaria-de-obras-para-quinta-feira-79/)
+
+Essas referências documentam o uso dos nomes. As duas publicações não indicam entrada, endereço postal ou CEP próprio. Os códigos das vias vizinhas continuam classificados como entorno.
+
+
 | Ficha | Grupo | Revisão | Bairro ou localidade no acervo | Lei e artigo | Evidência e próximo passo |
 | --- | --- | --- | --- | --- | --- |
 | [Praça Professor José Cândido](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) | C · Revisar nomes | Revisar nome ou localização | Bairro a confirmar | [234/1976](fontes/leis/lei-234-1976.pdf#page=1), art. 1º | Localizar os limites da antiga Praça 24 de Outubro em frente ao fórum da época e verificar se a praça tem CEP próprio. |

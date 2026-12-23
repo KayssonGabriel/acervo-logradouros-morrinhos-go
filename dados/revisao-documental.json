@@ -104,7 +104,7 @@
     "nome": "Praça Professor José Cândido",
     "fonte": "lei-234-1976",
     "situacao": "investigar_local",
-    "fundamento": "A planilha de 2016 identifica a Praça Professor José Cândido pelo nome e prevê 272,02 m² de manutenção. Falta a planta que delimite a antiga Praça 24 de Outubro. Próxima pista pública — fotografia ou planta do antigo fórum com a Praça 24 de Outubro."
+    "fundamento": "A planilha de 2016 identifica a Praça Professor José Cândido pelo nome e prevê 272,02 m² de manutenção. Falta a planta que delimite a antiga Praça 24 de Outubro. Próxima pista pública — fotografia ou planta do antigo fórum com a Praça 24 de Outubro. A agenda municipal de 21/05/2020 cita as praças José Cândido e do Estudante na programação de pintura de meios-fios. A programação não informa endereço de entrega nem CEP próprio."
   },
   "8d479db8-3e18-5dda-851e-2933514875ba": {
     "nome": "Praça Rotary",
@@ -116,7 +116,7 @@
     "nome": "Praça Sady Carnt",
     "fonte": "lei-109-1973",
     "situacao": "local_documentado",
-    "fundamento": "Na quadra 002 do setor 0117P, o IBGE registra endereços pela Avenida Coronel Pedro Nunes no Centro. O centro de saúde e a praça são equipamentos distintos.",
+    "fundamento": "Na quadra 002 do setor 0117P, o IBGE registra endereços pela Avenida Coronel Pedro Nunes no Centro. O centro de saúde e a praça são equipamentos distintos. O cronograma municipal de 15/02/2022 cita separadamente as praças Sadi Carnot e Lindolfo Cândido na programação de poda e limpeza. A programação não informa endereço de entrega nem CEP próprio.",
     "rotulo": "Vias do entorno",
     "referencias_vias": [
       {
@@ -143,7 +143,7 @@
     "nome": "Praça do Estudante",
     "fonte": "lei-202-1975",
     "situacao": "local_documentado",
-    "fundamento": "As três faces da quadra 012 do setor 0011P fecham o triângulo no Centro. O edital de manutenção não indica uma via de entrega.",
+    "fundamento": "As três faces da quadra 012 do setor 0011P fecham o triângulo no Centro. O edital de manutenção não indica uma via de entrega. A agenda municipal de 21/05/2020 cita as praças José Cândido e do Estudante na programação de pintura de meios-fios. A programação não informa endereço de entrega nem CEP próprio.",
     "rotulo": "Vias do entorno",
     "referencias_vias": [
       {
@@ -170,7 +170,7 @@
     "nome": "Praça Lindolfo Cândido Ribeiro",
     "fonte": "lei-112-1973",
     "situacao": "local_documentado",
-    "fundamento": "A lei menciona o antigo Bairro do Açude. No setor 0011P, o IBGE registra as três vias no Centro. Os códigos servem para localizar o entorno da quadra 004.",
+    "fundamento": "A lei menciona o antigo Bairro do Açude. No setor 0011P, o IBGE registra as três vias no Centro. Os códigos servem para localizar o entorno da quadra 004. O cronograma municipal de 15/02/2022 cita separadamente as praças Sadi Carnot e Lindolfo Cândido na programação de poda e limpeza. A programação não informa endereço de entrega nem CEP próprio.",
     "rotulo": "Vias do entorno",
     "referencias_vias": [
       {
