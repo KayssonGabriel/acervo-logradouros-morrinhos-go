@@ -1,4 +1,58 @@
 {
+  "pesquisas_de_trecho": [
+    {
+      "via": "Rua 5",
+      "bairro": "Centro",
+      "cep": "75650-112",
+      "nota_trecho": "A Prefeitura e os Correios registram a Rua 5 no Centro. Falta identificar as quadras atendidas por este CEP. Na Rua 5 próxima à Avenida Coronel Pedro Nunes, o IBGE situa os endereços no Jardim Venezuela e na Vila Santa Rosa. Os dois bairros têm CEPs próprios para a Rua 5.",
+      "fontes": [
+        {
+          "titulo": "Planta da Prefeitura de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta mostra a Rua 5 entre a Vila Santa Rosa e o Jardim Venezuela. Não indica limites postais."
+        },
+        {
+          "titulo": "Conferência das quatro faces da Rua 5",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/HISTORICO-CENTRO.md#rua-5",
+          "nota": "Comparação da planta com os censos de 2010 e 2022."
+        }
+      ]
+    },
+    {
+      "via": "Rua 10",
+      "bairro": "Centro",
+      "cep": "75650-148",
+      "nota_trecho": "A Lei nº 2.959/2013 cita a Rua 10 entre Doutor Pedro Nunes e Senador Hermenegildo de Morais, junto ao Cemitério São Miguel. O IBGE identifica uma ligação entre essas vias como “Rua 01 ou da Feira”. Falta confirmar se este CEP atende ao trecho da lei. A Rua X, do outro lado do cemitério, tem ficha própria como Rua Bom Retiro.",
+      "fontes": [
+        {
+          "id": "lei-2959-2013",
+          "titulo": "Lei nº 2.959/2013, art. 1º e parágrafo único",
+          "arquivo": "fontes/leis/lei-2959-2013.pdf",
+          "sha256": "2a2445790ef009d79414c9171242c60cfc89f6d91a2f794368fd2da9b47604bb",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=856",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8ee4299646c2f8859db232711247f6c2.pdf",
+          "pdf_prefeitura_assinado": true,
+          "referencia": "2013-06-19",
+          "data_publicacao": "2013-06-27",
+          "vigencia_desde": "2013-06-27",
+          "pagina": 1,
+          "nota": "Autoriza a desafetação de 1.523,56 m² para ampliar o cemitério. O ato não muda o nome da rua nem especifica o CEP."
+        },
+        {
+          "titulo": "Boletim microrregional de 2017, item 1.3",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/BOLETIM-01-MICRORREGIONAL-MORRINHOS-08092017.pdf",
+          "pagina": 1,
+          "nota": "Indica Rua da Feira como endereço do ginásio do Estádio João Vilela."
+        },
+        {
+          "titulo": "Conferência do entorno do Cemitério São Miguel",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/HISTORICO-CENTRO.md#rua-10",
+          "nota": "Comparação das duas laterais do cemitério com as leis e os mapas do IBGE."
+        }
+      ]
+    }
+  ],
   "conciliacoes_postais": [
     {"cep": "75659-100", "anterior": ["lista-2025-01", "Povoado de Rancho Alegre", null], "principal": ["correios-busca-rancho-alegre-20261130", "Rancho Alegre", ""], "evidencia": "A lista municipal e a confirmação dos Correios identificam o mesmo povoado e CEP, sem logradouro ou bairro no retorno postal."},
     {"cep": "75650-014", "anterior": ["lista-2025-01", "Avenida Professor José do Nascimento", "Setor Oeste"], "principal": ["lista-2025-12-bairro", "Avenida Professor José do Nascimento", "Vila Nunes"], "evidencia": "O nome e o CEP se repetem nas duas edições. A folha 521380605000102 e o CNEFE 2022 situam as duas referências de bairro em faces do mesmo eixo. A ficha atual usa Vila Nunes, conforme a lista de dezembro e os Correios."},

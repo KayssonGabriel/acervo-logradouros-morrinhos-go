@@ -334,6 +334,14 @@ function exibirTrecho(trecho, botao, interacao) {
   }
   situacaoVia.textContent = avisoPostal;
   if (trecho.nota_trecho) situacaoVia.append(elemento('p', trecho.nota_trecho));
+  if (trecho.fontes_de_trecho?.length) {
+    const pesquisa = elemento('details');
+    pesquisa.append(elemento('summary', 'Fontes sobre a localização do trecho'));
+    for (const fonte of trecho.fontes_de_trecho) {
+      pesquisa.append(documento(fonte.titulo, [fonte.nota], fonte));
+    }
+    situacaoVia.append(pesquisa);
+  }
   const divergencias = trecho.ceps_municipais_divergentes || [];
   for (const fonte of divergencias) {
     if (situacaoVia.hasChildNodes()) situacaoVia.append(document.createElement('br'));

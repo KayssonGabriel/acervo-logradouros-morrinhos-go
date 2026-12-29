@@ -47,6 +47,26 @@ class TestInterface(unittest.TestCase):
         self.assertNotIn('evidencia_conferencia', trecho)
         self.assertNotIn('arquivo', trecho['observacoes_postais'][0])
 
+    def test_pesquisa_das_ruas_5_e_10_respeita_o_bairro_e_o_alcance_da_lei(self):
+        for nome, cep, quantidade in [('Rua 5', '75650-112', 2), ('Rua 10', '75650-148', 3)]:
+            for termo in (cep, nome + ', Centro'):
+                ficha, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(ficha['cep_publicado'], cep)
+                self.assertEqual(ficha['nome_postal_publicado'], nome)
+                self.assertEqual(ficha['situacao_historico'], 'historico_a_confirmar')
+                self.assertFalse(ficha['historico_nomes'])
+                self.assertFalse(ficha['nomes_historicos'])
+                self.assertIn('IBGE', ficha['nota_trecho'])
+                self.assertEqual(len(ficha['fontes_de_trecho']), quantidade)
+        lei = ficha['fontes_de_trecho'][0]
+        self.assertTrue(lei['pdf_prefeitura_assinado'])
+        self.assertTrue(lei['ficha_prefeitura'].endswith('id=856'))
+        self.assertTrue(lei['url'].endswith('8ee4299646c2f8859db232711247f6c2.pdf'))
+        self.assertNotIn('arquivo', lei)
+        for cep in ('75650-160', '75650-731', '75650-126', '75650-588'):
+            for ficha in self.ler_json('/api/consulta', q=cep)['resultados']:
+                self.assertNotIn('fontes_de_trecho', ficha)
+
     def test_lei_da_via_nao_atribui_nome_antigo_ao_trecho(self):
         for nome, ceps in [
             ('Rua São Miguel', ['75650-076', '75656-186', '75650-202']),

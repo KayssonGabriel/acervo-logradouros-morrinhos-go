@@ -27,12 +27,18 @@ FILTROS_REVISAO = ('local_documentado', 'cep_candidato', 'investigar_local')
 PENDENCIAS_CEP = ('marco_postal', 'sem_cep_atual', 'referencia_rural', 'pendencia_postal', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
 
 
+PESQUISAS_DE_TRECHO = {
+    (item['via'], item['bairro'], item['cep']): item
+    for item in json.loads((RAIZ / 'dados/fontes.json').read_text(encoding='utf-8')).get('pesquisas_de_trecho', [])
+}
 NOTAS_DE_TRECHO = {
     (ref['via'], ref['bairro'], ref['cep']): ref['nota_trecho']
     for revisao in REVISOES.values()
     for ref in revisao.get('referencias_vias', [])
     if ref.get('nota_trecho')
 }
+for endereco, pesquisa in PESQUISAS_DE_TRECHO.items():
+    NOTAS_DE_TRECHO[endereco] = ' '.join(filter(None, (NOTAS_DE_TRECHO.get(endereco), pesquisa['nota_trecho'])))
 
 HISTORICO_DA_VIA = {
     (ref['via'], ref['bairro'], ref['cep']): (tid, revisao['fonte'])
@@ -650,6 +656,8 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
         endereco = (linha['nome_postal_publicado'], linha['bairro'], linha['cep_publicado'])
         if endereco in NOTAS_DE_TRECHO:
             resultado['nota_trecho'] = NOTAS_DE_TRECHO[endereco]
+        if endereco in PESQUISAS_DE_TRECHO:
+            resultado['fontes_de_trecho'] = PESQUISAS_DE_TRECHO[endereco]['fontes']
         if endereco in HISTORICO_DA_VIA:
             tid, fonte = HISTORICO_DA_VIA[endereco]
             resultado['historico_da_via'] = [

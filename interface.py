@@ -132,6 +132,15 @@ def resultados_publicos(db, params):
         ]
         if 'nota_trecho' in trecho:
             resumo['nota_trecho'] = trecho['nota_trecho']
+        if 'fontes_de_trecho' in trecho:
+            resumo['fontes_de_trecho'] = []
+            for fonte in trecho['fontes_de_trecho']:
+                campos = ('titulo', 'nota', 'pagina', 'pdf_prefeitura_assinado')
+                registro = {k: fonte[k] for k in campos if k in fonte}
+                for campo in ('url', 'ficha_prefeitura'):
+                    if fonte.get(campo):
+                        registro[campo] = url_publica(fonte[campo])
+                resumo['fontes_de_trecho'].append(registro)
         resumo['historico_da_via'] = [
             {**{campo: ato[campo] for campo in ('data_ato', 'numero', 'artigo', 'pagina', 'nome_anterior', 'nome_atribuido')},
              **fonte_legal_publica(ato['fonte_id'], ato['url'])}

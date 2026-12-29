@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 540" role="img"><title>Rua 5 junto à Avenida Coronel Pedro Nunes, setor 0060P</title>
+<rect width="810" height="540" fill="#f6f9f7"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="0.0,105.9 52.8,79.4" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="0.0,363.0 61.4,490.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="11.6,0.0 42.5,60.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="12.3,328.6 0.0,304.1" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="147.2,490.0 240.2,444.2" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="159.0,0.0 61.7,51.8" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="216.9,403.0 12.3,328.6" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="224.9,428.5 103.5,490.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="233.9,0.0 392.5,280.5" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="240.2,444.2 263.8,490.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="246.7,413.4 70.8,70.3" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="26.4,357.9 224.9,428.5" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="262.3,441.5 401.1,490.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="287.3,490.0 262.3,441.5" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="406.8,265.3 255.0,0.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="407.2,0.0 505.7,159.9" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="410.0,292.4 810.0,451.2" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="42.5,60.0 0.0,81.5" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="465.7,490.0 284.6,426.7" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="52.8,79.4 216.9,403.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="523.0,172.0 810.0,287.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="61.7,51.8 35.2,0.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="70.8,70.3 205.8,0.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="810.0,263.7 525.7,148.3 432.3,0.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="810.0,428.8 424.7,276.8" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="810.0,469.7 802.4,490.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="90.5,490.0 26.4,357.9" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="284.6,426.7 410.0,292.4" stroke="#2456a8" stroke-width="8"/>
+<polyline points="392.5,280.5 262.0,418.7 246.7,413.4" stroke="#be4e13" stroke-width="8"/>
+<polyline points="424.7,276.8 523.0,172.0" stroke="#2456a8" stroke-width="8"/>
+<polyline points="505.7,159.9 406.8,265.3" stroke="#2456a8" stroke-width="8"/>
+</g>
+<g text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="600" stroke="#f6f9f7" stroke-width="5" paint-order="stroke">
+<text transform="translate(217 124) rotate(0)" fill="#be4e13">Vila Santa Rosa</text>
+<text transform="translate(606 318) rotate(0)" fill="#2456a8">Jardim Venezuela</text>
+<text transform="translate(322 308) rotate(-43)" fill="#253c43">Rua 5</text>
+<text transform="translate(492 250) rotate(-46)" fill="#253c43">Rua 5</text>
+<text transform="translate(330 126) rotate(59)" fill="#253c43">Rua 2</text>
+<text transform="translate(468 117) rotate(59)" fill="#253c43">Rua 4</text>
+<text transform="translate(198 258) rotate(64)" fill="#253c43">Goiás</text>
+<text transform="translate(437 448) rotate(20)" fill="#253c43">Av. Cel. Pedro Nunes</text>
+<text transform="translate(192 34) rotate(-27)" fill="#253c43">Sergipe</text>
+<text transform="translate(326 234) rotate(0)" fill="#253c43">Q. 008</text>
+<text transform="translate(452 357) rotate(0)" fill="#253c43">Q. 009</text>
+<text transform="translate(418 169) rotate(0)" fill="#253c43">Q. 007</text>
+<text transform="translate(587 263) rotate(0)" fill="#253c43">Q. 006</text>
+<text x="773" y="40" fill="#253c43">↑ N</text></g>
+<rect y="490" width="810" height="50" fill="#143d39"/>
+<text x="405" y="521" font-family="Segoe UI,sans-serif" font-size="17" fill="white" text-anchor="middle">IBGE · Faces de logradouros de 2022 · Os traços indicam nomes, sem delimitar CEPs.</text>
+</svg>

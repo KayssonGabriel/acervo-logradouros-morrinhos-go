@@ -29,8 +29,8 @@ No [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Endere
 | Praça do Mercado Municipal · 75650-129 | Pesquisar Monte Castelo e Mercado nos atos de denominação. A correspondência municipal está documentada acima. |
 | Praça do Coreto · 75650-134 | A face 0035P/005/001 registra “PRACA DO CORRETO OU DONA FIICA”. Comparar com a praça fotografada e a planta do Centro antes de aceitar outra variante. A Avenida Dona Fiica do Jardim Romano permanece separada. |
 | Rua 25 · 75650-156 | A planta mostra [Avenida 25 na mesma quadra](#rua-25). A variante está pesquisável. Falta o ato que esclareça o tipo legal da via. |
-| Rua 5 · 75650-112 | Localizar a quadra no Centro e descartar homônimos dos setores vizinhos. |
-| Rua 10 · 75650-148 | Comparar a planta do Centro com as faces das ruas numeradas na divisa. |
+| Rua 5 · 75650-112 | As [quatro faces próximas à Avenida Coronel Pedro Nunes](#rua-5) têm registros nos bairros vizinhos. Falta situar a ficha do Centro. |
+| Rua 10 · 75650-148 | A [Lei nº 2.959/2013](#rua-10) identifica dois extremos junto ao cemitério. O nome encontrado no mapa é diferente. |
 | Rua Manoel de Freitas · 75650-118 | Retomar o [recorte dos três bairros](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas). Não confundir com a praça do Cristo Redentor. |
 | Passagem de Pedestre · 75650-102 | Buscar o acesso em plantas de quadra e projetos de urbanização. O rótulo postal não individualiza os pontos de entrada e saída. |
 
@@ -63,9 +63,43 @@ Manter **75650-094** para [Rio Grande do Sul no Centro](fontes/ceps/correios-202
 
 **Fontes comuns aos dois recortes.** [CNEFE 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) · [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Base de Faces 2022, Goiás](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip). Para reproduzir os recortes, selecionar o município 5213806 e reunir setor, quadra e face de 2022. Contar linhas por localidade e nome. Os mapas representam as geometrias das faces, sem pontos de endereços. O CEP geral de 2022 não individualiza as vias.
 
+## Rua 5
+
+**Centro · 75650-112.** A [lista da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=1) e a [consulta dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L374) coincidem. Nenhuma informa a quadra. A [planta de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) mostra uma Rua 5 junto ao encontro de Goiás com a Avenida Coronel Pedro Nunes. O IBGE permite distinguir as duas frentes desse trecho.
+
+![Rua 5 entre Goiás e a Rua 4. Em laranja, face com registros na Vila Santa Rosa. Em azul, faces com registros no Jardim Venezuela.](pesquisa-cartografica/centro-rua-5.svg)
+
+| Trecho da Rua 5 | Quadra/face do setor 0060P | Localidade no CNEFE 2022 | Registros |
+|---|---|---|---:|
+| Goiás até Rua 2 | 008/002 | Vila Santa Rosa | 4 |
+| Avenida Coronel Pedro Nunes até Rua 2 | 009/004 | Jardim Venezuela | 6 |
+| Rua 2 até Rua 4 | 007/002 | Jardim Venezuela | 5 |
+| Rua 2 até Rua 4 | 006/004 | Jardim Venezuela | 3 |
+
+Na mesma quadra 008, os registros das faces 003 e 004, em Goiás e Sergipe, indicam Centro. Isso explica por que a via merece atenção na divisa. Em 2010, o setor 60 já registrava Rua 5 no Jardim Venezuela e na Vila Santa Rosa. As duas localidades têm códigos próprios na lista municipal, [75650-160](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=8) e [75650-731](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=21), respectivamente. O recorte não distribui esses CEPs por face.
+
+A [Lei nº 1.464/1996](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2424) menciona a Rua 05 na confluência com a Rua 213 e as avenidas da Praça do Maçom. O ato nomeia a praça. A [Lei nº 1.333/1995](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2453) usa a Rua 5 da Vila São Pedro como referência. Nenhuma das duas renomeia a Rua 5 do Centro. Falta um documento que situe o 75650-112 por esquina, face ou numeração.
+
+## Rua 10
+
+**Centro · 75650-148.** A [lista municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=1) e a [consulta dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L180) identificam a via e o bairro. O art. 1º da [Lei nº 2.959/2013, assinada](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8ee4299646c2f8859db232711247f6c2.pdf#page=1) cita a Rua 10 entre Doutor Pedro Nunes e Senador Hermenegildo de Morais. A autorização abrange 1.523,56 m² destinados à expansão do Cemitério São Miguel. A lei, de 19/06/2013, traz certidão de publicação em 27/06/2013 e vigência nessa data pelo art. 3º. A autorização, sozinha, não comprova a execução da obra, o fechamento da rua ou uma mudança de nome. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=856) · [Cópia arquivada](fontes/leis/lei-2959-2013.pdf)
+
+![O cemitério fica entre a Rua 01 ou da Feira, em verde, e a Rua X, em laranja. O recorte não fixa o traçado da Rua 10.](pesquisa-cartografica/centro-rua-10.svg)
+
+- **Lado do estádio, em verde.** A [folha 521380605000008 de 2010](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip) mostra Rua da Feira entre os dois extremos. O [boletim de 2017, item 1.3](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/BOLETIM-01-MICRORREGIONAL-MORRINHOS-08092017.pdf#page=1) situa o ginásio do Estádio João Vilela nessa rua. Em 2022, o setor 0078P registra “01 ou da Feira” nas faces 003/004, 004/005 e 005/002. A grafia 01 não autoriza inferir que a lei inverteu os algarismos. Também é possível que a área da lei tivesse outro traçado.
+- **Lado da Major Limírio, em laranja.** As faces 0078P/004/003 e 0001P/006/003 são Rua X. A [Lei nº 1.503/1997](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/74a8dcc4e3b63f4ad760e942e2ec4fc8.pdf#page=1) delimita a Rua do Bom Retiro entre Pedro Nunes e Major Limírio. A [conferência postal](CONFERENCIA-CEPS.md) preserva o CEP 75650-126. A letra X não basta para identificar a Rua 10.
+
+**O que falta.** Procurar o memorial dos 1.523,56 m² ou uma planta anterior à expansão com a indicação Rua 10. Para atribuir o CEP ao trecho, falta uma fonte postal que identifique a mesma frente. Rua da Feira e Rua X ficaram fora das variantes da ficha 75650-148.
+
+### Alcance da verificação
+
+As cinco listas integrais arquivadas de novembro de 2024, janeiro e dezembro de 2025 mantêm os dois pares de nome e CEP do Centro. A [página municipal de CEPs](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/) orienta a escolha da edição de referência. Foram comparados os CNEFEs e as faces do IBGE indicados acima. Não houve correspondência direta para os dois nomes numerados ou por extenso na localidade Centro dos censos de 2010 e 2022.
+
+A busca textual nas 3.079 páginas processadas de 991 PDFs públicos do levantamento local incluiu as grafias 5, 05, Cinco, 10, Dez, Rua X, Rua da Feira e Cemitério São Miguel. A contagem inclui anexos e exemplares de um mesmo ato. O reconhecimento de texto pode omitir ocorrências. A revisão dos resultados não identificou ato que renomeie comprovadamente essas duas ruas do Centro. As notas no buscador informam a localização investigada, sem criar nomes anteriores ou vínculos legais.
+
 ## Ordem de retomada
 
-1. **Rua 5 e Rua 10.** Localizar as quadras do Centro e comparar os homônimos nas divisas. Retomar a Rua 25 e a Rua Rio Grande do Sul se surgirem atos ou novos limites postais.
+1. **Rua Manoel de Freitas e Passagem de Pedestre.** Comparar os acessos com as plantas da divisa do Centro e os projetos municipais. Retomar as ruas 5 e 10 se surgirem os documentos indicados acima.
 2. **Três leis com alcance territorial pendente.** Verificar os limites históricos de Rua São Miguel, Rua Belo Horizonte e Rua Uberlândia nas [fichas das ruas Major, Maestro e Minervino](PENDENCIAS-CEP.md#ceps-de-referência-pesquisáveis-por-bairro). Preservar a distinção entre a lei da via e a confirmação de cada trecho.
 3. **Três nomes já pesquisáveis em fonte histórica.** Procurar os atos relativos a Rua das Flores, Rua do Comércio e Rua Ganganelli, vinculadas respectivamente a Avenida Coronel Pedro Nunes, Rua Barão do Rio Branco e Rua Minas Gerais no Centro. Consultar as páginas de correspondência no [catálogo](dados/pesquisa-historica.json).
 4. **Demais registros.** Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.
