@@ -1,6 +1,70 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 16A",
+      "bairro": "Setor Oeste",
+      "cep": "75650-036",
+      "nota_trecho": "A lista municipal e os Correios registram a Rua 16A separadamente da Rua 16. Ainda falta localizar a Rua 16A no Setor Oeste. O IBGE identifica os dois braços do traçado em L como Rua 16. Não há comprovação de que o CEP da Rua 16A atenda um deles.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0078 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 002/003 e 024/002 acompanham a curva inteira com o nome Rua 16. O mapa não indica uma divisão postal na curva."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre a Rua M. Lemos Mendonça e a Avenida Dr. Gumercindo Otero, a planta desenha a curva sem identificar a Rua 16A."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 22,
+          "nota": "O título da seção na página 21 situa a Rua 16-A no Jardim Vera Cruz, entre a Rua VC-13 e a Rua Ipê."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 21,
+          "nota": "O memorial repete a referência ao Jardim Vera Cruz. Esse trecho fica fora do Setor Oeste."
+        }
+      ]
+    },
+    {
+      "via": "Rua 16",
+      "bairro": "Setor Oeste",
+      "cep": "75650-038",
+      "nota_trecho": "O IBGE identifica como Rua 16 os dois braços do traçado em L entre a Rua Prefeito Manoel Lemos de Mendonça e a Avenida Doutor Gumercindo Otero, junto à Avenida Senador Hermenegildo de Morais. O nome já aparece em 2002. A distribuição dos CEPs ao longo da curva permanece em aberto.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0078 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 002/003 e 024/002 acompanham a curva inteira com o nome Rua 16. O mapa não indica uma divisão postal na curva."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre a Rua M. Lemos Mendonça e a Avenida Dr. Gumercindo Otero, a planta desenha a curva sem identificar a Rua 16A."
+        },
+        {
+          "titulo": "UFG, levantamento de 2002",
+          "url": "https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf",
+          "pagina": 135,
+          "nota": "A dissertação de Cláudia Márcia Romano Bernardes Silva identifica a Rua 16 no Setor Oeste. O quadro 9, na página 196, repete o nome."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 08/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-21-Edital-1.pdf",
+          "pagina": 18,
+          "nota": "A figura 1 mostra a curva sem nome. A indicação Avenida 25 fica junto ao Cemitério São Miguel, no Centro."
+        }
+      ]
+    },
+    {
       "via": "Rua 25",
       "bairro": "Setor Oeste",
       "cep": "75650-020",

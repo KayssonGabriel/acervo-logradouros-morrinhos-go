@@ -11,17 +11,17 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 10 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 23 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 25 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 289 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 622 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 620 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
 | Centro | 44 | 11 | 31 | 0 | 2 |
-| Setor Oeste | 12 | 0 | 7 | 5 | 0 |
+| Setor Oeste | 12 | 0 | 9 | 3 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
 | Vila Nunes | 10 | 0 | 8 | 2 | 0 |
@@ -171,8 +171,8 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-023 | Avenida Professor José do Nascimento | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-professor-jose-do-nascimento) |
 | 75650-024 | Rua 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-juquinha-diniz) |
 | 75650-028 | Avenida Genoveva | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) |
-| 75650-036 | Rua 16A | Triagem inicial | — | — |
-| 75650-038 | Rua 16 | Triagem inicial | — | — |
+| 75650-036 | Rua 16A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-16-oeste) |
+| 75650-038 | Rua 16 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-16-oeste) |
 | 75650-040 | Avenida Senador Hermenegildo de Morais | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#senador-hermenegildo-centro-oeste) |
 | 75650-044 | Rua 18A | Triagem inicial | — | — |
 | 75650-050 | Rua Pernambuco | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-pernambuco) |

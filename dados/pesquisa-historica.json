@@ -1,6 +1,48 @@
 {
   "fontes": [
     {
+      "id": "ibge-0078-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+      "arquivo": "A3_521380605000078_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "1d79b2bd2dc77f7bd252da42a08e0fb957c4ddeebc395faf8cb9ac347c526291"
+    },
+    {
+      "id": "tomada-precos-08-2020",
+      "titulo": "Tomada de Preços nº 08/2020, meios-fios no Jardim Vera Cruz",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+      "arquivo": "tomada-precos-08-2020.pdf",
+      "publicacao": "2020",
+      "tipo": "edital municipal",
+      "paginas": [
+        21,
+        22
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "c92b68cc6a64d657d7e9821df1c8d8a63137aa47c33afa572e5cd13b9f0c159d"
+    },
+    {
+      "id": "tomada-precos-10-2021",
+      "titulo": "Tomada de Preços nº 10/2021, meios-fios no Jardim Vera Cruz",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+      "arquivo": "tomada-precos-10-2021.pdf",
+      "publicacao": "2021",
+      "tipo": "edital municipal",
+      "paginas": [
+        21,
+        22
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "a7073d242c6ff9c4bfea1a6e8b75d08d6db46414445cb5e373f267705b957428"
+    },
+    {
       "id": "lei-1418-1996-prefeitura",
       "titulo": "Lei nº 1.418/1996, art. 2º, V, Jardim Santa Fé",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
@@ -124,12 +166,12 @@
       "id": "silva-2002-centro",
       "arquivo": "silva-2002-centro.pdf",
       "url": "https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf",
-      "titulo": "Cláudia Márcia Romano Bernardes Silva, A cidade de Morrinhos, figuras 21 a 23",
+      "titulo": "Cláudia Márcia Romano Bernardes Silva, A cidade de Morrinhos, figuras 21 a 24 e quadro 9",
       "publicacao": "2002",
       "tipo": "dissertação de mestrado",
       "paginas": [
         125,
-        137
+        196
       ],
       "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
       "sha256": "3437a79c3c47557b21ad1f7abb396f0dc9e0eaa128943e5ccd3c1e0b347e1445"

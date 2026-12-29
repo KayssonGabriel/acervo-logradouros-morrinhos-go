@@ -103,6 +103,22 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_ruas_16_e_16a_do_oeste_mantem_ceps_e_limites_separados(self):
+        ids = set()
+        for cep, termos, ressalva in [
+            ('75650-036', ('Rua 16A', 'Rua 16-A', 'Rua 16 A'), 'falta localizar a Rua 16A'),
+            ('75650-038', ('Rua 16', 'Rua Dezesseis'), 'dois braços do traçado em L'),
+        ]:
+            ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+            ids.add(ficha['trecho_id'])
+            self.assertEqual(ficha['bairro'], 'Setor Oeste')
+            self.assertIn(ressalva, ficha['nota_trecho'])
+            self.assertEqual(ficha['historico_nomes'], [])
+            for termo in termos:
+                resultado, = self.ler_json('/api/consulta', q=termo, bairro='Setor Oeste')['resultados']
+                self.assertEqual(resultado['trecho_id'], ficha['trecho_id'])
+        self.assertEqual(len(ids), 2)
+
     def test_rua_25_do_oeste_termina_na_rua_14_e_nao_herda_avenida_25(self):
         ids = set()
         for bairro, cep, limite in [('Setor Oeste', '75650-020', 'termina na Rua 14'),

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 670" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">Rua 16 no Setor Oeste de Morrinhos</title>
+<desc id="descricao">As duas faces em verde dobram a esquina entre a Rua Prefeito Manoel Lemos de Mendonça e a Avenida Doutor Gumercindo Otero. O mapa não localiza a Rua 16A.</desc>
+<rect width="1050" height="670" fill="#f4f7f6"/>
+<g fill="none" stroke="#b9c8c6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+<polyline points="556.8,238.7 738.4,158.2"/>
+<polyline points="738.4,158.2 860.8,411.0"/>
+<polyline points="860.8,411.0 679.6,488.2"/>
+<polyline points="679.6,488.2 556.8,238.7"/>
+<polyline points="692.4,513.8 873.7,438.0"/>
+<polyline points="978.4,656.5 951.0,669.3 838.9,603.2 722.3,568.8 692.4,513.8"/>
+<polyline points="604.1,-119.1 729.9,140.1"/>
+<polyline points="729.9,140.1 548.4,221.4"/>
+<polyline points="548.4,221.4 425.0,-29.5"/>
+<polyline points="391.6,5.7 497.0,223.6"/>
+<polyline points="497.0,223.6 329.7,152.0"/>
+<polyline points="329.7,152.0 391.6,5.7"/>
+<polyline points="464.4,241.1 513.5,263.3"/>
+<polyline points="513.5,263.3 615.1,476.0"/>
+<polyline points="615.1,476.0 402.4,377.0 464.4,241.1" stroke="#00806b" stroke-width="7"/>
+<polyline points="585.1,559.9 646.1,534.6"/>
+<polyline points="646.1,534.6 659.7,559.7 714.3,583.4"/>
+<polyline points="714.3,583.4 616.1,629.5"/>
+<polyline points="616.1,629.5 585.1,559.9"/>
+<polyline points="625.1,644.0 732.7,592.5"/>
+<polyline points="732.7,592.5 831.9,626.4 930.5,683.1"/>
+<polyline points="448.5,637.2 457.7,637.9 468.7,637.0 478.4,633.7 486.4,627.6 492.4,620.3 497.3,611.0 500.8,599.5 561.5,571.3"/>
+<polyline points="561.5,571.3 746.1,1010.6"/>
+<polyline points="264.6,824.1 448.5,637.2"/>
+<polyline points="181.7,496.8 425.5,605.2"/>
+<polyline points="425.5,605.2 425.9,617.9 245.2,802.3"/>
+<polyline points="81.8,730.7 181.7,496.8"/>
+<polyline points="320.1,173.3 448.0,231.7"/>
+<polyline points="448.0,231.7 375.9,386.5 632.6,508.2" stroke="#00806b" stroke-width="7"/>
+<polyline points="632.6,508.2 486.4,569.9 433.7,572.0"/>
+<polyline points="433.7,572.0 194.2,467.7"/>
+<polyline points="194.2,467.7 320.1,173.3"/>
+<polyline points="377.6,-30.0 305.0,139.9"/>
+<polyline points="305.0,139.9 86.6,43.6"/>
+<polyline points="59.4,409.9 148.7,196.7 148.9,196.4 149.2,195.6 149.5,194.8 149.5,194.6 182.4,113.6"/>
+<polyline points="182.4,113.6 295.4,162.4"/>
+<polyline points="295.4,162.4 169.3,457.4"/>
+<polyline points="169.3,457.4 59.4,409.9"/>
+<polyline points="-71.6,353.8 8.9,165.8 -34.2,144.4 10.1,31.8"/>
+<polyline points="10.1,31.8 113.4,79.9"/>
+<polyline points="113.4,79.9 75.6,171.5 128.0,196.6"/>
+<polyline points="128.0,196.6 43.9,403.8"/>
+<polyline points="43.9,403.8 -71.6,353.8"/>
+<polyline points="-216.7,328.8 3.7,422.0 156.8,486.7"/>
+<polyline points="156.8,486.7 108.8,598.9"/>
+<polyline points="108.8,598.9 -184.2,468.6"/>
+<polyline points="-191.4,486.6 101.2,616.6"/>
+<polyline points="101.2,616.6 56.8,720.6"/>
+</g>
+<g font-family="Segoe UI, sans-serif" fill="#233f43">
+<g font-size="16" text-anchor="middle" stroke="#f4f7f6" stroke-width="5" paint-order="stroke" font-weight="600">
+<text transform="translate(304 155) rotate(24)">R. Prefeito Manoel Lemos de Mendonça</text>
+<text transform="translate(568 343) rotate(64)">Av. Dr. Gumercindo Otero</text>
+<text transform="translate(254 320) rotate(-67)">R. Prefeito Felício Chaves</text>
+<text transform="translate(296 525) rotate(24)">Av. Prof. José do Nascimento</text>
+<text transform="translate(528 562) rotate(-22)">Av. Sen. Hermenegildo de Morais</text>
+<text transform="translate(595 209) rotate(-25)">Rua Pará</text>
+<text transform="translate(425 313) rotate(-65)" fill="#005849">Rua 16</text>
+<text transform="translate(502 441) rotate(25)" fill="#005849">Rua 16</text></g>
+<g text-anchor="middle" fill="#365456" font-size="15"><text x="320" y="389">Quadra</text><text x="320" y="413" font-size="20" font-weight="bold">024</text>
+<text x="490" y="346">Quadra</text><text x="490" y="370" font-size="20" font-weight="bold">002</text></g>
+<rect width="1050" height="73" fill="#153e38"/><text x="30" y="46" font-size="28" fill="white" font-weight="700">Rua 16  ·  Setor Oeste</text>
+<text x="1015" y="44" font-size="18" fill="white" text-anchor="end">Morrinhos, GO   /   IBGE   ·   Setor 0078</text>
+<rect x="718" y="73" width="332" height="544" fill="#ffffff"/>
+<g font-size="18">
+<text x="746" y="122" font-size="21" fill="#005849" font-weight="700">Rua 16   ·   75650-038</text>
+<text x="746" y="161">O IBGE registra o mesmo</text>
+<text x="746" y="188">nome antes e depois da</text>
+<text x="746" y="215">curva, nos dois lados da via.</text>
+<path d="M749 254h36" stroke-width="7" stroke-linecap="round" stroke="#00806b"/>
+<text x="800" y="260" font-size="16">Faces 002/003 e 024/002</text>
+<path d="M745 294h276" stroke="#cfdbd8"/>
+<text x="746" y="338" font-size="21" fill="#884316" font-weight="700">Rua 16A   ·   75650-036</text>
+<text x="746" y="376">A lista postal traz outra ficha.</text>
+<text x="746" y="403">Falta identificar onde fica a</text>
+<text x="746" y="430">Rua 16A no Setor Oeste.</text>
+<rect x="739" y="475" width="289" height="106" rx="8" fill="#f6f1e8"/>
+<text x="755" y="508" fill="#683e17">A linha verde indica o nome</text>
+<text x="755" y="535" fill="#683e17">no mapa. O limite de cada</text>
+<text x="755" y="562" fill="#683e17">CEP continua em aberto.</text>
+</g>
+<rect y="615" width="1050" height="55" fill="#e2eeea"/>
+<text x="30" y="649" font-size="16">Fonte · Faces de logradouros do IBGE (2022) e lista municipal por bairro (2025), p. 18.</text>
+<path d="M816 635v9h96v-9" fill="none" stroke="#233f43" stroke-width="3"/>
+<text x="922" y="649" font-size="16">50 m</text><text x="999" y="650" font-size="19">↑ N</text></g></svg>
