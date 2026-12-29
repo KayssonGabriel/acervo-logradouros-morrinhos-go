@@ -1,6 +1,55 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Mato Grosso",
+      "bairro": "Centro",
+      "cep": "75650-092",
+      "nota_trecho": "O IBGE registra a Rua Mato Grosso da Avenida Doutor Gumercindo Otero até a Rua Goiás. Depois de cruzar a Avenida Couto de Magalhães, a rua muda de direção e mantém o nome. O projeto de pavimentação cobre apenas a parte entre as avenidas Gumercindo Otero e Coronel Pedro Nunes. Não foi localizado ato de denominação ou de mudança de nome.",
+      "fontes": [
+        {
+          "titulo": "IBGE, descritivo do setor 0011 de 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000011/d_521380605000011.pdf",
+          "pagina": 1,
+          "nota": "O perímetro parte da esquina com a Gumercindo Otero e segue pela Mato Grosso até a Goiás."
+        },
+        {
+          "titulo": "IBGE, descritivo do setor 0118 de 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000118/d_521380605000118.pdf",
+          "pagina": 1,
+          "nota": "O percurso volta pela Mato Grosso, da Goiás à Gumercindo Otero."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0118 de 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000118/A3_521380605000118_MSU.pdf",
+          "pagina": 1,
+          "nota": "O traçado muda de direção na Couto de Magalhães e alcança a Rua Goiás."
+        },
+        {
+          "titulo": "Prefeitura, projeto de reabilitação de pavimentos",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 12,
+          "nota": "A tabela de intervenções identifica a parte entre a Coronel Pedro Nunes e a Gumercindo Otero, no Centro."
+        },
+        {
+          "titulo": "Prefeitura, Pregão nº 41/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/41-2021-pregao-Servicos-Eletricos-de-substituicao-de-Luminarias.pdf",
+          "pagina": 14,
+          "nota": "O item 7 da tabela 1 do Anexo I identifica a Rua Mato Grosso no Setor Centro."
+        },
+        {
+          "titulo": "Prefeitura, balanço de obras de 2015",
+          "url": "https://morrinhos.go.gov.br/secretaria-municipal-de-obras-divulga-balanco-de-atividades-de-2015/",
+          "nota": "O balanço de 10/12/2015 usa o nome Rua Mato Grosso ao descrever a operação tapa-buracos."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta indica o nome entre a Gumercindo Otero e a Coronel Pedro Nunes. Os descritivos do IBGE identificam a continuação."
+        }
+      ]
+    },
+    {
       "via": "Avenida Couto de Magalhães",
       "bairro": "Centro",
       "cep": "75650-086",

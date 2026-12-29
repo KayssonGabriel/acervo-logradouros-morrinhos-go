@@ -11,16 +11,16 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 10 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 15 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 16 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 289 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 630 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 629 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
-| Centro | 44 | 11 | 26 | 5 | 2 |
+| Centro | 44 | 11 | 27 | 4 | 2 |
 | Setor Oeste | 12 | 0 | 6 | 6 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
@@ -128,7 +128,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-086 | Avenida Couto de Magalhães | Nome em fonte | Rua Couto Magalhães / Av. Couto Magalhães | [1](pesquisa-cartografica/trechos-em-pesquisa.html#couto-magalhaes) |
 | 75650-088 | Rua Goiás | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#acude-juncao) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-alameda-goias) |
 | 75650-090 | Rua Paraná | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) |
-| 75650-092 | Rua Mato Grosso | Triagem inicial | — | — |
+| 75650-092 | Rua Mato Grosso | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mato-grosso) |
 | 75650-094 | Rua Rio Grande do Sul | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rio-grande-14) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-wa) |
 | 75650-096 | Rua Pernambuco | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-pernambuco) |
 | 75650-098 | Rua Castro Alves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-estudante) |

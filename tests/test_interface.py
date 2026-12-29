@@ -103,6 +103,24 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_mato_grosso_no_centro_preserva_nome_e_distingue_limite_da_obra(self):
+        ids = set()
+        for termo in ('Rua Mato Grosso', 'R. Mato Grosso, Centro', '75650-092'):
+            ficha, = self.ler_json('/api/consulta', q=termo)['resultados']
+            ids.add(ficha['trecho_id'])
+            self.assertEqual((ficha['nome_postal_publicado'], ficha['bairro'], ficha['cep_publicado']),
+                             ('Rua Mato Grosso', 'Centro', '75650-092'))
+            self.assertEqual(ficha['historico_nomes'], [])
+            self.assertEqual(ficha['nomes_historicos'], [])
+            self.assertIn('Gumercindo Otero até a Rua Goiás', ficha['nota_trecho'])
+            self.assertIn('Coronel Pedro Nunes', ficha['nota_trecho'])
+            fontes = ficha['fontes_de_trecho']
+            for setor in ('0011', '0118'):
+                self.assertTrue(any(f['url'].endswith(f'd_52138060500{setor}.pdf') for f in fontes))
+            memorial, = [f for f in fontes if 'Microrevestimento' in f['url']]
+            self.assertEqual(memorial['pagina'], 12)
+        self.assertEqual(len(ids), 1)
+
     def test_couto_magalhaes_variantes_fiscais_sem_renomeacao(self):
         ids = set()
         for termo in ('Rua Couto Magalhães', 'Av. Couto Magalhães', 'Avenida Couto de Magalhães', '75650-086'):
