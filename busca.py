@@ -200,12 +200,17 @@ def separar_bairro(nome, bairros):
 
 def pontuador(nome):
     buscadas = set(expandir(nome).split())
+    numerada = via_numerada(nome)
 
     @lru_cache(maxsize=None)
     def pontuar(candidato):
         if not candidato:
             return 0
-        palavras = set(expandir(candidato).split())
+        texto = expandir(candidato)
+        if numerada:
+            # A quadra e o lote da agência postal não identificam ruas numeradas.
+            texto = re.split(r'\b(?:quadra|qd|lote|lt) \d', texto, maxsplit=1)[0]
+        palavras = set(texto.split())
         faltam = buscadas - palavras
         if not faltam:
             return 3

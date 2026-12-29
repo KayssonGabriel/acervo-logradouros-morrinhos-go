@@ -1,6 +1,20 @@
 {
   "fontes": [
     {
+      "id": "planta-morrinhos-2025",
+      "arquivo": "MORRINHOS-2025.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+      "titulo": "Prefeitura de Morrinhos, Mapa da Cidade de 2025",
+      "publicacao": "2025",
+      "tipo": "planta municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "9bd6e0af79c71cd09e0d4a393546d9582e915a4fac959ef3494250783f1b9a0b"
+    },
+    {
       "id": "edital-02-2017-monte-castelo",
       "arquivo": "Tomada-de-Precos-no-02-17-Edital.pdf",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-02-17-Edital.pdf",
@@ -219,6 +233,22 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "avenida-25-centro-planta",
+      "nome": "Avenida 25",
+      "localidade": "Centro",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua 25",
+      "vinculo_postal": {
+        "nome": "Rua 25",
+        "bairro": "Centro",
+        "cep": "75650-156"
+      },
+      "nota_vinculo": "A planta escreve Avenida 25 junto ao Cemitério São Miguel. O IBGE registra Rua Vinte e Cinco na mesma lateral da quadra triangular do Centro, entre Senador Hermenegildo de Morais e Major Evaristo Frauzino. A Prefeitura e os Correios usam Rua 25 na lista postal. A diferença entre rua e avenida não comprova mudança legal."
+    },
     {
       "id": "monte-castelo-edital",
       "nome": "Praça Monte Castelo",

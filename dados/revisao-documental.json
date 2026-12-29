@@ -743,7 +743,8 @@
         "tipo": "obra",
         "via": "Rua Rio Grande do Sul",
         "bairro": "Centro",
-        "cep": "75650-094"
+        "cep": "75650-094",
+        "nota_trecho": "Entre a Rua Porto Alegre e a Rua 3, o IBGE registra “Rio Grande do Sul e Rua 14” na face oeste. Na face leste, a partir da Rua 13 de Maio em direção à Rua 3, consta Rua 14, Jardim América. O mapa não delimita o CEP de cada lado. As fichas de Heitor de Bastos e Fábio Tavares permanecem separadas."
       }
     ]
   },

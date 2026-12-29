@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 540" role="img"><title>Rua Vinte e Cinco no Centro</title>
+<rect width="810" height="540" fill="#f6f9f7"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="0.0,128.4 63.1,158.3" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="0.0,237.1 85.3,201.7" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="0.0,33.3 34.5,105.4" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="0.0,389.8 42.1,490.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="140.3,125.4 78.6,0.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="161.4,167.5 459.3,43.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="197.4,281.9 36.1,357.7" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="34.5,105.4 0.0,89.4" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="36.1,357.7 0.0,276.8" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="435.0,0.0 140.3,125.4" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="459.3,43.0 631.2,402.1" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="487.8,29.2 554.9,0.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="50.8,381.4 227.6,296.8" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="552.6,445.8 560.5,489.5 560.4,490.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="584.2,490.0 589.8,462.6 649.6,433.9" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="63.1,158.3 0.0,184.9" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="649.6,433.9 676.6,490.0" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="661.4,387.8 487.8,29.2" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="675.2,416.2 810.0,358.7" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="710.9,490.0 675.2,416.2" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="810.0,324.4 661.4,387.8" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="85.3,201.7 107.7,243.0 197.4,281.9" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="97.3,490.0 50.8,381.4" stroke="#b6c6c6" stroke-width="2"/>
+<polyline points="227.6,296.8 390.6,352.6 552.6,445.8" stroke="#00675f" stroke-width="8"/>
+<polyline points="631.2,402.1 586.3,423.1 402.1,314.5 210.5,257.9 161.4,167.5" stroke="#00675f" stroke-width="8"/>
+</g>
+<g text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="600" stroke="#f6f9f7" stroke-width="5" paint-order="stroke">
+<text transform="translate(360 110) rotate(-22)" fill="#253c43">Senador Hermenegildo de Morais</text>
+<text transform="translate(550 216) rotate(64)" fill="#253c43">Major Evaristo Frauzino</text>
+<text transform="translate(346 269) rotate(26)" fill="#00675f">Rua Vinte e Cinco</text>
+<text transform="translate(273 427) rotate(0)" fill="#253c43">Cemitério São Miguel</text>
+<text transform="translate(701 382) rotate(-22)" fill="#253c43">Major Limírio</text>
+<text transform="translate(143 174) rotate(64)" fill="#253c43">Gumercindo Otero</text>
+<text transform="translate(394 197) rotate(0)" fill="#253c43">Q. 007</text>
+<text x="773" y="40" fill="#253c43">↑ N</text></g>
+<rect y="490" width="810" height="50" fill="#143d39"/>
+<text x="405" y="521" font-family="Segoe UI,sans-serif" font-size="17" fill="white" text-anchor="middle">IBGE · Faces de logradouros de 2022 · Os traços indicam nomes, sem delimitar CEPs.</text>
+</svg>

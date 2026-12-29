@@ -272,6 +272,26 @@ class TestAcervo(unittest.TestCase):
                 self.assertEqual((resultado['bairro'], resultado['cep_publicado']), ('Centro', cep))
                 self.assertTrue(any(registro['nome'] == nome for registro in resultado['nomes_historicos']))
 
+    def test_planta_da_rua_25_e_limite_da_rua_14(self):
+        with closing(acervo.abrir_banco(self.banco)) as db:
+            def pesquisar(termo):
+                return acervo.consultar(db, termo, None)['resultados']
+
+            for termo in ('Avenida 25', 'Av. Vinte e Cinco, Centro', 'Rua Vinte e Cinco, Centro'):
+                ficha, = pesquisar(termo)
+                self.assertEqual((ficha['nome_postal_publicado'], ficha['cep_publicado']), ('Rua 25', '75650-156'))
+                self.assertEqual(ficha['nomes_historicos'][0]['tipo_fonte'], 'planta municipal')
+                self.assertEqual(ficha['situacao_historico'], 'historico_a_confirmar')
+            self.assertEqual(pesquisar('Avenida 25, Setor Oeste'), [])
+            self.assertEqual(pesquisar('Rua 14, Centro'), [])
+            self.assertEqual({r['cep_publicado'] for r in pesquisar('Rua 14, Jardim América')},
+                             {'75650-295', '75650-298'})
+            self.assertIn('75650-970', {r['cep_publicado'] for r in pesquisar('Rua Dom Pedro II, Centro')})
+            rio, = pesquisar('Rua Rio Grande do Sul, Centro')
+            self.assertEqual(rio['cep_publicado'], '75650-094')
+            self.assertIn('Rua 13 de Maio', rio['nota_trecho'])
+            self.assertFalse(rio['historico_nomes'])
+
     def test_pracas_do_centro_preservam_fontes_e_nome_postal(self):
         for termo, cep, nome, paginas in [
             ('Monte Castelo', '75650-129', 'Praça do Mercado Municipal', {16, 20}),

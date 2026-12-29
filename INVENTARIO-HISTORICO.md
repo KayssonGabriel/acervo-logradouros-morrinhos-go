@@ -10,17 +10,17 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 6 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 2 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 7 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 3 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 292 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 644 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 291 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 643 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
-| Centro | 44 | 9 | 18 | 15 | 2 |
+| Centro | 44 | 10 | 18 | 14 | 2 |
 | Setor Oeste | 12 | 0 | 6 | 6 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
@@ -129,7 +129,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-088 | Rua Goiás | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-alameda-goias) |
 | 75650-090 | Rua Paraná | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) |
 | 75650-092 | Rua Mato Grosso | Triagem inicial | — | — |
-| 75650-094 | Rua Rio Grande do Sul | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-wa) |
+| 75650-094 | Rua Rio Grande do Sul | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rio-grande-14) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-wa) |
 | 75650-096 | Rua Pernambuco | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-pernambuco) |
 | 75650-098 | Rua Castro Alves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-estudante) |
 | 75650-100 | Rua Sergipe | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sergipe) |
@@ -159,7 +159,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-150 | Rua Minervino Quintino Martins | Lei da via | lei-500-1983 · Rua Uberlândia | [1](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) |
 | 75650-152 | Rua Porto Alegre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#porto-alegre) |
 | 75650-154 | Rua 13 de Maio | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-13-de-maio) |
-| 75650-156 | Rua 25 | Triagem inicial | — | — |
+| 75650-156 | Rua 25 | Nome em fonte | Avenida 25 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-25) |
 | 75650-959 | Rua Dom Pedro II, 444 Clique e Retire Correios AC Morrinhos Clique e Retire | Registro especial | Serviço de retirada | — |
 | 75650-970 | Rua Dom Pedro II, 444 Quadra 18 Lote 14 AC Morrinhos | Registro especial | Agência dos Correios | — |
 

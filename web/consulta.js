@@ -183,7 +183,8 @@ function exibirHistorico(trecho) {
   }
   const usos = Array.from(usosPorNomeEData.values(), ({nome, data, fontes}) => {
     const apenasJornais = fontes.every((fonte) => fonte.tipo_fonte === 'jornal de época');
-    const rotulo = apenasJornais ? 'Uso do nome documentado em jornal'
+    const rotulo = fontes.every((fonte) => fonte.tipo_fonte === 'planta municipal') ? 'Nome na planta da Prefeitura'
+      : apenasJornais ? 'Uso do nome documentado em jornal'
       : data?.length === 4 ? 'Ano de uso registrado em fonte histórica' : 'Uso registrado em fonte histórica';
     const agrupar = fontes.length > 1 || apenasJornais;
     const registro = elemento('div', null, 'fontes-do-uso');
@@ -305,6 +306,9 @@ function exibirTrecho(trecho, botao, interacao) {
   const nomesHistoricos = trecho.nomes_historicos || [];
   const historicoEmFonte = trecho.situacao_historico === 'historico_a_confirmar' && nomesHistoricos.length;
   porId('historico-via').textContent = historicoEmFonte ? 'Nome em fonte histórica' : (historicos[trecho.situacao_historico] || 'A confirmar');
+  if (historicoEmFonte && nomesHistoricos.every((fonte) => fonte.tipo_fonte === 'planta municipal')) {
+    porId('historico-via').textContent = 'Variante na planta';
+  }
   if (trecho.historico_da_via?.length && !trecho.historico_nomes.length) {
     porId('historico-via').textContent = 'Lei da via';
   }
@@ -440,7 +444,9 @@ async function buscar(novaPagina = 1, moverFoco = false, selecionarId = null) {
       if (variante) rotulo.append(elemento('small', variante));
       const nomesHistoricos = nomesHistoricosDoResultado(trecho);
       if (nomesHistoricos.length) {
-        const titulo = nomesHistoricos.length === 1 ? 'Nome histórico' : 'Nomes históricos';
+        const naPlanta = nomesHistoricos.length === 1 && trecho.nomes_historicos?.some(
+          (fonte) => fonte.tipo_fonte === 'planta municipal' && fonte.nome === nomesHistoricos[0]);
+        const titulo = naPlanta ? 'Na planta da Prefeitura' : nomesHistoricos.length === 1 ? 'Nome histórico' : 'Nomes históricos';
         rotulo.append(elemento('small', `${titulo} — ${nomesHistoricos.join(' · ')}`, 'resultado-historico'));
       }
       rotulo.append(elemento('small', [trecho.bairro, cep, aviso].filter(Boolean).join(' · ')));

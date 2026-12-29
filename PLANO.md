@@ -17,7 +17,7 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 
 ### Ordem de trabalho
 
-1. **Centro.** Retomar a Rua 25 e a Rua Rio Grande do Sul pelas faces indicadas no [caderno do bairro](HISTORICO-CENTRO.md#ordem-de-retomada). Em seguida, conferir os limites dos atos já conhecidos, procurar os atos dos nomes populares e revisar os demais registros.
+1. **Centro.** Após os recortes da Rua 25 e da Rua Rio Grande do Sul, seguir com as ruas 5 e 10 do [caderno do bairro](HISTORICO-CENTRO.md#ordem-de-retomada). Em seguida, conferir os limites dos atos já conhecidos, procurar os atos dos nomes populares e revisar os demais registros.
 2. **Setor Oeste, Setor Aeroporto, Vila Bela e Vila Nunes.** Priorizar vias numeradas e acompanhar os cruzamentos nos dois lados das divisas.
 3. **Vila Santos Dumont, Vila Santos Dumont II, São Francisco de Assis e Jardim América.** Comparar etapas de loteamento e prolongamentos. Prosseguir pelos demais grupos do inventário, começando pelos que já têm pistas documentais.
 
