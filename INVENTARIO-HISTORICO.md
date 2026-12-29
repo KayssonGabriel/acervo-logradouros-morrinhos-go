@@ -11,16 +11,16 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 9 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 8 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 11 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 291 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 636 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 290 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 634 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
-| Centro | 44 | 10 | 21 | 11 | 2 |
+| Centro | 44 | 10 | 23 | 9 | 2 |
 | Setor Oeste | 12 | 0 | 6 | 6 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
@@ -126,7 +126,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-082 | Rua Maestro Vicente José Vieira | Lei da via | lei-64-1961 · Rua Belo Horizonte | [1](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) |
 | 75650-084 | Rua Coronel João Lopes Zedes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#joao-lopes-zedes) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-estudante) |
 | 75650-086 | Avenida Couto de Magalhães | Triagem inicial | — | — |
-| 75650-088 | Rua Goiás | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-alameda-goias) |
+| 75650-088 | Rua Goiás | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#acude-juncao) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-alameda-goias) |
 | 75650-090 | Rua Paraná | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) |
 | 75650-092 | Rua Mato Grosso | Triagem inicial | — | — |
 | 75650-094 | Rua Rio Grande do Sul | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rio-grande-14) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-wa) |
@@ -137,7 +137,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-104 | Rua 2 | Triagem inicial | — | — |
 | 75650-106 | Rua 4 | Triagem inicial | — | — |
 | 75650-108 | Rua Tiradentes | Triagem inicial | — | — |
-| 75650-110 | Rua Piauí | Triagem inicial | — | — |
+| 75650-110 | Rua Piauí | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#acude-juncao) |
 | 75650-112 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-5) |
 | 75650-114 | Rua Barão do Rio Branco | Nome em fonte | Rua do Comércio | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barao-rio-branco) [2](pesquisa-cartografica/trechos-em-pesquisa.html#nucleo-1896) |
 | 75650-116 | Rua Pará | Triagem inicial | — | — |
@@ -151,7 +151,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-132 | Rua São Paulo | Triagem inicial | — | — |
 | 75650-134 | Praça do Coreto | Nome em fonte | Praça Coronel Hermenegildo Lopes de Moraes | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-scussolino) |
 | 75650-136 | Rua Alagoas | Triagem inicial | — | — |
-| 75650-138 | Rua Paraíba | Triagem inicial | — | — |
+| 75650-138 | Rua Paraíba | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#matriz-entorno) |
 | 75650-142 | Rua Doutor Pedro Nunes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
 | 75650-144 | Praça Doutor Raul Nunes | Nome em fonte | Praça da Fonte Luminosa | — |
 | 75650-146 | Rua Rio de Janeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-rio-de-janeiro) |

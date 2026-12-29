@@ -96,7 +96,10 @@ function documento(titulo, textos, fonte, rotulo = 'Abrir fonte') {
     let url;
     try { url = new URL(fonte.url, location.origin); } catch { return linha; }
     if (url.protocol === 'https:' || (url.origin === location.origin && url.pathname.startsWith('/fontes/leis/'))) {
-      if (fonte.pagina && url.pathname.toLowerCase().endsWith('.pdf')) url.hash = `page=${fonte.pagina}`;
+      if (fonte.pagina && (url.pathname.toLowerCase().endsWith('.pdf') || fonte.pdf_camara_assinado ||
+          (url.hostname === 'repositorio.bc.ufg.br' && url.pathname.endsWith('/content')))) {
+        url.hash = `page=${fonte.pagina}`;
+      }
       link.href = url.href;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
@@ -423,6 +426,17 @@ async function buscar(novaPagina = 1, moverFoco = false, selecionarId = null) {
         mostrarMensagem('Dados da busca incompatíveis', 'Confira os CEPs, o bairro e a localidade informados. O acervo é de Morrinhos (GO).');
       } else if (filtro.pendencia_cep) {
         mostrarMensagem('Nenhuma pendência com esses filtros', 'Altere o bairro ou remova o nome para ampliar a lista.');
+      } else if (dados.referencias_historicas?.length) {
+        contador.textContent = 'Nome em fonte histórica';
+        mensagem.replaceChildren();
+        for (const item of dados.referencias_historicas) {
+          mensagem.append(elemento('strong', `${item.nome} · ${item.ano}`), elemento('p', item.nota),
+            elemento('p', 'Nome atual e CEP ainda sem confirmação.'));
+          for (const fonte of item.fontes) {
+            mensagem.append(documento(fonte.titulo, [`Página ${fonte.pagina} do PDF`], fonte));
+          }
+        }
+        mensagem.hidden = false;
       } else {
         mostrarMensagem('Nenhuma correspondência encontrada', 'Confira o bairro ou tente buscar por parte do nome ou pelo CEP.');
       }

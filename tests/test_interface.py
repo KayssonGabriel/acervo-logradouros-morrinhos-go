@@ -47,6 +47,32 @@ class TestInterface(unittest.TestCase):
         self.assertNotIn('evidencia_conferencia', trecho)
         self.assertNotIn('arquivo', trecho['observacoes_postais'][0])
 
+    def test_quadro_fiscal_sem_correspondencia_nao_cria_resultado_postal(self):
+        for termo, nome in [('R. do Acude', 'Rua do Açude'), ('Matriz', 'Rua da Matriz'),
+                            ('Rua Direita', 'Rua Direita')]:
+            with self.subTest(termo=termo):
+                dados = self.ler_json('/api/consulta', q=termo)
+                self.assertEqual((dados['total'], dados['resultados']), (0, []))
+                item, = dados['referencias_historicas']
+                self.assertEqual((item['nome'], item['ano']), (nome, 1896))
+                self.assertEqual(item['fontes'][0]['pagina'], 50)
+                self.assertNotIn('cep_publicado', item)
+                self.assertTrue(all('arquivo' not in fonte for fonte in item['fontes']))
+        for params in [dict(q='Rua da Matriz', bairro='Centro'), dict(q='Rua Direita, CEP 75650-138'),
+                       dict(q='Rua do Açude, Morrinhos/CE'), dict(q='Rua da Matriz', pendencia_cep='sem_cep_atual'),
+                       dict(q='Rua das Flores'), dict(q='Praça da Matriz'), dict(q='Rua Direta')]:
+            self.assertNotIn('referencias_historicas', self.ler_json('/api/consulta', **params))
+        for cep in ('75650-088', '75650-110', '75650-138'):
+            ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+            self.assertFalse(ficha['nomes_historicos'])
+            self.assertFalse(ficha['historico_nomes'])
+            self.assertTrue(ficha['nota_trecho'])
+        lei = ficha['fontes_de_trecho'][0]
+        self.assertTrue(lei['pdf_camara_assinado'])
+        self.assertTrue(lei['ficha_prefeitura'].endswith('id=1320'))
+        self.assertTrue(lei['ficha_camara'].endswith('lei-2680-2010'))
+        self.assertNotIn('arquivo', lei)
+
     def test_nomes_de_1896_separam_localizacao_e_mudanca_por_lei(self):
         for nome, cep, pagina, atos in [
             ('Rua das Flores', '75650-072', 94, {3077: True}),

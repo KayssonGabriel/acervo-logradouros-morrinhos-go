@@ -178,6 +178,11 @@ button:disabled { cursor: default; }
   .grupo-fontes { padding-inline: 16px; }
 }
 
+@media (max-width: 600px) {
+  .mensagem .registro, #situacao-via .registro { grid-template-columns: auto minmax(0, 1fr); row-gap: 0; }
+  .mensagem .registro > a, #situacao-via .registro > a { grid-column: 2; white-space: normal; }
+}
+
 @media (max-width: 405px) {
   .largura { width: calc(100% - 28px); }
   .barra-interna { flex-wrap: wrap; padding-top: 12px; gap: 3px; }

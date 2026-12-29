@@ -1,6 +1,58 @@
 {
   "fontes": [
     {
+      "id": "lei-1133-1992",
+      "titulo": "Lei nº 1.133/1992, art. 1º",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1812/Lei-n-1133-92",
+      "sha256": "43a7fbd1430e03538a171d28337274085be5d37df37cbb3c8e0626c837556609",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1815/lei-1133-1992",
+      "pdf_camara_assinado": true,
+      "arquivo": "lei-1133-1992.pdf",
+      "publicacao": "1992",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)"
+    },
+    {
+      "id": "lei-2680-2010",
+      "titulo": "Lei nº 2.680/2010, art. 1º, II",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1292/Lei-n-2680-2010",
+      "sha256": "4eac60dd2bae637080ad2a63655b4e9106f7dbe51281e8e5398beb77cf17f558",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1291/lei-2680-2010",
+      "pdf_camara_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1320",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.680-Permuta.-Neuber.-Setor-Cordeiro.pdf",
+      "arquivo": "lei-2680-2010.pdf",
+      "publicacao": "2010",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)"
+    },
+    {
+      "id": "lei-2993-2013",
+      "titulo": "Lei nº 2.993/2013, art. 1º, II, e 2º",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2754/Lei-n-2993-2013",
+      "sha256": "6a02128d09b89f7322f55cf17953ae69baa6dad0b6a5cf3f5803f7e1f14930a4",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2628/lei-2993-2013",
+      "pdf_camara_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=889",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.993-Permuta-de-Lotes-Hilda-Cruvinel-dos-Santos.pdf",
+      "arquivo": "lei-2993-2013.pdf",
+      "publicacao": "2013",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)"
+    },
+    {
       "id": "lei-1230-1993",
       "arquivo": "lei-1230-1993.pdf",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1230-de-28-de-dezembro-de-1993.pdf",
@@ -629,7 +681,27 @@
       "fonte_id": "cadastro-alfabetico-nov-2024-jorive", "pagina": 13, "ano": 2024, "trecho_ato": "lei-790-1988",
       "nota_vinculo": "O cadastro de novembro de 2024 usa a forma sem Dr. e com Guarani no CEP 75654-066. A lista municipal de dezembro de 2025 e os Correios registram Rua 215 com esse CEP."
     },
-    {"id": "acude", "nome": "Rua do Açude", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
+    {
+      "id": "acude",
+      "nome": "Rua do Açude",
+      "localidade": "Núcleo urbano histórico",
+      "ano": 1896,
+      "fonte_id": "fonseca-1997",
+      "pagina": 50,
+      "nota_pesquisa": "O levantamento de 1896 registra 20 casas na Rua do Açude. Um relato situa a rua na junção com a Rua do Comércio, a Avenida Coronel Pedro Nunes e a Rua Piauí. Ainda falta identificar qual via seguia a partir daí.",
+      "referencias_pesquisa": [
+        {
+          "fonte_id": "santos-2022",
+          "pagina": 59,
+          "titulo": "Encontro das ruas no antigo centro comercial"
+        },
+        {
+          "fonte_id": "meira-2017",
+          "pagina": 103,
+          "titulo": "Fotografia da bifurcação em 1926"
+        }
+      ]
+    },
     {"id": "dr-antero", "nome": "Rua do Dr. Antero", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "boa-vista", "nome": "Rua Boa Vista", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "ganganelli", "nome": "Rua Ganganelli", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50, "nome_correspondente": "Rua Minas Gerais", "pagina_correspondencia": 80,
@@ -638,14 +710,49 @@
     {"id": "flores", "nome": "Rua das Flores", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50, "nome_correspondente": "Avenida Coronel Pedro Nunes", "pagina_correspondencia": 94,
      "vinculo_postal": {"nome": "Avenida Coronel Pedro Nunes", "bairro": "Centro", "cep": "75650-072"},
      "nota_vinculo": "Fonseca identifica a rua pelo sobrado do coronel Hermenegildo. O quadro de 1896 registra 13 casas na Rua das Flores e lista a Rua da Matriz separadamente."},
-    {"id": "matriz", "nome": "Rua da Matriz", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
+    {
+      "id": "matriz",
+      "nome": "Rua da Matriz",
+      "localidade": "Núcleo urbano histórico",
+      "ano": 1896,
+      "fonte_id": "fonseca-1997",
+      "pagina": 50,
+      "nota_pesquisa": "O levantamento de 1896 registra quatro casas na Rua da Matriz e lista a Rua das Flores separadamente. A Praça da Matriz é a atual Praça Nossa Senhora do Carmo. Falta identificar a rua antiga entre as vias do entorno.",
+      "referencias_pesquisa": [
+        {
+          "fonte_id": "meira-2017",
+          "pagina": 101,
+          "titulo": "Largo da Matriz por volta de 1890"
+        },
+        {
+          "fonte_id": "lei-2680-2010",
+          "pagina": 1,
+          "titulo": "Lei nº 2.680/2010 · Rua Paraíba e praça"
+        }
+      ]
+    },
     {"id": "sao-paulo", "nome": "Rua de São Paulo", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "brejo", "nome": "Rua do Brejo", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "liberdade", "nome": "Largo da Liberdade", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "comercio", "nome": "Rua do Comércio", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50, "nome_correspondente": "Rua Barão do Rio Branco", "pagina_correspondencia": 42,
      "vinculo_postal": {"nome": "Rua Barão do Rio Branco", "bairro": "Centro", "cep": "75650-114"},
      "nota_vinculo": "O quadro de 1896 registra oito casas na Rua do Comércio. Ao descrever a cidade de 1900, Bruno José Vieira identifica a via como limite urbano a oeste. O vínculo postal vale apenas para o Centro."},
-    {"id": "direita", "nome": "Rua Direita", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
+    {
+      "id": "direita",
+      "nome": "Rua Direita",
+      "localidade": "Núcleo urbano histórico",
+      "ano": 1896,
+      "fonte_id": "fonseca-1997",
+      "pagina": 50,
+      "nota_pesquisa": "O levantamento de 1896 registra 14 casas na Rua Direita. O quadro não indica esquinas ou extremos que permitam localizar a via. A menção a uma Rua Direita chamada Deodoro no livro de Oscar Leal se refere a Pirenópolis.",
+      "referencias_pesquisa": [
+        {
+          "fonte_id": "leal-1892",
+          "pagina": 94,
+          "titulo": "Homônimo descartado · Rua Direita de Pirenópolis"
+        }
+      ]
+    },
     {"id": "rosario", "nome": "Largo do Rosário", "localidade": "Núcleo urbano histórico", "fonte_id": "meira-2017", "pagina": 100, "nome_correspondente": "Praça Rui Barbosa", "pagina_correspondencia": 100, "nota": "O relato retrospectivo também registra Praça da Liberdade. A data de adoção dos nomes e a correspondência com a grafia Largo da Liberdade da lista de 1896 estão a confirmar."},
     {"id": "fonte-luminosa", "nome": "Praça da Fonte Luminosa", "localidade": "Centro", "fonte_id": "fonseca-1997", "pagina": 38, "nome_correspondente": "Praça Doutor Raul Nunes", "pagina_correspondencia": 38,
      "vinculo_postal": {"nome": "Praça Doutor Raul Nunes", "bairro": "Centro", "cep": "75650-144"},

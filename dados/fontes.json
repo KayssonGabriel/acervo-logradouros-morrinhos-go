@@ -1,6 +1,122 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Piauí",
+      "bairro": "Centro",
+      "cep": "75650-110",
+      "nota_trecho": "No antigo centro comercial, a Rua Piauí encontrava a Rua do Comércio, hoje Barão do Rio Branco. O relato menciona também a Avenida Coronel Pedro Nunes e a Rua do Açude. A Piauí e a Rua do Açude aparecem como vias distintas.",
+      "fontes": [
+        {
+          "titulo": "Santos, relato de José Afonso Barbosa",
+          "pagina": 59,
+          "nota": "A descrição situa a antiga esquina.",
+          "url": "https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content#page=59"
+        },
+        {
+          "id": "lei-1230-1993",
+          "titulo": "Lei nº 1.230/1993, art. 1º",
+          "arquivo": "fontes/leis/apoio/lei-1230-1993.pdf",
+          "sha256": "cbe28929c200ec3643cafa76386e6fb46330d81ed67a793463c01b3f7144299f",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2648",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1230-de-28-de-dezembro-de-1993.pdf",
+          "referencia": "1993-12-28",
+          "pagina": 1,
+          "nota": "A Prefeitura situa o imóvel na esquina da Barão do Rio Branco com a Piauí. Texto municipal sem assinatura visível."
+        },
+        {
+          "titulo": "IBGE, setor 0002",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra 009 tem faces na Piauí e na Avenida Coronel Pedro Nunes."
+        }
+      ]
+    },
+    {
+      "via": "Rua Goiás",
+      "bairro": "Centro",
+      "cep": "75650-088",
+      "nota_trecho": "Uma fotografia de 1926 identifica a bifurcação da Goiás com a Barão do Rio Branco na Avenida Coronel Pedro Nunes. A proximidade da antiga Rua do Açude não comprova que ela tenha recebido o nome de Rua Goiás.",
+      "fontes": [
+        {
+          "titulo": "Meira, figura 7",
+          "pagina": 103,
+          "nota": "A legenda identifica as vias na fotografia.",
+          "url": "https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf"
+        },
+        {
+          "titulo": "Santos, relato de José Afonso Barbosa",
+          "pagina": 59,
+          "nota": "O relato situa a Rua do Açude na junção, sem indicar o nome atual.",
+          "url": "https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content#page=59"
+        },
+        {
+          "titulo": "IBGE, setor 0002",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadra 008, faces 002 e 003, na Goiás e na avenida."
+        }
+      ]
+    },
+    {
+      "via": "Rua Paraíba",
+      "bairro": "Centro",
+      "cep": "75650-138",
+      "nota_trecho": "A Lei nº 2.680/2010 situa um imóvel na Rua Paraíba com frente para a Praça Nossa Senhora do Carmo, conhecida como Praça da Matriz. A localização da praça não comprova que a Rua Paraíba tenha sido a Rua da Matriz.",
+      "fontes": [
+        {
+          "id": "lei-2680-2010",
+          "titulo": "Lei nº 2.680/2010, art. 1º, II",
+          "arquivo": "fontes/leis/apoio/lei-2680-2010.pdf",
+          "sha256": "4eac60dd2bae637080ad2a63655b4e9106f7dbe51281e8e5398beb77cf17f558",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1291/lei-2680-2010",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1292/Lei-n-2680-2010",
+          "referencia": "2010-10-21",
+          "pagina": 1,
+          "nota": "A descrição situa o imóvel na Rua Paraíba, com frente para a Praça Nossa Senhora do Carmo.",
+          "pdf_camara_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1320",
+          "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.680-Permuta.-Neuber.-Setor-Cordeiro.pdf"
+        },
+        {
+          "id": "lei-1133-1992",
+          "titulo": "Lei nº 1.133/1992, art. 1º",
+          "arquivo": "fontes/leis/apoio/lei-1133-1992.pdf",
+          "sha256": "43a7fbd1430e03538a171d28337274085be5d37df37cbb3c8e0626c837556609",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1815/lei-1133-1992",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1812/Lei-n-1133-92",
+          "referencia": "1992-12-09",
+          "pagina": 1,
+          "nota": "Tombamento do prédio da cadeia pública na Praça Nossa Senhora do Carmo.",
+          "pdf_camara_assinado": true
+        },
+        {
+          "id": "lei-2993-2013",
+          "titulo": "Lei nº 2.993/2013, art. 1º, II, e 2º",
+          "arquivo": "fontes/leis/apoio/lei-2993-2013.pdf",
+          "sha256": "6a02128d09b89f7322f55cf17953ae69baa6dad0b6a5cf3f5803f7e1f14930a4",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2628/lei-2993-2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2754/Lei-n-2993-2013",
+          "referencia": "2013-09-18",
+          "pagina": 1,
+          "nota": "O terreno na praça foi destinado à preservação histórica e à promoção cultural.",
+          "pdf_camara_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=889",
+          "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.993-Permuta-de-Lotes-Hilda-Cruvinel-dos-Santos.pdf"
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, revitalização da praça",
+          "url": "https://morrinhos.go.gov.br/resumo-das-noticias-da-semana-de-15-a-19-06/",
+          "nota": "A notícia identifica o nome popular da praça e as duas vias Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, setor 0035",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf",
+          "pagina": 1,
+          "nota": "O triângulo da igreja fica entre Paraíba, Alagoas e Major Limírio."
+        }
+      ]
+    },
+    {
       "via": "Avenida Coronel Pedro Nunes",
       "bairro": "Centro",
       "cep": "75650-072",

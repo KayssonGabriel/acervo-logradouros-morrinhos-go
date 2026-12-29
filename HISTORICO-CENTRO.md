@@ -204,7 +204,49 @@ Ao descrever Morrinhos em 1900, Bruno José Vieira situa o limite urbano a oeste
 
 Foram pesquisados os nomes antigos e atuais, inclusive Comércio, Commercio e o radical Gangan, nas íntegras municipais disponíveis para busca textual. A pesquisa em páginas indexadas da Prefeitura, da Câmara, do Diário Municipal e da Hemeroteca Digital Brasileira não revelou os atos de alteração. A cobertura dos atos antigos e o reconhecimento de texto são incompletos. Os [quatro atos de apoio](LEGISLACAO.md#referências-do-núcleo-de-1896) descrevem lugares. Para datar as mudanças, procurar resoluções da Intendência e livros de atas com as duas denominações. Para a Ganganelli, procurar também a planta da escola ou o anexo cartográfico completo.
 
+## Três ruas de 1896 sem correspondência postal
+
+**O que se pode consultar.** Pesquisar Rua do Açude, Rua da Matriz ou Rua Direita sem filtros abre uma referência histórica com a fonte. O [quadro 1, transcrito por Maria Lúcia Fonseca, pp. 50–51](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=50), documenta os três nomes em Morrinhos. A referência é o imposto sobre o valor locativo dos prédios urbanos de 1896, caixa 04 de Morrinhos, Arquivo Histórico de Goiás. Não localizamos os atos de mudança de nome, as datas das alterações ou os dois extremos de nenhuma das três vias.
+
+| Nome no quadro fiscal | Casas ocupadas pelos donos | Alugadas | Total | Alcance da evidência |
+|---|---:|---:|---:|---|
+| Rua do Açude | 16 | 4 | 20 | Junção descrita em relato posterior. |
+| Rua da Matriz | 3 | 1 | 4 | A praça homônima foi localizada. Falta a posição da rua. |
+| Rua Direita | 10 | 4 | 14 | Nome documentado sem referência de esquina. |
+
+### Rua do Açude
+
+[Vitória Alves dos Santos, p. 59 do PDF](https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content#page=59), reproduz a descrição de José Afonso Barbosa em *Triângulo da História* (2017, pp. 100–101). O autor situa o antigo centro comercial na junção da Rua do Açude, Rua do Comércio, Avenida Coronel Pedro Nunes e Rua Piauí. A [Lei nº 1.230/1993](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1230-de-28-de-dezembro-de-1993.pdf) confirma a esquina da Piauí com a Barão do Rio Branco, atual nome da Rua do Comércio.
+
+![Junção no Centro, sem atribuir um dos ramos à Rua do Açude](pesquisa-cartografica/acude-juncao.svg)
+
+A legenda da [fotografia de 1926, Meira, figura 7](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=103), identifica a bifurcação de Goiás e Barão na avenida. No [setor 0002](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf), as faces 002 e 003 da quadra 008 correspondem à Goiás e à avenida. Na quadra 009, as faces 001 e 002 correspondem à avenida e à Piauí. As faces 001/002 e 002/003 do [setor 0035](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf) acompanham a Barão. No [recorte da junção](pesquisa-cartografica/trechos-em-pesquisa.html#acude-juncao), a Goiás é uma hipótese geográfica. A [planta de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) também mostra a Rua 5. A configuração atual não indica quando cada ramo foi aberto.
+
+[Açude também designava a parte alta da cidade](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=42). A [revista da Academia Morrinhense de Letras, p. 75](https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2019-dOqy81bOPwu8eK9V.pdf#page=75), registra o uso regional do nome para o Noroeste. Essas menções à região não identificam a rua. Falta uma segunda esquina da Rua do Açude ou documento que declare o nome posterior. Os CEPs da [Goiás no Centro](fontes/ceps/correios-2026-11-25-consolidado.csv#L694) e da [Piauí](fontes/ceps/correios-2026-11-25-consolidado.csv#L859) permanecem exclusivos das respectivas fichas.
+
+### Rua da Matriz
+
+A [fotografia do Largo da Matriz por volta de 1890](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=101) e a [notícia da Prefeitura sobre a revitalização](https://morrinhos.go.gov.br/resumo-das-noticias-da-semana-de-15-a-19-06/) ajudam a localizar o espaço público. A Prefeitura identifica **Praça da Matriz** como nome popular da **Praça Nossa Senhora do Carmo** e cita a Avenida Coronel Pedro Nunes e a Rua Doutor Pedro Nunes. A Rua das Flores aparece separadamente da Rua da Matriz no quadro fiscal.
+
+![Igreja, praça e antiga cadeia no entorno de Paraíba e Alagoas](pesquisa-cartografica/matriz-entorno.svg)
+
+O [recorte da Matriz](pesquisa-cartografica/trechos-em-pesquisa.html#matriz-entorno) compara a [planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) e as [faces do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip). Entre Paraíba e Alagoas, a igreja corresponde ao triângulo 006 do [setor 0035](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf). A Major Limírio separa esse triângulo da quadra 005 do [setor 0036](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000036/A3_521380605000036_MSU.pdf). A Rua Doutor Pedro Nunes separa a quadra 005 da 006 do mesmo setor, onde a planta indica a antiga cadeia. A numeração é censitária.
+
+A [Lei nº 1.133/1992, art. 1º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1812/Lei-n-1133-92), localiza a cadeia na praça. A [Lei nº 2.680/2010, art. 1º, II](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1292/Lei-n-2680-2010), cita um imóvel na Rua Paraíba com frente para a praça. A [Lei nº 2.993/2013, arts. 1º e 2º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2754/Lei-n-2993-2013), trata da preservação de uma construção na praça. Nenhuma delas chama uma dessas vias de Rua da Matriz. Não se atribuiu à rua de 1896 o [CEP da Paraíba](fontes/ceps/correios-2026-11-25-consolidado.csv#L846). Falta confrontação que cite expressamente a rua histórica.
+
+### Rua Direita
+
+A coluna de 1896 permite contar as casas, mas não fornece quadras, sentido ou esquinas. Em [*Viagem às Terras Goyanas*, p. 94 do PDF](https://bibliotecafuturo.com.br/wp-content/uploads/tainacan-items/52/9513/VIAGEM-AS-TERRAS-GOIANAS.pdf#page=94), Oscar Leal associa uma Rua Direita ao nome Deodoro em **Meiaponte, atual Pirenópolis**. O trecho sobre Morrinhos está nas [pp. 62–63](https://bibliotecafuturo.com.br/wp-content/uploads/tainacan-items/52/9513/VIAGEM-AS-TERRAS-GOIANAS.pdf#page=62). A ocorrência de outro município foi descartada. A Rua Direita fica sem traçado até surgir uma planta, escritura pública publicada ou ato de Morrinhos que mencione ao menos uma confrontação identificável.
+
+### Alcance da busca
+
+Foram examinados os textos disponíveis em 991 arquivos de páginas da pesquisa legislativa local e os registros de 3.355 atos no índice arquivado da Câmara. Há sobreposição entre os conjuntos. A busca considerou os nomes por extenso e abreviados, com e sem acentos, e variantes como “Assude” e “Matris”. A consulta a páginas públicas indexadas da Prefeitura, Câmara, Diário Municipal e Hemeroteca Digital Brasileira tampouco revelou os atos de mudança. Os índices não cobrem integralmente o período e as imagens digitalizadas podem escapar à busca textual.
+
+As duas listas de 09/12/2025 disponíveis na [página de CEPs da Prefeitura](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/) registram Goiás (75650-088), Paraíba (75650-138) e Piauí (75650-110) no Centro. Conferência na [lista por bairro, pp. 1 e 2](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf) e na [alfabética, pp. 15 e 19](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=15). Nenhuma contém os três nomes antigos. Também não foram encontrados com esses nomes no CNEFE de Morrinhos de 2010 e 2022. Essa ausência não determina qual nome foi adotado.
+
+As [três leis de apoio](LEGISLACAO.md#entorno-da-matriz) foram lidas nos exemplares assinados da Câmara. No [catálogo](dados/pesquisa-historica.json), as notas documentam o uso sem criar um vínculo postal. As pesquisas por CEP ou bairro continuam restritas aos trechos identificados. As três ocorrências já constavam do quadro histórico e não alteram a contagem de 68 fichas legislativas sem CEP individual.
+
 ## Ordem de retomada
 
-1. **Núcleo de 1896.** Retomar [Flores, Comércio e Ganganelli](#limites-históricos-de-três-ruas-do-centro) quando surgir um ato ou uma planta histórica. Avançar sobre Rua do Açude, Rua da Matriz e Rua Direita pelo quadro fiscal, sem presumir equivalência pela proximidade.
+1. **Núcleo de 1896.** Prosseguir pelas ruas do Dr. Antero, Boa Vista e do Brejo. Retomar os seis nomes já examinados quando surgirem novos atos, plantas ou confrontações.
 2. **Demais registros.** Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.

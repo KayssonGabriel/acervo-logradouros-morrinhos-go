@@ -23,6 +23,8 @@ BANCO = RAIZ / 'morrinhos.sqlite3'
 BASE_INICIAL = RAIZ / 'dados' / 'base-inicial.sqlite3'
 CEP = r'[0-9]{5}-?[0-9]{3}'
 REVISOES = json.loads((RAIZ / 'dados/revisao-documental.json').read_text(encoding='utf-8'))
+CATALOGO_HISTORICO = json.loads((RAIZ / 'dados/pesquisa-historica.json').read_text(encoding='utf-8'))
+FONTES_HISTORICAS = {f['id']: f for f in CATALOGO_HISTORICO['fontes']}
 FILTROS_REVISAO = ('local_documentado', 'cep_candidato', 'investigar_local')
 PENDENCIAS_CEP = ('marco_postal', 'sem_cep_atual', 'referencia_rural', 'pendencia_postal', 'cadastro_a_confirmar', 'correios_a_conferir', *FILTROS_REVISAO)
 
@@ -598,6 +600,23 @@ def preparar_consulta_atual(db):
             db.execute(comando)
 
 
+def pesquisar_sem_vinculo(nome):
+    """Apresenta apenas ocorrências revisadas, sem criar um trecho ou atribuir CEP."""
+    termo = expandir(nome)
+    for item in CATALOGO_HISTORICO['ocorrencias_conferidas']:
+        if not item.get('nota_pesquisa') or item.get('vinculo_postal') or item.get('trecho_ato'):
+            continue
+        completo = chave(item['nome'])
+        if termo not in (completo, re.sub(r'^rua (?:d[ao] )?', '', completo)):
+            continue
+        referencias = []
+        for ref in [item, *item.get('referencias_pesquisa', [])]:
+            fonte = FONTES_HISTORICAS[ref['fonte_id']]
+            referencias.append({'titulo': ref.get('titulo', fonte['titulo']), 'pagina': ref['pagina'],
+                                'fonte_id': fonte['id'], 'url': fonte['url']})
+        yield {'nome': item['nome'], 'ano': item['ano'], 'nota': item['nota_pesquisa'], 'fontes': referencias}
+
+
 def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=None):
     if pendencia_cep and pendencia_cep not in PENDENCIAS_CEP:
         raise ValueError('Filtro de pendência de CEP inválido.')
@@ -715,6 +734,11 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
         resultados.append(resultado)
     resposta = {'versao': 1, 'criterio': criterio, 'cep_geral_informado': entrada.cep_geral,
                 'conflito_entrada': entrada.conflito, 'resultados': resultados}
+    if not total and entrada.nome and not (entrada.conflito or entrada.cep or entrada.cep_geral
+                                           or entrada.bairro or bairro or pendencia_cep or deslocamento):
+        referencias = list(pesquisar_sem_vinculo(entrada.nome))
+        if referencias:
+            resposta['referencias_historicas'] = referencias
     if limite is not None:
         resposta['total'] = total
     return resposta

@@ -9,7 +9,7 @@ import re
 import sqlite3
 from urllib.parse import parse_qs, urlsplit
 
-from acervo import BANCO, RAIZ, abrir_banco, consultar, registrar_mudanca
+from acervo import BANCO, FONTES_HISTORICAS, RAIZ, abrir_banco, consultar, registrar_mudanca
 
 
 ARQUIVOS = {
@@ -28,10 +28,6 @@ PDFS_CAMARA_ASSINADOS = {ato['id']: ato['url'] for ato in ATOS_CATALOGADOS if at
 NOMES_DE_EXIBICAO = {
     (ato['id'], ato['atribuido']): ato['nome_exibicao']
     for ato in ATOS_CATALOGADOS if ato.get('nome_exibicao')
-}
-FONTES_HISTORICAS = {
-    fonte['id']: fonte for fonte in json.loads(
-        (RAIZ / 'dados/pesquisa-historica.json').read_text(encoding='utf-8'))['fontes']
 }
 LEIS_LOCAIS = {
     '/' + ato['arquivo']: RAIZ / ato['arquivo']
@@ -88,6 +84,17 @@ def fonte_legal_publica(fonte_id, url):
             'ficha_camara': FICHAS_CAMARA.get(fonte_id)}
 
 
+def fonte_de_pesquisa(fonte):
+    campos = ('titulo', 'nota', 'pagina', 'pdf_prefeitura_assinado', 'pdf_camara_assinado')
+    registro = {k: fonte[k] for k in campos if k in fonte}
+    for campo in ('url', 'ficha_prefeitura'):
+        if fonte.get(campo):
+            registro[campo] = url_publica(fonte[campo])
+    if fonte.get('camara'):
+        registro['ficha_camara'] = url_publica(fonte['camara'])
+    return registro
+
+
 def resultados_publicos(db, params):
     termo = params.get('q', [''])[0].strip()
     bairro = params.get('bairro', [''])[0].strip()
@@ -133,14 +140,7 @@ def resultados_publicos(db, params):
         if 'nota_trecho' in trecho:
             resumo['nota_trecho'] = trecho['nota_trecho']
         if 'fontes_de_trecho' in trecho:
-            resumo['fontes_de_trecho'] = []
-            for fonte in trecho['fontes_de_trecho']:
-                campos = ('titulo', 'nota', 'pagina', 'pdf_prefeitura_assinado')
-                registro = {k: fonte[k] for k in campos if k in fonte}
-                for campo in ('url', 'ficha_prefeitura'):
-                    if fonte.get(campo):
-                        registro[campo] = url_publica(fonte[campo])
-                resumo['fontes_de_trecho'].append(registro)
+            resumo['fontes_de_trecho'] = [fonte_de_pesquisa(f) for f in trecho['fontes_de_trecho']]
         resumo['historico_da_via'] = [
             {**{campo: ato[campo] for campo in ('data_ato', 'numero', 'artigo', 'pagina', 'nome_anterior', 'nome_atribuido')},
              **fonte_legal_publica(ato['fonte_id'], ato['url'])}
@@ -170,9 +170,16 @@ def resultados_publicos(db, params):
             for mudanca in trecho['mudancas_cadastradas']
         ]
         resultados.append(resumo)
-    return {'resultados': resultados, 'total': dados['total'], 'pagina': pagina, 'por_pagina': TAMANHO_PAGINA,
-            'criterio': dados['criterio'], 'cep_geral_informado': dados['cep_geral_informado'],
-            'conflito_entrada': dados['conflito_entrada']}
+    resposta = {'resultados': resultados, 'total': dados['total'], 'pagina': pagina, 'por_pagina': TAMANHO_PAGINA,
+                'criterio': dados['criterio'], 'cep_geral_informado': dados['cep_geral_informado'],
+                'conflito_entrada': dados['conflito_entrada']}
+    if dados.get('referencias_historicas'):
+        resposta['referencias_historicas'] = [
+            {**item, 'fontes': [fonte_de_pesquisa({**FONTES_HISTORICAS[f['fonte_id']], **f})
+                                for f in item['fontes']]}
+            for item in dados['referencias_historicas']
+        ]
+    return resposta
 
 
 def fontes_publicas(db):

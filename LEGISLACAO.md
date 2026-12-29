@@ -8,6 +8,16 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Entorno da Matriz
+
+Os [três nomes do cadastro fiscal de 1896](HISTORICO-CENTRO.md#três-ruas-de-1896-sem-correspondência-postal) continuam sem ato de alteração identificado. As leis abaixo localizam a praça. A pesquisa não encontrou cópia assinada na Prefeitura. Os PDFs assinados foram conferidos no portal da Câmara.
+
+| Lei e ficha da Câmara | Exemplar assinado | Prefeitura | Referência |
+|---|---|---|---|
+| [Lei nº 1.133/1992](https://leis.morrinhos.go.leg.br/leis/1815/lei-1133-1992) | [PDF, art. 1º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1812/Lei-n-1133-92) | Exemplar não localizado no portal | Tombamento do prédio da cadeia pública na Praça Nossa Senhora do Carmo. |
+| [Lei nº 2.680/2010](https://leis.morrinhos.go.leg.br/leis/1291/lei-2680-2010) | [PDF, art. 1º, II](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1292/Lei-n-2680-2010) | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1320) · [Transcrição](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.680-Permuta.-Neuber.-Setor-Cordeiro.pdf) | A descrição situa o imóvel na Rua Paraíba, com frente para a Praça Nossa Senhora do Carmo. |
+| [Lei nº 2.993/2013](https://leis.morrinhos.go.leg.br/leis/2628/lei-2993-2013) | [PDF, art. 1º, II, e 2º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2754/Lei-n-2993-2013) | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=889) · [Transcrição](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.993-Permuta-de-Lotes-Hilda-Cruvinel-dos-Santos.pdf) | O terreno na praça foi destinado à preservação histórica e à promoção cultural. |
+
 ## Referências do núcleo de 1896
 
 Os quatro atos ajudam a localizar vias atuais. A [pesquisa das ruas das Flores, do Comércio e Ganganelli](HISTORICO-CENTRO.md#limites-históricos-de-três-ruas-do-centro) mantém em aberto os atos de mudança de nome.
