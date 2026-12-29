@@ -1,6 +1,80 @@
 {
   "fontes": [
     {
+      "id": "lei-1425-1996",
+      "titulo": "Lei nº 1.425/1996, art. 1º",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8794183cdbd4189fc2bef0216fb2a00d.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2385",
+      "pdf_prefeitura_assinado": true,
+      "sha256": "4cb35ccb0ee869951ac408606924e2dd91c5ba035840972e198ac97c7ded0eca",
+      "arquivo": "lei-1425-1996.pdf",
+      "publicacao": "1996",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)"
+    },
+    {
+      "id": "lei-2023-2003-prefeitura",
+      "titulo": "Lei nº 2.023/2003, art. 1º",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/32b57731a3d66b558e0dc92eb8fad686.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1820",
+      "pdf_prefeitura_assinado": true,
+      "sha256": "843ca755adc67df270f80ecd6c0ff1c2a0e60d202d0f514872ba2414615a28cc",
+      "arquivo": "lei-2023-2003-prefeitura.pdf",
+      "publicacao": "2003-09-09",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)"
+    },
+    {
+      "id": "aml-2020",
+      "arquivo": "aml-2020.pdf",
+      "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2020-AMqbl3nkBbspN10K.pdf",
+      "titulo": "Revista da Academia Morrinhense de Letras, volume 6",
+      "publicacao": "2020",
+      "tipo": "revista de história e memória local",
+      "paginas": [
+        136,
+        136
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "71758b6aec9ea447521fe4dc11711625613c351338c3ddec99b692b1a03f65cb"
+    },
+    {
+      "id": "aml-2024",
+      "arquivo": "aml-2024.pdf",
+      "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/miolo_academia-morrinhense-de-letras_revista-aml_n10-Yg2qxyoVJrc2RwX1.pdf",
+      "titulo": "Revista da Academia Morrinhense de Letras, volume 10",
+      "publicacao": "2024",
+      "tipo": "revista de história e memória local",
+      "paginas": [
+        241,
+        241
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "b6f5b452595c729a28b7fe65c8961029d6f44caab993389bce0f984659496508"
+    },
+    {
+      "id": "pregao-36-2021",
+      "arquivo": "pregao-36-2021.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/36-2021-pregao-Prestacao-de-servicos-de-internet-SRP.pdf",
+      "titulo": "Pregão Presencial nº 36/2021, Junta do Serviço Militar",
+      "publicacao": "2021",
+      "tipo": "edital municipal",
+      "paginas": [
+        19,
+        19
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "4c4aac6621b3b0275f26457e4ac750dc88d7b00233057037b37ff731c2aa7e5f"
+    },
+    {
       "id": "lei-1894-2002-prefeitura",
       "titulo": "Lei nº 1.894/2002, art. 1º",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/395d2e16163e51bc96f5132c4f5ef53f.pdf",
@@ -20,11 +94,11 @@
       "id": "silva-2002-centro",
       "arquivo": "silva-2002-centro.pdf",
       "url": "https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf",
-      "titulo": "Cláudia Márcia Romano Bernardes Silva, A cidade de Morrinhos, figura 23",
+      "titulo": "Cláudia Márcia Romano Bernardes Silva, A cidade de Morrinhos, figuras 21 a 23",
       "publicacao": "2002",
       "tipo": "dissertação de mestrado",
       "paginas": [
-        137,
+        125,
         137
       ],
       "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
@@ -577,14 +651,14 @@
       "id": "meira-2017", "arquivo": "meira-2017.pdf",
       "url": "https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf",
       "titulo": "Ideias de progresso e modernização: projetos de (re)urbanização de Morrinhos (1950–1970), de Júlio Cesar Meira",
-      "publicacao": "2017", "tipo": "tese com reprodução de mapas, fotos e atos", "paginas": [92, 216],
+      "publicacao": "2017", "tipo": "tese com reprodução de mapas, fotos e atos", "paginas": [92, 219],
       "sha256": "ac97900b64ee83163e6e75eb0ef86d4473d4b83b15574989ab011619f043c28c"
     },
     {
       "id": "santos-2022", "arquivo": "requalificacao-ufg.pdf",
       "url": "https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content",
       "titulo": "Requalificação urbana da Rua Barão do Rio Branco no Centro de Morrinhos, de Vitória Alves dos Santos",
-      "publicacao": "2022", "tipo": "estudo histórico e arquitetônico com fotografias", "paginas": [30, 59],
+      "publicacao": "2022", "tipo": "estudo histórico e arquitetônico com fotografias", "paginas": [30, 258],
       "sha256": "67f27201249ba10ccc1f77c219512b94e3cf72809bb17a4e87b55dbfc7df733b"
     },
     {

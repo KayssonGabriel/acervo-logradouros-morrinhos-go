@@ -2,7 +2,7 @@
 
 [44 fichas no inventário](INVENTARIO-HISTORICO.md#centro) · [Planejamento](PLANO.md) · [Catálogo das fontes](dados/pesquisa-historica.json)
 
-**42 logradouros e dois registros de atendimento postal** compõem a fila do Centro. A base pública inclui ainda quatro fichas do bairro com histórico legislativo associado, fora desta fila. A comparação abrangeu os 44 registros. A leitura de documentos começou pelas praças e avançou para as ruas 25, Rio Grande do Sul, 5, 10 e Manoel de Freitas e para a Passagem de Pedestre.
+**42 logradouros e dois registros de atendimento postal** compõem a fila do Centro. A base pública inclui ainda quatro fichas do bairro com histórico legislativo associado, fora desta fila. A triagem inicial dos 44 registros terminou com a [Rua Pará](#rua-pará-do-centro). O inventário distingue 11 fichas com lei ou nome em fonte, 31 com outras pistas e dois registros especiais. A leitura de documentos começou pelas praças e avançou para as ruas 25, Rio Grande do Sul, 5, 10 e Manoel de Freitas e para a Passagem de Pedestre.
 
 ## Três praças verificadas
 
@@ -513,7 +513,47 @@ A [segunda retificação da Concorrência Pública nº 02/2017, p. 29](https://m
 
 [Abrir o mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html#tiradentes-centro) · [Consultar o histórico da fonte legislativa](LEGISLACAO.md#rua-tiradentes-do-centro).
 
+## Rua Pará do Centro
+
+**O traçado identificado vai da Avenida Doutor Gumercindo Otero à Avenida Coronel Pedro Nunes.** A [planta da Prefeitura de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) escreve Rua Pará nas duas extremidades. Na chegada à Pedro Nunes, a rua passa pelo antigo Fórum e encontra a Rua Dom Pedro II. Não foi localizado nome anterior comprovado, nem ato que tenha alterado a denominação dessa via.
+
+![Rua Pará em verde e, em laranja, a pequena face da ilha triangular junto às ruas Dom Pedro II e Pará e à Avenida Coronel Pedro Nunes.](pesquisa-cartografica/para-centro.svg)
+
+### Percurso por face de quadra
+
+A tabela segue da Gumercindo Otero à Pedro Nunes. Cada código indica setor, quadra e face do IBGE. Os números entre parênteses contam registros do CNEFE de 2022. A última quadra tem duas faces na margem que passa pela Dom Pedro II.
+
+| Entre | Margem norte | Margem sul |
+|---|---|---|
+| Gumercindo Otero e Major Evaristo Frauzino | 0002/015/003 (14) | 0001/001/001 (11) |
+| Major Evaristo Frauzino e 7 de Setembro | 0002/014/003 (15) | 0001/002/001 (16) |
+| 7 de Setembro e Maestro Vicente José Vieira | 0002/011/003 (15) | 0034/001/001 (16) |
+| Maestro Vicente José Vieira e Coronel João Lopes Zedes | 0002/010/003 (20) | 0034/002/001 (17) |
+| Coronel João Lopes Zedes e Couto de Magalhães | 0003/006/002 (9) | 0003/005/004 (8) |
+| Couto de Magalhães e Rio Grande do Sul | 0003/001/002 (14) | 0003/002/004 (7) |
+| Rio Grande do Sul e Barão do Rio Branco | 0035/001/003 (8) | 0035/011/001 (1) |
+| Barão do Rio Branco e Coronel Pedro Nunes | 0035/002/002 (19) | 0035/012/001 (4) até a Dom Pedro II e 0035/014/003 (0) na ilha |
+
+Mapas dos setores [0001](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000001/A3_521380605000001_MSU.pdf), [0002](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf), [0034](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000034/A3_521380605000034_MSU.pdf), [0003](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000003/A3_521380605000003_MSU.pdf) e [0035](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf). Na [base de faces do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip), a face 014/003 da quadra triangular está identificada como Pará. A via chega à avenida mesmo sem um endereço registrado nessa face. O traçado da ilha por si só não identifica o perímetro da Praça Professor José Cândido.
+
+O [CNEFE de 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) registra 170 endereços sob Rua Pará no Centro nos cinco setores. O [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) reúne 194 identificadores distintos em 16 das 17 faces. Todos trazem o CEP geral 75650-000. Esses censos ajudam a localizar o percurso, mas não definem limites de entrega do CEP atual.
+
+**CEP 75650-116.** A [lista municipal por bairro, p. 2](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=2), a [lista alfabética, p. 19](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=19) e a [consulta arquivada dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L848) concordam em via, bairro e código. As listas de novembro de 2024 e janeiro de 2025 já traziam o mesmo registro. A ficha permanece única, sem atribuir uma faixa de numeração a cada quadra.
+
+### Nome e referências históricas
+
+- **Vista aérea de data estimada.** A [Revista da Academia Morrinhense de Letras, 2020, p. 136](https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2020-AMqbl3nkBbspN10K.pdf#page=136) identifica, na mesma foto, os cruzamentos com Barão do Rio Branco, Rio Grande do Sul, Couto de Magalhães e Coronel João Lopes Zedes. A legenda sugere 1945. Como a identificação foi feita posteriormente, a imagem não comprova qual nome era oficial naquele ano.
+- **Calçamento e banco.** [Júlio Cesar Meira, figura 16, p. 165, PDF p. 167](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=167) identifica uma obra de calçamento da Rua Pará em 1966. O [relato da inauguração do Banco do Brasil, PDF p. 219](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=219) situa a sede de 1970 na esquina com a Rio Grande do Sul. São referências retrospectivas.
+- **1996.** O art. 1º da [Lei nº 1.425/1996](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8794183cdbd4189fc2bef0216fb2a00d.pdf) identifica expressamente a esquina da Rua Dom Pedro II com a Rua Pará. **Pedro Luiz de Mendonça é o nome atribuído ao prédio do antigo Fórum.** A ementa genérica sobre logradouro não autoriza cadastrar esse nome como variante da Rua Pará.
+- **2002 e 2003.** As [figuras 21 e 22 de Cláudia Márcia Romano Bernardes Silva, p. 125](https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf#page=125) mostram as esquinas com a Couto de Magalhães e a Rio Grande do Sul. A [Lei nº 2.023/2003, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/32b57731a3d66b558e0dc92eb8fad686.pdf) registra Rua Pará, Centro, na quadra 24 do cadastro municipal. A numeração das quadras censitárias segue outra referência.
+- **Cadastro e serviços municipais.** As Leis nº [2.212/2005](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf#page=3) e [3.011/2013](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=3) incluem a Rua Pará no grupo 001 do Centro. O [Pregão nº 36/2021, p. 19](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/36-2021-pregao-Prestacao-de-servicos-de-internet-SRP.pdf#page=19) indica a Junta do Serviço Militar na esquina da Dom Pedro II com a Pará. O [Pregão nº 41/2021, p. 14](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/41-2021-pregao-Servicos-Eletricos-de-substituicao-de-Luminarias.pdf#page=14) lista a rua no Centro.
+- **Outras esquinas documentadas.** O [inventário de Vitória Alves dos Santos, PDF pp. 257–258](https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content#page=257) identifica a esquina com a Barão do Rio Branco. A [Academia Morrinhense de Letras, 2024, p. 241](https://assets.zyrosite.com/mP479Z36Zofz4rgP/miolo_academia-morrinhense-de-letras_revista-aml_n10-Yg2qxyoVJrc2RwX1.pdf#page=241) registra a esquina com a Rio Grande do Sul na história de um estúdio fotográfico.
+
+A busca pelo nome, pela variante “Rua do Pará” e pelo CEP nas íntegras disponíveis e no índice da Câmara não revelou ato de denominação original ou renomeação. O histórico fica aberto para uma planta ou ato que associe explicitamente outra denominação ao mesmo percurso.
+
+[Abrir o mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html#para-centro) · [Conferir os exemplares assinados](LEGISLACAO.md#rua-pará-do-centro).
+
 ## Ordem de retomada
 
 1. **Núcleo de 1896.** Retomar os oito nomes sem vínculo quando surgirem plantas, atos ou confrontações. Priorizar a esquina do antigo Externato Santa Cecília e os lançamentos fiscais da Rua de São Paulo.
-2. **Demais registros.** No Centro, resta uma ficha em triagem inicial. Conferir a Rua Pará (75650-116). Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.
+2. **Demais registros.** A próxima ficha em triagem inicial é a Rua 25, Setor Oeste (75650-020). Comparar o trecho com a [Rua 25 do Centro](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-25), CEP 75650-156, antes de associar nomes antigos. Documentar os limites que as fontes permitem confirmar.

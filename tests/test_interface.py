@@ -103,6 +103,18 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_rua_para_nao_herda_nome_do_predio_do_antigo_forum(self):
+        ficha, = self.ler_json('/api/consulta', q='75650-116')['resultados']
+        for nome in ('Rua Pará', 'Rua Para'):
+            resultado, = self.ler_json('/api/consulta', q=nome, bairro='Centro')['resultados']
+            self.assertEqual(resultado['trecho_id'], ficha['trecho_id'])
+        self.assertEqual(ficha['historico_nomes'], [])
+        self.assertEqual(ficha['nome_postal_publicado'], 'Rua Pará')
+        for limite in ('Doutor Gumercindo Otero', 'Dom Pedro II', 'Coronel Pedro Nunes'):
+            self.assertIn(limite, ficha['nota_trecho'])
+        leis = [f for f in ficha['fontes_de_trecho'] if f.get('pdf_prefeitura_assinado')]
+        self.assertEqual({f['titulo'] for f in leis}, {'Lei nº 1.425/1996, art. 1º', 'Lei nº 2.023/2003, art. 1º'})
+
     def test_tiradentes_separa_limites_da_via_e_trecho_do_edital(self):
         ficha, = self.ler_json('/api/consulta', q='75650-108')['resultados']
         por_nome, = self.ler_json('/api/consulta', q='Rua Tiradentes', bairro='Centro')['resultados']

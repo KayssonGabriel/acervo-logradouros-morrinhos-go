@@ -8,6 +8,13 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Rua Pará do Centro
+
+A [Rua Pará](HISTORICO-CENTRO.md#rua-pará-do-centro) aparece como endereço em dois atos. Ambos foram catalogados como fontes de localização, sem gerar mudança de nome no buscador.
+
+- **Lei nº 1.425, de 23/05/1996.** O art. 1º denomina Pedro Luiz de Mendonça o prédio do antigo Fórum, na esquina da Dom Pedro II com a Pará. O art. 3º condiciona a vigência à publicação. A data da publicação não consta no exemplar examinado. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2385) · [PDF assinado](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8794183cdbd4189fc2bef0216fb2a00d.pdf) · [Cópia do acervo](fontes/leis/apoio/lei-1425-1996.pdf).
+- **Lei nº 2.023, de 21/08/2003.** O art. 1º situa um imóvel na Rua Pará, Centro, para aquisição e doação ao Estado. A certidão da p. 1 registra afixação em 09/09/2003. O art. 7º estabelece vigência na publicação e as assinaturas constam na p. 2. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1820) · [PDF assinado](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/32b57731a3d66b558e0dc92eb8fad686.pdf) · [Cópia do acervo](fontes/leis/apoio/lei-2023-2003-prefeitura.pdf) · [Transcrição municipal](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.023-Lote.-MP.-Crdito-Especial.pdf).
+
 ## Rua Tiradentes do Centro
 
 A [Lei nº 1.894, de 21/03/2002, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/395d2e16163e51bc96f5132c4f5ef53f.pdf) cita a [Rua Tiradentes](HISTORICO-CENTRO.md#rua-tiradentes-do-centro) como endereço da Associação Morrinhense de Orquidófilos. O ato declara a entidade de utilidade pública. A menção comprova o uso do nome nessa data e não constitui uma mudança de denominação. O art. 2º estabelece vigência na publicação. A certidão da p. 1 registra afixação no placar do Município em 21/03/2002.

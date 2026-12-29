@@ -1,6 +1,92 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Pará",
+      "bairro": "Centro",
+      "cep": "75650-116",
+      "nota_trecho": "A Rua Pará vai da Avenida Doutor Gumercindo Otero à Avenida Coronel Pedro Nunes. Na chegada à Pedro Nunes, passa pela Rua Dom Pedro II e pela ilha triangular junto ao antigo Fórum. A Lei nº 1.425/1996 deu o nome Pedro Luiz de Mendonça ao prédio do antigo Fórum. Não foi localizada mudança de nome da rua. A lista postal registra o CEP no Centro sem delimitar a numeração.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A Rua Pará aparece no Setor Central entre as duas avenidas, com o nome impresso nas duas extremidades."
+        },
+        {
+          "titulo": "IBGE, setor 0002 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf",
+          "pagina": 1,
+          "nota": "Da Gumercindo Otero à Coronel João Lopes Zedes, a rua cruza Major Evaristo Frauzino, 7 de Setembro e Maestro Vicente José Vieira."
+        },
+        {
+          "titulo": "IBGE, setor 0003 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000003/A3_521380605000003_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entre a Coronel João Lopes Zedes e a Rio Grande do Sul, a rua cruza a Avenida Couto de Magalhães."
+        },
+        {
+          "titulo": "IBGE, setor 0035 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf",
+          "pagina": 1,
+          "nota": "Após a Barão do Rio Branco, a face 014/003 acompanha a borda da ilha entre a Dom Pedro II e a Avenida Coronel Pedro Nunes."
+        },
+        {
+          "id": "lei-1425-1996",
+          "titulo": "Lei nº 1.425/1996, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8794183cdbd4189fc2bef0216fb2a00d.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2385",
+          "pdf_prefeitura_assinado": true,
+          "sha256": "4cb35ccb0ee869951ac408606924e2dd91c5ba035840972e198ac97c7ded0eca",
+          "arquivo": "fontes/leis/apoio/lei-1425-1996.pdf",
+          "referencia": "1996-05-23",
+          "pagina": 1,
+          "nota": "O nome Pedro Luiz de Mendonça foi dado ao prédio do antigo Fórum, na esquina da Rua Dom Pedro II com a Rua Pará. A rua conservou o nome."
+        },
+        {
+          "id": "lei-2023-2003-prefeitura",
+          "titulo": "Lei nº 2.023/2003, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/32b57731a3d66b558e0dc92eb8fad686.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1820",
+          "pdf_prefeitura_assinado": true,
+          "sha256": "843ca755adc67df270f80ecd6c0ff1c2a0e60d202d0f514872ba2414615a28cc",
+          "arquivo": "fontes/leis/apoio/lei-2023-2003-prefeitura.pdf",
+          "referencia": "2003-08-21",
+          "pagina": 1,
+          "nota": "A lei autoriza a aquisição de um lote na Rua Pará, no Centro, para doação ao Estado. As assinaturas estão na página 2."
+        },
+        {
+          "titulo": "Prefeitura, Pregão nº 36/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/36-2021-pregao-Prestacao-de-servicos-de-internet-SRP.pdf",
+          "pagina": 19,
+          "nota": "A tabela identifica a Junta do Serviço Militar na esquina da Dom Pedro II com a Pará."
+        },
+        {
+          "titulo": "Academia Morrinhense de Letras, 2020",
+          "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2020-AMqbl3nkBbspN10K.pdf",
+          "pagina": 136,
+          "nota": "A legenda da vista aérea identifica quatro cruzamentos da Rua Pará. A revista estima que a foto seja de 1945."
+        },
+        {
+          "titulo": "Júlio Cesar Meira, UFU, 2017",
+          "url": "https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf",
+          "pagina": 167,
+          "nota": "A figura 16 identifica uma obra de calçamento da Rua Pará em 1966."
+        },
+        {
+          "titulo": "Cláudia Márcia Romano Bernardes Silva, UFG, 2002",
+          "url": "https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf",
+          "pagina": 125,
+          "nota": "As figuras 21 e 22 mostram as esquinas com a Couto de Magalhães e a Rio Grande do Sul."
+        },
+        {
+          "titulo": "Vitória Alves dos Santos, UFG, 2022",
+          "url": "https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content",
+          "pagina": 257,
+          "nota": "O inventário registra a esquina da Rua Pará com a Barão do Rio Branco."
+        }
+      ]
+    },
+    {
       "via": "Rua Tiradentes",
       "bairro": "Centro",
       "cep": "75650-108",

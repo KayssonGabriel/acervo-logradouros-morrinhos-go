@@ -17,8 +17,8 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 
 ### Ordem de trabalho
 
-1. **Centro.** A [primeira revisão dos 11 nomes de 1896](HISTORICO-CENTRO.md#rua-de-são-paulo-e-largo-da-liberdade) foi concluída. Após a [Rua Tiradentes](HISTORICO-CENTRO.md#rua-tiradentes-do-centro), conferir a Rua Pará (75650-116), última ficha em triagem inicial no Centro. Seguir a [fila do bairro](HISTORICO-CENTRO.md#ordem-de-retomada).
-2. **Setor Oeste, Setor Aeroporto, Vila Bela e Vila Nunes.** Priorizar vias numeradas e acompanhar os cruzamentos nos dois lados das divisas.
+1. **Centro.** A [primeira revisão dos 11 nomes de 1896](HISTORICO-CENTRO.md#rua-de-são-paulo-e-largo-da-liberdade) foi concluída. A [Rua Pará](HISTORICO-CENTRO.md#rua-pará-do-centro) encerrou a triagem inicial dos 44 registros do inventário. Retomar os [vínculos históricos em aberto](HISTORICO-CENTRO.md#ordem-de-retomada) quando surgirem novas evidências.
+2. **Setor Oeste, Setor Aeroporto, Vila Bela e Vila Nunes.** Começar pela [Rua 25 do Setor Oeste](INVENTARIO-HISTORICO.md#setor-oeste), CEP 75650-020. Priorizar vias numeradas e acompanhar os cruzamentos nos dois lados das divisas.
 3. **Vila Santos Dumont, Vila Santos Dumont II, São Francisco de Assis e Jardim América.** Comparar etapas de loteamento e prolongamentos. Prosseguir pelos demais grupos do inventário, começando pelos que já têm pistas documentais.
 
 ### Como encerrar uma rodada
