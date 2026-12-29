@@ -75,6 +75,129 @@
           "url": "https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf",
           "pagina": 50,
           "nota": "A forma Rua de São Paulo aparece com cinco casas."
+        },
+        {
+          "titulo": "Prefeitura · Pregão nº 36/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/36-2021-pregao-Prestacao-de-servicos-de-internet-SRP.pdf",
+          "pagina": 20,
+          "nota": "O endereço do Criança Feliz fica entre a Major Limírio e a Doutor Pedro Nunes, antes da Rio de Janeiro no sentido do JK."
+        }
+      ]
+    },
+    {
+      "via": "Rua Major Limírio",
+      "bairro": "Centro",
+      "cep": "75650-128",
+      "nota_trecho": "O IBGE identifica a Major Limírio em 22 faces de quadra no Centro, do encontro com a Rua 25 até a Rua Paraíba. A Secretaria de Desenvolvimento Social, entre Dom Pedro II e Minas Gerais, tem endereço publicado com o CEP 75650-128. As leis consultadas usam a rua como referência. A origem do nome permanece em aberto.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura · Secretaria de Desenvolvimento Social",
+          "url": "https://morrinhos.go.gov.br/secretaria-de-desenvolvimento-social/",
+          "nota": "O endereço municipal fica na Rua Major Limírio, 236, Centro."
+        },
+        {
+          "titulo": "Alimenta Cidades · Secretaria de Desenvolvimento Social",
+          "url": "https://alimentacidades.digital/consultas/equipamentos/2443012d-8efe-41c1-a8da-961d8af464ec/",
+          "nota": "O cadastro informa o CEP 75650-128 e as coordenadas do equipamento."
+        },
+        {
+          "titulo": "IBGE · setor 0035",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 008/003 fica entre a Dom Pedro II e a Minas Gerais."
+        },
+        {
+          "titulo": "Lei nº 1.503/1997, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/74a8dcc4e3b63f4ad760e942e2ec4fc8.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2294",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "Usa a Major Limírio como limite da Rua do Bom Retiro junto ao cemitério."
+        },
+        {
+          "titulo": "Lei nº 2.244/2006, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab7d8db7f5ff2e761b86d121c1e4827e.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1575",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "Identifica a lateral da Praça Monte Castelo voltada para a Major Limírio."
+        },
+        {
+          "titulo": "Lei nº 2.810/2011, art. 1º",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.810-Da-nome-a-Escola-de-Corte-e-Costura.docx.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1075",
+          "pagina": 1,
+          "nota": "Nomeia a escola na esquina com a Barão do Rio Branco. A transcrição municipal não exibe assinatura."
+        }
+      ]
+    },
+    {
+      "via": "Rua Alagoas",
+      "bairro": "Centro",
+      "cep": "75650-136",
+      "nota_trecho": "A lista municipal e os Correios registram o CEP 75650-136 no Centro. Entre a Rio de Janeiro e a Paraíba, o IBGE registra Centro de um lado da Alagoas e Jardim JK do outro. Falta confirmar a divisão postal por lado ou numeração. O bairro do censo, sozinho, não determina o CEP.",
+      "fontes": [
+        {
+          "titulo": "IBGE · setor 0017",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 003/003 fica em frente às faces 002/002 e 008/002, junto à Rua 1."
+        },
+        {
+          "titulo": "CNEFE de Morrinhos · 2022 (ZIP)",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Os registros da face 003/003 indicam Centro. Os das duas faces opostas indicam Jardim JK. Todos usam o antigo CEP geral."
+        },
+        {
+          "titulo": "Lei nº 1.502/1997, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/65420efe0287990042e09c3158070776.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2293",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "Cita a Rua Alagoas como acesso ao JK ao nomear a Rua Paulo de Souza."
+        },
+        {
+          "titulo": "Lei nº 1.824/2001, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7f9d0468f4a5c8d37e0e7595ed166d56.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1961",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "Cita a Alagoas como limite da antiga Rua 06 do JK."
+        }
+      ]
+    },
+    {
+      "via": "Rua Alagoas",
+      "bairro": "JK",
+      "cep": "75650-414",
+      "nota_trecho": "A lista municipal e os Correios registram o CEP 75650-414 no JK. Entre a Rio de Janeiro e a Paraíba, o IBGE registra Centro de um lado da Alagoas e Jardim JK do outro. Falta confirmar a divisão postal por lado ou numeração. O bairro do censo, sozinho, não determina o CEP.",
+      "fontes": [
+        {
+          "titulo": "IBGE · setor 0017",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 003/003 fica em frente às faces 002/002 e 008/002, junto à Rua 1."
+        },
+        {
+          "titulo": "CNEFE de Morrinhos · 2022 (ZIP)",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Os registros da face 003/003 indicam Centro. Os das duas faces opostas indicam Jardim JK. Todos usam o antigo CEP geral."
+        },
+        {
+          "titulo": "Lei nº 1.502/1997, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/65420efe0287990042e09c3158070776.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2293",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "Cita a Rua Alagoas como acesso ao JK ao nomear a Rua Paulo de Souza."
+        },
+        {
+          "titulo": "Lei nº 1.824/2001, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7f9d0468f4a5c8d37e0e7595ed166d56.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1961",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "Cita a Alagoas como limite da antiga Rua 06 do JK."
         }
       ]
     },

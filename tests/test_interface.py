@@ -103,6 +103,19 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_major_limirio_e_alagoas_preservam_bairro_e_cep(self):
+        for cep, bairro, texto in [('75650-128', 'Centro', '22 faces'),
+                                    ('75650-136', 'Centro', 'divisão postal'),
+                                    ('75650-414', 'JK', 'divisão postal')]:
+            with self.subTest(cep=cep):
+                ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+                self.assertEqual((ficha['bairro'], ficha['cep_publicado']), (bairro, cep))
+                self.assertIn(texto, ficha['nota_trecho'])
+                self.assertFalse(ficha['historico_nomes'])
+                self.assertTrue(any(f.get('pdf_prefeitura_assinado') for f in ficha['fontes_de_trecho']))
+        morro, = self.ler_json('/api/consulta', q='75650-558')['resultados']
+        self.assertNotIn('divisão postal', morro.get('nota_trecho', ''))
+
     def test_sao_paulo_separa_indicio_historico_de_endereco_postal(self):
         antiga = self.ler_json('/api/consulta', q='Rua de Sao Paulo')
         self.assertEqual(antiga['total'], 0)

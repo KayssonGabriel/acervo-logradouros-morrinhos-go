@@ -11,16 +11,16 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 9 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 12 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 15 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 290 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 633 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 289 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 631 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
-| Centro | 44 | 10 | 24 | 8 | 2 |
+| Centro | 44 | 10 | 26 | 6 | 2 |
 | Setor Oeste | 12 | 0 | 6 | 6 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
@@ -145,12 +145,12 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-120 | Rua Dom Pedro II | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) |
 | 75650-122 | Avenida Senador Hermenegildo de Morais | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#senador-hermenegildo-centro-oeste) |
 | 75650-124 | Avenida G | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-rotary-estadio) |
-| 75650-128 | Rua Major Limírio | Triagem inicial | — | — |
+| 75650-128 | Rua Major Limírio | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#major-limirio) |
 | 75650-129 | Praça do Mercado Municipal | Nome em fonte | Praça Monte Castelo | — |
 | 75650-130 | Rua Minas Gerais | Nome em fonte | Rua Ganganelli | [1](pesquisa-cartografica/trechos-em-pesquisa.html#nucleo-1896) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) |
 | 75650-132 | Rua São Paulo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-paulo-jk) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-paulo-liberdade) |
 | 75650-134 | Praça do Coreto | Nome em fonte | Praça Coronel Hermenegildo Lopes de Moraes | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-scussolino) |
-| 75650-136 | Rua Alagoas | Triagem inicial | — | — |
+| 75650-136 | Rua Alagoas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alagoas-centro-jk) |
 | 75650-138 | Rua Paraíba | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#matriz-entorno) |
 | 75650-142 | Rua Doutor Pedro Nunes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
 | 75650-144 | Praça Doutor Raul Nunes | Nome em fonte | Praça da Fonte Luminosa | — |
@@ -559,7 +559,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75650-412 | Rua 1 | Triagem inicial | — | — |
-| 75650-414 | Rua Alagoas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ponte-joao-goncalves) |
+| 75650-414 | Rua Alagoas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alagoas-centro-jk) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ponte-joao-goncalves) |
 | 75650-418 | Rua 3A | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jk-ruas-3-3a-6) |
 | 75650-422 | Rua do Boiadeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-do-boiadeiro) |
 
