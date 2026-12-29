@@ -1,6 +1,160 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Avenida Coronel Pedro Nunes",
+      "bairro": "Centro",
+      "cep": "75650-072",
+      "nota_trecho": "A antiga Rua das Flores ficava no caminho do Largo da Matriz para a atual Rua Goiás. A bifurcação com a Barão do Rio Branco aparece em fotografia de 1926. Faltam o ato de mudança e os extremos da rua antiga. O nome histórico fica restrito à ficha do Centro.",
+      "fontes": [
+        {
+          "titulo": "Academia Morrinhense de Letras, 2019",
+          "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2019-dOqy81bOPwu8eK9V.pdf",
+          "pagina": 69,
+          "nota": "O relato identifica a Rua das Flores com a Coronel Pedro Nunes. O caminho prosseguia pela atual Goiás."
+        },
+        {
+          "titulo": "Meira, figura 7",
+          "url": "https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf",
+          "pagina": 103,
+          "nota": "A legenda situa a bifurcação das ruas Goiás e Barão do Rio Branco na avenida. A data é da fotografia."
+        },
+        {
+          "id": "lei-4239-2025",
+          "titulo": "Lei nº 4.239/2025, art. 1º",
+          "arquivo": "fontes/leis/apoio/lei-4239-2025.pdf",
+          "sha256": "be6f3024d290950ddc59416cf4249897fa287c08d84394c35654b1e52123385a",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3077",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c75fff2955e3960497aefa50b9ae7e2c.pdf",
+          "referencia": "2025-10-10",
+          "pagina": 1,
+          "nota": "A avenida e a Piauí estão entre os limites da Praça Padre Primo Scussolino. A lei dá nome ao parque infantil.",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0002",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 008 tem frentes na Goiás e na Coronel Pedro Nunes."
+        }
+      ]
+    },
+    {
+      "via": "Rua Barão do Rio Branco",
+      "bairro": "Centro",
+      "cep": "75650-114",
+      "nota_trecho": "A esquina da antiga Rua do Comércio com a Piauí corresponde à esquina da Barão do Rio Branco com a Piauí descrita na Lei nº 1.230/1993. O jornal O Liberal já usava Barão do Rio Branco em 1949. A data da mudança e os extremos da rua antiga ainda são desconhecidos.",
+      "fontes": [
+        {
+          "titulo": "Santos, estudo da Rua Barão do Rio Branco",
+          "url": "https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content#page=59",
+          "pagina": 59,
+          "nota": "A página 30 associa os nomes. Na página 59, o relato de Barbosa situa a antiga esquina com a Piauí."
+        },
+        {
+          "id": "lei-1230-1993",
+          "titulo": "Lei nº 1.230/1993, art. 1º",
+          "arquivo": "fontes/leis/apoio/lei-1230-1993.pdf",
+          "sha256": "cbe28929c200ec3643cafa76386e6fb46330d81ed67a793463c01b3f7144299f",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2648",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1230-de-28-de-dezembro-de-1993.pdf",
+          "referencia": "1993-12-28",
+          "pagina": 1,
+          "nota": "A Prefeitura situa o imóvel na esquina da Barão do Rio Branco com a Piauí. Texto municipal sem assinatura visível."
+        },
+        {
+          "titulo": "Meira, figura 26 e nota 81",
+          "url": "https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf",
+          "pagina": 216,
+          "nota": "Fotografia entre Senador Hermenegildo e Major Limírio. A nota transcreve notícias de 1949 e 1950 sobre o calçamento."
+        },
+        {
+          "id": "lei-2810-2011",
+          "titulo": "Lei nº 2.810/2011, art. 1º",
+          "arquivo": "fontes/leis/apoio/lei-2810-2011.pdf",
+          "sha256": "e78b2b387744a5c842bf340eb3e883d5b7a51db5ec7b1f83a6ad2f2240c5a857",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1075",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.810-Da-nome-a-Escola-de-Corte-e-Costura.docx.pdf",
+          "referencia": "2011-08-19",
+          "pagina": 1,
+          "nota": "A lei dá nome à escola de corte e costura na esquina da Barão com a Major Limírio. Texto municipal sem assinatura visível."
+        },
+        {
+          "titulo": "Amorim, fotografia de 1924",
+          "url": "https://files.cercomp.ufg.br/weby/up/113/o/AMORIM__Eron_Meneses_de._1998.pdf",
+          "pagina": 172,
+          "nota": "A legenda posterior identifica a Barão do Rio Branco."
+        },
+        {
+          "titulo": "Academia Morrinhense de Letras, 2019",
+          "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2019-dOqy81bOPwu8eK9V.pdf",
+          "pagina": 107,
+          "nota": "Relato sobre o comércio local que associa os dois nomes."
+        },
+        {
+          "titulo": "Academia Morrinhense de Letras, 2016",
+          "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2016-Y4LVxB4jWkTzaPwK.pdf",
+          "pagina": 106,
+          "nota": "Retoma a descrição de Bruno José Vieira sobre o limite urbano em 1900, também citada por Fonseca."
+        },
+        {
+          "titulo": "Academia Morrinhense de Letras, 2022",
+          "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2022-YlevqBMr2RFPqaVL.pdf",
+          "pagina": 96,
+          "nota": "Retoma a descrição de Bruno José Vieira sobre o limite urbano em 1900, também citada por Fonseca."
+        },
+        {
+          "titulo": "IBGE, setor 0035",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf",
+          "pagina": 1,
+          "nota": "Da Piauí até a Major Limírio, o eixo cruza a Pará e a Senador Hermenegildo."
+        }
+      ]
+    },
+    {
+      "via": "Rua Minas Gerais",
+      "bairro": "Centro",
+      "cep": "75650-130",
+      "nota_trecho": "A escola citada por Fonseca permite associar a Rua Ganganelli à atual Minas Gerais. A quadra da escola, os limites antigos e o ato de mudança seguem em aberto. A Lei nº 2.907/2012 localiza a Minas Gerais junto ao prolongamento da Porto Alegre, sem situar a antiga escola.",
+      "fontes": [
+        {
+          "titulo": "Fonseca, nota 69",
+          "url": "https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf",
+          "pagina": 161,
+          "nota": "A nota da página 80 remete a um ofício de 23 de outubro de 1889. A data é do ofício."
+        },
+        {
+          "titulo": "Academia Morrinhense de Letras, 2019",
+          "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2019-dOqy81bOPwu8eK9V.pdf",
+          "pagina": 186,
+          "nota": "O texto relata a doação para a escola sem indicar a quadra."
+        },
+        {
+          "id": "lei-2907-2012",
+          "titulo": "Lei nº 2.907/2012, art. 1º, II, e 2º",
+          "arquivo": "fontes/leis/apoio/lei-2907-2012.pdf",
+          "sha256": "1ebf29d81e6ea9f3b9e855fdf9f57acc8fe960c60981c523c23ed268e00a13f5",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=963",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/90cc1b9cb3b3ae260623bbf9e87edc50.pdf",
+          "referencia": "2012-10-17",
+          "pagina": 1,
+          "nota": "A gleba no JK confronta com a Minas Gerais no prolongamento da Porto Alegre. O ato não delimita a antiga Ganganelli.",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0036",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000036/A3_521380605000036_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Minas Gerais cruza a Rua Doutor Pedro Nunes, distinta da Avenida Coronel Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, setor 0017",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf",
+          "pagina": 1,
+          "nota": "Após a Rio de Janeiro, a face 010 da quadra 001 fecha a Minas Gerais antes da Porto Alegre."
+        }
+      ]
+    },
+    {
       "via": "Rua Major Evaristo Frauzino",
       "bairro": "Centro",
       "cep": "75650-076",

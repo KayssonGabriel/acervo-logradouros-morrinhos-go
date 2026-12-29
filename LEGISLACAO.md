@@ -8,6 +8,17 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Referências do núcleo de 1896
+
+Os quatro atos ajudam a localizar vias atuais. A [pesquisa das ruas das Flores, do Comércio e Ganganelli](HISTORICO-CENTRO.md#limites-históricos-de-três-ruas-do-centro) mantém em aberto os atos de mudança de nome.
+
+| Lei e ficha da Prefeitura | Exemplar municipal | Referência territorial |
+|---|---|---|
+| [Lei nº 1.230/1993](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2648) | [Transcrição, art. 1º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1230-de-28-de-dezembro-de-1993.pdf) | A Prefeitura situa o imóvel na esquina da Barão do Rio Branco com a Piauí. |
+| [Lei nº 2.810/2011](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1075) | [Transcrição, art. 1º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.810-Da-nome-a-Escola-de-Corte-e-Costura.docx.pdf) | A lei dá nome à escola de corte e costura na esquina da Barão com a Major Limírio. |
+| [Lei nº 2.907/2012](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=963) | [PDF assinado, art. 1º, II, e 2º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/90cc1b9cb3b3ae260623bbf9e87edc50.pdf) | A gleba no JK confronta com a Minas Gerais no prolongamento da Porto Alegre. O ato não delimita a antiga Ganganelli. |
+| [Lei nº 4.239/2025](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3077) | [PDF assinado, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c75fff2955e3960497aefa50b9ae7e2c.pdf) | A avenida e a Piauí estão entre os limites da Praça Padre Primo Scussolino. A lei dá nome ao parque infantil. |
+
 ## Referências territoriais das ruas São Miguel, Belo Horizonte e Uberlândia
 
 Os atos abaixo descrevem confrontações ou endereços. As fichas preservam a mudança original de cada rua. [Comparação das faces por época](HISTORICO-CENTRO.md#três-mudanças-de-nome)

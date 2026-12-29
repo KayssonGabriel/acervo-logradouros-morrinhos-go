@@ -66,7 +66,7 @@ Cada registro conserva o ID do trecho ou identifica a época e localidade da obs
 | Rua do Açude | A confirmar |
 | Rua do Dr. Antero | A confirmar |
 | Rua Boa Vista | A confirmar |
-| Rua Ganganelli | Rua Minas Gerais, no local da antiga escola descrita por Fonseca. [Página 80](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=80) |
+| Rua Ganganelli | Rua Minas Gerais, pela menção à escola. A quadra ainda é desconhecida. [Limites das três vias do Centro e atos de apoio](HISTORICO-CENTRO.md#limites-históricos-de-três-ruas-do-centro) · [Página 80](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=80) |
 | Rua das Flores | Avenida Coronel Pedro Nunes, no local do sobrado citado por Fonseca. [Página 94](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=94) |
 | Rua da Matriz | A confirmar |
 | Rua de São Paulo | A confirmar |

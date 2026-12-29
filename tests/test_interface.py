@@ -47,6 +47,30 @@ class TestInterface(unittest.TestCase):
         self.assertNotIn('evidencia_conferencia', trecho)
         self.assertNotIn('arquivo', trecho['observacoes_postais'][0])
 
+    def test_nomes_de_1896_separam_localizacao_e_mudanca_por_lei(self):
+        for nome, cep, pagina, atos in [
+            ('Rua das Flores', '75650-072', 94, {3077: True}),
+            ('Rua do Comércio', '75650-114', 42, {2648: False, 1075: False}),
+            ('Rua Ganganelli', '75650-130', 80, {963: True}),
+        ]:
+            with self.subTest(nome=nome):
+                ficha, = self.ler_json('/api/consulta', q=nome)['resultados']
+                self.assertEqual((ficha['bairro'], ficha['cep_publicado']), ('Centro', cep))
+                self.assertEqual(ficha['situacao_historico'], 'historico_a_confirmar')
+                self.assertFalse(ficha['historico_nomes'])
+                uso, = ficha['nomes_historicos']
+                self.assertEqual((uso['ano'], uso['pagina'], uso['pagina_correspondencia']), (1896, 50, pagina))
+                fontes = ficha['fontes_de_trecho']
+                self.assertEqual({int(f['ficha_prefeitura'].split('=')[-1]): bool(f.get('pdf_prefeitura_assinado'))
+                                  for f in fontes if 'ficha_prefeitura' in f}, atos)
+                self.assertTrue(all('arquivo' not in f for f in fontes))
+                por_cep, = self.ler_json('/api/consulta', q=cep)['resultados']
+                self.assertEqual(por_cep['fontes_de_trecho'], fontes)
+        for cep in ('75656-172', '75650-306', '75650-382', '75650-229'):
+            for outra in self.ler_json('/api/consulta', q=cep)['resultados']:
+                self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
+                                 {n['nome'] for n in outra['nomes_historicos']})
+
     def test_pesquisa_das_ruas_5_e_10_respeita_o_bairro_e_o_alcance_da_lei(self):
         for nome, cep, quantidade in [('Rua 5', '75650-112', 2), ('Rua 10', '75650-148', 3)]:
             for termo in (cep, nome + ', Centro'):

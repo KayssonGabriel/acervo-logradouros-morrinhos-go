@@ -17,7 +17,7 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 
 ### Ordem de trabalho
 
-1. **Centro.** Após a [revisão de São Miguel, Belo Horizonte e Uberlândia](HISTORICO-CENTRO.md#três-mudanças-de-nome), procurar os atos de Rua das Flores, Rua do Comércio e Rua Ganganelli. Retomar os limites antigos quando surgirem plantas da época. Depois, seguir a [fila do bairro](HISTORICO-CENTRO.md#ordem-de-retomada).
+1. **Centro.** Após a [revisão de Flores, Comércio e Ganganelli](HISTORICO-CENTRO.md#limites-históricos-de-três-ruas-do-centro), procurar os atos e referências territoriais das ruas do Açude, da Matriz e Direita. Seguir a [fila do bairro](HISTORICO-CENTRO.md#ordem-de-retomada).
 2. **Setor Oeste, Setor Aeroporto, Vila Bela e Vila Nunes.** Priorizar vias numeradas e acompanhar os cruzamentos nos dois lados das divisas.
 3. **Vila Santos Dumont, Vila Santos Dumont II, São Francisco de Assis e Jardim América.** Comparar etapas de loteamento e prolongamentos. Prosseguir pelos demais grupos do inventário, começando pelos que já têm pistas documentais.
 

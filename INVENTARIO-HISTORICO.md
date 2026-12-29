@@ -118,7 +118,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75650-072 | Avenida Coronel Pedro Nunes | Nome em fonte | Rua das Flores | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-estudante) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
+| 75650-072 | Avenida Coronel Pedro Nunes | Nome em fonte | Rua das Flores | [1](pesquisa-cartografica/trechos-em-pesquisa.html#nucleo-1896) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-estudante) [3](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) [4](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
 | 75650-074 | Rua Amazonas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-amazonas) |
 | 75650-076 | Rua Major Evaristo Frauzino | Lei da via | lei-95-1973 · Rua São Miguel | [1](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) |
 | 75650-078 | Rua 7 de Setembro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sete-de-setembro-ramais) |
@@ -139,7 +139,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-108 | Rua Tiradentes | Triagem inicial | — | — |
 | 75650-110 | Rua Piauí | Triagem inicial | — | — |
 | 75650-112 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-5) |
-| 75650-114 | Rua Barão do Rio Branco | Nome em fonte | Rua do Comércio | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barao-rio-branco) |
+| 75650-114 | Rua Barão do Rio Branco | Nome em fonte | Rua do Comércio | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barao-rio-branco) [2](pesquisa-cartografica/trechos-em-pesquisa.html#nucleo-1896) |
 | 75650-116 | Rua Pará | Triagem inicial | — | — |
 | 75650-118 | Rua Manoel de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
 | 75650-120 | Rua Dom Pedro II | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) |
@@ -147,7 +147,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-124 | Avenida G | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-rotary-estadio) |
 | 75650-128 | Rua Major Limírio | Triagem inicial | — | — |
 | 75650-129 | Praça do Mercado Municipal | Nome em fonte | Praça Monte Castelo | — |
-| 75650-130 | Rua Minas Gerais | Nome em fonte | Rua Ganganelli | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) |
+| 75650-130 | Rua Minas Gerais | Nome em fonte | Rua Ganganelli | [1](pesquisa-cartografica/trechos-em-pesquisa.html#nucleo-1896) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) |
 | 75650-132 | Rua São Paulo | Triagem inicial | — | — |
 | 75650-134 | Praça do Coreto | Nome em fonte | Praça Coronel Hermenegildo Lopes de Moraes | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-scussolino) |
 | 75650-136 | Rua Alagoas | Triagem inicial | — | — |
