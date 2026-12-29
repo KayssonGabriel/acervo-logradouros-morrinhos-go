@@ -11,16 +11,16 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 10 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 20 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 21 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 289 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 625 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 624 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
-| Centro | 44 | 11 | 29 | 2 | 2 |
+| Centro | 44 | 11 | 30 | 1 | 2 |
 | Setor Oeste | 12 | 0 | 6 | 6 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
@@ -136,7 +136,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-102 | Passagem de Pedestre | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
 | 75650-104 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-2-centro) |
 | 75650-106 | Rua 4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-4-centro) |
-| 75650-108 | Rua Tiradentes | Triagem inicial | — | — |
+| 75650-108 | Rua Tiradentes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#tiradentes-centro) |
 | 75650-110 | Rua Piauí | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#acude-juncao) |
 | 75650-112 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-5) |
 | 75650-114 | Rua Barão do Rio Branco | Nome em fonte | Rua do Comércio | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barao-rio-branco) [2](pesquisa-cartografica/trechos-em-pesquisa.html#nucleo-1896) |

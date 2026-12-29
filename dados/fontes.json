@@ -1,6 +1,56 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Tiradentes",
+      "bairro": "Centro",
+      "cep": "75650-108",
+      "nota_trecho": "A Rua Tiradentes percorre três quadras entre a Avenida Doutor Gumercindo Otero e a Rua Maestro Vicente José Vieira. No caminho, cruza a Rua Major Evaristo Frauzino e a Rua 7 de Setembro. A planta de 2000 reproduzida pela UFG já mostra esse nome e percurso. Não foi localizado nome anterior. Os 123 m do edital de 2017 correspondem apenas à quadra entre a 7 de Setembro e a Maestro. A lista postal informa o CEP da rua no Centro sem indicar faixas de numeração.",
+      "fontes": [
+        {
+          "titulo": "IBGE, mapa do setor 0002 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf",
+          "pagina": 1,
+          "nota": "As seis faces das três quadras ficam entre as ruas Castro Alves e Piauí."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Mostra a Tiradentes no Setor Central, com os dois cruzamentos e o término junto à área de equipamentos públicos."
+        },
+        {
+          "titulo": "UFG, Centro tradicional de Morrinhos, figura 23",
+          "url": "https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf",
+          "pagina": 137,
+          "nota": "O mapa de 2002 usa a planta urbana de 2000 da Secretaria de Planejamento e mostra a Tiradentes entre Castro Alves e Piauí."
+        },
+        {
+          "id": "lei-1894-2002-prefeitura",
+          "titulo": "Lei nº 1.894/2002, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/395d2e16163e51bc96f5132c4f5ef53f.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1852",
+          "pdf_prefeitura_assinado": true,
+          "sha256": "f0ed5e7df7404b61a72aa76cc080045602bf04696fac88ddc75f7c6bce1a7b1b",
+          "arquivo": "fontes/leis/apoio/lei-1894-2002-prefeitura.pdf",
+          "referencia": "2002-03-21",
+          "pagina": 1,
+          "nota": "O art. 1º já usa Rua Tiradentes como endereço da associação declarada de utilidade pública. A lei não dá nome à rua."
+        },
+        {
+          "titulo": "Prefeitura, Concorrência Pública nº 02/2017",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Concorrencia-02-17-Segunda-Retificacao-do-Edital.pdf",
+          "pagina": 29,
+          "nota": "A planilha delimita 123 m de intervenção entre a Maestro Vicente José Vieira e a 7 de Setembro."
+        },
+        {
+          "titulo": "Prefeitura, Pregão Presencial nº 41/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/41-2021-pregao-Servicos-Eletricos-de-substituicao-de-Luminarias.pdf",
+          "pagina": 14,
+          "nota": "O item 5 da tabela do Anexo I lista a Rua Tiradentes no Centro."
+        }
+      ]
+    },
+    {
       "via": "Rua 4",
       "bairro": "Centro",
       "cep": "75650-106",

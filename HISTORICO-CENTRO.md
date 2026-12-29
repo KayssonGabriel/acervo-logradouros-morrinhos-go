@@ -487,7 +487,33 @@ Cruzamento das [faces de quadra](<https://geoftp.ibge.gov.br/recortes_para_fins_
 
 Não foi localizado ato atribuindo outro nome ao L do Centro nas íntegras municipais examinadas e no índice da Câmara. As grafias por extenso e em algarismo coexistem no mesmo mapa. O histórico da ficha permanece a confirmar. [Abrir no mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html#rua-4-centro).
 
+## Rua Tiradentes do Centro
+
+**A Rua Tiradentes liga a Avenida Doutor Gumercindo Otero à Rua Maestro Vicente José Vieira.** Percorre três quadras entre as ruas Castro Alves e Piauí. Partindo da avenida, cruza primeiro a Rua Major Evaristo Frauzino e depois a Rua 7 de Setembro. A pesquisa não localizou um nome anterior nem o ato que deu nome à via.
+
+![Traçado da Tiradentes entre Gumercindo Otero e Maestro Vicente José Vieira. As duas primeiras quadras estão em verde e a quadra citada na licitação de 2017 em azul.](pesquisa-cartografica/tiradentes-centro.svg)
+
+### O que os mapas e as obras delimitam
+
+A [figura 23 da dissertação de Cláudia Márcia Romano Bernardes Silva, UFG, 2002, p. 137 do PDF](https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf#page=137) já mostra a Tiradentes com as duas transversais. A autora identifica como fonte a planta urbana de 2000 da Secretaria de Planejamento, na escala 1:5.000. O percurso aparece também no [mapa do IBGE de 2010, setor 0002, formato A3](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip), no [mesmo setor em 2022](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf) e na [planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf).
+
+| Trecho, a partir da avenida | Quadra/face do setor 0002P · 2022 | Registros do CNEFE por face |
+|---|---|---|
+| Gumercindo Otero até Major Evaristo Frauzino | 001/003 e 016/001 | 8 + 3 |
+| Major Evaristo Frauzino até 7 de Setembro | 002/003 e 013/001 | 7 + 6 |
+| 7 de Setembro até Maestro Vicente José Vieira | 003/003 e 012/001 | 5 + 6 |
+
+A [segunda retificação da Concorrência Pública nº 02/2017, p. 29](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Concorrencia-02-17-Segunda-Retificacao-do-Edital.pdf#page=29) especifica **123 m** para a intervenção entre a Maestro e a 7 de Setembro. A medida se aplica apenas à última linha da tabela. O [Pregão nº 41/2021, Anexo I, p. 14, item 5](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/41-2021-pregao-Servicos-Eletricos-de-substituicao-de-Luminarias.pdf#page=14) situa a rua no Centro.
+
+### Nome e CEP
+
+- **Nome documentado.** A [Lei nº 1.894/2002, art. 1º, exemplar assinado da Prefeitura](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/395d2e16163e51bc96f5132c4f5ef53f.pdf) usa Rua Tiradentes ao indicar a sede de uma associação. A lei trata de utilidade pública. As plantas de valores das Leis nº [2.212/2005](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf#page=3) e [3.011/2013](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=3) registram a rua no grupo 001 do Centro, no Anexo II, p. 3. A consulta ao índice da Prefeitura, às íntegras disponíveis e aos artigos da Câmara não identificou renomeação.
+- **Conferência por quadra.** O [CNEFE de 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) tem 36 registros de Rua Tiradentes no Centro, no setor 0002. O cruzamento das [faces de quadra](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) com o [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) por setor, quadra e face identifica 35 endereços distintos nas seis faces. Todos ainda trazem o CEP geral 75650-000. As contagens são de censos diferentes e não delimitam a cobertura postal atual.
+- **CEP 75650-108.** A [lista por bairro, p. 2](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=2), a [alfabética, p. 20](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=20) e a [consulta arquivada dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L934) concordam em rua, bairro e CEP. As edições de novembro de 2024 e janeiro de 2025 já traziam o mesmo registro. As listas não indicam faixas de numeração. Mantida a ficha única do Centro, sem criar um trecho postal separado para a obra.
+
+[Abrir o mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html#tiradentes-centro) · [Consultar o histórico da fonte legislativa](LEGISLACAO.md#rua-tiradentes-do-centro).
+
 ## Ordem de retomada
 
 1. **Núcleo de 1896.** Retomar os oito nomes sem vínculo quando surgirem plantas, atos ou confrontações. Priorizar a esquina do antigo Externato Santa Cecília e os lançamentos fiscais da Rua de São Paulo.
-2. **Demais registros.** No Centro, restam duas fichas em triagem inicial. Conferir as ruas Tiradentes e Pará, nessa ordem. Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.
+2. **Demais registros.** No Centro, resta uma ficha em triagem inicial. Conferir a Rua Pará (75650-116). Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.

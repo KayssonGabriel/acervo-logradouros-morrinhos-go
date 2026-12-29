@@ -8,6 +8,12 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Rua Tiradentes do Centro
+
+A [Lei nº 1.894, de 21/03/2002, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/395d2e16163e51bc96f5132c4f5ef53f.pdf) cita a [Rua Tiradentes](HISTORICO-CENTRO.md#rua-tiradentes-do-centro) como endereço da Associação Morrinhense de Orquidófilos. O ato declara a entidade de utilidade pública. A menção comprova o uso do nome nessa data e não constitui uma mudança de denominação. O art. 2º estabelece vigência na publicação. A certidão da p. 1 registra afixação no placar do Município em 21/03/2002.
+
+A [ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1852) oferece o [PDF assinado](fontes/leis/apoio/lei-1894-2002-prefeitura.pdf), idêntico ao [anexo da Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/734/Lei-n-1894-2002). A [transcrição municipal](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.894-02-Utilidade-Pblica-Orquidfolos.pdf) também traz o endereço. As Leis nº [2.212/2005](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf#page=3) e [3.011/2013](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=3) identificam a rua no Centro para fins fiscais.
+
 ## Rua 2 e Rua 4 junto à Sergipe
 
 Na [Rua 4 do Centro](HISTORICO-CENTRO.md#rua-4-do-centro), as duas grafias se encontram na curva entre a Goiás e a Sergipe. A previsão de prolongamento em 2011 e a denominação de 2021 não comprovam mudança de nome nesse percurso.
