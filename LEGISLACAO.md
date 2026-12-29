@@ -8,6 +8,12 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Rua 2 e Rua 4 junto à Sergipe
+
+A [Lei nº 2.796, de 12/07/2011, arts. 1º, II, e 2º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1391/Lei-n-2796-2011), prevê usar a área junto à Sergipe para prolongar a Rua 4 da Vila Santa Rosa e dar acesso ao Jardim Romano. O [exemplar assinado da Câmara](fontes/leis/apoio/lei-2796-2011-camara.pdf) contém certidão de afixação em 14/07/2011. O art. 3º fixa a vigência na publicação. A [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1061) disponibiliza uma [transcrição](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.796-autoriza-permuta-imveis-Jos-Dionisio-de-melo.docx.pdf). [Ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/1390/lei-2796-2011).
+
+A [Lei nº 3.642/2021, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/59f45398dd457ae3514417ea33ed2ed7.pdf), delimita o trecho da Rua Quatro denominado José Dionízio de Melo pelas ruas Manuel de Freitas e Sergipe. A [Lei nº 3.011/2013, Anexo II, grupo 024](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=7), cita a Rua 2 no Jardim Venezuela para fins fiscais. Nenhum desses atos atribui nome à [Rua 2 do Centro](HISTORICO-CENTRO.md#rua-2-do-centro).
+
 ## Avenida Couto de Magalhães no Centro
 
 O Anexo II das leis de valores imobiliários de [2005](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf#page=3) e [2013](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=3) traz “Rua Couto Magalhães” na página 3. Os exemplares municipais consultados são transcrições. A forma fiscal aparece na busca como variante, sem atribuir uma renomeação à avenida.

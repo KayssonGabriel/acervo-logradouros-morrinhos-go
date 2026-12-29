@@ -1,6 +1,23 @@
 {
   "fontes": [
     {
+      "id": "lei-2796-2011-camara",
+      "titulo": "Lei nº 2.796/2011, art. 2º",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1391/Lei-n-2796-2011",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1390/lei-2796-2011",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1061",
+      "pdf_camara_assinado": true,
+      "sha256": "4c5e498b373d54a903534a760ef017db216d43f734f8b380467bec94fcda1edd",
+      "arquivo": "lei-2796-2011-camara.pdf",
+      "publicacao": "2011-07-14",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)"
+    },
+    {
       "id": "lei-4350-2026",
       "titulo": "Lei nº 4.350/2026, art. 2º",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/30457f04ca665f9e260416e38e5df312.pdf",
@@ -567,7 +584,7 @@
       "id": "pvg-3011-2013", "arquivo": "pvg3011.pdf",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf",
       "titulo": "Lei nº 3.011/2013, Planta de Valores Imobiliários", "publicacao": "2013",
-      "tipo": "cadastro fiscal municipal", "paginas": [3, 4],
+      "tipo": "cadastro fiscal municipal", "paginas": [3, 7],
       "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
       "sha256": "2ad384e97aeecae0b7feb15063e7b621e2c3d69a220d1163b8ea74decaffc50f"
     },

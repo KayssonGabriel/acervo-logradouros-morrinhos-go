@@ -11,16 +11,16 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 10 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 16 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 19 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 289 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 629 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 626 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
-| Centro | 44 | 11 | 27 | 4 | 2 |
+| Centro | 44 | 11 | 28 | 3 | 2 |
 | Setor Oeste | 12 | 0 | 6 | 6 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
@@ -62,7 +62,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Santa Terezinha I | 7 | 0 | 3 | 4 | 0 |
 | Jardim Santa Terezinha II | 8 | 0 | 2 | 6 | 0 |
 | Jardim Santa Terezinha III | 2 | 0 | 0 | 2 | 0 |
-| Jardim Venezuela | 5 | 1 | 2 | 2 | 0 |
+| Jardim Venezuela | 5 | 1 | 3 | 1 | 0 |
 | Jardim Vera Cruz | 26 | 0 | 10 | 16 | 0 |
 | Loteamento Vinícius Cândido | 7 | 0 | 1 | 6 | 0 |
 | Lugar Denominado Aldeia | 1 | 0 | 0 | 1 | 0 |
@@ -107,7 +107,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Vila Nova I | 14 | 0 | 0 | 14 | 0 |
 | Vila Nova II | 6 | 0 | 1 | 5 | 0 |
 | Vila Nova III | 7 | 0 | 6 | 1 | 0 |
-| Vila Santa Rosa | 4 | 0 | 2 | 2 | 0 |
+| Vila Santa Rosa | 4 | 0 | 3 | 1 | 0 |
 | Área Rural de Morrinhos | 1 | 0 | 0 | 0 | 1 |
 
 ## Fichas por bairro
@@ -134,7 +134,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-098 | Rua Castro Alves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-estudante) |
 | 75650-100 | Rua Sergipe | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sergipe) |
 | 75650-102 | Passagem de Pedestre | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
-| 75650-104 | Rua 2 | Triagem inicial | — | — |
+| 75650-104 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-2-centro) |
 | 75650-106 | Rua 4 | Triagem inicial | — | — |
 | 75650-108 | Rua Tiradentes | Triagem inicial | — | — |
 | 75650-110 | Rua Piauí | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#acude-juncao) |
@@ -833,7 +833,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75650-160 | Rua 5 | Triagem inicial | — | — |
 | 75650-161 | Avenida Dante Costa | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-dante-costa-e-antiga-avenida-beira-lago) |
-| 75650-162 | Rua 2 | Triagem inicial | — | — |
+| 75650-162 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-2-centro) |
 | 75650-166 | Rua Manoel de Freitas | Nome em fonte | Rua Manuel de Freitas / Rua M. de Freitas | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
 | 75650-168 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
 
@@ -1535,7 +1535,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75650-731 | Rua 5 | Triagem inicial | — | — |
 | 75650-732 | Avenida Perimetral | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-perimetral-bairros) |
-| 75650-733 | Rua 2 | Triagem inicial | — | — |
+| 75650-733 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-2-centro) |
 | 75650-734 | Rua Sergipe | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sergipe) |
 
 ### Área Rural de Morrinhos

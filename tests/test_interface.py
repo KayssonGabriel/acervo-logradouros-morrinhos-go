@@ -103,6 +103,25 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_rua_2_mantem_tres_trechos_sem_herdar_a_lei_da_rua_4(self):
+        ids = set()
+        for bairro, cep, limite in [('Centro', '75650-104', 'Rua Quatro e a Rua Sergipe'),
+                                    ('Vila Santa Rosa', '75650-733', 'Rua Sergipe e a Rua 5'),
+                                    ('Jardim Venezuela', '75650-162', 'depois da Rua 1')]:
+            ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+            ids.add(ficha['trecho_id'])
+            self.assertEqual((ficha['nome_postal_publicado'], ficha['bairro']), ('Rua 2', bairro))
+            self.assertIn(limite, ficha['nota_trecho'])
+            self.assertEqual(ficha['historico_nomes'], [])
+            for termo in ('Rua 2', 'Rua 02', 'Rua Dois'):
+                resultado, = self.ler_json('/api/consulta', q=termo, bairro=bairro)['resultados']
+                self.assertEqual(resultado['trecho_id'], ficha['trecho_id'])
+            if bairro == 'Centro':
+                fontes = ficha['fontes_de_trecho']
+                self.assertTrue(any(f.get('pdf_camara_assinado') for f in fontes))
+                self.assertTrue(any(f.get('pdf_prefeitura_assinado') for f in fontes))
+        self.assertEqual(len(ids), 3)
+
     def test_mato_grosso_no_centro_preserva_nome_e_distingue_limite_da_obra(self):
         ids = set()
         for termo in ('Rua Mato Grosso', 'R. Mato Grosso, Centro', '75650-092'):

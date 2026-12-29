@@ -17,7 +17,7 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 
 ### Ordem de trabalho
 
-1. **Centro.** Concluída a [primeira revisão dos 11 nomes de 1896](HISTORICO-CENTRO.md#rua-de-são-paulo-e-largo-da-liberdade), prosseguir pelas quatro fichas em triagem inicial no Centro. Após a [Rua Mato Grosso](HISTORICO-CENTRO.md#rua-mato-grosso), conferir a Rua 2 (75650-104). Seguir a [fila do bairro](HISTORICO-CENTRO.md#ordem-de-retomada).
+1. **Centro.** Concluída a [primeira revisão dos 11 nomes de 1896](HISTORICO-CENTRO.md#rua-de-são-paulo-e-largo-da-liberdade), prosseguir pelas três fichas em triagem inicial no Centro. Após a [Rua 2](HISTORICO-CENTRO.md#rua-2-do-centro), conferir a Rua 4 (75650-106), distinguindo a transversal da paralela à Rua 2 no mapa do IBGE. Seguir a [fila do bairro](HISTORICO-CENTRO.md#ordem-de-retomada).
 2. **Setor Oeste, Setor Aeroporto, Vila Bela e Vila Nunes.** Priorizar vias numeradas e acompanhar os cruzamentos nos dois lados das divisas.
 3. **Vila Santos Dumont, Vila Santos Dumont II, São Francisco de Assis e Jardim América.** Comparar etapas de loteamento e prolongamentos. Prosseguir pelos demais grupos do inventário, começando pelos que já têm pistas documentais.
 

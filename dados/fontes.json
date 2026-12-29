@@ -1,6 +1,105 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 2",
+      "bairro": "Centro",
+      "cep": "75650-104",
+      "nota_trecho": "No Centro, o IBGE identifica a Rua 2 entre a Rua Quatro e a Rua Sergipe, com dez registros em 2022. Do outro lado da Sergipe começa o trecho identificado na Vila Santa Rosa, com CEP próprio (75650-733). A lista postal não indica a numeração da divisa. Não foi localizado nome anterior para a Rua 2 do Centro.",
+      "fontes": [
+        {
+          "titulo": "IBGE, mapa do setor 0087 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000087/A3_521380605000087_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 025/003 e 026/001 da Rua 2 ligam a Rua Quatro à Rua Sergipe."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0060 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000060/A3_521380605000060_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 2 continua da Sergipe à Rua 5, muda de direção e passa pela Rua 1."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta indica a Rua 2 no Jardim Venezuela. Na parte do Centro, a identificação vem do mapa do IBGE."
+        },
+        {
+          "id": "lei-2796-2011-camara",
+          "titulo": "Lei nº 2.796/2011, art. 2º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1391/Lei-n-2796-2011",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1390/lei-2796-2011",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1061",
+          "pdf_camara_assinado": true,
+          "sha256": "4c5e498b373d54a903534a760ef017db216d43f734f8b380467bec94fcda1edd",
+          "arquivo": "fontes/leis/apoio/lei-2796-2011-camara.pdf",
+          "referencia": "2011-07-12",
+          "pagina": 1,
+          "nota": "A abertura prevista na Sergipe prolonga a Rua 4 da Vila Santa Rosa. A lei não identifica a Rua 2."
+        },
+        {
+          "titulo": "Lei nº 3.642/2021, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/59f45398dd457ae3514417ea33ed2ed7.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=111",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "O ato identifica a Rua Quatro entre a Manuel de Freitas e a Sergipe. A mudança para José Dionízio de Melo não se aplica à Rua 2."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2",
+      "bairro": "Vila Santa Rosa",
+      "cep": "75650-733",
+      "nota_trecho": "O IBGE registra 21 endereços na Vila Santa Rosa entre a Rua Sergipe e a Rua 5. Além da Sergipe, a Rua 2 aparece no Centro. Depois da curva na Rua 5, aparece no Jardim Venezuela. A lista postal não informa os limites por número.",
+      "fontes": [
+        {
+          "titulo": "IBGE, mapa do setor 0060 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000060/A3_521380605000060_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 2 continua da Sergipe à Rua 5, muda de direção e passa pela Rua 1."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0087 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000087/A3_521380605000087_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 025/003 e 026/001 da Rua 2 ligam a Rua Quatro à Rua Sergipe."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta indica a Rua 2 no Jardim Venezuela. Na parte do Centro, a identificação vem do mapa do IBGE."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2",
+      "bairro": "Jardim Venezuela",
+      "cep": "75650-162",
+      "nota_trecho": "A partir da Rua 5, o IBGE identifica 32 registros da Rua 2 no Jardim Venezuela, inclusive depois da Rua 1. A planta municipal indica a Rua 2 até a M. de Freitas. A lista postal não informa os limites por número.",
+      "fontes": [
+        {
+          "titulo": "IBGE, mapa do setor 0060 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000060/A3_521380605000060_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 2 continua da Sergipe à Rua 5, muda de direção e passa pela Rua 1."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta indica a Rua 2 no Jardim Venezuela. Na parte do Centro, a identificação vem do mapa do IBGE."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, Anexo II, grupo 024",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf",
+          "pagina": 7,
+          "nota": "A tabela fiscal já registra a Rua 2 no Jardim Venezuela em 2013."
+        }
+      ]
+    },
+    {
       "via": "Rua Mato Grosso",
       "bairro": "Centro",
       "cep": "75650-092",
