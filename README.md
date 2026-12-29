@@ -6,6 +6,8 @@ Pesquise ruas pelo nome antigo, pelo nome atual ou pelo CEP. Veja o bairro, o tr
 
 [Começar](#começar) · [Exemplos de busca](#exemplos-de-busca) · [Pendências de CEP](#pendências-de-cep) · [Cadastrar uma mudança](#cadastrar-uma-mudança-na-interface) · [Contribuir](#contribuir) · [Dados e fontes](#dados-e-fontes)
 
+[Planejamento por bairro](PLANO.md) · [Históricos a confirmar](INVENTARIO-HISTORICO.md) · [Pesquisa do Centro](HISTORICO-CENTRO.md)
+
 ## Começar
 
 **Você precisa de Python 3.10 ou superior.** Com Git instalado, rode os comandos abaixo no terminal. Você também pode baixar o projeto pelo botão **Code → Download ZIP**, extrair o arquivo e abrir o terminal na pasta extraída.

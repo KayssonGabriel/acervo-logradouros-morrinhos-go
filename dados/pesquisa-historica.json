@@ -1,6 +1,34 @@
 {
   "fontes": [
     {
+      "id": "edital-02-2017-monte-castelo",
+      "arquivo": "Tomada-de-Precos-no-02-17-Edital.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-02-17-Edital.pdf",
+      "titulo": "Tomada de Preços nº 02/2017 da Prefeitura de Morrinhos, anexo I, item 5.1",
+      "publicacao": "2017",
+      "tipo": "edital municipal de obra",
+      "paginas": [
+        16,
+        16
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "a9f584f535cefec95ebb747de7fa23e329e82e80865395f53321f8837e17b040"
+    },
+    {
+      "id": "pms-morrinhos-2022-2025",
+      "arquivo": "PLANO-MUNICIPAL-DE-SAUDE-MORRINHOS-2022-a-2025.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2024/04/PLANO-MUNICIPAL-DE-SAUDE-MORRINHOS-2022-a-2025.pdf",
+      "titulo": "Plano Municipal de Saúde de Morrinhos 2022 a 2025, julho de 2021",
+      "publicacao": "2021",
+      "tipo": "plano municipal",
+      "paginas": [
+        20,
+        20
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "99d767304cb5f153a850f117e769889ea324b633adfa384b13b32bd442529ec6"
+    },
+    {
       "id": "edital-09-2019-praca-jardim-goias",
       "arquivo": "09-19-Edital_Assinado-1-1.pdf",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/09-19-Edital_Assinado-1-1.pdf",
@@ -191,6 +219,70 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "monte-castelo-edital",
+      "nome": "Praça Monte Castelo",
+      "localidade": "Centro",
+      "fonte_id": "edital-02-2017-monte-castelo",
+      "pagina": 16,
+      "pagina_correspondencia": 16,
+      "ano": 2017,
+      "nome_correspondente": "Praça do Mercado Municipal",
+      "vinculo_postal": {
+        "nome": "Praça do Mercado Municipal",
+        "bairro": "Centro",
+        "cep": "75650-129"
+      },
+      "nota_vinculo": "O item 5.1 identifica a Praça Monte Castelo como Praça do Mercado, no Centro, junto ao antigo Mercado Municipal."
+    },
+    {
+      "id": "monte-castelo-plano",
+      "nome": "Praça Monte Castelo",
+      "localidade": "Centro",
+      "fonte_id": "pms-morrinhos-2022-2025",
+      "pagina": 20,
+      "pagina_correspondencia": 20,
+      "ano": 2021,
+      "nome_correspondente": "Praça do Mercado Municipal",
+      "vinculo_postal": {
+        "nome": "Praça do Mercado Municipal",
+        "bairro": "Centro",
+        "cep": "75650-129"
+      },
+      "nota_vinculo": "O plano usa Monte Castelo e Praça do Mercado para a área do antigo Mercado Municipal. A data indica o uso do nome, sem fixar a data da denominação."
+    },
+    {
+      "id": "coreto-plano",
+      "nome": "Praça Coronel Hermenegildo Lopes de Moraes",
+      "localidade": "Centro",
+      "fonte_id": "pms-morrinhos-2022-2025",
+      "pagina": 20,
+      "pagina_correspondencia": 20,
+      "ano": 2021,
+      "nome_correspondente": "Praça do Coreto",
+      "vinculo_postal": {
+        "nome": "Praça do Coreto",
+        "bairro": "Centro",
+        "cep": "75650-134"
+      },
+      "nota_vinculo": "A legenda da fotografia identifica a praça pelo nome completo e pelo nome popular Praça do Coreto. Não se confunde com a avenida do Centro."
+    },
+    {
+      "id": "fonte-luminosa-plano",
+      "nome": "Praça da Fonte Luminosa",
+      "localidade": "Centro",
+      "fonte_id": "pms-morrinhos-2022-2025",
+      "pagina": 20,
+      "pagina_correspondencia": 20,
+      "ano": 2021,
+      "nome_correspondente": "Praça Doutor Raul Nunes",
+      "vinculo_postal": {
+        "nome": "Praça Doutor Raul Nunes",
+        "bairro": "Centro",
+        "cep": "75650-144"
+      },
+      "nota_vinculo": "O plano também identifica a Praça Dr. Raul Nunes pelo nome popular Praça da Fonte Luminosa."
+    },
     {
       "id": "praca-setor-jardim-goias-edital-2019",
       "nome": "Praça do Setor Jardim Goiás",

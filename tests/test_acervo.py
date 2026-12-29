@@ -272,6 +272,21 @@ class TestAcervo(unittest.TestCase):
                 self.assertEqual((resultado['bairro'], resultado['cep_publicado']), ('Centro', cep))
                 self.assertTrue(any(registro['nome'] == nome for registro in resultado['nomes_historicos']))
 
+    def test_pracas_do_centro_preservam_fontes_e_nome_postal(self):
+        for termo, cep, nome, paginas in [
+            ('Monte Castelo', '75650-129', 'Praça do Mercado Municipal', {16, 20}),
+            ('Praça Coronel Hermenegildo Lopes de Moraes', '75650-134', 'Praça do Coreto', {20}),
+            ('Praça da Fonte Luminosa', '75650-144', 'Praça Doutor Raul Nunes', {20, 38}),
+        ]:
+            with self.subTest(termo=termo):
+                ficha, = self.consultar(termo)
+                self.assertEqual((ficha['cep_publicado'], ficha['nome_postal_publicado']), (cep, nome))
+                self.assertEqual(ficha['bairro'], 'Centro')
+                self.assertEqual(ficha['situacao_historico'], 'historico_a_confirmar')
+                self.assertEqual({n['pagina'] for n in ficha['nomes_historicos']}, paginas)
+                self.assertFalse(ficha['historico_nomes'])
+                self.assertEqual(self.consultar(termo + ', Jardim Romano'), [])
+
     def test_noticia_de_epoca_vinculada_as_duas_avenidas(self):
         for nome, lei, mencao in (
             ('Avenida Dr. Alfredo Lopes de Morais', 'lei-27-1971', 'Avenida Alfredo Lopes'),

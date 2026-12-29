@@ -1,6 +1,32 @@
 # Plano do acervo de Morrinhos (GO)
 
-Revisão de 24/11/2026. O acervo serve para identificar o endereço de uma via citada em documento antigo. A resposta deve indicar o trecho, os nomes documentados, os CEPs observados e as respectivas fontes. Os estados «publicado em lista», «denominação comprovada em ato» e «conferido nos Correios» respondem a perguntas diferentes.
+O acervo serve para identificar o endereço de uma via citada em documento antigo. A resposta deve indicar o trecho, os nomes documentados, os CEPs observados e as respectivas fontes. Os estados «publicado em lista», «denominação comprovada em ato» e «conferido nos Correios» respondem a perguntas diferentes.
+
+## Revisão histórica por bairro
+
+[Inventário por bairro](INVENTARIO-HISTORICO.md) · [Planilha completa em CSV](INVENTARIO-HISTORICO.csv) · [Caderno do Centro](HISTORICO-CENTRO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+
+No início da revisão, a base pública reunia **1.141 fichas e 1.065 CEPs distintos**. Uma via pode atravessar bairros e ter vários códigos. Um código também pode atender a várias vias.
+
+| Pergunta | Situação inicial | Como avançar |
+|---|---|---|
+| Qual é a história do nome? | 74 fichas com mudança documentada, 82 com denominação documentada e **985 com histórico a confirmar** | Procurar o ato, situar o trecho e registrar os nomes que as fontes comprovarem. Separar os quatro registros de serviços ou áreas de cobertura. |
+| O CEP atende ao trecho do ato? | Das 156 fichas com ato, **68 ainda não têm CEP individual associado** | Conferir quadra, lado, cruzamento, numeração ou acesso público. Conservar a ressalva nos CEPs de referência. |
+
+As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois nomes identificam a mesma praça e permitir a busca pelos dois. A data e o motivo da denominação podem continuar em aberto.
+
+### Ordem de trabalho
+
+1. **Centro.** Retomar a Rua 25 e a Rua Rio Grande do Sul pelas faces indicadas no [caderno do bairro](HISTORICO-CENTRO.md#ordem-de-retomada). Em seguida, conferir os limites dos atos já conhecidos, procurar os atos dos nomes populares e revisar os demais registros.
+2. **Setor Oeste, Setor Aeroporto, Vila Bela e Vila Nunes.** Priorizar vias numeradas e acompanhar os cruzamentos nos dois lados das divisas.
+3. **Vila Santos Dumont, Vila Santos Dumont II, São Francisco de Assis e Jardim América.** Comparar etapas de loteamento e prolongamentos. Prosseguir pelos demais grupos do inventário, começando pelos que já têm pistas documentais.
+
+### Como encerrar uma rodada
+
+- Registrar por trecho as grafias, os documentos e as páginas examinadas. Distinguir denominação original, mudança de nome, nome popular e variante de grafia. Para um conflito, descrever as hipóteses e a fonte que pode distingui-las.
+- Quando a busca se esgotar, registrar o período e os acervos consultados e avançar. A conclusão “nenhuma mudança localizada nas fontes consultadas” só vale para esse recorte. Manter separadas as fichas que ainda aguardam pesquisa.
+- Considerar o bairro revisado quando cada ficha tiver uma conclusão ou uma pendência específica documentada. Retomar os casos abertos a cada nova planta, lei ou edição postal pertinente.
+- Após atualizar a base pública e o mapa, executar `python -X utf8 inventario_historico.py`. Conferir as diferenças no CSV pelo `trecho_id`, validar as buscas e rodar os testes antes de publicar. Guardar o resultado da investigação no caderno do bairro ou no catálogo de fontes. O gerador substitui os dois arquivos do inventário.
 
 ## 1. Pesquisa e cobertura
 
