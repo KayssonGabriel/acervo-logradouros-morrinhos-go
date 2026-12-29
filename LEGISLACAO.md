@@ -8,6 +8,18 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Avenida Couto de Magalhães no Centro
+
+O Anexo II das leis de valores imobiliários de [2005](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf#page=3) e [2013](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=3) traz “Rua Couto Magalhães” na página 3. Os exemplares municipais consultados são transcrições. A forma fiscal aparece na busca como variante, sem atribuir uma renomeação à avenida.
+
+| Documento assinado | O que identifica |
+|---|---|
+| [Lei nº 3.268/2017, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/db4e9811f7234b3046884d3504779382.pdf) · [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=569) | Esquina com a Piauí, quadra 67. A denominação é da quadra esportiva da Escola Celestino Filho. |
+| [Lei nº 4.239/2025, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c75fff2955e3960497aefa50b9ae7e2c.pdf) · [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3077) | Praça Padre Primo Scussolino. O ato dá nome ao parque infantil. |
+| [Lei nº 4.350/2026, art. 2º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/30457f04ca665f9e260416e38e5df312.pdf) · [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3197) | Colégio Senador, Centro, CEP 75650-086. O ato reconhece o patrimônio cultural e identifica o endereço. |
+
+[Limites cartográficos e pesquisa dos nomes](HISTORICO-CENTRO.md#avenida-couto-de-magalhães)
+
 ## Entorno da Matriz
 
 Os [três nomes do cadastro fiscal de 1896](HISTORICO-CENTRO.md#três-ruas-de-1896-sem-correspondência-postal) continuam sem ato de alteração identificado. As leis abaixo localizam a praça. A pesquisa não encontrou cópia assinada na Prefeitura. Os PDFs assinados foram conferidos no portal da Câmara.

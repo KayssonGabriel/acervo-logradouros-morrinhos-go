@@ -103,6 +103,22 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_couto_magalhaes_variantes_fiscais_sem_renomeacao(self):
+        ids = set()
+        for termo in ('Rua Couto Magalhães', 'Av. Couto Magalhães', 'Avenida Couto de Magalhães', '75650-086'):
+            ficha, = self.ler_json('/api/consulta', q=termo)['resultados']
+            ids.add(ficha['trecho_id'])
+            self.assertEqual((ficha['nome_postal_publicado'], ficha['bairro'], ficha['cep_publicado']),
+                             ('Avenida Couto de Magalhães', 'Centro', '75650-086'))
+            self.assertEqual(ficha['historico_nomes'], [])
+            self.assertEqual([(h['ano'], h['pagina']) for h in ficha['nomes_historicos']],
+                             [(2005, 3), (2013, 3), (2017, 158)])
+            self.assertIn('Rua Ceará à Rua Rio de Janeiro', ficha['nota_trecho'])
+            colegio, = [f for f in ficha['fontes_de_trecho'] if '4.350/2026' in f['titulo']]
+            self.assertTrue(colegio['pdf_prefeitura_assinado'])
+        self.assertEqual(len(ids), 1)
+        self.assertFalse(self.ler_json('/api/consulta', q='Rua Couto Magalhães', bairro='JK')['resultados'])
+
     def test_major_limirio_e_alagoas_preservam_bairro_e_cep(self):
         for cep, bairro, texto in [('75650-128', 'Centro', '22 faces'),
                                     ('75650-136', 'Centro', 'divisão postal'),

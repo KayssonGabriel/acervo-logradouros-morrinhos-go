@@ -1,6 +1,73 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Avenida Couto de Magalhães",
+      "bairro": "Centro",
+      "cep": "75650-086",
+      "nota_trecho": "O IBGE identifica a avenida da Rua Ceará à Rua Rio de Janeiro. Na última quadra, após a Rua Dr. Pedro Nunes, a face oposta leva o nome da Praça Dr. Raul Nunes. O CEP 75650-086 consta no endereço do Colégio Senador. “Rua Couto Magalhães” é a forma usada nas tabelas fiscais do Centro em 2005 e 2013. Não foi localizado ato de mudança de nome nem divisão postal por lado ou número.",
+      "fontes": [
+        {
+          "id": "lei-4350-2026",
+          "titulo": "Lei nº 4.350/2026, art. 2º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/30457f04ca665f9e260416e38e5df312.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3197",
+          "pdf_prefeitura_assinado": true,
+          "sha256": "8a93911c1dcd22d4bfeb0887cce91859fc6a3425db2d54608e62c19066e170cf",
+          "arquivo": "fontes/leis/apoio/lei-4350-2026.pdf",
+          "referencia": "2026-06-23",
+          "pagina": 1,
+          "nota": "O endereço do Colégio Senador confirma o CEP 75650-086 na avenida. A assinatura está na segunda página."
+        },
+        {
+          "id": "lei-3268-2017",
+          "titulo": "Lei nº 3.268/2017, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/db4e9811f7234b3046884d3504779382.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=569",
+          "pdf_prefeitura_assinado": true,
+          "sha256": "15705604c7c6f19a83f3a68b526dced8f6760b611a342e0639d5bc9ebee6601e",
+          "arquivo": "fontes/leis/apoio/lei-3268-2017.pdf",
+          "referencia": "2017-08-17",
+          "pagina": 1,
+          "nota": "A quadra da Escola Municipal Celestino Filho fica na esquina com a Rua Piauí, na quadra 67 do Centro."
+        },
+        {
+          "id": "lei-4239-2025",
+          "titulo": "Lei nº 4.239/2025, art. 1º",
+          "arquivo": "fontes/leis/apoio/lei-4239-2025.pdf",
+          "sha256": "be6f3024d290950ddc59416cf4249897fa287c08d84394c35654b1e52123385a",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3077",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c75fff2955e3960497aefa50b9ae7e2c.pdf",
+          "referencia": "2025-10-10",
+          "pagina": 1,
+          "nota": "A avenida delimita a Praça Padre Primo Scussolino junto à Coronel Pedro Nunes e às ruas Piauí e Rio Grande do Sul.",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Prefeitura, sinalização de trânsito de março de 2026",
+          "url": "https://morrinhos.go.gov.br/prefeitura-de-morrinhos-realiza-troca-de-semaforos-e-instalacao-de-novos-equipamentos-para-modernizacao-do-transito-na-cidade/",
+          "nota": "Confirma o cruzamento com a Rua Ceará."
+        },
+        {
+          "titulo": "IBGE, setor 0031 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000031/A3_521380605000031_MSU.pdf",
+          "pagina": 1,
+          "nota": "As duas faces ao norte ficam entre Ceará e Amazonas."
+        },
+        {
+          "titulo": "IBGE, setor 0004 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000004/A3_521380605000004_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 007/004 vai da Dr. Pedro Nunes à Rio de Janeiro, junto à praça."
+        },
+        {
+          "titulo": "Planta de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "O mapa distingue a avenida e a Rua M. Quintino depois da Rio de Janeiro."
+        }
+      ]
+    },
+    {
       "via": "Rua São Paulo",
       "bairro": "Centro",
       "cep": "75650-132",

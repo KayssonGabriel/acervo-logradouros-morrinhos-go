@@ -1,6 +1,38 @@
 {
   "fontes": [
     {
+      "id": "lei-4350-2026",
+      "titulo": "Lei nº 4.350/2026, art. 2º",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/30457f04ca665f9e260416e38e5df312.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3197",
+      "pdf_prefeitura_assinado": true,
+      "sha256": "8a93911c1dcd22d4bfeb0887cce91859fc6a3425db2d54608e62c19066e170cf",
+      "arquivo": "lei-4350-2026.pdf",
+      "publicacao": "2026-06-23",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)"
+    },
+    {
+      "id": "lei-3268-2017",
+      "titulo": "Lei nº 3.268/2017, art. 1º",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/db4e9811f7234b3046884d3504779382.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=569",
+      "pdf_prefeitura_assinado": true,
+      "sha256": "15705604c7c6f19a83f3a68b526dced8f6760b611a342e0639d5bc9ebee6601e",
+      "arquivo": "lei-3268-2017.pdf",
+      "publicacao": "2017-08-17",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)"
+    },
+    {
       "id": "lei-1013-1991",
       "arquivo": "lei-1013-1991.pdf",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991",
@@ -535,7 +567,7 @@
       "id": "pvg-3011-2013", "arquivo": "pvg3011.pdf",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf",
       "titulo": "Lei nº 3.011/2013, Planta de Valores Imobiliários", "publicacao": "2013",
-      "tipo": "cadastro fiscal municipal", "paginas": [4, 4],
+      "tipo": "cadastro fiscal municipal", "paginas": [3, 4],
       "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
       "sha256": "2ad384e97aeecae0b7feb15063e7b621e2c3d69a220d1163b8ea74decaffc50f"
     },
@@ -556,6 +588,54 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "couto-pvg-2005",
+      "nome": "Rua Couto Magalhães",
+      "localidade": "Centro",
+      "fonte_id": "pvg-2212-2005",
+      "pagina": 3,
+      "pagina_correspondencia": 3,
+      "ano": 2005,
+      "nome_correspondente": "Avenida Couto de Magalhães",
+      "vinculo_postal": {
+        "nome": "Avenida Couto de Magalhães",
+        "bairro": "Centro",
+        "cep": "75650-086"
+      },
+      "nota_vinculo": "O Anexo II usa “Rua” na tabela de valores do Centro. O CNEFE de 2010 e a planta municipal de 2025 identificam uma única Avenida Couto de Magalhães no bairro. A referência fiscal não comprova renomeação."
+    },
+    {
+      "id": "couto-pvg-2013",
+      "nome": "Rua Couto Magalhães",
+      "localidade": "Centro",
+      "fonte_id": "pvg-3011-2013",
+      "pagina": 3,
+      "pagina_correspondencia": 3,
+      "ano": 2013,
+      "nome_correspondente": "Avenida Couto de Magalhães",
+      "vinculo_postal": {
+        "nome": "Avenida Couto de Magalhães",
+        "bairro": "Centro",
+        "cep": "75650-086"
+      },
+      "nota_vinculo": "O Anexo II usa “Rua” na tabela de valores do Centro. O CNEFE de 2010 e a planta municipal de 2025 identificam uma única Avenida Couto de Magalhães no bairro. A referência fiscal não comprova renomeação."
+    },
+    {
+      "id": "couto-meira-2017",
+      "nome": "Av. Couto Magalhães",
+      "localidade": "Centro",
+      "fonte_id": "meira-2017",
+      "pagina": 158,
+      "pagina_correspondencia": 209,
+      "ano": 2017,
+      "nome_correspondente": "Avenida Couto de Magalhães",
+      "vinculo_postal": {
+        "nome": "Avenida Couto de Magalhães",
+        "bairro": "Centro",
+        "cep": "75650-086"
+      },
+      "nota_vinculo": "Meira cita Zilda Diniz Fontes (1982) sobre a demarcação de ruas entre Piauí e Ceará. Na p. 209 do PDF, usa o nome completo ao localizar a Praça Dr. Raul Nunes na outra ponta da avenida."
+    },
     {
       "id": "m-quintino-centro-planta",
       "nome": "Rua M. Quintino",
