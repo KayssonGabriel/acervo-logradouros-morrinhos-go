@@ -103,6 +103,20 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_rua_quatro_do_centro_preserva_curva_e_separa_homonimos(self):
+        ficha, = self.ler_json('/api/consulta', q='75650-106')['resultados']
+        self.assertEqual((ficha['nome_postal_publicado'], ficha['bairro']), ('Rua 4', 'Centro'))
+        for termo in ('Rua Quatro', 'Rua 4', 'Rua 04'):
+            resultado, = self.ler_json('/api/consulta', q=termo, bairro='Centro')['resultados']
+            self.assertEqual(resultado['trecho_id'], ficha['trecho_id'])
+        self.assertEqual(ficha['historico_nomes'], [])
+        for limite in ('Rua Goiás', 'Rua 2', 'Rua Sergipe'):
+            self.assertIn(limite, ficha['nota_trecho'])
+        for cep in ('75650-735', '75650-164', '75656-128'):
+            outra, = self.ler_json('/api/consulta', q=cep)['resultados']
+            self.assertNotEqual(outra['trecho_id'], ficha['trecho_id'])
+            self.assertTrue(outra['historico_nomes'])
+
     def test_rua_2_mantem_tres_trechos_sem_herdar_a_lei_da_rua_4(self):
         ids = set()
         for bairro, cep, limite in [('Centro', '75650-104', 'Rua Quatro e a Rua Sergipe'),
