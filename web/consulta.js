@@ -430,8 +430,19 @@ async function buscar(novaPagina = 1, moverFoco = false, selecionarId = null) {
         contador.textContent = 'Nome em fonte histórica';
         mensagem.replaceChildren();
         for (const item of dados.referencias_historicas) {
-          mensagem.append(elemento('strong', `${item.nome} · ${item.ano}`), elemento('p', item.nota),
-            elemento('p', 'Nome atual e CEP ainda sem confirmação.'));
+          const titulo = [item.nome, item.ano || item.nome_correspondente].filter(Boolean).join(' · ');
+          mensagem.append(elemento('strong', titulo), elemento('p', item.nota),
+            elemento('p', item.pendencia || 'Nome atual e CEP ainda sem confirmação.'));
+          if (item.consulta_relacionada) {
+            const comparar = elemento('button', `Consultar ${item.consulta_relacionada}`, 'primario');
+            comparar.type = 'button';
+            comparar.addEventListener('click', () => {
+              campoBusca.value = item.consulta_relacionada;
+              campoBusca.focus();
+              enviarBusca();
+            });
+            mensagem.append(comparar);
+          }
           for (const fonte of item.fontes) {
             mensagem.append(documento(fonte.titulo, [`Página ${fonte.pagina} do PDF`], fonte));
           }

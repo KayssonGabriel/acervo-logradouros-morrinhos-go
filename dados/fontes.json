@@ -1,6 +1,57 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua São Paulo",
+      "bairro": "Centro",
+      "cep": "75650-132",
+      "nota_trecho": "A Lei nº 1.611/1998 já registra Rua São Paulo no Centro. O IBGE identifica a via entre a Avenida Coronel Pedro Nunes e a Rua Rio de Janeiro. Depois desse cruzamento, as faces seguintes aparecem como Rua A no Jardim JK. O cadastro de 1896 cita Rua de São Paulo sem indicar as esquinas. A extensão histórica continua em aberto.",
+      "fontes": [
+        {
+          "id": "lei-1611-1998-camara",
+          "titulo": "Lei nº 1.611/1998, art. 1º, V",
+          "arquivo": "fontes/leis/apoio/lei-1611-1998-camara.pdf",
+          "sha256": "bc47f8a668c20ab4df95723de54c3d65a278d624bc60b95e656689f25936b7a7",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1141/Lei-n-1611-1998",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1140/lei-1611-1998",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2222",
+          "pdf_camara_assinado": true,
+          "referencia": "1998-08-20",
+          "pagina": 1,
+          "nota": "O inciso usa o nome como endereço. As assinaturas estão na segunda página."
+        },
+        {
+          "titulo": "Planta de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "O nome aparece dividido pela Rua Rio de Janeiro."
+        },
+        {
+          "titulo": "IBGE, setor 0035",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entre a Coronel Pedro Nunes e a Major Limírio."
+        },
+        {
+          "titulo": "IBGE, setor 0036",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000036/A3_521380605000036_MSU.pdf",
+          "pagina": 1,
+          "nota": "Da Major Limírio até a Rio de Janeiro, cruzando a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, setor 0017",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf",
+          "pagina": 1,
+          "nota": "Do outro lado da Rio de Janeiro, a Rua A começa nas quadras 1 e 2."
+        },
+        {
+          "titulo": "Quadro fiscal de 1896",
+          "url": "https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf",
+          "pagina": 50,
+          "nota": "A forma Rua de São Paulo aparece com cinco casas."
+        }
+      ]
+    },
+    {
       "via": "Rua Piauí",
       "bairro": "Centro",
       "cep": "75650-110",
@@ -347,12 +398,14 @@
       "nota_trecho": "A planta indica Rua M. Quintino entre Rio de Janeiro e Porto Alegre. A Prefeitura já usava Rua Minervino Quintino no Centro em 1998. A menção conjunta a Avenida B no IBGE não define até onde ia a antiga Rua Uberlândia em 1983.",
       "fontes": [
         {
-          "id": "lei-1611-1998",
+          "id": "lei-1611-1998-camara",
           "titulo": "Lei nº 1.611/1998, art. 1º, III",
-          "arquivo": "fontes/leis/lei-1611-1998.pdf",
-          "sha256": "1fd7cbea52fc12d5b5fa96d61154f07bea2ffef0e31a64813933387962b9cc4e",
+          "arquivo": "fontes/leis/apoio/lei-1611-1998-camara.pdf",
+          "sha256": "bc47f8a668c20ab4df95723de54c3d65a278d624bc60b95e656689f25936b7a7",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1141/Lei-n-1611-1998",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1140/lei-1611-1998",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2222",
-          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1611-de-20-de-agosto-de-1998.pdf",
+          "pdf_camara_assinado": true,
           "referencia": "1998-08-20",
           "pagina": 1,
           "nota": "O texto municipal usa a forma sem Martins no Centro."

@@ -11,16 +11,16 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 9 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 11 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 12 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 290 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 634 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 633 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
-| Centro | 44 | 10 | 23 | 9 | 2 |
+| Centro | 44 | 10 | 24 | 8 | 2 |
 | Setor Oeste | 12 | 0 | 6 | 6 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
@@ -148,7 +148,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-128 | Rua Major Limírio | Triagem inicial | — | — |
 | 75650-129 | Praça do Mercado Municipal | Nome em fonte | Praça Monte Castelo | — |
 | 75650-130 | Rua Minas Gerais | Nome em fonte | Rua Ganganelli | [1](pesquisa-cartografica/trechos-em-pesquisa.html#nucleo-1896) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) |
-| 75650-132 | Rua São Paulo | Triagem inicial | — | — |
+| 75650-132 | Rua São Paulo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-paulo-liberdade) |
 | 75650-134 | Praça do Coreto | Nome em fonte | Praça Coronel Hermenegildo Lopes de Moraes | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-scussolino) |
 | 75650-136 | Rua Alagoas | Triagem inicial | — | — |
 | 75650-138 | Rua Paraíba | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#matriz-entorno) |

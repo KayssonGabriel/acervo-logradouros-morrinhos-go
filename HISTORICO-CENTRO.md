@@ -278,7 +278,50 @@ O desenho usa as [faces de quadra do IBGE de 2022](https://geoftp.ibge.gov.br/re
 
 As duas listas de 09/12/2025 e o boletim de novos CEPs disponíveis na [página da Prefeitura](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/) não trazem essas denominações. Também não houve correspondência direta no catálogo postal do acervo, no CNEFE local de 2010 e 2022 ou nas faces de 2022. As três referências fiscais ficam separadas das 68 fichas com ato municipal sem CEP individual.
 
+## Rua de São Paulo e Largo da Liberdade
+
+O [quadro fiscal de 1896, pp. 50–51](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=50), registra **cinco casas na Rua de São Paulo**, todas ocupadas pelos proprietários, e **seis no Largo da Liberdade**, quatro ocupadas pelos donos e duas alugadas. A transcrição de Maria Lúcia Fonseca reúne os imóveis por nome de logradouro. Faltam os endereços individuais ou as confrontações que permitiriam situá-los.
+
+[Mapa de comparação](pesquisa-cartografica/sao-paulo-liberdade.svg) · [Ficha no caderno cartográfico](pesquisa-cartografica/trechos-em-pesquisa.html#sao-paulo-liberdade) · [Exemplares das leis](LEGISLACAO.md#rua-são-paulo-e-praça-rui-barbosa)
+
+### Rua de São Paulo
+
+**A Rua São Paulo do Centro tem CEP 75650-132.** O art. 1º, V, da [Lei nº 1.611/1998, cópia assinada da Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1141/Lei-n-1611-1998#page=1), usa a rua como endereço do Lar e Fraternidade João e Maria. A [Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1611-de-20-de-agosto-de-1998.pdf) publica a mesma redação. O ato autoriza doação de linhas telefônicas. A preposição “de” da forma de 1896 é a única diferença entre os nomes, mas o documento de 1998 não descreve mudança, início ou fim da rua.
+
+O [pregão municipal nº 41/2021, p. 14, item 18](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/41-2021-pregao-Servicos-Eletricos-de-substituicao-de-Luminarias.pdf#page=14), também registra Rua São Paulo no Centro. As cinco listas integrais arquivadas desde novembro de 2024 coincidem. Na [página da Prefeitura](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/), a edição de 09/12/2025 traz o endereço na [lista por bairro, p. 2](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=2) e na [alfabética, p. 20](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=20). Conferência na [consulta arquivada dos Correios, linha 39](fontes/ceps/correios-2026-11-25-centro.csv#L39).
+
+| Setor do IBGE | Quadra/face em 2022 | Leitura da malha |
+| --- | --- | --- |
+| [0035](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf) | 003/003, 004/002, 005/004 e 007/002 | Rua São Paulo da Avenida Coronel Pedro Nunes à Rua Major Limírio, passando pela Senador Hermenegildo de Morais |
+| [0036](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000036/A3_521380605000036_MSU.pdf) | 003/002, 004/004, 007/004 e 008/002 | Rua São Paulo da Major Limírio à Rio de Janeiro, passando pela Doutor Pedro Nunes |
+| [0017](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf) | 001/005 e 002/004 | Rua A, Jardim JK, do outro lado da Rio de Janeiro |
+
+**Onde termina a evidência.** Na [planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf), a palavra “São” fica de um lado da Rio de Janeiro e “Paulo” do outro, perto da indicação de Rua 6. A posição das letras não fixa uma divisa. Na [malha do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip), o título SAO e o nome PAULO identificam oito faces. O [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) reúne 38 registros do Centro nessas faces e 22 de Rua A nas duas faces seguintes. Em 2010, havia 32 registros como Rua São Paulo nos setores 0035 e 0036. São contagens estatísticas de épocas distintas. Esses dados não estabelecem o limite postal por número de porta.
+
+No buscador, “Rua de São Paulo” abre o quadro de 1896 e oferece uma consulta separada à Rua São Paulo. Falta uma planta ou descrição histórica que situe as cinco casas. A ficha postal conserva o nome e o CEP do Centro, sem incluir a Rua A do Jardim JK.
+
+### Largo da Liberdade
+
+**O nome que aparece no relato é Praça da Liberdade.** Na descrição de Morrinhos por volta de 1900, Bruno José Vieira associa o Largo do Rosário à Praça da Liberdade e à Praça Rui Barbosa, nessa ordem. Ele também menciona uma capela inacabada. [Meira, p. 100 do PDF](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=100), e [Fonseca, p. 42](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=42), reproduzem o mesmo relato. O ano de 1900 situa a descrição e não data uma troca de nome.
+
+Duas referências ajudam a localizar a praça.
+
+- Uma [memória publicada pela Academia Morrinhense de Letras em 2018, pp. 49–51](https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2018-A85wELp8EkC7vWZG.pdf#page=51), situa o Largo do Rosário junto à Rua Dr. Pedro Nunes, no local lembrado como campo de futebol e Praça da Rodoviária. A atribuição do texto a Elodia Ribeiro de Castro é apresentada como provável. A [Prefeitura, p. 10](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Historia-de-Morrinhos.pdf#page=10), identifica Praça da Rodoviária e Praça Rui Barbosa como nomes do mesmo lugar.
+- A [revista de 2015, pp. 236–237](https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2015-mxBZMNrKWzcZaP0o.pdf#page=237), situa o Externato Santa Cecília na Praça Rui Barbosa, esquina da Rio de Janeiro com a Dom Pedro II. O círculo no mapa marca o cruzamento, sem identificar o lote da escola.
+
+**Referências atuais.** O [edital de revitalização de 2020, p. 16](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-20-Edital-1.pdf#page=16), cita a Minas Gerais. A [planta do projeto](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-4-1-3.pdf) indica a Dom Pedro II e o terminal. A [Lei nº 3.446/2019, art. 1º, I](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/84420c0ab9a1c38467f2100694ebfbe5.pdf), identifica o imóvel do terminal na Praça Rui Barbosa. O contorno azul corresponde à quadra estatística 009 do [setor 0036](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000036/A3_521380605000036_MSU.pdf). Suas faces 001 a 004 são, respectivamente, Dr. Pedro Nunes, Minas Gerais, Rio de Janeiro e Dom Pedro II. A área de 4.820,40 m² citada na lei diz respeito ao imóvel da doação. Não há base para usá-la como medida do largo em 1896.
+
+A [Lei nº 38/1965](fontes/leis/lei-38-1965.pdf) já usava Praça Rui Barbosa ao nomear a Rua América entre as quadras A e B do loteamento. A numeração do IBGE não identifica essas quadras antigas. Os atos de 1991, 2002, 2010 e 2019 confirmam usos posteriores do nome da praça. Nenhum dos atos examinados formaliza a mudança dos nomes do relato.
+
+**O que falta.** Localizar uma planta, postura ou lançamento fiscal que relacione as seis casas do Largo da Liberdade à capela, à esquina ou a outro ponto do antigo Rosário. “Largo da Liberdade” continua separado, com acesso à pesquisa por “Praça da Liberdade”. Esta última também pode ser consultada como “Largo do Rosário”, “Praça Rui Barbosa” ou “Praça da Rodoviária”. Nenhum dos quatro nomes de praça ou largo tem linha postal própria nas listas do acervo. Os CEPs vizinhos não foram transferidos.
+
+### Cobertura e limites da pesquisa de 1896
+
+A busca textual em 991 arquivos de páginas e em 3.355 registros do índice da [Câmara](https://leis.morrinhos.go.leg.br/leis) considerou Rua de São Paulo, Rua São Paulo, abreviações, Largo e Praça da Liberdade, Rosário e as grafias Rui, Ruy, Barbosa e Barboza. Os conjuntos se sobrepõem. Foram consultadas ainda páginas públicas indexadas da Prefeitura, da Câmara e do [Diário Municipal](https://www.diariomunicipal.com.br/agm/pesquisar). Lacunas dos índices e imagens sem texto legível limitam o resultado.
+
+A revisão inicial dos [11 nomes do levantamento](PESQUISA.md#nomes-registrados-em-1896) está completa. Três têm correspondência histórica associada a uma ficha postal (Flores, Comércio e Ganganelli). Os outros oito podem ser pesquisados como referências históricas sem vínculo postal. As 68 fichas legislativas sem CEP individual são uma contagem separada.
+
 ## Ordem de retomada
 
-1. **Núcleo de 1896.** Prosseguir pela Rua de São Paulo e pelo Largo da Liberdade. Retomar os nove nomes já examinados quando surgirem novos atos, plantas ou confrontações.
-2. **Demais registros.** Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.
+1. **Núcleo de 1896.** Retomar os oito nomes sem vínculo quando surgirem plantas, atos ou confrontações. Priorizar a esquina do antigo Externato Santa Cecília e os lançamentos fiscais da Rua de São Paulo.
+2. **Demais registros.** No Centro, partir das oito fichas em triagem inicial, começando pela Major Limírio, que cruza a São Paulo. Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.

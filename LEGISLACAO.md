@@ -36,10 +36,25 @@ Os atos abaixo descrevem confrontações ou endereços. As fichas preservam a mu
 | Lei e ficha da Prefeitura | Exemplar municipal | Referência |
 |---|---|---|
 | [1.202/1993](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2621) | [Texto, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7b7e39c31ecd27d63efd712033f27a57.pdf) | Maestro Vicente José Vieira e Piauí, em nova redação da Lei nº 298. |
-| [1.611/1998](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2222) | [Texto, art. 1º, II e III](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1611-de-20-de-agosto-de-1998.pdf) | Major Evaristo Frauzino e Minervino Quintino no Centro. |
+| [1.611/1998](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2222) | [Assinado, Câmara, art. 1º, II e III](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1141/Lei-n-1611-1998) · [Texto municipal](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1611-de-20-de-agosto-de-1998.pdf) | Major Evaristo Frauzino e Minervino Quintino no Centro. |
 | [1.849/2001](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1986) | [Texto, art. 1º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1849-de-16-de-agosto-de-2001.pdf) | Triângulo formado pela Major, Paraná e Coronel Pedro Nunes. |
 | [2.244/2006](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1575) | [PDF assinado, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab7d8db7f5ff2e761b86d121c1e4827e.pdf) | Fundos da Praça Monte Castelo na Maestro. Certidão de 22/05/2006. |
 | [2.710/2011](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=981) | [Texto, arts. 1º e 2º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.710-Permuta-Imvel-Flvio-Costa.pdf) | Avenida B na quadra 21 do Jardim América e referência ao lago da Praça Walter de Aquino. |
+
+## Rua São Paulo e Praça Rui Barbosa
+
+Estes atos ajudam a localizar endereços e a datar o uso dos nomes. Nenhum deles altera o nome da Rua de São Paulo ou do Largo da Liberdade. [Mapa e análise das fontes](HISTORICO-CENTRO.md#rua-de-são-paulo-e-largo-da-liberdade)
+
+| Ato e ficha oficial | Exemplar | Alcance do art. 1º |
+| --- | --- | --- |
+| [38/1965](fontes/leis/lei-38-1965.pdf) | Cópia assinada do acervo | Nomeia a Rua América no loteamento da Praça Rui Barbosa. A referência à Lei nº 35/1965 não identifica o antigo largo. |
+| [1.032/1991](https://leis.morrinhos.go.leg.br/leis/2743/lei-1032-1991) | [Assinado, Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2928/Lei-n-1032-1991) | Crédito para instalações do ponto de táxi na Praça Rui Barbosa. |
+| [1.611/1998](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2222) | [Assinado, Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1141/Lei-n-1611-1998) · [Ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/1140/lei-1611-1998) · [Transcrição municipal](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1611-de-20-de-agosto-de-1998.pdf) | Inciso V, endereço na Rua São Paulo, Centro. Inciso IV, endereço na Dom Pedro II. As assinaturas estão na p. 2. |
+| [1.923/2002](https://leis.morrinhos.go.leg.br/leis/759/lei-1923-2002) | [Assinado, Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/758/Lei-n-1923-2002) | Autoriza pista de skate na Praça Rui Barbosa. A autorização não prova a execução. |
+| [2.687/2010](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1327) | [Assinado, Prefeitura](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7089bcad995d296d2f00a40cf5c68fba.pdf) | Inciso II, menção à Praça Rui Barbosa no Centro. [Revisão anterior do ato](CONFERENCIA-PORTAL-LEIS.md). |
+| [3.446/2019](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=264) | [Assinado, Prefeitura](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/84420c0ab9a1c38467f2100694ebfbe5.pdf) | Inciso I, imóvel do Terminal Rodoviário na Praça Rui Barbosa. |
+
+Para os atos de 1991, 1998 e 2002, a pesquisa municipal não localizou exemplar com assinatura. As cópias assinadas da Câmara e a de 2019 da Prefeitura estão em [fontes/leis/apoio](fontes/leis/apoio), com origem e resumo criptográfico no [catálogo histórico](dados/pesquisa-historica.json). A Lei nº 2.687/2010 já constava da conferência legislativa e pode ser consultada no portal municipal.
 
 ## Mudanças documentadas
 

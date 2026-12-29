@@ -69,9 +69,9 @@ Cada registro conserva o ID do trecho ou identifica a época e localidade da obs
 | Rua Ganganelli | Rua Minas Gerais, pela menção à escola. A quadra ainda é desconhecida. [Limites das três vias do Centro e atos de apoio](HISTORICO-CENTRO.md#limites-históricos-de-três-ruas-do-centro) · [Página 80](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=80) |
 | Rua das Flores | Avenida Coronel Pedro Nunes, no local do sobrado citado por Fonseca. [Página 94](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=94) |
 | Rua da Matriz | [A praça foi localizada. Falta identificar a rua.](HISTORICO-CENTRO.md#rua-da-matriz) |
-| Rua de São Paulo | A confirmar |
+| Rua de São Paulo | [A Lei nº 1.611/1998 registra Rua São Paulo no Centro. Falta situar as cinco casas de 1896.](HISTORICO-CENTRO.md#rua-de-são-paulo) |
 | Rua do Brejo | [Três casas. Brejo também designava a parte baixa da cidade. Faltam os extremos da rua.](HISTORICO-CENTRO.md#rua-do-brejo) |
-| Largo da Liberdade | A confirmar. O relato citado por Meira liga **Praça da Liberdade**, com outra grafia, a Largo do Rosário e Praça Rui Barbosa. [Página 100 do PDF](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=100) |
+| Largo da Liberdade | [Seis casas em 1896. O relato sobre o Rosário usa Praça da Liberdade. Falta confirmar a equivalência.](HISTORICO-CENTRO.md#largo-da-liberdade) |
 | Rua do Comércio | Rua Barão do Rio Branco, no trecho antigo do Centro. [Fonseca, p. 42](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=42) · [Santos, p. 30](https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content#page=30) |
 | Rua Direita | [14 casas em 1896. A ocorrência de Deodoro é de Pirenópolis.](HISTORICO-CENTRO.md#rua-direita) |
 

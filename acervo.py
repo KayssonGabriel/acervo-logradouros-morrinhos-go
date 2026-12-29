@@ -611,6 +611,7 @@ def pesquisar_sem_vinculo(nome):
         formas = {completo, curto}
         if curto.startswith('doutor '):
             formas.update(('rua ' + curto, curto.removeprefix('doutor ')))
+        formas.update(expandir(variante) for variante in item.get('nomes_pesquisa', []))
         if termo not in formas:
             continue
         referencias = []
@@ -618,7 +619,12 @@ def pesquisar_sem_vinculo(nome):
             fonte = FONTES_HISTORICAS[ref['fonte_id']]
             referencias.append({'titulo': ref.get('titulo', fonte['titulo']), 'pagina': ref['pagina'],
                                 'fonte_id': fonte['id'], 'url': fonte['url']})
-        yield {'nome': item['nome'], 'ano': item['ano'], 'nota': item['nota_pesquisa'], 'fontes': referencias}
+        resumo = {'nome': item['nome'], 'ano': item.get('ano'), 'nota': item['nota_pesquisa'],
+                  'fontes': referencias}
+        for campo in ('nome_correspondente', 'pendencia', 'consulta_relacionada'):
+            if item.get(campo):
+                resumo[campo] = item[campo]
+        yield resumo
 
 
 def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=None):

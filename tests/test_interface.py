@@ -103,6 +103,39 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_sao_paulo_separa_indicio_historico_de_endereco_postal(self):
+        antiga = self.ler_json('/api/consulta', q='Rua de Sao Paulo')
+        self.assertEqual(antiga['total'], 0)
+        nota, = antiga['referencias_historicas']
+        self.assertEqual((nota['ano'], nota['fontes'][0]['pagina']), (1896, 50))
+        self.assertNotIn('cep_publicado', nota)
+        for q in (nota['consulta_relacionada'], '75650-132'):
+            atual, = self.ler_json('/api/consulta', q=q)['resultados']
+            self.assertEqual((atual['cep_publicado'], atual['bairro']), ('75650-132', 'Centro'))
+            self.assertFalse(atual['nomes_historicos'])
+            self.assertFalse(atual['historico_nomes'])
+            self.assertIn('Rio de Janeiro', atual['nota_trecho'])
+            lei = atual['fontes_de_trecho'][0]
+            self.assertTrue(lei['pdf_camara_assinado'])
+            self.assertTrue(lei['ficha_prefeitura'].endswith('id=2222'))
+
+    def test_liberdade_e_rosario_separam_quadro_fiscal_de_memorias_da_praca(self):
+        antigo = self.ler_json('/api/consulta', q='Largo da Liberdade')
+        self.assertEqual(antigo['total'], 0)
+        largo, = antigo['referencias_historicas']
+        self.assertEqual((largo['ano'], largo['nome']), (1896, 'Largo da Liberdade'))
+        self.assertNotIn('nome_correspondente', largo)
+        for q in (largo['consulta_relacionada'], 'Largo do Rosario', 'Praça da Rodoviária', 'Praça Rui Barbosa'):
+            dados = self.ler_json('/api/consulta', q=q)
+            self.assertEqual(dados['resultados'], [])
+            praca, = dados['referencias_historicas']
+            self.assertIsNone(praca['ano'])
+            self.assertEqual(praca['nome_correspondente'], 'Praça Rui Barbosa')
+            self.assertTrue(any(f.get('pdf_prefeitura_assinado') for f in praca['fontes']))
+            self.assertNotIn('cep_publicado', praca)
+        for q in ('Rua da Liberdade', 'Largo da Liberdade, CEP 75650-132', 'Rua de São Paulo, Centro'):
+            self.assertNotIn('referencias_historicas', self.ler_json('/api/consulta', q=q))
+
     def test_pesquisa_das_ruas_5_e_10_respeita_o_bairro_e_o_alcance_da_lei(self):
         for nome, cep, quantidade in [('Rua 5', '75650-112', 2), ('Rua 10', '75650-148', 3)]:
             for termo in (cep, nome + ', Centro'):
