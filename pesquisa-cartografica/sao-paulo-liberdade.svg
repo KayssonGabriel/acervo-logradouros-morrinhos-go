@@ -166,7 +166,7 @@
 <text transform="translate(311 257) rotate(66)" fill="#253c43">Dom Pedro II</text>
 <text transform="translate(384 194) rotate(66)" fill="#253c43">Minas Gerais</text>
 <text transform="translate(530 194) rotate(66)" fill="#253c43">Rua São Paulo</text>
-<text transform="translate(621 423) rotate(55)" fill="#253c43">Rua A · JK</text>
+<text transform="translate(621 423) rotate(55)" fill="#253c43">Av. A · JK</text>
 <text transform="translate(398 364) rotate(0)" fill="#253c43">9</text>
 <circle cx="375" cy="424" r="8" stroke="#235aa8" fill="white" stroke-width="4"/>
 <text x="773" y="40" fill="#253c43">↑ N</text></g>

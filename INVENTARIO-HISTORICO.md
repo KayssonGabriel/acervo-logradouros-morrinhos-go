@@ -148,7 +148,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-128 | Rua Major Limírio | Triagem inicial | — | — |
 | 75650-129 | Praça do Mercado Municipal | Nome em fonte | Praça Monte Castelo | — |
 | 75650-130 | Rua Minas Gerais | Nome em fonte | Rua Ganganelli | [1](pesquisa-cartografica/trechos-em-pesquisa.html#nucleo-1896) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) |
-| 75650-132 | Rua São Paulo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-paulo-liberdade) |
+| 75650-132 | Rua São Paulo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-paulo-jk) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-paulo-liberdade) |
 | 75650-134 | Praça do Coreto | Nome em fonte | Praça Coronel Hermenegildo Lopes de Moraes | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-scussolino) |
 | 75650-136 | Rua Alagoas | Triagem inicial | — | — |
 | 75650-138 | Rua Paraíba | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#matriz-entorno) |

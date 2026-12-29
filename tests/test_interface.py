@@ -115,9 +115,23 @@ class TestInterface(unittest.TestCase):
             self.assertFalse(atual['nomes_historicos'])
             self.assertFalse(atual['historico_nomes'])
             self.assertIn('Rio de Janeiro', atual['nota_trecho'])
+            self.assertIn('Avenida A', atual['nota_trecho'])
+            obra, = [f for f in atual['fontes_de_trecho'] if '1.013/1991' in f['titulo']]
+            self.assertTrue(obra['pdf_camara_assinado'])
+            self.assertEqual(obra['pagina'], 2)
             lei = atual['fontes_de_trecho'][0]
             self.assertTrue(lei['pdf_camara_assinado'])
             self.assertTrue(lei['ficha_prefeitura'].endswith('id=2222'))
+
+    def test_rua_6_do_jk_nao_estende_o_cep_da_isolina_a_sao_paulo(self):
+        ficha, = self.ler_json('/api/consulta', q='75650-410')['resultados']
+        self.assertEqual(ficha['bairro'], 'JK')
+        self.assertIn('03 e Alagoas', ficha['nota_trecho'])
+        self.assertTrue(ficha['fontes_de_trecho'][0]['pdf_prefeitura_assinado'])
+        for q in ('Rua São Paulo', 'Avenida A', 'Rua A'):
+            dados = self.ler_json('/api/consulta', q=q, bairro='JK')
+            self.assertFalse({'75650-410', '75650-132'} &
+                             {r.get('cep_publicado') for r in dados['resultados']})
 
     def test_liberdade_e_rosario_separam_quadro_fiscal_de_memorias_da_praca(self):
         antigo = self.ler_json('/api/consulta', q='Largo da Liberdade')

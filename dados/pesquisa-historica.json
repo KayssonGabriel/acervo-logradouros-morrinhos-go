@@ -1,6 +1,22 @@
 {
   "fontes": [
     {
+      "id": "lei-1013-1991",
+      "arquivo": "lei-1013-1991.pdf",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991",
+      "titulo": "Lei nº 1.013/1991 · Pavimentação das ruas 01, 04 e 06 no JK",
+      "publicacao": "1991-06-21",
+      "tipo": "lei municipal",
+      "paginas": [
+        2,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "2679a994c827dafa1d5e9baf8eaeba1f482efc88dcff889a4fd7ead4b370fc15",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2728/lei-1013-1991",
+      "pdf_camara_assinado": true
+    },
+    {
       "id": "lei-1032-1991",
       "arquivo": "lei-1032-1991.pdf",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2928/Lei-n-1032-1991",

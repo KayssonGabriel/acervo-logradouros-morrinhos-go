@@ -4,7 +4,7 @@
       "via": "Rua São Paulo",
       "bairro": "Centro",
       "cep": "75650-132",
-      "nota_trecho": "A Lei nº 1.611/1998 já registra Rua São Paulo no Centro. O IBGE identifica a via entre a Avenida Coronel Pedro Nunes e a Rua Rio de Janeiro. Depois desse cruzamento, as faces seguintes aparecem como Rua A no Jardim JK. O cadastro de 1896 cita Rua de São Paulo sem indicar as esquinas. A extensão histórica continua em aberto.",
+      "nota_trecho": "A Rua São Paulo segue em frente ao cruzar a Rua Rio de Janeiro. Na primeira quadra do Jardim JK, até a Rua 1, o Google Maps ainda indica São Paulo e o IBGE registra Avenida A. A Lei nº 1.013/1991 cita Rua 06 entre as ruas 01 e 04. Falta comprovar onde muda o nome oficial e se o CEP 75650-132 do Centro alcança o JK. Os limites da Rua de São Paulo de 1896 também estão em aberto.",
       "fontes": [
         {
           "id": "lei-1611-1998-camara",
@@ -23,7 +23,7 @@
           "titulo": "Planta de Morrinhos, 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
           "pagina": 1,
-          "nota": "O nome aparece dividido pela Rua Rio de Janeiro."
+          "nota": "“São Paulo” atravessa a Rio de Janeiro na planta. A indicação de Rua 6 aparece depois da Rua 1."
         },
         {
           "titulo": "IBGE, setor 0035",
@@ -41,13 +41,57 @@
           "titulo": "IBGE, setor 0017",
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf",
           "pagina": 1,
-          "nota": "Do outro lado da Rio de Janeiro, a Rua A começa nas quadras 1 e 2."
+          "nota": "O IBGE registra Avenida A nas faces 001/005 e 002/004 junto à Rio de Janeiro e na face 008/005 após a Rua 1."
+        },
+        {
+          "titulo": "IBGE, planta de 2010 do setor 0017 (ZIP)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "Na pasta MSU, abra 521380605000017.pdf. A planta mostra “Avenida A ou Rua 6” no prolongamento e outra Rua 6 junto à Alagoas."
+        },
+        {
+          "id": "lei-1013-1991",
+          "titulo": "Lei nº 1.013/1991, art. 2º, II",
+          "arquivo": "fontes/leis/apoio/lei-1013-1991.pdf",
+          "sha256": "2679a994c827dafa1d5e9baf8eaeba1f482efc88dcff889a4fd7ead4b370fc15",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2728/lei-1013-1991",
+          "pdf_camara_assinado": true,
+          "referencia": "1991-06-21",
+          "pagina": 2,
+          "nota": "O trecho de pavimentação da Rua 06 fica entre as ruas 01 e 04 do JK. A lei não menciona a quadra anterior, entre a Rio de Janeiro e a Rua 1."
         },
         {
           "titulo": "Quadro fiscal de 1896",
           "url": "https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf",
           "pagina": 50,
           "nota": "A forma Rua de São Paulo aparece com cinco casas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Isolina Norato de Jesus",
+      "bairro": "JK",
+      "cep": "75650-410",
+      "nota_trecho": "A Lei nº 1.824/2001 identifica a antiga Rua 06 pelas ruas 03 e Alagoas. A planta do IBGE também usa o número 6 na continuação da São Paulo, longe da Alagoas. Essa coincidência não estende o CEP 75650-410 ao outro trecho.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.824/2001, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7f9d0468f4a5c8d37e0e7595ed166d56.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1961",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "A lei cita Rua 03. Na planta de 2010, a transversal aparece como Rua 3 ou 3A."
+        },
+        {
+          "titulo": "IBGE, planta de 2010 do setor 0017 (ZIP)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "Na pasta MSU, abra 521380605000017.pdf. A planta mostra “Avenida A ou Rua 6” no prolongamento e outra Rua 6 junto à Alagoas."
+        },
+        {
+          "titulo": "IBGE, setor 0017 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 004/004 e 008/003 ligam a Alagoas à Rua 3A. A face 009/002 aparece como Rua 6 em outro ponto."
         }
       ]
     },

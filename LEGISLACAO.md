@@ -41,6 +41,12 @@ Os atos abaixo descrevem confrontações ou endereços. As fichas preservam a mu
 | [2.244/2006](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1575) | [PDF assinado, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab7d8db7f5ff2e761b86d121c1e4827e.pdf) | Fundos da Praça Monte Castelo na Maestro. Certidão de 22/05/2006. |
 | [2.710/2011](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=981) | [Texto, arts. 1º e 2º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.710-Permuta-Imvel-Flvio-Costa.pdf) | Avenida B na quadra 21 do Jardim América e referência ao lago da Praça Walter de Aquino. |
 
+## Rua 06 e Avenida A no Jardim JK
+
+A [Lei nº 1.013, de 21/06/1991, art. 2º, II, p. 2](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991#page=2), identifica o trecho da Rua 06 entre as ruas 01 e 04 para pavimentação e meio-fio. Também situa as ruas 01 e 04 entre Alagoas e 06. O ato documenta o uso do número 6 nesse trecho. Ele não delimita a Rua São Paulo. O exemplar da [Câmara](https://leis.morrinhos.go.leg.br/leis/2728/lei-1013-1991) tem três páginas e assinaturas na última. Não foi localizado exemplar assinado no portal da Prefeitura. [Cópia arquivada](fontes/leis/apoio/lei-1013-1991.pdf#page=2)
+
+A [Lei nº 1.824/2001, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7f9d0468f4a5c8d37e0e7595ed166d56.pdf), identifica a Rua 06 que recebe o nome Isolina Norato de Jesus pelas confrontações com 03 e Alagoas. A numeração reaparece em dois traçados do IBGE. [Ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1961) · [Análise dos cruzamentos](HISTORICO-CENTRO.md#depois-da-rio-de-janeiro)
+
 ## Rua São Paulo e Praça Rui Barbosa
 
 Estes atos ajudam a localizar endereços e a datar o uso dos nomes. Nenhum deles altera o nome da Rua de São Paulo ou do Largo da Liberdade. [Mapa e análise das fontes](HISTORICO-CENTRO.md#rua-de-são-paulo-e-largo-da-liberdade)
