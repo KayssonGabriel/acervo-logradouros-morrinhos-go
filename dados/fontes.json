@@ -1,6 +1,94 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 18A",
+      "bairro": "Setor Oeste",
+      "cep": "75650-044",
+      "nota_trecho": "A Rua 18A liga a Rua Melanias Vieira de Melo (antiga Rua 18) à Rua Prefeito Manoel Lemos de Mendonça (antiga Rua 17), perto da Praça Juquinha Diniz. As listas de novembro de 2024 e janeiro de 2025 traziam “Rua 1A” neste CEP. A Rua 1-A junto à antiga Rua 22 fica em outro ponto. Não há comprovação de que fosse um nome anterior da 18A.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0102 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 009/003 e 012/001 identificam a Rua 18 A entre as antigas ruas 18 e 17."
+        },
+        {
+          "titulo": "Prefeitura, lista de janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 13,
+          "nota": "A edição antiga associa Rua 1A ao CEP 75650-044. Em dezembro de 2025 a Prefeitura registra Rua 18A, como nos Correios."
+        },
+        {
+          "titulo": "Lei nº 2.060/2004 · esquina da CRISA",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/85ae0739d42ffad48aa834a2a5bc1b89.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º situa a Rua 1-A na esquina com a Rua 22. O ato descreve o imóvel e não altera o nome da Rua 18A.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1710",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 2.804/2011",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c5a59ef859b5da3b2436631b44629a02.pdf",
+          "pagina": 1,
+          "nota": "A mudança para Rua Vereador Luiz Santiago se refere à Rua 18-A do Setor Aeroporto. Esta ficha é do Setor Oeste."
+        }
+      ]
+    },
+    {
+      "via": "Rua 20A",
+      "bairro": "Setor Oeste",
+      "cep": "75650-052",
+      "nota_trecho": "A Rua 20A faz uma curva entre a Rua Pernambuco e a antiga Rua 20. O mapa de 2010 já mostra as duas vias separadas. A Lei nº 2.756/2011 deu à Rua 20 o nome de Rua Pastor Belino Gonçalves Damaceno. O texto não inclui a 20A.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 003/002 e 004/001 acompanham a Rua 20 A na curva. A Rua 20 tem faces próprias."
+        },
+        {
+          "titulo": "Lei nº 2.756/2011",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/51e9862b7c51b05c84831a9196dbc4b0.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º delimita a Rua 20 entre as avenidas Saturnino e Dr. Gumercindo Otero."
+        },
+        {
+          "titulo": "Lei nº 3.025/2014 · esquina da ACIM",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7017323255e3a73cd77f14703cd46c99.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º, I, situa a quadra 14 na confluência da Rua Pernambuco com a Rua 20. A sede da ACIM, descrita no art. 2º, fica nesse encontro direto das duas ruas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=756",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua 21A",
+      "bairro": "Setor Oeste",
+      "cep": "75650-056",
+      "nota_trecho": "A Rua 21A liga a Rua João Júlio de Oliveira (antiga Rua 21) à antiga Rua 22. O traçado termina antes da Rua Pernambuco. Não há ligação direta com a Rua 20A. A grafia “R. 21 A” já aparece em 2002, separada da Rua João Júlio de Oliveira.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 001/004 e 024/001 acompanham as duas mudanças de direção da Rua 21 A até a antiga Rua 22."
+        },
+        {
+          "titulo": "UFG, levantamento de 2002",
+          "url": "https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf",
+          "pagina": 138,
+          "nota": "A figura 24 distingue a R. 21 A da Rua João Júlio de Oliveira e da Rua 22."
+        },
+        {
+          "titulo": "Planta da Prefeitura de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A Rua 21 A aparece entre duas áreas identificadas pelo número 30, junto à Rua 22."
+        }
+      ]
+    },
+    {
       "via": "Rua 16A",
       "bairro": "Setor Oeste",
       "cep": "75650-036",

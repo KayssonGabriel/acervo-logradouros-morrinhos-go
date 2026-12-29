@@ -1,6 +1,66 @@
 {
   "fontes": [
     {
+      "id": "lei-2060-2004-prefeitura",
+      "titulo": "Lei nº 2.060/2004 de Morrinhos, Rua 1-A e Rua 22 junto à CRISA",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/85ae0739d42ffad48aa834a2a5bc1b89.pdf",
+      "arquivo": "lei-2060-2004-prefeitura.pdf",
+      "publicacao": "2004",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "cf3cdda49664d4e5a649b1aa71c08ffb484221d19a311c9753ad8465ea141315",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1710",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-3025-2014-prefeitura",
+      "titulo": "Lei nº 3.025/2014 de Morrinhos, Rua 20 e Rua Pernambuco junto à ACIM",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7017323255e3a73cd77f14703cd46c99.pdf",
+      "arquivo": "lei-3025-2014-prefeitura.pdf",
+      "publicacao": "2014",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "130ef554f93bca33d36f1318df1aec0d26f7ead151235adc5c798d4a077de224",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=756",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "ibge-0010-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0010 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+      "arquivo": "A3_521380605000010_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "275c35cee3af6f0df193e0cebd0ae37a09df7d3b912c36a4d11870e9e3107b1f"
+    },
+    {
+      "id": "ibge-0102-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0102 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+      "arquivo": "A3_521380605000102_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "951246f608e9afa3dd9d1e4b4940cf3245fdd1fbb312d2db8874705d7101797f"
+    },
+    {
       "id": "ibge-0078-2022",
       "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
       "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",

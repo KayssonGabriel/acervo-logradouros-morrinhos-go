@@ -1,6 +1,6 @@
 # Setor Oeste · investigação dos nomes de logradouros
 
-[Inventário do bairro](INVENTARIO-HISTORICO.md#setor-oeste) · [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html#rua-25-oeste) · [Fontes históricas](dados/pesquisa-historica.json)
+[Inventário do bairro](INVENTARIO-HISTORICO.md#setor-oeste) · [Mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-18a-20a-21a-oeste) · [Fontes históricas](dados/pesquisa-historica.json)
 
 ## Rua 25
 
@@ -68,6 +68,38 @@ As cinco listas integrais de novembro de 2024 a dezembro de 2025 distinguem os d
 
 Para delimitar a Rua 16A, procurar uma planta com o nome e os cruzamentos ou uma referência postal pública que relacione 75650-036 a uma face de quadra. Até lá, o [mapa de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html#rua-16-oeste) destaca apenas o traçado da Rua 16 documentado pelo IBGE. A extensão do CEP 75650-038 não foi inferida a partir desse desenho.
 
+## Ruas 18A, 20A e 21A
+
+**São três vias distintas.** Cada uma chega à antiga rua de mesmo número sem a letra A. As leis que renomearam as ruas 18, 20 e 21 tratam dessas vias vizinhas. Nas fontes consultadas, não foi localizada mudança de nome das próprias ruas 18A, 20A e 21A.
+
+![Faces das ruas 18A, 20A e 21A no Setor Oeste](pesquisa-cartografica/ruas-18a-20a-21a-oeste.svg)
+
+| Rua e consulta arquivada dos Correios | Percurso no IBGE em 2022 | Setor e pares de quadra/face | Registros no CNEFE de 2010 e de 2022 |
+|---|---|---|---|
+| [18A · 75650-044](fontes/ceps/correios-2026-11-25-consolidado.csv#L231) | Melanias Vieira de Melo até Prefeito Manoel Lemos de Mendonça | [0102](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf) · 009/003 e 012/001 | 3 e 5 |
+| [20A · 75650-052](fontes/ceps/correios-2026-11-25-consolidado.csv#L285) | Pernambuco até Pastor Belino Gonçalves Damaceno | [0010](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf) · 003/002 e 004/001 | 11 e 11 |
+| [21A · 75650-056](fontes/ceps/correios-2026-11-25-consolidado.csv#L302) | João Júlio de Oliveira até a antiga Rua 22 | [0010](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf) · 001/004 e 024/001 | 20 e 20 |
+
+### Rua 18A e a divergência com a Rua 1A
+
+A 18A fica perto da Praça Juquinha Diniz, entre as antigas ruas [18](fontes/leis/lei-122-1973.pdf#page=1) e [17](fontes/leis/lei-119-1973.pdf#page=1). O IBGE já registrava “18 A” em 2010. As listas de novembro de 2024 e janeiro de 2025 trazem “Rua 1A” no mesmo CEP, como mostra a [edição por bairro, p. 13](https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf#page=13). A [edição de dezembro de 2025, p. 18](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=18) e os Correios concordam em “Rua 18A”.
+
+A [Lei nº 2.060/2004, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/85ae0739d42ffad48aa834a2a5bc1b89.pdf) situa a Rua 1-A junto à CRISA, na esquina da Rua 22. A lei identifica o bairro como Setor Oeste. Hoje a ficha postal da Rua 1A fica no Setor Aeroporto (75654-074). Os cruzamentos são diferentes e a lista antiga, sozinha, não justifica um nome anterior. Também ficam separadas a Rua 18A da Vila Mutirão (75654-178) e a antiga Rua 18-A do Aeroporto, denominada Rua Vereador Luiz Santiago pela [Lei nº 2.804/2011](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c5a59ef859b5da3b2436631b44629a02.pdf).
+
+### Rua 20A e a esquina da ACIM
+
+A folha 0010 de 2010 identifica tanto a Rua 20 A, em curva, quanto a Rua 20. A [Lei nº 2.756/2011, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/51e9862b7c51b05c84831a9196dbc4b0.pdf) denomina a Rua 20 entre as avenidas Saturnino e Dr. Gumercindo Otero. Em 2014, a [Lei nº 3.025, arts. 1º e 2º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7017323255e3a73cd77f14703cd46c99.pdf) ainda usa Rua 20 ao localizar a sede da ACIM na esquina com a Rua Pernambuco, quadra municipal 14. A 20A interliga essas vias mais ao sul. A esquina da ACIM ajuda a distinguir os percursos. A indicação da quadra municipal segue uma numeração própria, independente das quadras censitárias.
+
+### Rua 21A e a antiga Rua 22
+
+A [figura 24 da dissertação de Silva, p. 138 do PDF](https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf#page=138), de 2002, registra “R. 21 A”. O mapa de 2010 separa a 21A da via que identifica como João Júlio de Oliveira ou 21, conforme a [Lei nº 506/1983](fontes/leis/lei-506-1983.pdf#page=1). A [planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) mostra a 21 A entre duas marcações de quadra 30. Para a 18A e a 20A, a identificação dos traçados sem legenda nessa planta depende dos mapas do IBGE.
+
+A 21A faz duas curvas e termina na antiga Rua 22 antes da Rua Pernambuco. Não continua diretamente na 20A. A [Lei nº 2.792/2011](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2ffcfecefecdc61223f9936c67fe509b.pdf) deu à Rua 22 o nome de Agenor Vicente de Souza. A [Lei nº 3.625/2021](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7c39b8555edafdac34c0ef47ff91844b.pdf) aponta Evangelista Valério Cardoso de Pernambuco à Avenida 101-B. O mapa conserva “antiga Rua 22” como referência do encontro. Nenhuma dessas duas denominações se estende automaticamente à 21A.
+
+### Alcance das fontes
+
+Os [mapas de 2010](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip) e as [faces de 2022](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) permitem comparar os cruzamentos. O CNEFE de [2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) e o de [2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) registram as três grafias com A. Os 36 registros de 2022 ainda trazem o CEP geral 75650-000. Os CEPs específicos vêm das consultas postais arquivadas e das listas de dezembro de 2025, também em ordem alfabética nas páginas [5](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=5), [6](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=6) e [7](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=7). Não se deduzem intervalos de numeração a partir das faces censitárias.
+
 ## Ordem de retomada
 
-Seguir pela Rua 18A, pela Rua 20A e pela Rua 21A. Consultar a [fila atualizada](INVENTARIO-HISTORICO.md#setor-oeste) antes de alterar vínculos.
+As 12 fichas do Setor Oeste na [fila de pesquisa histórica](INVENTARIO-HISTORICO.md#setor-oeste) já têm alguma pista. Ainda faltam a localização da Rua 16A e a identificação dos atos de origem das três ruas com A. O [Setor Aeroporto](INVENTARIO-HISTORICO.md#setor-aeroporto) tem 21 fichas na triagem inicial.

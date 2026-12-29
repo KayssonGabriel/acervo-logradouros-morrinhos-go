@@ -8,6 +8,13 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Ruas 18A, 20A e 21A do Setor Oeste
+
+A [revisão dos cruzamentos](HISTORICO-SETOR-OESTE.md#ruas-18a-20a-e-21a) distingue as três vias das antigas ruas 18, 20 e 21. Dois atos de Morrinhos identificam esquinas, sem denominar as ruas com A. Ambos têm uma página, assinaturas e certidão de afixação no exemplar municipal.
+
+- **Lei nº 2.060, de 10/03/2004.** O art. 1º situa a Rua 1-A na esquina da Rua 22. A certidão registra publicação em 15/03/2004, início da vigência pelo art. 3º. [PDF assinado](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/85ae0739d42ffad48aa834a2a5bc1b89.pdf) · [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1710) · [Cópia](fontes/leis/apoio/lei-2060-2004-prefeitura.pdf)
+- **Lei nº 3.025, de 21/02/2014.** O art. 1º, I, e o art. 2º localizam a sede da ACIM na confluência da Rua 20 com a Rua Pernambuco. Publicação em 21/02/2014 e vigência na publicação pelo art. 4º. [PDF assinado](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7017323255e3a73cd77f14703cd46c99.pdf) · [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=756) · [Cópia](fontes/leis/apoio/lei-3025-2014-prefeitura.pdf)
+
 ## Ruas 25 do Setor Oeste, Centro e Jardim Santa Fé
 
 A [conferência do Setor Oeste](HISTORICO-SETOR-OESTE.md#rua-25) separa os dois trechos do Oeste e do Centro. As Leis nº [29/1971](fontes/leis/lei-29-1971.pdf) e [471/1982](fontes/leis/lei-471-1982.pdf) identificam as transversais do Oeste. Não foi localizada mudança de nome da Rua 25 desse bairro.
