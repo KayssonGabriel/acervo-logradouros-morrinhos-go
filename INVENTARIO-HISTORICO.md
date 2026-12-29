@@ -10,17 +10,17 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 7 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 5 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 9 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 8 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 291 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 641 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 636 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
 | Bairro ou localidade | Total | Lei ou nome em fonte | Outras pistas | Triagem inicial | Especiais |
 |---|---:|---:|---:|---:|---:|
-| Centro | 44 | 10 | 20 | 12 | 2 |
+| Centro | 44 | 10 | 21 | 11 | 2 |
 | Setor Oeste | 12 | 0 | 6 | 6 | 0 |
 | Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
@@ -56,13 +56,13 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Portugal | 5 | 0 | 3 | 2 | 0 |
 | Jardim Primavera | 1 | 0 | 1 | 0 | 0 |
 | Jardim Renascer | 3 | 0 | 1 | 2 | 0 |
-| Jardim Romano | 42 | 0 | 4 | 38 | 0 |
+| Jardim Romano | 42 | 1 | 5 | 36 | 0 |
 | Jardim Romano II | 3 | 0 | 1 | 2 | 0 |
 | Jardim Santa Fé | 10 | 0 | 4 | 6 | 0 |
 | Jardim Santa Terezinha I | 7 | 0 | 3 | 4 | 0 |
 | Jardim Santa Terezinha II | 8 | 0 | 2 | 6 | 0 |
 | Jardim Santa Terezinha III | 2 | 0 | 0 | 2 | 0 |
-| Jardim Venezuela | 5 | 0 | 2 | 3 | 0 |
+| Jardim Venezuela | 5 | 1 | 2 | 2 | 0 |
 | Jardim Vera Cruz | 26 | 0 | 10 | 16 | 0 |
 | Loteamento Vinícius Cândido | 7 | 0 | 1 | 6 | 0 |
 | Lugar Denominado Aldeia | 1 | 0 | 0 | 1 | 0 |
@@ -90,7 +90,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Cordeiro | 18 | 0 | 10 | 8 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
 | Setor Cristo Redentor | 15 | 0 | 7 | 8 | 0 |
-| Setor Cristo Redentor - II Etapa | 21 | 0 | 7 | 14 | 0 |
+| Setor Cristo Redentor - II Etapa | 21 | 0 | 8 | 13 | 0 |
 | Setor Felício Chaves | 8 | 0 | 3 | 5 | 0 |
 | Setor Irinéia de Freitas | 8 | 0 | 3 | 5 | 0 |
 | Setor José Jesuíno Filho | 15 | 0 | 3 | 12 | 0 |
@@ -133,7 +133,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-096 | Rua Pernambuco | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-sady-lindolfo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-pernambuco) |
 | 75650-098 | Rua Castro Alves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-estudante) |
 | 75650-100 | Rua Sergipe | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sergipe) |
-| 75650-102 | Passagem de Pedestre | Triagem inicial | — | — |
+| 75650-102 | Passagem de Pedestre | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
 | 75650-104 | Rua 2 | Triagem inicial | — | — |
 | 75650-106 | Rua 4 | Triagem inicial | — | — |
 | 75650-108 | Rua Tiradentes | Triagem inicial | — | — |
@@ -141,7 +141,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-112 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-5) |
 | 75650-114 | Rua Barão do Rio Branco | Nome em fonte | Rua do Comércio | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barao-rio-branco) |
 | 75650-116 | Rua Pará | Triagem inicial | — | — |
-| 75650-118 | Rua Manoel de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
+| 75650-118 | Rua Manoel de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
 | 75650-120 | Rua Dom Pedro II | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-america-rui-barbosa) |
 | 75650-122 | Avenida Senador Hermenegildo de Morais | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#senador-hermenegildo-centro-oeste) |
 | 75650-124 | Avenida G | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-rotary-estadio) |
@@ -734,14 +734,14 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75656-054 | Rua JG-X | Triagem inicial | — | — |
 | 75656-056 | Rua Salermo | Triagem inicial | — | — |
 | 75656-058 | Rua Florença | Triagem inicial | — | — |
-| 75656-059 | Passagem De Pedestres | Triagem inicial | — | — |
+| 75656-059 | Passagem De Pedestres | Nome em fonte | Passagem para Pedestres / Viela Passagem para Pedestres | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
 | 75656-060 | Avenida Dona Fiica | Triagem inicial | — | — |
 | 75656-062 | Rua Turim | Triagem inicial | — | — |
 | 75656-064 | Rua Nápolis | Triagem inicial | — | — |
 | 75656-066 | Rua Génova | Triagem inicial | — | — |
 | 75656-068 | Rua Bolonha | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-bolonha) |
 | 75656-070 | Rua Bérgamo | Triagem inicial | — | — |
-| 75656-072 | Rua Tarento | Triagem inicial | — | — |
+| 75656-072 | Rua Tarento | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
 | 75656-074 | Rua Livorno | Triagem inicial | — | — |
 | 75656-076 | Viela 3 | Triagem inicial | — | — |
 | 75656-078 | Rua Alexandria | Triagem inicial | — | — |
@@ -834,8 +834,8 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-160 | Rua 5 | Triagem inicial | — | — |
 | 75650-161 | Avenida Dante Costa | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-dante-costa-e-antiga-avenida-beira-lago) |
 | 75650-162 | Rua 2 | Triagem inicial | — | — |
-| 75650-166 | Rua Manoel de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
-| 75650-168 | Rua 1 | Triagem inicial | — | — |
+| 75650-166 | Rua Manoel de Freitas | Nome em fonte | Rua Manuel de Freitas / Rua M. de Freitas | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
+| 75650-168 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
 
 ### Jardim Vera Cruz
 
@@ -1267,7 +1267,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-153 | Rua CR-4 | Triagem inicial | — | — |
 | 75652-154 | Avenida Antônio Alves Rabelo | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
 | 75652-156 | Rua CR-6 | Triagem inicial | — | — |
-| 75652-158 | Passagem de Pedestre | Triagem inicial | — | — |
+| 75652-158 | Passagem de Pedestre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
 | 75652-160 | Rua CR-7 | Triagem inicial | — | — |
 | 75652-162 | Rua CR-8 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
 | 75652-164 | Rua 1 | Triagem inicial | — | — |

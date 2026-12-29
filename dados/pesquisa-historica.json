@@ -1,6 +1,36 @@
 {
   "fontes": [
     {
+      "id": "lei-3642-2021",
+      "arquivo": "lei-3642-2021.pdf",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/59f45398dd457ae3514417ea33ed2ed7.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=111",
+      "pdf_prefeitura_assinado": true,
+      "titulo": "Prefeitura de Morrinhos, Lei nº 3.642/2021, art. 1º",
+      "publicacao": "2021",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "2c065eaad195d9de7049cf9a8f03732ea6ddbe9dd93ca433d6aeb2c2928797d1"
+    },
+    {
+      "id": "ibge-0088-2022",
+      "arquivo": "A3_521380605000088_MSU.pdf",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000088/A3_521380605000088_MSU.pdf",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0088 de Morrinhos",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "662bd864bd71b44d357b1938c1b74c92d361fb1f4e38b8acc084b47a4f93d806"
+    },
+    {
       "id": "planta-morrinhos-2025",
       "arquivo": "MORRINHOS-2025.pdf",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
@@ -233,6 +263,70 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "manuel-de-freitas-venezuela",
+      "nome": "Rua Manuel de Freitas",
+      "localidade": "Jardim Venezuela",
+      "fonte_id": "lei-3642-2021",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2021,
+      "nome_correspondente": "Rua Manoel de Freitas",
+      "vinculo_postal": {
+        "nome": "Rua Manoel de Freitas",
+        "bairro": "Jardim Venezuela",
+        "cep": "75650-166"
+      },
+      "nota_vinculo": "A lei cita o cruzamento com a Rua Quatro. A planta de 2025 situa a Rua M. de Freitas nesse ponto do Jardim Venezuela. A lista postal usa Manoel."
+    },
+    {
+      "id": "m-de-freitas-venezuela",
+      "nome": "Rua M. de Freitas",
+      "localidade": "Jardim Venezuela",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua Manoel de Freitas",
+      "vinculo_postal": {
+        "nome": "Rua Manoel de Freitas",
+        "bairro": "Jardim Venezuela",
+        "cep": "75650-166"
+      },
+      "nota_vinculo": "A abreviação aparece junto às ruas 4 e 2, no Jardim Venezuela. A ficha do Centro permanece separada."
+    },
+    {
+      "id": "passagem-romano-ibge",
+      "nome": "Passagem para Pedestres",
+      "localidade": "Jardim Romano",
+      "fonte_id": "ibge-0088-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Passagem De Pedestres",
+      "vinculo_postal": {
+        "nome": "Passagem De Pedestres",
+        "bairro": "Jardim Romano",
+        "cep": "75656-059"
+      },
+      "nota_vinculo": "O mapa identifica a passagem entre Florença e Dona Fiica. O CNEFE situa os registros da face 020/001 no Jardim Romano."
+    },
+    {
+      "id": "viela-romano-ibge",
+      "nome": "Viela Passagem para Pedestres",
+      "localidade": "Jardim Romano",
+      "fonte_id": "ibge-0088-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Passagem De Pedestres",
+      "vinculo_postal": {
+        "nome": "Passagem De Pedestres",
+        "bairro": "Jardim Romano",
+        "cep": "75656-059"
+      },
+      "nota_vinculo": "A leste de Dona Fiica, o mapa usa também o termo Viela. Os registros das faces 013/003, 011/016 e 022/001 do setor 0089 ficam no Jardim Romano."
+    },
     {
       "id": "avenida-25-centro-planta",
       "nome": "Avenida 25",

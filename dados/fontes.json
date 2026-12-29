@@ -1,6 +1,103 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 1",
+      "bairro": "Jardim Venezuela",
+      "cep": "75650-168",
+      "nota_trecho": "O IBGE registra Rua 1 nas quatro faces próximas às ruas 4 e 2 e à Avenida Coronel Pedro Nunes. A planta municipal indica Rua M. de Freitas nesse eixo. A lista da Prefeitura e os Correios também mantêm a Rua Manoel de Freitas com o CEP 75650-166. Falta identificar quais faces cada CEP atende.",
+      "fontes": [
+        {
+          "titulo": "Lista da Prefeitura por bairro",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "No Jardim Venezuela, a Rua 1 e a Rua Manoel de Freitas têm CEPs distintos."
+        },
+        {
+          "titulo": "Comparação das quatro faces do IBGE",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/HISTORICO-CENTRO.md#rua-manoel-de-freitas",
+          "nota": "Os dois nomes permanecem em fichas separadas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Manoel de Freitas",
+      "bairro": "Centro",
+      "cep": "75650-118",
+      "nota_trecho": "Em 2010, o IBGE marcou a Rua Manoel de Freitas no lado do triângulo que liga a Avenida Coronel Pedro Nunes à Rua Dom Pedro II. Em 2022, as duas faces desse lado constam como Avenida Coronel Pedro Nunes. Falta confirmar onde se aplica este CEP. A diferença nos mapas não comprova mudança de nome.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0035 de 2010",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "O arquivo reúne os mapas do município. A folha 035 traz o nome da rua."
+        },
+        {
+          "titulo": "IBGE, setor 0035 de 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000035/A3_521380605000035_MSU.pdf",
+          "nota": "Faces 014/001 e 003/001, no lado leste do triângulo.",
+          "pagina": 1
+        },
+        {
+          "titulo": "Comparação dos dois mapas",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/HISTORICO-CENTRO.md#rua-manoel-de-freitas",
+          "nota": "O Jardim Venezuela tem outro registro postal para a rua."
+        }
+      ]
+    },
+    {
+      "via": "Rua Manoel de Freitas",
+      "bairro": "Jardim Venezuela",
+      "cep": "75650-166",
+      "nota_trecho": "A planta da Prefeitura indica Rua M. de Freitas entre a Rua 4 e a Avenida Coronel Pedro Nunes, passando pela Rua 2. A Lei nº 3.642/2021 cita a grafia Manuel de Freitas ao descrever o trecho da Rua Quatro. O IBGE usa Rua 1 nesse eixo. A Rua 1 tem CEP próprio no bairro, 75650-168. Falta identificar quais faces cada CEP atende.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.642/2021, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/59f45398dd457ae3514417ea33ed2ed7.pdf",
+          "nota": "A mudança para José Dionízio de Melo se aplica à Rua Quatro. A Rua Manuel de Freitas é uma referência do trecho.",
+          "pagina": 1,
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=111"
+        },
+        {
+          "titulo": "Comparação da planta com o IBGE",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/HISTORICO-CENTRO.md#rua-manoel-de-freitas",
+          "nota": "O trecho do Centro tem ficha separada."
+        }
+      ]
+    },
+    {
+      "via": "Passagem de Pedestre",
+      "bairro": "Centro",
+      "cep": "75650-102",
+      "nota_trecho": "A lista da Prefeitura e a consulta aos Correios confirmam o nome e o CEP no Centro. Faltam as duas ruas de acesso. O IBGE localiza outra passagem entre Florença e Gênova, no Jardim Romano, com cadastro postal próprio.",
+      "fontes": [
+        {
+          "titulo": "Comparação das passagens",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/HISTORICO-CENTRO.md#passagem-de-pedestre",
+          "nota": "Os três registros postais pertencem a bairros distintos."
+        }
+      ]
+    },
+    {
+      "via": "Passagem De Pedestres",
+      "bairro": "Jardim Romano",
+      "cep": "75656-059",
+      "nota_trecho": "O IBGE identifica uma passagem entre as ruas Florença e Gênova, cruzando Dona Fiica e Turim. O IBGE registra a Rua Tarento a oeste da Rua Florença e a passagem a leste. A Rua Tarento tem CEP próprio, 75656-072. A cobertura postal de cada face ainda precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0089 de 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000089/A3_521380605000089_MSU.pdf",
+          "nota": "Trechos entre Dona Fiica, Turim e Gênova.",
+          "pagina": 1
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "nota": "Compare as quadras 21, 20 e 19 com as quadras 14, 15 e 16.",
+          "pagina": 1
+        }
+      ]
+    },
+    {
       "via": "Rua 5",
       "bairro": "Centro",
       "cep": "75650-112",

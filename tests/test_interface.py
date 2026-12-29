@@ -67,6 +67,26 @@ class TestInterface(unittest.TestCase):
             for ficha in self.ler_json('/api/consulta', q=cep)['resultados']:
                 self.assertNotIn('fontes_de_trecho', ficha)
 
+    def test_variantes_das_passagens_e_de_manoel_de_freitas_por_bairro(self):
+        for nome, cep in [('Rua Manuel de Freitas', '75650-166'), ('Rua M. de Freitas', '75650-166'),
+                          ('Passagem para Pedestres', '75656-059'), ('Viela Passagem para Pedestres', '75656-059')]:
+            with self.subTest(nome=nome):
+                ficha, = self.ler_json('/api/consulta', q=nome)['resultados']
+                self.assertEqual(ficha['cep_publicado'], cep)
+                self.assertIn(nome, [n['nome'] for n in ficha['nomes_historicos']])
+                self.assertFalse(ficha['historico_nomes'])
+                if cep == '75650-166':
+                    fonte = ficha['fontes_de_trecho'][0]
+                    self.assertTrue(fonte['pdf_prefeitura_assinado'])
+                    self.assertTrue(fonte['ficha_prefeitura'].endswith('id=111'))
+        for cep, texto in [('75650-118', 'Coronel Pedro Nunes'), ('75650-102', 'ruas de acesso'),
+                           ('75650-168', '75650-166')]:
+            ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+            self.assertIn(texto, ficha['nota_trecho'])
+            self.assertTrue(ficha['fontes_de_trecho'])
+            self.assertFalse(ficha['nomes_historicos'])
+            self.assertFalse(ficha['historico_nomes'])
+
     def test_lei_da_via_nao_atribui_nome_antigo_ao_trecho(self):
         for nome, ceps in [
             ('Rua São Miguel', ['75650-076', '75656-186', '75650-202']),
