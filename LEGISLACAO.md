@@ -8,6 +8,12 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Ruas 25 do Setor Oeste, Centro e Jardim Santa Fé
+
+A [conferência do Setor Oeste](HISTORICO-SETOR-OESTE.md#rua-25) separa os dois trechos do Oeste e do Centro. As Leis nº [29/1971](fontes/leis/lei-29-1971.pdf) e [471/1982](fontes/leis/lei-471-1982.pdf) identificam as transversais do Oeste. Não foi localizada mudança de nome da Rua 25 desse bairro.
+
+A **Lei nº 1.418, de 22/03/1996**, trata da contratação temporária de pessoal. O art. 2º, V, começa na p. 2 e inclui na p. 3 a Rua 25 entre a Avenida F e a Rua 29, no Jardim Santa Fé. O art. 4º estabelece vigência na publicação. A data de publicação não consta no exemplar examinado. A p. 4 contém as assinaturas. O [PDF da Prefeitura](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf) é idêntico ao [anexo da Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1900/Lei--N%C2%BA-1418-1996). [Ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378) · [Cópia arquivada](fontes/leis/apoio/lei-1418-1996-prefeitura.pdf).
+
 ## Rua Pará do Centro
 
 A [Rua Pará](HISTORICO-CENTRO.md#rua-pará-do-centro) aparece como endereço em dois atos. Ambos foram catalogados como fontes de localização, sem gerar mudança de nome no buscador.

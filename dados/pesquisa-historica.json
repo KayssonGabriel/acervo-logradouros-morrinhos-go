@@ -1,6 +1,36 @@
 {
   "fontes": [
     {
+      "id": "lei-1418-1996-prefeitura",
+      "titulo": "Lei nº 1.418/1996, art. 2º, V, Jardim Santa Fé",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378",
+      "pdf_prefeitura_assinado": true,
+      "arquivo": "lei-1418-1996-prefeitura.pdf",
+      "publicacao": "1996",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        4
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "f5d86a75cfba3e034e6993ad1e3347d1571807223f8f4166a8127f0cbae31ced"
+    },
+    {
+      "id": "tomada-precos-08-2021",
+      "titulo": "Tomada de Preços nº 08/2021, memorial descritivo, figura 1",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-21-Edital-1.pdf",
+      "arquivo": "tomada-precos-08-2021.pdf",
+      "publicacao": "2021",
+      "tipo": "edital municipal",
+      "paginas": [
+        18,
+        18
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "0f26c514db6a9439a8634e36ee6224f89f89764a170cf7ee256d50cea9f22c28"
+    },
+    {
       "id": "lei-1425-1996",
       "titulo": "Lei nº 1.425/1996, art. 1º",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8794183cdbd4189fc2bef0216fb2a00d.pdf",

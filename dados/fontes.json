@@ -1,6 +1,76 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 25",
+      "bairro": "Setor Oeste",
+      "cep": "75650-020",
+      "nota_trecho": "A Rua 25 do Setor Oeste vai da Avenida Saturnino Azeredo à Rua 14, que a Lei nº 471/1982 denominou Rua Pedro José Braga. A Rua 25 termina na Rua 14. Há várias quadras entre ela e a Rua 25 do Centro, junto ao Cemitério São Miguel. Não foi localizado nome anterior para a rua do Setor Oeste.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0102 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 007/003 e 008/004 identificam a Rua 25. A quadra 015 fica do outro lado da Rua 14 e interrompe o alinhamento."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "O desenho mostra a ligação da Saturnino com a Rua 14. A indicação Avenida 25 fica junto ao Cemitério São Miguel, no Centro."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 08/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-21-Edital-1.pdf",
+          "pagina": 18,
+          "nota": "A figura 1 permite comparar os dois pontos. O trecho do Setor Oeste não traz o rótulo Avenida 25."
+        },
+        {
+          "titulo": "IBGE, setor 0001 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000001/A3_521380605000001_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via homônima do Centro aparece como Rua Vinte e Cinco na face 007/003 de outro setor censitário."
+        }
+      ]
+    },
+    {
+      "via": "Rua 25",
+      "bairro": "Centro",
+      "cep": "75650-156",
+      "nota_trecho": "A Rua 25 do Centro acompanha o Cemitério São Miguel, entre a Senador Hermenegildo de Morais e a Major Evaristo Frauzino. As plantas municipais de 2021 e 2025 usam Avenida 25. Essa variante se refere ao Centro. A Rua 25 do Setor Oeste fica em outra quadra, entre a Avenida Saturnino Azeredo e a Rua 14. Não há continuidade entre os dois trechos.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 08/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-21-Edital-1.pdf",
+          "pagina": 18,
+          "nota": "A figura 1 do memorial identifica a Avenida 25 em frente ao cemitério. A hachura da obra passa por outras vias."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta mantém Avenida 25 diante da quadra triangular do Centro."
+        },
+        {
+          "titulo": "IBGE, setor 0001 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000001/A3_521380605000001_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 007/003 da quadra triangular registra Rua Vinte e Cinco."
+        },
+        {
+          "titulo": "IBGE, setor 0078 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 004/002, ao lado do cemitério, registra o mesmo nome."
+        },
+        {
+          "titulo": "IBGE, setor 0102 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 25 do Setor Oeste termina na Rua 14, sem ligação direta com o trecho do Centro."
+        }
+      ]
+    },
+    {
       "via": "Rua Pará",
       "bairro": "Centro",
       "cep": "75650-116",

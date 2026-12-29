@@ -103,6 +103,23 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_rua_25_do_oeste_termina_na_rua_14_e_nao_herda_avenida_25(self):
+        ids = set()
+        for bairro, cep, limite in [('Setor Oeste', '75650-020', 'termina na Rua 14'),
+                                    ('Centro', '75650-156', 'acompanha o Cemitério São Miguel')]:
+            ficha, = self.ler_json('/api/consulta', q=cep)['resultados']
+            ids.add(ficha['trecho_id'])
+            self.assertEqual(ficha['bairro'], bairro)
+            self.assertIn(limite, ficha['nota_trecho'])
+            self.assertEqual(ficha['historico_nomes'], [])
+            for termo in ('Rua 25', 'Rua Vinte e Cinco'):
+                por_nome, = self.ler_json('/api/consulta', q=termo, bairro=bairro)['resultados']
+                self.assertEqual(por_nome['trecho_id'], ficha['trecho_id'])
+        self.assertEqual(len(ids), 2)
+        self.assertEqual(self.ler_json('/api/consulta', q='Avenida 25', bairro='Setor Oeste')['resultados'], [])
+        centro, = self.ler_json('/api/consulta', q='Avenida 25')['resultados']
+        self.assertEqual(centro['cep_publicado'], '75650-156')
+
     def test_rua_para_nao_herda_nome_do_predio_do_antigo_forum(self):
         ficha, = self.ler_json('/api/consulta', q='75650-116')['resultados']
         for nome in ('Rua Pará', 'Rua Para'):

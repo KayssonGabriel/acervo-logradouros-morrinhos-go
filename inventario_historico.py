@@ -105,7 +105,7 @@ def relatorio(linhas):
              'Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. '
              'O cadastro sem bairro informado permanece separado.', '',
              '[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · '
-             '[Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)', '',
+             '[Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pendências de CEP](PENDENCIAS-CEP.md)', '',
              'Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, '
              'as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. '
              'A triagem inicial indica que estes critérios não encontraram pista específica. '

@@ -36,6 +36,8 @@ No [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Endere
 
 ## Rua 25
 
+**Comparação com o Setor Oeste.** O [mapa das duas vias](pesquisa-cartografica/trechos-em-pesquisa.html#rua-25-oeste) mostra que a [Rua 25 do Oeste](HISTORICO-SETOR-OESTE.md#rua-25) termina na Rua 14, a cerca de 510 m do trecho do Centro. A [planta do memorial de 2021, p. 18](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-21-Edital-1.pdf#page=18) já identifica Avenida 25 junto ao cemitério.
+
 **Avenida 25, Rua Vinte e Cinco e Rua 25** levam à mesma ficha quando a pesquisa é restrita ao Centro. A [planta da Prefeitura de abril de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) traz Avenida 25 junto ao Cemitério São Miguel, em frente à quadra triangular formada com Senador Hermenegildo de Morais e Major Evaristo Frauzino. Essa disposição distingue o local das outras ruas 25 do município.
 
 ![Quadra triangular e as duas faces da Rua Vinte e Cinco](pesquisa-cartografica/centro-rua-25.svg)
@@ -556,4 +558,4 @@ A busca pelo nome, pela variante “Rua do Pará” e pelo CEP nas íntegras dis
 ## Ordem de retomada
 
 1. **Núcleo de 1896.** Retomar os oito nomes sem vínculo quando surgirem plantas, atos ou confrontações. Priorizar a esquina do antigo Externato Santa Cecília e os lançamentos fiscais da Rua de São Paulo.
-2. **Demais registros.** A próxima ficha em triagem inicial é a Rua 25, Setor Oeste (75650-020). Comparar o trecho com a [Rua 25 do Centro](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-25), CEP 75650-156, antes de associar nomes antigos. Documentar os limites que as fontes permitem confirmar.
+2. **Demais registros.** A comparação das duas ruas 25 está registrada no [relatório do Setor Oeste](HISTORICO-SETOR-OESTE.md#rua-25). Seguir a [fila desse bairro](HISTORICO-SETOR-OESTE.md#ordem-de-retomada). Documentar os limites que as fontes permitem confirmar.
