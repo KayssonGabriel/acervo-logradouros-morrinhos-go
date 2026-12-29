@@ -264,6 +264,22 @@
   ],
   "ocorrencias_conferidas": [
     {
+      "id": "m-quintino-centro-planta",
+      "nome": "Rua M. Quintino",
+      "localidade": "Centro",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua Minervino Quintino Martins",
+      "vinculo_postal": {
+        "nome": "Rua Minervino Quintino Martins",
+        "bairro": "Centro",
+        "cep": "75650-150"
+      },
+      "nota_vinculo": "A planta abrevia o nome entre Rio de Janeiro e Porto Alegre. Nesse quarteirão, o IBGE registra Minervino Quintino nas duas faces do Centro. A abreviação não comprova outra mudança de nome."
+    },
+    {
       "id": "manuel-de-freitas-venezuela",
       "nome": "Rua Manuel de Freitas",
       "localidade": "Jardim Venezuela",

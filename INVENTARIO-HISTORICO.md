@@ -156,7 +156,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-144 | Praça Doutor Raul Nunes | Nome em fonte | Praça da Fonte Luminosa | — |
 | 75650-146 | Rua Rio de Janeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-rio-de-janeiro) |
 | 75650-148 | Rua 10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-10) |
-| 75650-150 | Rua Minervino Quintino Martins | Lei da via | lei-500-1983 · Rua Uberlândia | [1](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) |
+| 75650-150 | Rua Minervino Quintino Martins | Lei da via | lei-500-1983 · Rua Uberlândia · Rua M. Quintino | [1](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) |
 | 75650-152 | Rua Porto Alegre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#porto-alegre) |
 | 75650-154 | Rua 13 de Maio | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-13-de-maio) |
 | 75650-156 | Rua 25 | Nome em fonte | Avenida 25 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-25) |

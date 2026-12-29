@@ -8,6 +8,18 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Referências territoriais das ruas São Miguel, Belo Horizonte e Uberlândia
+
+Os atos abaixo descrevem confrontações ou endereços. As fichas preservam a mudança original de cada rua. [Comparação das faces por época](HISTORICO-CENTRO.md#três-mudanças-de-nome)
+
+| Lei e ficha da Prefeitura | Exemplar municipal | Referência |
+|---|---|---|
+| [1.202/1993](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2621) | [Texto, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7b7e39c31ecd27d63efd712033f27a57.pdf) | Maestro Vicente José Vieira e Piauí, em nova redação da Lei nº 298. |
+| [1.611/1998](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2222) | [Texto, art. 1º, II e III](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1611-de-20-de-agosto-de-1998.pdf) | Major Evaristo Frauzino e Minervino Quintino no Centro. |
+| [1.849/2001](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1986) | [Texto, art. 1º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1849-de-16-de-agosto-de-2001.pdf) | Triângulo formado pela Major, Paraná e Coronel Pedro Nunes. |
+| [2.244/2006](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1575) | [PDF assinado, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab7d8db7f5ff2e761b86d121c1e4827e.pdf) | Fundos da Praça Monte Castelo na Maestro. Certidão de 22/05/2006. |
+| [2.710/2011](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=981) | [Texto, arts. 1º e 2º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.710-Permuta-Imvel-Flvio-Costa.pdf) | Avenida B na quadra 21 do Jardim América e referência ao lago da Praça Walter de Aquino. |
+
 ## Mudanças documentadas
 
 A [conferência no Portal do Cidadão](CONFERENCIA-PORTAL-LEIS.md) reúne os links das fichas e dos PDFs da Prefeitura e identifica as leis sem correspondência no índice municipal em 25/11/2026.

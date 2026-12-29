@@ -112,6 +112,23 @@ class TestInterface(unittest.TestCase):
             else:
                 self.assertIn('IBGE', ficha['nota_trecho'])
 
+    def test_referencias_do_centro_preservam_os_limites_das_tres_leis(self):
+        for cep, trecho, ficha_id in [('75650-076', 'Paraná', '1986'),
+                                       ('75650-082', 'Monte Castelo', '1575'),
+                                       ('75650-150', 'Porto Alegre', '2222'),
+                                       ('75650-276', 'quadra 21', '981')]:
+            postal, lei = self.ler_json('/api/consulta', q=cep)['resultados']
+            self.assertIn(trecho, postal['nota_trecho'])
+            self.assertFalse(lei['cep_publicado'])
+            fonte, = [f for f in postal['fontes_de_trecho']
+                      if f.get('ficha_prefeitura', '').endswith('id=' + ficha_id)]
+            self.assertNotIn('arquivo', fonte)
+            self.assertEqual(bool(fonte.get('pdf_prefeitura_assinado')), cep == '75650-082')
+        for termo, cep in [('Rua M. Quintino', '75650-150'), ('Avenida B, Jardim América', '75650-296')]:
+            ficha, = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual(ficha['cep_publicado'], cep)
+        self.assertIn('quadra 21', ficha['nota_trecho'])
+
     def test_praca_sady_exibe_grafia_municipal_e_preserva_o_ato(self):
         ids = set()
         for nome in ('Sady Carnot', 'Praça Sady Carnot de Ávila', 'Praça Sady Carnt'):

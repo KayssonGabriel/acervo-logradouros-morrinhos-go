@@ -125,8 +125,54 @@ Os seis registros das quatro faces com endereços indicam Jardim Romano. A oeste
 
 **Como reproduzir.** Cruzar setor, quadra e face da [malha do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) com o [CNEFE de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip). Comparar tipo, título e nome. Nas cinco listas municipais integrais arquivadas, as duas fichas do Centro mantêm os mesmos nomes e CEPs. A pesquisa textual nos atos disponíveis por Manoel, Manuel, passagem e pedestres não localizou lei que renomeie essas duas vias do Centro. Documentos sem texto legível podem escapar à pesquisa.
 
+## Três mudanças de nome
+
+Os artigos de 1961, 1973 e 1983 identificam a rua existente na data de cada ato. Nenhum indica extremos, quadras ou bairros. A leitura dos atos posteriores documenta pontos do percurso em datas específicas. Os nove CEPs permanecem como referências nas três fichas legislativas. As fichas postais mantêm seus próprios bairros.
+
+### Rua São Miguel
+
+**Rua Major Evaristo Frauzino.** O art. 1º da [Lei nº 95 de 27/02/1973](fontes/leis/lei-95-1973.pdf) substitui o nome São Miguel. O art. 2º revoga expressamente a Lei nº 19 de agosto de 1966. A [Lei nº 84/1966](fontes/leis/lei-84-1966.pdf) trata da Avenida A do Setor Oeste. São atos distintos.
+
+**Trecho identificado já em 1973.** Em 21 de maio, a [Lei nº 109/1973](fontes/leis/lei-109-1973.pdf) usa a Major, a Rua Paraná e a Avenida Coronel Pedro Nunes como limites da praça hoje identificada como Sady Carnot de Ávila. O art. 1º da [Lei nº 1.849/2001](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1849-de-16-de-agosto-de-2001.pdf) descreve uma área na mesma confluência. Os 58,40 m correspondem a uma lateral do terreno, com chanfros separados. A [quadra censitária 002 do setor 0117](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000117/A3_521380605000117_MSU.pdf) tem os três lados indicados. A face 002/003 acompanha o triângulo, sem registros no CNEFE de 2022. Na face oposta, 001/003, os sete registros indicam Centro.
+
+![Em verde, as duas faces da Major entre a Avenida Coronel Pedro Nunes e a Rua Paraná.](pesquisa-cartografica/major-triangulo.svg)
+
+**Pendente.** Identificar os extremos em fevereiro de 1973 e localizar a Lei nº 19/1966. O ponto de maio sustenta o uso do nome no Centro (75650-076). Falta datar o percurso no Setor Noroeste (75656-186) e em São Francisco de Assis (75650-202).
+
+### Rua Belo Horizonte
+
+**Rua Maestro Vicente José Vieira.** A [Lei nº 64/1961](fontes/leis/lei-64-1961.pdf) traz 16 de outubro no cabeçalho e 24 de outubro no fecho. O art. 1º refere-se à Rua Belo Horizonte. O texto não menciona o Centro e não informa a data de publicação.
+
+- Na [Lei nº 1.202/1993](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7b7e39c31ecd27d63efd712033f27a57.pdf), a área com frente para Piauí tem laterais na Maestro e na Coronel João Lopes Zedes. A nova redação é de 1993. A referência ao ato de 1977 no art. 1º não basta para datar a descrição original. A [quadra censitária 004 do setor 0002](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000002/A3_521380605000002_MSU.pdf) fecha em Castro Alves, coerente com as esquinas da quadra municipal 80 documentadas em 2001.
+- Na [Lei nº 2.244/2006, art. 1º, exemplar assinado](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab7d8db7f5ff2e761b86d121c1e4827e.pdf), os fundos da Praça Monte Castelo ficam na Maestro, entre Senador Hermenegildo e Major Limírio. A frente fica na Rua 7 de Setembro. No [setor 0034](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000034/A3_521380605000034_MSU.pdf), a face 006/002 fica do lado da praça. Ela e a oposta, 003/004, têm registros do Centro. A medida de 137,10 m descreve os fundos da área original da praça.
+
+![Em verde, as faces da Maestro junto à Praça Monte Castelo.](pesquisa-cartografica/maestro-mercado.svg)
+
+**Pendente.** Delimitar o percurso em 1961. Centro (75650-082), Setor Noroeste (75656-192) e São Francisco de Assis (75650-216) têm continuidade documentada nos levantamentos posteriores. No Jardim América (75650-270), ainda falta identificar a face postal.
+
+### Rua Uberlândia
+
+**Rua Minervino Quintino Martins.** O art. 1º da [Lei nº 500/1983](fontes/leis/lei-500-1983.pdf) substitui o nome Uberlândia. O cabeçalho traz 12 de maio e o fecho, 13 de maio. A [Lei nº 1.611/1998, art. 1º, III](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1611-de-20-de-agosto-de-1998.pdf) registra a forma Minervino Quintino no Centro. Na [planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf), a abreviatura **Rua M. Quintino** fica entre Rio de Janeiro e Porto Alegre. Esse nome passou a localizar a ficha do Centro (75650-150).
+
+| Trecho atual | O que mostram as faces do IBGE em 2022 |
+|---|---|
+| Rio de Janeiro a Porto Alegre | 0004P/005/004 e 0080P/006/002 trazem Minervino Quintino no Centro. A segunda acrescenta Avenida B. |
+| Porto Alegre a 13 de Maio | 0103P/002/002, a oeste, indica Minervino Quintino Martins. Do lado leste, 0018P/001/004 reúne os dois nomes e segue até a Rua 3. |
+| 13 de Maio a Rua 3 | A oeste, 0103P/003/002 indica Avenida B no Jardim América, com 12 registros. Os sete registros da face leste abrangem toda a face desde Porto Alegre, sem contagem exclusiva para a frente da praça. |
+
+![Em verde, Minervino. Em azul, face com os dois nomes. Em laranja, Avenida B na quadra municipal 21.](pesquisa-cartografica/minervino-quadra-21.svg)
+
+**Por que manter duas fichas no Jardim América.** A [Lei nº 1.330/1995](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab7fa80f1c6c85613f009a52597fc550.pdf) deu à Avenida B o nome Romeu Romano (75650-296). A [Lei nº 1.358/1995](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3d257ed3a0c32f065c82acabc930f7cb.pdf) cita a avenida ao delimitar a Praça W-A. Mesmo assim, o art. 1º, II, da [Lei nº 2.710/2011](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.710-Permuta-Imvel-Flvio-Costa.pdf) usa Avenida B na quadra 21 da primeira etapa do Jardim América. O art. 2º liga a permuta à proteção das nascentes que abastecem o lago da praça. Pela planta, a quadra 21 corresponde ao lado oeste, entre 13 de Maio e Rua 3. A lei de 2011 registra o uso da letra e não altera a denominação de 1995.
+
+**Pendente.** A frente da quadra 21 ajuda a localizar a antiga Avenida B. Para associar o 75650-276 da Minervino ao trecho de 1983, falta uma planta que delimite a antiga Uberlândia e uma fonte postal por face. Consultar os setores [0018](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf) e [0103](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000103/A3_521380605000103_MSU.pdf).
+
+### Fontes e alcance da revisão
+
+A pesquisa textual no conjunto local de atos municipais incluiu os seis nomes, as formas abreviadas, a Avenida B, Romeu Romano, a quadra 21 e a Praça Walter de Aquino. Não foi localizado ato posterior que renomeie diretamente alguma das três ruas. O reconhecimento de texto pode omitir ocorrências. Os três atos originais estão disponíveis em cópias do acervo. A conferência das transcrições municipais posteriores não substitui a certidão de publicação dos atos originais.
+
+A [pesquisa de Cláudia Márcia Romano Bernardes Silva, UFG, 2002, pp. 70, 116 e 192](https://files.cercomp.ufg.br/weby/up/1275/o/2002_SILVA__CL%C3%81UDIA_M%C3%81RCIA_R.B.DA_A_CIDADE_DE_MORRINHOS.pdf#page=116) documenta a existência de áreas do Jardim América e de São Francisco de Assis em 1964 e o uso dos nomes Maestro e Major no comércio central. A existência de um bairro não data a abertura de cada rua. O confronto postal usou a [lista municipal de dezembro de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf) e os registros arquivados dos Correios para [Maestro e Major](fontes/ceps/correios-2026-11-25-consolidado.csv#L807-L813) e [Minervino](fontes/ceps/correios-2026-11-25-consolidado.csv#L829-L830). Os mapas usam a malha e o CNEFE de 2022 indicados acima.
+
 ## Ordem de retomada
 
-1. **Três leis com alcance territorial pendente.** Verificar os limites históricos de Rua São Miguel, Rua Belo Horizonte e Rua Uberlândia nas [fichas das ruas Major, Maestro e Minervino](PENDENCIAS-CEP.md#ceps-de-referência-pesquisáveis-por-bairro). Preservar a distinção entre a lei da via e a confirmação de cada trecho.
-2. **Três nomes já pesquisáveis em fonte histórica.** Procurar os atos relativos a Rua das Flores, Rua do Comércio e Rua Ganganelli, vinculadas respectivamente a Avenida Coronel Pedro Nunes, Rua Barão do Rio Branco e Rua Minas Gerais no Centro. Consultar as páginas de correspondência no [catálogo](dados/pesquisa-historica.json).
-3. **Demais registros.** Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.
+1. **Três nomes já pesquisáveis em fonte histórica.** Procurar os atos relativos a Rua das Flores, Rua do Comércio e Rua Ganganelli, vinculadas respectivamente a Avenida Coronel Pedro Nunes, Rua Barão do Rio Branco e Rua Minas Gerais no Centro. Consultar as páginas de correspondência no [catálogo](dados/pesquisa-historica.json).
+2. **Demais registros.** Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.

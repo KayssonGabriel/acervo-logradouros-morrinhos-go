@@ -1,6 +1,175 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Major Evaristo Frauzino",
+      "bairro": "Centro",
+      "cep": "75650-076",
+      "nota_trecho": "A Lei nº 109/1973 já cita a Major Evaristo entre a Rua Paraná e a Avenida Coronel Pedro Nunes. A Lei nº 1.849/2001 descreve o mesmo triângulo. Esse ponto comprova o uso do nome em 1973. Os extremos da antiga Rua São Miguel continuam em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 109/1973, art. 1º",
+          "url": "/fontes/leis/lei-109-1973.pdf",
+          "nota": "A cópia do acervo identifica as três vias que delimitam a praça.",
+          "pagina": 1
+        },
+        {
+          "id": "lei-1849-2001",
+          "titulo": "Lei nº 1.849/2001, art. 1º",
+          "arquivo": "fontes/leis/lei-1849-2001.pdf",
+          "sha256": "086324b6a53402fc56cf6b697486014c135bed139e99a28cef107ee9cfb6daab",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1986",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1849-de-16-de-agosto-de-2001.pdf",
+          "referencia": "2001-08-16",
+          "pagina": 1,
+          "nota": "O texto municipal descreve uma lateral de 58,40 m na Major, além dos chanfros. Essa medida se refere ao terreno."
+        },
+        {
+          "titulo": "IBGE, setor 0117",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000117/A3_521380605000117_MSU.pdf",
+          "nota": "A quadra censitária 002 tem as três confrontações. A face 003 fica na Major.",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "via": "Rua Maestro Vicente José Vieira",
+      "bairro": "Centro",
+      "cep": "75650-082",
+      "nota_trecho": "A Prefeitura identifica a Maestro na esquina com Piauí em 1993 e nos fundos da Praça Monte Castelo em 2006, entre Senador Hermenegildo e Major Limírio. Esses pontos são posteriores à mudança de nome da Rua Belo Horizonte em 1961.",
+      "fontes": [
+        {
+          "id": "lei-1202-1993",
+          "titulo": "Lei nº 1.202/1993, art. 1º",
+          "arquivo": "fontes/leis/lei-1202-1993.pdf",
+          "sha256": "7113d0874930c8612a01d89e49a64ccee3bb0bcb297b37073347a2ae11b147c2",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2621",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7b7e39c31ecd27d63efd712033f27a57.pdf",
+          "referencia": "1993-09-23",
+          "pagina": 1,
+          "nota": "A nova redação situa a lateral na Maestro, com frente para a Rua Piauí. Não permite atribuir essa descrição ao texto original de 1977."
+        },
+        {
+          "id": "lei-2244-2006",
+          "titulo": "Lei nº 2.244/2006, art. 1º",
+          "arquivo": "fontes/leis/lei-2244-2006.pdf",
+          "sha256": "01b8deaf68239719742d19369d35ee41d3715fe7d3c4a9966bd942a488038162",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1575",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab7d8db7f5ff2e761b86d121c1e4827e.pdf",
+          "referencia": "2006-05-22",
+          "pagina": 1,
+          "nota": "O exemplar assinado identifica a Rua 7 de Setembro na frente da praça e a Maestro nos fundos.",
+          "pdf_prefeitura_assinado": true,
+          "data_publicacao": "2006-05-22",
+          "vigencia_desde": "2006-05-22"
+        },
+        {
+          "titulo": "IBGE, setor 0034",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000034/A3_521380605000034_MSU.pdf",
+          "nota": "A face 006/002 corresponde à lateral da praça na Maestro.",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "via": "Rua Minervino Quintino Martins",
+      "bairro": "Centro",
+      "cep": "75650-150",
+      "nota_trecho": "A planta indica Rua M. Quintino entre Rio de Janeiro e Porto Alegre. A Prefeitura já usava Rua Minervino Quintino no Centro em 1998. A menção conjunta a Avenida B no IBGE não define até onde ia a antiga Rua Uberlândia em 1983.",
+      "fontes": [
+        {
+          "id": "lei-1611-1998",
+          "titulo": "Lei nº 1.611/1998, art. 1º, III",
+          "arquivo": "fontes/leis/lei-1611-1998.pdf",
+          "sha256": "1fd7cbea52fc12d5b5fa96d61154f07bea2ffef0e31a64813933387962b9cc4e",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2222",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1611-de-20-de-agosto-de-1998.pdf",
+          "referencia": "1998-08-20",
+          "pagina": 1,
+          "nota": "O texto municipal usa a forma sem Martins no Centro."
+        },
+        {
+          "titulo": "IBGE, setor 0018",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+          "nota": "A face 001/004 vai de Porto Alegre à Rua 3. O cadastro estatístico reúne Minervino Quintino Martins e Avenida B nessa face.",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "via": "Rua Minervino Quintino Martins",
+      "bairro": "Jardim América",
+      "cep": "75650-276",
+      "nota_trecho": "A Lei nº 2.710/2011 localiza a Avenida B na quadra 21, do outro lado da via em relação à Praça W.A. A Lei nº 1.330/1995 já havia denominado essa avenida Romeu Romano (75650-296). Falta identificar qual face usa o CEP da Minervino.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.330/1995, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab7fa80f1c6c85613f009a52597fc550.pdf",
+          "pagina": 1,
+          "nota": "Dá o nome de Avenida Romeu Romano à Avenida B do Jardim América.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2450"
+        },
+        {
+          "titulo": "Lei nº 1.358/1995, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3d257ed3a0c32f065c82acabc930f7cb.pdf",
+          "pagina": 1,
+          "nota": "Situa a Praça W-A entre a Avenida Romeu Romano e as ruas 03 e Dr. Heitor Bastos.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2478"
+        },
+        {
+          "id": "lei-2710-2011",
+          "titulo": "Lei nº 2.710/2011, arts. 1º, II, e 2º",
+          "arquivo": "fontes/leis/lei-2710-2011.pdf",
+          "sha256": "80e53705dc9d12da9f4aa15860727d9b51bd9243766f05f0bcbbe7e20bff6ce4",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=981",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.710-Permuta-Imvel-Flvio-Costa.pdf",
+          "referencia": "2011-02-21",
+          "pagina": 1,
+          "nota": "O texto municipal ainda usa Avenida B na quadra 21. A permuta visa proteger as nascentes que abastecem o lago da Praça Walter de Aquino."
+        },
+        {
+          "titulo": "IBGE, setor 0103",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000103/A3_521380605000103_MSU.pdf",
+          "nota": "A face 003/002 fica entre a Rua 13 de Maio e a Rua 3, no lado da quadra 21 da planta municipal.",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "via": "Avenida Romeu Romano",
+      "bairro": "Jardim América",
+      "cep": "75650-296",
+      "nota_trecho": "O nome Avenida B reaparece em 2011 na descrição da quadra 21, entre a Rua 13 de Maio e a Rua 3. A lei da permuta não altera a denominação de 1995. A Rua Minervino Quintino Martins tem outra ficha no bairro (75650-276).",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.358/1995, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3d257ed3a0c32f065c82acabc930f7cb.pdf",
+          "pagina": 1,
+          "nota": "Situa a Praça W-A entre a Avenida Romeu Romano e as ruas 03 e Dr. Heitor Bastos.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2478"
+        },
+        {
+          "id": "lei-2710-2011",
+          "titulo": "Lei nº 2.710/2011, arts. 1º, II, e 2º",
+          "arquivo": "fontes/leis/lei-2710-2011.pdf",
+          "sha256": "80e53705dc9d12da9f4aa15860727d9b51bd9243766f05f0bcbbe7e20bff6ce4",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=981",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.710-Permuta-Imvel-Flvio-Costa.pdf",
+          "referencia": "2011-02-21",
+          "pagina": 1,
+          "nota": "O texto municipal ainda usa Avenida B na quadra 21. A permuta visa proteger as nascentes que abastecem o lago da Praça Walter de Aquino."
+        },
+        {
+          "titulo": "IBGE, setor 0103",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000103/A3_521380605000103_MSU.pdf",
+          "nota": "A face 003/002 fica entre a Rua 13 de Maio e a Rua 3, no lado da quadra 21 da planta municipal.",
+          "pagina": 1
+        }
+      ]
+    },
+    {
       "via": "Rua 1",
       "bairro": "Jardim Venezuela",
       "cep": "75650-168",

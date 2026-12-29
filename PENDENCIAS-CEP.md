@@ -479,6 +479,8 @@ Começar pela **Rua Paulo de Souza**. A lei identifica a ligação do Morro da S
 
 A comparação usou as observações da última lista integral e dos complementos em [consulta_v1](dados/base-inicial.sqlite3) e as [consultas arquivadas dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv). Para os oito nomes, as duas bases retornaram os mesmos pares de bairro e CEP. A comparação manteve o tipo da via, ignorou acentos, espaços, hífens, caixa e zeros à esquerda dos números. A tabela inclui todos os resultados por nome, mesmo em bairros distantes do trecho investigado.
 
+**Revisão de três percursos do Centro.** A Major está documentada entre Paraná e Coronel Pedro Nunes em maio de 1973. A Maestro aparece na esquina com Piauí em 1993 e nos fundos da Praça Monte Castelo em 2006. A planta registra Rua M. Quintino entre Rio de Janeiro e Porto Alegre. No Jardim América, a Lei nº 2.710/2011 cita a Avenida B na quadra 21. Manter distintos os CEPs da Minervino (75650-276) e da Romeu Romano (75650-296). Faltam os extremos das ruas nas datas de mudança de nome e os limites de cada CEP. [Mapas e fontes por trecho](HISTORICO-CENTRO.md#três-mudanças-de-nome) · [Resumo em PDF, p. 2](PENDENCIAS-CEP.pdf#page=2)
+
 | Via da lei | CEPs distintos | Bairros e CEPs para comparação |
 | --- | ---: | --- |
 | Rua Maestro Vicente José Vieira | 4 | Centro (75650-082) · Jardim América (75650-270) · Setor Noroeste (75656-192) · São Francisco de Assis (75650-216) |
