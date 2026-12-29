@@ -323,6 +323,23 @@ No buscador, “Rua de São Paulo” abre o quadro de 1896 e oferece uma consult
 
 **Decisão postal.** A [lista do JK, p. 9](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=9), e a [consulta arquivada dos Correios](fontes/ceps/correios-2026-11-25-jk.csv) identificam Isolina Norato de Jesus com **75650-410**. Falta um documento que associe as faces da primeira quadra a um CEP. Preservamos **75650-132** na ficha do Centro e **75650-410** na da Isolina, sem atribuir nenhum dos dois à Avenida A. Para avançar, procurar a planta aprovada do JK ou cadastro de quadras com o nome e uma referência postal por face.
 
+#### Endereços entre a Rio de Janeiro e a Rua 1
+
+**O endereço público que traz 75650-132 fica uma quadra antes do trecho pesquisado.** O [guia Agendar Consulta](https://guia.agendarconsulta.com/goias/morrinhos/corombaroli-odontologia-0281069) e o [UniSUS](https://unisus.com.br/cnes/estabelecimento/0281069-corombaroli-odontologia) reproduzem a mesma ficha do CNES, 0281069. A Corombaroli Odontologia aparece na Rua São Paulo, 52, Centro. O número, o logradouro e a atividade odontológica coincidem com um registro do CNEFE na face 007/004 do [setor 0036](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000036/A3_521380605000036_MSU.pdf), entre a Doutor Pedro Nunes e a Rio de Janeiro. O CEP específico vem da ficha reproduzida pelos guias. O censo permite situar o endereço.
+
+**Na quadra seguinte, o CEP está em aberto.** A [Comunidade Evangélica Sobrenatural](https://cnpj.biz/24853129000100) está cadastrada pela Rio de Janeiro, na face 001/004 do setor 0017. Na outra ponta, o cadastro de um salão na esquina indica a Rua 1, face 002/003. Nenhum dos dois comprova um endereço pela São Paulo. A [Barbearia L&A](https://www.google.com/maps/place/Barbearia+L%26A/@-17.73485,-49.09972,243m/data=!3m1!1e3!4m6!3m5!1s0x94a09441782719f5:0x3fe8f0c50ad12e5d!8m2!3d-17.7355997!4d-49.0993405!16s%2Fg%2F11fnnm7h14) aparece na Rua Seis no Google Maps, depois da Rua 1, fora do [trecho tracejado no mapa](pesquisa-cartografica/sao-paulo-jk.svg). Os estabelecimentos servem para conferir a localização na data de cada fonte e podem mudar de endereço.
+
+**Como separar os dois lados.** No [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip), as faces 002/004 e 001/005 do setor 521380605000017P reúnem 22 registros da Avenida A. Todos trazem 75650-000, o CEP geral da época. Para separar a quadra, foram comparadas as coordenadas dos registros com a [malha de faces](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip).
+
+| Posição no sentido Centro → JK | Registros | Leitura |
+| --- | ---: | --- |
+| Face 002/004 inteira | 8 | Entre a Rio de Janeiro e a Rua 1. |
+| Face 001/005 até a abertura da Rua 1 | 6 | No lado oposto, dentro do trecho. |
+| Face 001/005 em frente à abertura | 1 | Na faixa do cruzamento, separado para evitar atribuição duvidosa. |
+| Face 001/005 além da abertura | 7 | Fora do trecho, inclusive os dois estabelecimentos dessa face. |
+
+A separação é aproximada. Os dois cantos da Rua 1, nas faces 002/003 e 008/001, foram projetados no ponto mais próximo da linha 001/005. A posição de cada registro foi comparada com essas duas projeções ao longo da linha. **Dos 14 registros internos, nenhum identifica um estabelecimento.** Isso descreve a coleta de 2022. Não exclui atividades posteriores nem define limites postais. Para confirmar o CEP, falta uma fonte posterior à individualização que situe o endereço nessa quadra e informe o código. O acervo mantém a pendência sem publicar pontos residenciais.
+
 ### Largo da Liberdade
 
 **O nome que aparece no relato é Praça da Liberdade.** Na descrição de Morrinhos por volta de 1900, Bruno José Vieira associa o Largo do Rosário à Praça da Liberdade e à Praça Rui Barbosa, nessa ordem. Ele também menciona uma capela inacabada. [Meira, p. 100 do PDF](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=100), e [Fonseca, p. 42](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=42), reproduzem o mesmo relato. O ano de 1900 situa a descrição e não data uma troca de nome.

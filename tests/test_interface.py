@@ -116,6 +116,10 @@ class TestInterface(unittest.TestCase):
             self.assertFalse(atual['historico_nomes'])
             self.assertIn('Rio de Janeiro', atual['nota_trecho'])
             self.assertIn('Avenida A', atual['nota_trecho'])
+            self.assertIn('CEP do trecho no JK', atual['nota_trecho'])
+            clinica, = [f for f in atual['fontes_de_trecho'] if 'CNES 0281069' in f['titulo']]
+            self.assertIn('antes da Rio de Janeiro', clinica['nota'])
+            self.assertIn('007/004', clinica['nota'])
             obra, = [f for f in atual['fontes_de_trecho'] if '1.013/1991' in f['titulo']]
             self.assertTrue(obra['pdf_camara_assinado'])
             self.assertEqual(obra['pagina'], 2)

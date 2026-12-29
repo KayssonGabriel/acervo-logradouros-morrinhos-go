@@ -4,7 +4,7 @@
       "via": "Rua São Paulo",
       "bairro": "Centro",
       "cep": "75650-132",
-      "nota_trecho": "A Rua São Paulo segue em frente ao cruzar a Rua Rio de Janeiro. Na primeira quadra do Jardim JK, até a Rua 1, o Google Maps ainda indica São Paulo e o IBGE registra Avenida A. A Lei nº 1.013/1991 cita Rua 06 entre as ruas 01 e 04. Falta comprovar onde muda o nome oficial e se o CEP 75650-132 do Centro alcança o JK. Os limites da Rua de São Paulo de 1896 também estão em aberto.",
+      "nota_trecho": "O CEP 75650-132 está documentado no Centro, inclusive na quadra da São Paulo entre a Doutor Pedro Nunes e a Rio de Janeiro. A pista continua até a Rua 1, no Jardim JK. Nessa quadra, o Google Maps indica São Paulo e o IBGE registra Avenida A. Ainda falta confirmar o nome oficial e o CEP do trecho no JK. A Lei nº 1.013/1991 cita a Rua 06 entre as ruas 01 e 04. Os limites da Rua de São Paulo de 1896 também estão em aberto.",
       "fontes": [
         {
           "id": "lei-1611-1998-camara",
@@ -36,6 +36,16 @@
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000036/A3_521380605000036_MSU.pdf",
           "pagina": 1,
           "nota": "Da Major Limírio até a Rio de Janeiro, cruzando a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "Corombaroli Odontologia · CNES 0281069",
+          "url": "https://guia.agendarconsulta.com/goias/morrinhos/corombaroli-odontologia-0281069",
+          "nota": "O guia Agendar Consulta informa o CEP 75650-132. O endereço corresponde à face 007/004 do setor 0036, antes da Rio de Janeiro no sentido do JK."
+        },
+        {
+          "titulo": "IBGE, endereços de Morrinhos em 2022 (ZIP)",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Nas faces 001/005 e 002/004 do setor 0017, o cadastro usa o antigo CEP geral. A face 001/005 segue além da Rua 1. A igreja da esquina está cadastrada pela Rio de Janeiro."
         },
         {
           "titulo": "IBGE, setor 0017",

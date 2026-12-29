@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 540" role="img"><title>Rua São Paulo e Avenida A no Jardim JK. Em azul, as faces com o nome Rua 6 no IBGE em 2022.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 540" role="img"><title>Rua São Paulo e Avenida A no Jardim JK. O tracejado indica a quadra sem confirmação postal entre a Rio de Janeiro e a Rua 1. Em azul, as faces com o nome Rua 6 no IBGE em 2022.</title>
 <rect width="810" height="540" fill="#f6f9f7"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
 <polyline points="0.0,135.2 41.4,117.3" stroke="#b6c6c6" stroke-width="2"/>
 <polyline points="0.0,18.0 37.0,107.1" stroke="#b6c6c6" stroke-width="2"/>
@@ -88,15 +88,27 @@
 <text transform="translate(124 55) rotate(0)" fill="#253c43">Centro</text>
 <text transform="translate(656 160) rotate(0)" fill="#253c43">Jardim JK</text>
 <text transform="translate(252 69) rotate(66)" fill="#253c43">R. São Paulo</text>
-<text transform="translate(184 192) rotate(-22)" fill="#253c43">Rua Rio de Janeiro</text>
+<text transform="translate(153 182) rotate(-22)" fill="#253c43">Rua Rio de Janeiro</text>
 <text transform="translate(247 382) rotate(-9)" fill="#253c43">Rua Porto Alegre</text>
-<text transform="translate(351 178) rotate(56)" fill="#253c43">Av. A</text>
-<text transform="translate(415 243) rotate(-31)" fill="#253c43">Rua 1</text>
+<text transform="translate(366 173) rotate(56)" fill="#253c43">Av. A</text>
+<text transform="translate(423 239) rotate(-31)" fill="#253c43">Rua 1</text>
 <text transform="translate(452 152) rotate(66)" fill="#253c43">Alagoas</text>
 <text transform="translate(519 280) rotate(87)" fill="#253c43">R. 6</text>
 <text transform="translate(466 308) rotate(-18)" fill="#253c43">R. 3A</text>
 <text transform="translate(556 366) rotate(-72)" fill="#253c43">Rua 4</text>
 <text transform="translate(620 360) rotate(-69)" fill="#253c43">Rua 3</text>
+<path d="M285 133 L309 119 L394 253 L370 267 Z" stroke="#763577" stroke-width="2.8" stroke-dasharray="6 4" fill="none"/>
+<g stroke="#364952" stroke-width="1.6" fill="none">
+<path d="M282 72 L322 54 H350 M273 145 L262 197 H248 M329 210 L277 247 H249 M405 299 L349 323 H299"/>
+</g>
+<g font-size="16" fill="#253c43">
+<text x="357" y="50" text-anchor="start">Quadra da clínica</text>
+<text x="357" y="70" text-anchor="start" fill="#00675f">CEP 75650-132</text>
+<text x="242" y="202" text-anchor="end">Igreja</text>
+<text x="242" y="244" text-anchor="end" fill="#763577">Quadra em pesquisa</text>
+<text x="242" y="264" text-anchor="end" fill="#763577">CEP a confirmar</text>
+<text x="293" y="319" text-anchor="end">Barbearia após a Rua 1</text>
+</g>
 <text x="773" y="40" fill="#253c43">↑ N</text></g>
 <rect y="490" width="810" height="50" fill="#143d39"/>
 <text x="405" y="521" font-family="Segoe UI,sans-serif" font-size="17" fill="white" text-anchor="middle">IBGE · Faces de logradouros de 2022 · Nomes do cadastro censitário · Limite postal em aberto.</text>
