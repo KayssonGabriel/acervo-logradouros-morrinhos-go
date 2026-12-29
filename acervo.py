@@ -606,8 +606,12 @@ def pesquisar_sem_vinculo(nome):
     for item in CATALOGO_HISTORICO['ocorrencias_conferidas']:
         if not item.get('nota_pesquisa') or item.get('vinculo_postal') or item.get('trecho_ato'):
             continue
-        completo = chave(item['nome'])
-        if termo not in (completo, re.sub(r'^rua (?:d[ao] )?', '', completo)):
+        completo = expandir(item['nome'])
+        curto = re.sub(r'^rua (?:d[ao] )?', '', completo)
+        formas = {completo, curto}
+        if curto.startswith('doutor '):
+            formas.update(('rua ' + curto, curto.removeprefix('doutor ')))
+        if termo not in formas:
             continue
         referencias = []
         for ref in [item, *item.get('referencias_pesquisa', [])]:

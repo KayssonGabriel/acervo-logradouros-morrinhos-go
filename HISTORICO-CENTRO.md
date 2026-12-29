@@ -246,7 +246,39 @@ As duas listas de 09/12/2025 disponíveis na [página de CEPs da Prefeitura](htt
 
 As [três leis de apoio](LEGISLACAO.md#entorno-da-matriz) foram lidas nos exemplares assinados da Câmara. No [catálogo](dados/pesquisa-historica.json), as notas documentam o uso sem criar um vínculo postal. As pesquisas por CEP ou bairro continuam restritas aos trechos identificados. As três ocorrências já constavam do quadro histórico e não alteram a contagem de 68 fichas legislativas sem CEP individual.
 
+## Ruas do Dr. Antero, Boa Vista e do Brejo
+
+**As três ruas aparecem no cadastro fiscal de 1896.** A busca por nome, sem filtros, mostra a fonte e o que se sabe sobre cada uma. A pesquisa não identificou lei de mudança de nome, correspondência com via atual ou limites individuais. Nenhum CEP foi associado. [Mapa de orientação](pesquisa-cartografica/trechos-em-pesquisa.html#antero-boa-vista-brejo) · [Imagem do mapa](pesquisa-cartografica/referencias-1900.svg)
+
+| Rua em 1896 | Casas ocupadas pelos donos | Alugadas | Total | O que falta localizar |
+| --- | ---: | ---: | ---: | --- |
+| Rua do Dr. Antero | 6 | 1 | 7 | Um registro que identifique a rua por esquina ou por outro nome |
+| Rua Boa Vista | 7 | 5 | 12 | Uma planta ou confrontação urbana que situe a via |
+| Rua do Brejo | 2 | 1 | 3 | Uma referência à rua com um cruzamento, além da menção à região |
+
+Os números vêm do [quadro 1 de Maria Lúcia Fonseca, pp. 50–51 do PDF](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=50), com base no imposto sobre o valor locativo dos prédios urbanos, caixa 04 de Morrinhos, Arquivo Histórico de Goiás. O quadro agrupa as casas por rua. A ordem das linhas não estabelece vizinhança e o total de casas não informa a extensão da via.
+
+### Rua do Dr. Antero
+
+[Fonseca, p. 92](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=92), menciona Antero Cícero de Assis no episódio de 1871. O [histórico da Prefeitura, p. 3](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Historia-de-Morrinhos.pdf#page=3), identifica a Lei provincial nº 463, de 19 de julho de 1871, como referência para o restabelecimento do município. Esse histórico não associa a pessoa à via. A pesquisa por “Dr.” e “Doutor” recupera a mesma grafia do quadro fiscal. O nome completo da pessoa citada em 1871 não foi cadastrado como variante da rua.
+
+### Rua Boa Vista
+
+A [Revista da Academia Morrinhense de Letras, volume 1, p. 145](https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2015-mxBZMNrKWzcZaP0o.pdf#page=145), relaciona Boa Vista a Santa Rita do Pontal e a Santa Rita do Paranaíba na tabela de domicílios rurais de 1840 a 1870. O cadastro de 1896 trata de prédios urbanos. Não há ligação demonstrada entre essas fazendas e a rua. A semelhança com “Bela Vista” também é insuficiente para identificar o trecho.
+
+### Rua do Brejo
+
+O nome tem dois usos documentados. Em 1896, o cadastro fiscal identifica uma rua. No relato de Bruno José Vieira sobre 1900, Brejo designa a parte baixa da cidade, uma das quatro regiões mencionadas ao lado de Centro, Cerrado e Açude. [Fonseca, p. 42](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=42), e [Meira, p. 100](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=100), reproduzem o mesmo relato. Uma segunda memória, de [Guilherme Xavier de Almeida, em Fonseca, p. 125](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=125), também emprega Brejo como região de origem dos moradores. Nenhum dos relatos identifica a esquina de uma casa da Rua do Brejo.
+
+**Como ler o mapa.** [Meira, p. 101 do PDF](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=101), descreve o núcleo central com duas referências de extensão. Uma vai da Coronel Pedro Nunes à Doutor Pedro Nunes. A outra vai da curva da Coronel Pedro Nunes junto ao largo da Matriz até a Avenida Couto de Magalhães. A descrição abrange o centro da época. Ela não permite delimitar o Brejo nem presumir que as três ruas de 1896 ficavam dentro desse perímetro.
+
+O desenho usa as [faces de quadra do IBGE de 2022](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) para Morrinhos, com apoio da [planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf). Distingue as duas vias Pedro Nunes pelo título e pelo tipo de logradouro. A quadra da Matriz é a 6 do setor 0035, já examinada na [pesquisa da Rua da Matriz](#rua-da-matriz). As linhas terminam no limite do recorte ou onde muda a identificação das faces.
+
+**Cobertura da pesquisa.** A busca textual por Antero, Anthero, Boa Vista, Boavista e Brejo abrangeu 991 arquivos da pesquisa legislativa e 3.355 registros do índice da [Câmara](https://leis.morrinhos.go.leg.br/leis), com sobreposição. A consulta a páginas indexadas da Prefeitura, da Câmara e do [Diário Municipal](https://www.diariomunicipal.com.br/agm/pesquisar) também não revelou o ato de mudança de nenhuma das três ruas. Há lacunas de período e de leitura de imagens. A ausência de resultado não descarta a existência de um ato.
+
+As duas listas de 09/12/2025 e o boletim de novos CEPs disponíveis na [página da Prefeitura](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/) não trazem essas denominações. Também não houve correspondência direta no catálogo postal do acervo, no CNEFE local de 2010 e 2022 ou nas faces de 2022. As três referências fiscais ficam separadas das 68 fichas com ato municipal sem CEP individual.
+
 ## Ordem de retomada
 
-1. **Núcleo de 1896.** Prosseguir pelas ruas do Dr. Antero, Boa Vista e do Brejo. Retomar os seis nomes já examinados quando surgirem novos atos, plantas ou confrontações.
+1. **Núcleo de 1896.** Prosseguir pela Rua de São Paulo e pelo Largo da Liberdade. Retomar os nove nomes já examinados quando surgirem novos atos, plantas ou confrontações.
 2. **Demais registros.** Usar a fila do inventário e a planta original. Registrar as fontes consultadas e o motivo de qualquer decisão. Ao esgotar as fontes públicas, avançar para o Setor Oeste e manter o caso aberto.

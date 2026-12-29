@@ -17,7 +17,7 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 
 ### Ordem de trabalho
 
-1. **Centro.** Após a [revisão de Açude, Matriz e Direita](HISTORICO-CENTRO.md#três-ruas-de-1896-sem-correspondência-postal), investigar as ruas do Dr. Antero, Boa Vista e do Brejo. Seguir a [fila do bairro](HISTORICO-CENTRO.md#ordem-de-retomada).
+1. **Centro.** Após a [revisão das ruas do Dr. Antero, Boa Vista e do Brejo](HISTORICO-CENTRO.md#ruas-do-dr-antero-boa-vista-e-do-brejo), investigar a Rua de São Paulo e o Largo da Liberdade. Seguir a [fila do bairro](HISTORICO-CENTRO.md#ordem-de-retomada).
 2. **Setor Oeste, Setor Aeroporto, Vila Bela e Vila Nunes.** Priorizar vias numeradas e acompanhar os cruzamentos nos dois lados das divisas.
 3. **Vila Santos Dumont, Vila Santos Dumont II, São Francisco de Assis e Jardim América.** Comparar etapas de loteamento e prolongamentos. Prosseguir pelos demais grupos do inventário, começando pelos que já têm pistas documentais.
 

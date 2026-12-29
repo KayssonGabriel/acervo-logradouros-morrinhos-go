@@ -49,7 +49,11 @@ class TestInterface(unittest.TestCase):
 
     def test_quadro_fiscal_sem_correspondencia_nao_cria_resultado_postal(self):
         for termo, nome in [('R. do Acude', 'Rua do Açude'), ('Matriz', 'Rua da Matriz'),
-                            ('Rua Direita', 'Rua Direita')]:
+                            ('Rua Direita', 'Rua Direita'), ('Rua do Dr. Antero', 'Rua do Dr. Antero'),
+                            ('R. Dr Antero', 'Rua do Dr. Antero'), ('Doutor Antero', 'Rua do Dr. Antero'),
+                            ('Antero', 'Rua do Dr. Antero'), ('Boa Vista', 'Rua Boa Vista'),
+                            ('Rua Boa Vista', 'Rua Boa Vista'), ('Rua do Brejo', 'Rua do Brejo'),
+                            ('Brejo', 'Rua do Brejo')]:
             with self.subTest(termo=termo):
                 dados = self.ler_json('/api/consulta', q=termo)
                 self.assertEqual((dados['total'], dados['resultados']), (0, []))
@@ -60,7 +64,9 @@ class TestInterface(unittest.TestCase):
                 self.assertTrue(all('arquivo' not in fonte for fonte in item['fontes']))
         for params in [dict(q='Rua da Matriz', bairro='Centro'), dict(q='Rua Direita, CEP 75650-138'),
                        dict(q='Rua do Açude, Morrinhos/CE'), dict(q='Rua da Matriz', pendencia_cep='sem_cep_atual'),
-                       dict(q='Rua das Flores'), dict(q='Praça da Matriz'), dict(q='Rua Direta')]:
+                       dict(q='Rua das Flores'), dict(q='Praça da Matriz'), dict(q='Rua Direta'),
+                       dict(q='Rua Bela Vista'), dict(q='Fazenda Boa Vista'), dict(q='Rua do Brejo', bairro='Centro'),
+                       dict(q='Rua do Dr. Antero, CEP 75650-138')]:
             self.assertNotIn('referencias_historicas', self.ler_json('/api/consulta', **params))
         for cep in ('75650-088', '75650-110', '75650-138'):
             ficha, = self.ler_json('/api/consulta', q=cep)['resultados']

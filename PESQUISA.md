@@ -64,13 +64,13 @@ Cada registro conserva o ID do trecho ou identifica a época e localidade da obs
 | Grafia no levantamento | Correspondência encontrada em pesquisa histórica |
 | --- | --- |
 | Rua do Açude | [Junção localizada no antigo centro comercial. Via atual a confirmar.](HISTORICO-CENTRO.md#rua-do-açude) |
-| Rua do Dr. Antero | A confirmar |
-| Rua Boa Vista | A confirmar |
+| Rua do Dr. Antero | [Sete casas. A referência de 1871 trata do município. Falta localizar a rua.](HISTORICO-CENTRO.md#rua-do-dr-antero) |
+| Rua Boa Vista | [12 casas. As fazendas homônimas não localizam a rua urbana.](HISTORICO-CENTRO.md#rua-boa-vista) |
 | Rua Ganganelli | Rua Minas Gerais, pela menção à escola. A quadra ainda é desconhecida. [Limites das três vias do Centro e atos de apoio](HISTORICO-CENTRO.md#limites-históricos-de-três-ruas-do-centro) · [Página 80](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=80) |
 | Rua das Flores | Avenida Coronel Pedro Nunes, no local do sobrado citado por Fonseca. [Página 94](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=94) |
 | Rua da Matriz | [A praça foi localizada. Falta identificar a rua.](HISTORICO-CENTRO.md#rua-da-matriz) |
 | Rua de São Paulo | A confirmar |
-| Rua do Brejo | A confirmar |
+| Rua do Brejo | [Três casas. Brejo também designava a parte baixa da cidade. Faltam os extremos da rua.](HISTORICO-CENTRO.md#rua-do-brejo) |
 | Largo da Liberdade | A confirmar. O relato citado por Meira liga **Praça da Liberdade**, com outra grafia, a Largo do Rosário e Praça Rui Barbosa. [Página 100 do PDF](https://repositorio.ufu.br/bitstream/123456789/21352/1/IdeiasProgressoModernizacao.pdf#page=100) |
 | Rua do Comércio | Rua Barão do Rio Branco, no trecho antigo do Centro. [Fonseca, p. 42](https://files.cercomp.ufg.br/weby/up/113/o/FONSECA__Maria_L_cia._1997.pdf#page=42) · [Santos, p. 30](https://repositorio.bc.ufg.br/riserver/api/core/bitstreams/07d83e25-5f77-473c-9e26-1d572b6354e5/content#page=30) |
 | Rua Direita | [14 casas em 1896. A ocorrência de Deodoro é de Pirenópolis.](HISTORICO-CENTRO.md#rua-direita) |

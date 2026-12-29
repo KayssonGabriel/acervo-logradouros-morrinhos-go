@@ -1,6 +1,34 @@
 {
   "fontes": [
     {
+      "id": "historia-morrinhos",
+      "arquivo": "historia-morrinhos.pdf",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Historia-de-Morrinhos.pdf",
+      "titulo": "História de Morrinhos, Prefeitura Municipal",
+      "publicacao": "s.d.",
+      "tipo": "histórico municipal",
+      "paginas": [
+        3,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "329f32b2b3c5ce6ec8b85afe55af4eba3aabd5685ffc2f4b0f0b0b87578900ce"
+    },
+    {
+      "id": "aml-2015",
+      "arquivo": "aml-2015.pdf",
+      "url": "https://assets.zyrosite.com/mP479Z36Zofz4rgP/revista-da-academia-morrinhense-de-letras-2015-mxBZMNrKWzcZaP0o.pdf",
+      "titulo": "Revista da Academia Morrinhense de Letras, 2015",
+      "publicacao": "2015",
+      "tipo": "revista de história e memória local",
+      "paginas": [
+        145,
+        145
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "639acb3954a89bf55c8492025eb158ee8971aaf89cdb34a7e5c4afaaf49a8730"
+    },
+    {
       "id": "lei-1133-1992",
       "titulo": "Lei nº 1.133/1992, art. 1º",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1812/Lei-n-1133-92",
@@ -702,8 +730,43 @@
         }
       ]
     },
-    {"id": "dr-antero", "nome": "Rua do Dr. Antero", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
-    {"id": "boa-vista", "nome": "Rua Boa Vista", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
+    {
+      "id": "dr-antero",
+      "nome": "Rua do Dr. Antero",
+      "localidade": "Núcleo urbano histórico",
+      "ano": 1896,
+      "fonte_id": "fonseca-1997",
+      "pagina": 50,
+      "nota_pesquisa": "O cadastro fiscal registra sete casas. Fonseca cita Antero Cícero de Assis ao tratar do restabelecimento do município em 1871. Falta identificar a pessoa que deu nome à rua e localizar suas esquinas.",
+      "referencias_pesquisa": [
+        {
+          "fonte_id": "fonseca-1997",
+          "pagina": 92,
+          "titulo": "Menção a Antero Cícero de Assis"
+        },
+        {
+          "fonte_id": "historia-morrinhos",
+          "pagina": 3,
+          "titulo": "História municipal em 1871"
+        }
+      ]
+    },
+    {
+      "id": "boa-vista",
+      "nome": "Rua Boa Vista",
+      "localidade": "Núcleo urbano histórico",
+      "ano": 1896,
+      "fonte_id": "fonseca-1997",
+      "pagina": 50,
+      "nota_pesquisa": "O cadastro fiscal registra 12 casas. A revista da Academia Morrinhense de Letras cita Boa Vista em um levantamento de fazendas de 1840 a 1870. Essas referências rurais não localizam a rua urbana.",
+      "referencias_pesquisa": [
+        {
+          "fonte_id": "aml-2015",
+          "pagina": 145,
+          "titulo": "Fazendas com o mesmo nome"
+        }
+      ]
+    },
     {"id": "ganganelli", "nome": "Rua Ganganelli", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50, "nome_correspondente": "Rua Minas Gerais", "pagina_correspondencia": 80,
      "vinculo_postal": {"nome": "Rua Minas Gerais", "bairro": "Centro", "cep": "75650-130"},
      "nota_vinculo": "Fonseca relaciona os dois nomes ao descrever a casa doada para uma escola. O quadro de 1896 registra cinco casas na Ganganelli, sem identificar a quadra da escola."},
@@ -732,7 +795,32 @@
       ]
     },
     {"id": "sao-paulo", "nome": "Rua de São Paulo", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
-    {"id": "brejo", "nome": "Rua do Brejo", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
+    {
+      "id": "brejo",
+      "nome": "Rua do Brejo",
+      "localidade": "Núcleo urbano histórico",
+      "ano": 1896,
+      "fonte_id": "fonseca-1997",
+      "pagina": 50,
+      "nota_pesquisa": "O cadastro fiscal registra três casas. Em relato sobre 1900, Brejo designava a parte baixa de Morrinhos. A descrição situa uma região, sem indicar onde a rua começava ou terminava.",
+      "referencias_pesquisa": [
+        {
+          "fonte_id": "fonseca-1997",
+          "pagina": 42,
+          "titulo": "Brejo como parte baixa da cidade"
+        },
+        {
+          "fonte_id": "fonseca-1997",
+          "pagina": 125,
+          "titulo": "Outra menção ao Brejo"
+        },
+        {
+          "fonte_id": "meira-2017",
+          "pagina": 101,
+          "titulo": "Referências do antigo núcleo urbano"
+        }
+      ]
+    },
     {"id": "liberdade", "nome": "Largo da Liberdade", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50},
     {"id": "comercio", "nome": "Rua do Comércio", "localidade": "Núcleo urbano histórico", "ano": 1896, "fonte_id": "fonseca-1997", "pagina": 50, "nome_correspondente": "Rua Barão do Rio Branco", "pagina_correspondencia": 42,
      "vinculo_postal": {"nome": "Rua Barão do Rio Branco", "bairro": "Centro", "cep": "75650-114"},
