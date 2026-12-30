@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 49 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 345 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 350 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 27 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 194 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 357 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 191 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 355 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -51,7 +51,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Hadassa | 1 | 0 | 1 | 0 | 0 |
 | Jardim Helena | 10 | 0 | 3 | 7 | 0 |
 | Jardim Maria Estela | 1 | 0 | 1 | 0 | 0 |
-| Jardim Maria Ferreira de Souza | 2 | 0 | 1 | 1 | 0 |
+| Jardim Maria Ferreira de Souza | 2 | 0 | 2 | 0 | 0 |
 | Jardim Moisés Inocêncio | 1 | 0 | 0 | 1 | 0 |
 | Jardim Portugal | 4 | 0 | 4 | 0 | 0 |
 | Jardim Primavera | 1 | 0 | 1 | 0 | 0 |
@@ -89,7 +89,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Arca de Noé | 20 | 0 | 4 | 16 | 0 |
 | Setor Cordeiro | 18 | 2 | 16 | 0 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
-| Setor Cristo Redentor | 15 | 1 | 13 | 1 | 0 |
+| Setor Cristo Redentor | 15 | 1 | 14 | 0 | 0 |
 | Setor Cristo Redentor - II Etapa | 21 | 0 | 21 | 0 | 0 |
 | Setor Felício Chaves | 8 | 0 | 7 | 1 | 0 |
 | Setor Irinéia de Freitas | 8 | 0 | 4 | 4 | 0 |
@@ -691,8 +691,8 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-100 | Rua Ermelinda Gonzaga de Aquino | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) |
-| 75652-101 | Alameda Isabela Cândido | Triagem inicial | — | — |
+| 75652-100 | Rua Ermelinda Gonzaga de Aquino | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-manoel-ermelinda-passagem) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) |
+| 75652-101 | Alameda Isabela Cândido | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-manoel-ermelinda-passagem) |
 
 ### Jardim Moisés Inocêncio
 
@@ -1243,7 +1243,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-194 | Rua Professor José Cândido | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
 | 75652-196 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-198 | Rua CR-4 | Nota territorial | — | — |
-| 75652-200 | Morro Manoel Mendonça | Triagem inicial | — | — |
+| 75652-200 | Rua Manoel Mendonça | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-manoel-ermelinda-passagem) |
 | 75652-202 | Rua Joviano Antonio Fernandes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-204 | Rua CR-1 | Nota territorial | — | — |
 | 75652-206 | Rua CR-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-beraldino-e-firmo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) |
@@ -1254,7 +1254,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-140 | Rua Ermelinda Gonzaga de Aquino | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) |
+| 75652-140 | Rua Ermelinda Gonzaga de Aquino | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-manoel-ermelinda-passagem) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) |
 | 75652-142 | Alameda Jonas Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) |
 | 75652-144 | Rua Professor Felício Chaves | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) [2](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
 | 75652-146 | Rua CR-1 | Nota territorial | — | — |
@@ -1265,7 +1265,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-153 | Rua CR-4 | Nota territorial | — | — |
 | 75652-154 | Avenida Antônio Alves Rabelo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
 | 75652-156 | Rua CR-6 | Nota territorial | — | — |
-| 75652-158 | Passagem de Pedestre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
+| 75652-158 | Passagem de Pedestre | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-manoel-ermelinda-passagem) [2](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
 | 75652-160 | Rua CR-7 | Nota territorial | — | — |
 | 75652-162 | Rua CR-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
 | 75652-164 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) |
@@ -1362,7 +1362,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-002 | Rua Maria Ferreira de Souza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-maria-ferreira-souza) |
 | 75652-004 | Rua Antônio Rosa Ribeiro Falcão | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-antonio-rosa-falcao) |
 | 75652-006 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
-| 75652-007 | Rua Ermelinda Gonzaga de Aquino | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-007 | Rua Ermelinda Gonzaga de Aquino | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-manoel-ermelinda-passagem) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) [3](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
 | 75652-008 | Rua Prefeito Manoel de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
 | 75652-010 | Rua Itamar Bernardino de Souza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
 | 75652-012 | Rua Ovidio José dos Santos | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ponte-ovidio-servania) |

@@ -1,6 +1,293 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Manoel Mendonça",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-200",
+      "nota_trecho": "Os Correios registram Rua Manoel Mendonça. As listas municipais trazem Morro Manoel Mendonça no mesmo bairro e CEP. A tabela fiscal de 2013 e os censos de 2010 e 2022 usam Rua. O IBGE mostra a via da Alameda Jonas Inocêncio de Oliveira à Rua Beraldino Jesuíno de Souza. Não foi identificada lei de mudança de nome. A Rua Prefeito Manoel Lemos de Mendonça do Setor Oeste é outra via.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "A edição por bairro usa Morro Manoel Mendonça."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L816",
+          "nota": "Rua Manoel Mendonça, Setor Cristo Redentor, CEP 75652-200."
+        },
+        {
+          "titulo": "Prefeitura, lista alfabética de dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf",
+          "pagina": 3,
+          "nota": "A edição alfabética também usa Morro Manoel Mendonça."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, tabela do setor fiscal 010",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 5,
+          "nota": "A Câmara disponibiliza o exemplar assinado. A tabela usa Rua Manoel Mendonça no Cristo Redentor.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "Prefeitura, transcrição da Lei nº 3.011/2013",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf",
+          "pagina": 5,
+          "nota": "O cadastro fiscal também identifica a rua na versão municipal."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontros da Manoel Mendonça com Alameda Jonas e Antônio Carneiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face norte da Manoel Mendonça entre Antônio Carneiro e Antônio Alves Rabelo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "Trecho até a Beraldino Jesuíno de Souza."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2010",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip",
+          "nota": "Contagem de ocorrências por setor e localidade, sem endereços individuais."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Passagem de Pedestre",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-158",
+      "nota_trecho": "A Lei nº 1.667/1999 retirou a destinação original das áreas chamadas passagem para pedestre nas duas etapas do Cristo Redentor. A Prefeitura e os Correios registram o CEP 75652-158 na II Etapa. Falta identificar os acessos e saber se a passagem postal coincide com alguma dessas áreas. O IBGE mostra várias vielas sem nome. Nenhuma foi vinculada por exclusão.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L147",
+          "nota": "Passagem de Pedestre, Setor Cristo Redentor - II Etapa, CEP 75652-158."
+        },
+        {
+          "titulo": "Lei nº 1.667/1999, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1667-de-20-de-maio-de-1999.pdf",
+          "pagina": 1,
+          "nota": "A desafetação abrange as passagens das duas etapas do Cristo Redentor. A lei não identifica quadra, entrada ou CEP.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2114"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",
+          "pagina": 1,
+          "nota": "Vielas sem nome individualizado na base censitária."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Vielas na área da CR-10, sem indicação de CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 029 tem referências a Cristo Redentor e Olinto Cândido."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Ermelinda Gonzaga de Aquino",
+      "bairro": "Jardim Maria Ferreira de Souza",
+      "cep": "75652-100",
+      "nota_trecho": "Um edital público de 2023 situa a quadra 01 na Rua Ermelinda Gonzaga de Aquino, Jardim Maria Ferreira de Souza. A lista municipal também registra a Alameda Isabela Cândido nesse bairro. Falta localizar a quadra do edital na planta do loteamento. O número 01 de uma quadra vizinha no José Jesuíno não basta para equipará-las.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L618",
+          "nota": "Rua Ermelinda Gonzaga de Aquino, Jardim Maria Ferreira de Souza, CEP 75652-100."
+        },
+        {
+          "titulo": "Diário Registral, edição 1.241/2023, Morrinhos",
+          "url": "https://www.registrodeimoveis.org.br/intranet/arquivos/editais/p7s/diario_registral_1241_2023.pdf",
+          "pagina": 91,
+          "nota": "O edital situa a quadra 01 na Rua Ermelinda Gonzaga de Aquino, Jardim Maria Ferreira de Souza. Falta o perímetro da quadra para situar essa frente na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 029 tem referências a Cristo Redentor e Olinto Cândido."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 035/005 da Ermelinda segue até as proximidades da JJ-4."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Ermelinda Gonzaga de Aquino",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-140",
+      "nota_trecho": "O IBGE identifica quatro registros da Ermelinda no Cristo Redentor nas faces 029/001 e 029/016 do setor 0097. A face 016 fica em frente à Alameda Isabela Cândido. O censo não distingue a etapa. Falta delimitar a transição para os CEPs 75652-100 e 75652-007.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L619",
+          "nota": "Rua Ermelinda Gonzaga de Aquino, Setor Cristo Redentor - II Etapa, CEP 75652-140."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 029 tem referências a Cristo Redentor e Olinto Cândido."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 035/005 da Ermelinda segue até as proximidades da JJ-4."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "O Jardim Maria Ferreira de Souza tem registros distintos para a Ermelinda e a Alameda Isabela Cândido."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Alameda Isabela Cândido",
+      "bairro": "Jardim Maria Ferreira de Souza",
+      "cep": "75652-101",
+      "nota_trecho": "No setor 0097, a face 029/015 recebe o nome Alameda Isabela Cândido e a face oposta 029/016 é identificada como Ermelinda Gonzaga de Aquino. O CNEFE registra Cristo Redentor nas duas. A lista postal situa a alameda no Jardim Maria Ferreira de Souza. Os CEPs das duas vias permanecem separados.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L5",
+          "nota": "Alameda Isabela Cândido, Jardim Maria Ferreira de Souza, CEP 75652-101."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 029 tem referências a Cristo Redentor e Olinto Cândido."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Avenida Firmo Antônio de Freitas",
       "bairro": "Setor Cristo Redentor",
       "cep": "75652-180",
@@ -6480,7 +6767,7 @@
       "via": "Rua Ermelinda Gonzaga de Aquino",
       "bairro": "Setor Professor Olyntho Cândido",
       "cep": "75652-007",
-      "nota_trecho": "O IBGE registra a Rua Ermelinda Gonzaga de Aquino na aproximação da JJ-4. A referência ao José Jesuíno no censo não delimita a cobertura deste CEP do Setor Professor Olyntho Cândido.",
+      "nota_trecho": "O IBGE registra a Rua Ermelinda Gonzaga de Aquino na aproximação da JJ-4. A referência ao José Jesuíno no censo não delimita a cobertura deste CEP do Setor Professor Olyntho Cândido. O CNEFE registra 13 ocorrências no lado de Olinto Cândido e 19 no lado de José Jesuíno. O edital de 2023 identifica a quadra 01 no Jardim Maria Ferreira de Souza, sem definir a divisão dos três CEPs.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -6520,6 +6807,12 @@
           "titulo": "IBGE, CNEFE 2022 de Morrinhos",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        },
+        {
+          "titulo": "Diário Registral, edição 1.241/2023, Morrinhos",
+          "url": "https://www.registrodeimoveis.org.br/intranet/arquivos/editais/p7s/diario_registral_1241_2023.pdf",
+          "pagina": 91,
+          "nota": "O edital situa a quadra 01 na Rua Ermelinda Gonzaga de Aquino, Jardim Maria Ferreira de Souza. Falta o perímetro da quadra para situar essa frente na planta."
         }
       ]
     },
@@ -15597,6 +15890,7 @@
     }
   ],
   "conciliacoes_postais": [
+    {"cep": "75652-200", "anterior": ["correios-busca-manoel-mendonca-20261125", "Rua Manoel Mendonça", "Setor Cristo Redentor"], "principal": ["lista-2025-12-bairro", "Morro Manoel Mendonça", "Setor Cristo Redentor"], "evidencia": "Os Correios, o setor fiscal 010 da Lei nº 3.011/2013 e o IBGE identificam Rua Manoel Mendonça. A lista municipal usa Morro no mesmo bairro e CEP. As duas grafias permanecem na ficha original."},
     {"cep": "75659-100", "anterior": ["lista-2025-01", "Povoado de Rancho Alegre", null], "principal": ["correios-busca-rancho-alegre-20261130", "Rancho Alegre", ""], "evidencia": "A lista municipal e a confirmação dos Correios identificam o mesmo povoado e CEP, sem logradouro ou bairro no retorno postal."},
     {"cep": "75650-014", "anterior": ["lista-2025-01", "Avenida Professor José do Nascimento", "Setor Oeste"], "principal": ["lista-2025-12-bairro", "Avenida Professor José do Nascimento", "Vila Nunes"], "evidencia": "O nome e o CEP se repetem nas duas edições. A folha 521380605000102 e o CNEFE 2022 situam as duas referências de bairro em faces do mesmo eixo. A ficha atual usa Vila Nunes, conforme a lista de dezembro e os Correios."},
     {"cep": "75654-370", "anterior": ["correios-busca-anel-viario-e-ruas-20261130", "Avenida Presidente Getúlio Vargas", "Setor Arca de Noé"], "principal": ["lista-2025-12-bairro", "Avenida Jadir Machado da Silva", "Setor Arca de Noé"], "evidencia": "O Busca CEP e a lista municipal identificam o mesmo bairro e CEP com nomes diferentes. A conciliação preserva as duas fontes."},
@@ -15797,6 +16091,18 @@
       "referencia": "2026-11-30", "formato": "consulta_csv", "linhas_selecionadas": [1],
       "abrangencia": "complementar",
       "nota": "CEP da localidade de Rancho Alegre, sem logradouro no retorno dos Correios. O nome da localidade identifica a ficha. Transcrição do resultado registrado no relatório de conferência."
+    },
+    {
+      "id": "correios-busca-manoel-mendonca-20261125",
+      "arquivo": "fontes/ceps/correios-2026-11-25-consolidado.csv",
+      "url": "https://buscacepinter.correios.com.br/app/cep/index.php",
+      "referencia": "2026-11-25",
+      "formato": "consulta_csv",
+      "linhas_selecionadas": [
+        815
+      ],
+      "abrangencia": "complementar",
+      "nota": "Rua Manoel Mendonça, Setor Cristo Redentor. O consolidado registra o mesmo resultado nas consultas por bairro, município e setores."
     }
   ],
   "atos": [

@@ -144,6 +144,36 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_manoel_mendonca_preserva_rua_e_morro_na_mesma_ficha(self):
+        for termo in ('Rua Manoel Mendonça', 'Morro Manoel Mendonça', '75652-200'):
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(via['trecho_id'], '49dbd94f-c634-5010-b435-2a1d5142130e')
+                self.assertEqual(via['nome_postal_publicado'], 'Rua Manoel Mendonça')
+                self.assertEqual(via['cep_publicado'], '75652-200')
+                self.assertEqual(via['conferencia_correios'], 'confirmado')
+                self.assertIn('Morro Manoel Mendonça', via['nota_trecho'])
+                self.assertFalse(via['historico_nomes'])
+                self.assertEqual({s['nome_original'] for s in via['observacoes_postais']},
+                                 {'Morro Manoel Mendonça', 'Rua Manoel Mendonça'})
+        oeste, = self.ler_json('/api/consulta', q='Rua Prefeito Manoel Lemos de Mendonça')['resultados']
+        self.assertEqual(oeste['cep_publicado'], '75650-042')
+
+    def test_passagem_cristo_nao_recebe_trecho_por_exclusao(self):
+        via, = self.ler_json('/api/consulta', q='Passagem de Pedestre, Cristo Redentor II')['resultados']
+        self.assertEqual(via['cep_publicado'], '75652-158')
+        self.assertIn('1.667/1999', via['nota_trecho'])
+        self.assertFalse(via['historico_nomes'])
+        self.assertTrue(any('lei/id=2114' in f.get('ficha_prefeitura', '') for f in via['fontes_de_trecho']))
+
+    def test_ermelinda_tres_bairros_e_isabela_em_ficha_propria(self):
+        vias = self.ler_json('/api/consulta', q='Rua Ermelinda Gonzaga de Aquino')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in vias], ['75652-007', '75652-100', '75652-140'])
+        self.assertTrue(all(v['nota_trecho'] and v['fontes_de_trecho'] for v in vias))
+        alameda, = self.ler_json('/api/consulta', q='Alameda Isabela Cândido')['resultados']
+        self.assertEqual(alameda['cep_publicado'], '75652-101')
+        self.assertIn('029/015', alameda['nota_trecho'])
+
     def test_avenida_f_encontra_cinco_bairros_sem_estender_a_lei(self):
         vias = self.ler_json('/api/consulta', q='Avenida F')['resultados']
         self.assertCountEqual([v['cep_publicado'] for v in vias],

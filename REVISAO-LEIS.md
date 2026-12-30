@@ -928,7 +928,7 @@ A consulta “Logradouro por Bairro” dos Correios, com UF GO, localidade Morri
 | --- | --- | --- |
 | Rua CR-2, II Etapa | 75652-150 | Coincide com a lista de dezembro. O boletim de outubro atribuiu esse CEP à Rua CR-3. |
 | Rua CR-3, II Etapa | 75652-151 | Coincide com a lista de dezembro. No bairro identificado apenas como Setor Cristo Redentor, a Rua CR-3 tem outro CEP, 75652-182. |
-| Rua Manoel Mendonça, Setor Cristo Redentor | 75652-200 | A lista de dezembro traz “Morro Manoel Mendonça”. O CEP e o bairro coincidem. A divergência está no tipo de logradouro. |
+| Rua Manoel Mendonça, Setor Cristo Redentor | 75652-200 | A lista de dezembro traz “Morro Manoel Mendonça”. O CEP e o bairro coincidem. A [tabela fiscal e os censos](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) corroboram Rua. A pesquisa conserva as duas formas na mesma ficha. |
 
 Na cópia de trabalho, 36 observações municipais coincidiram com o endereço completo dos Correios. Duas foram registradas como divergentes: a da Rua CR-3 no boletim de outubro e a de Manoel Mendonça em dezembro. Há 38 conferências para 37 endereços porque o retorno do CEP 75652-150 permitiu verificar duas observações municipais de edições diferentes. [Boletim de outubro de 2025, p. 1](NOVOS-CEPS.pdf#page=1) · [Lista por bairro de dezembro de 2025, p. 16](Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16)
 

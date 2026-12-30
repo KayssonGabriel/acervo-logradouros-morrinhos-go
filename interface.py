@@ -48,6 +48,7 @@ with (RAIZ / 'fontes/ceps/correios-2026-11-25-consolidado.csv').open(encoding='u
         for linha in csv.DictReader(arquivo, delimiter=';') if linha['Localidade'] == 'Morrinhos/GO'
     }
 LISTAS = {
+    'correios-busca-manoel-mendonca-20261125': 'Busca CEP dos Correios, Cristo Redentor',
     'lista-2025-12-bairro': 'Lista por bairro',
     'lista-2025-12-alfabetica': 'Lista em ordem alfabética',
     'lista-2025-10': 'Lista complementar de CEPs',

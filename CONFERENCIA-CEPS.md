@@ -474,6 +474,12 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Rua Manoel Mendonça, Ermelinda e Passagem de Pedestre
+
+A [consulta arquivada dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L816) passou a fornecer o título do 75652-200. Rua Manoel Mendonça e Morro Manoel Mendonça recuperam a mesma ficha do Cristo Redentor. Os registros das listas municipais foram preservados. A inclusão muda a fonte principal desse CEP, sem acrescentar um CEP à cidade. A consulta anterior pelo nome com Rua podia levar apenas ao Setor Oeste.
+
+A [revisão da Ermelinda e da Passagem de Pedestre](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) registra a quadra 01 do Jardim Maria Ferreira de Souza e distingue a desafetação das áreas em 1999 da situação postal atual. [Mapa das três áreas](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-manoel-ermelinda-passagem).
+
 ## Avenida F e Rua Beraldino Jesuíno de Souza
 
 As [cinco fichas da Firmo Antônio de Freitas](fontes/ceps/correios-2026-11-25-consolidado.csv#L89-L93) são recuperadas por Avenida F. A [comparação das leis e dos mapas](HISTORICO-BERALDINO-E-FIRMO.md) distingue a denominação de 1996 no Jardim Santa Fé do uso cartográfico nos demais bairros.

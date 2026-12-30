@@ -1,5 +1,7 @@
 # Cristo Redentor · Rua 29, quadra 21, Alameda Jonas e ruas CR
 
+[Manoel Mendonça, Ermelinda e Passagem de Pedestre](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Três recortes no mapa](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-manoel-ermelinda-passagem). A forma Rua Manoel Mendonça, dos Correios, e a forma Morro Manoel Mendonça, da lista municipal, identificam o mesmo registro postal.
+
 [Ver a pesquisa da Avenida F e da Beraldino](HISTORICO-BERALDINO-E-FIRMO.md) e o [desenho da quadra 63](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-beraldino-e-firmo). A planta de calçadas cita o encontro com a CR-2 e a lei de 2025 cita a CR-5. As duas referências localizam lados distintos da Vila Vida.
 
 **Ruas com prefixo CR · onze nomes e 18 fichas postais.** A pesquisa confirmou a posição das quadras 41, 47 e 63. As duas etapas têm registros próprios para CR-1 a CR-6. A CR-3 também aparece no Jardim Santa Fé. Nas fontes comparadas, CR-7 a CR-11 têm um CEP cada, na II Etapa.

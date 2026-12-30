@@ -1,6 +1,22 @@
 {
   "fontes": [
     {
+      "id": "lei-1667-1999-prefeitura",
+      "titulo": "Lei nº 1.667/1999, passagens das duas etapas do Cristo Redentor (transcrição municipal)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1667-de-20-de-maio-de-1999.pdf",
+      "arquivo": "lei-1667-1999-prefeitura.pdf",
+      "publicacao": "1999",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "70a358135b33735a7782e5727406e2893a84f7cb21146977c0512d55b55c54be",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2114",
+      "pdf_prefeitura_assinado": false
+    },
+    {
       "id": "lei-1171-1993-prefeitura",
       "titulo": "Lei nº 1.171/1993, Avenida F entre Vila São Pedro e Cristo Redentor (transcrição municipal)",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.171-de-20-de-maio-de-1993.pdf",
