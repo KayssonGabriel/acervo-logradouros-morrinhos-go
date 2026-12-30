@@ -1,6 +1,37 @@
 {
   "fontes": [
     {
+      "id": "lei-1243-1994-camara",
+      "titulo": "Lei nº 1.243/1994, pavimentação no Setor Aeroporto",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1817/Lei-1",
+      "arquivo": "lei-1243-1994-camara.pdf",
+      "publicacao": "1994",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "34dc447a6c10bf9dfaaebffed2ede9e2b96e21e28bceadb95524f64be0d40ed9",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2664",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1821/lei-1243-1994"
+    },
+    {
+      "id": "ibge-0070-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0070 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+      "arquivo": "A3_521380605000070_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "3a58af3496f6bc56504ae237cea966147f1910320ef734d0d773231848ccaa17"
+    },
+    {
       "id": "lei-1076-1992-prefeitura",
       "titulo": "Lei nº 1.076/1992, esquina das ruas 204-A e 18-A na quadra 66",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.076-de-19-de-maro-de-1992.pdf",

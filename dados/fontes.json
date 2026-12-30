@@ -1,6 +1,303 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 206",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-116",
+      "nota_trecho": "A Rua 206 liga a rotatória da Avenida 101 à Avenida Coronel Fernando Barbosa. Cruza a antiga 213, passa entre as quadras 73 e 60 e encontra a 212A antes de chegar à avenida, perto da antiga Avenida 100.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0026 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 001/002 e 058/001 ligam a rotatória à antiga Rua 213."
+        },
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "A 207 se inicia na 212, entre a 208 e a 206. As três vias cruzam a 212A e chegam à Avenida Coronel Fernando Barbosa."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta marca 212 B junto à quadra municipal 73. Nesse trecho entre a 208 e a 206, o IBGE indica 212."
+        },
+        {
+          "titulo": "Lei nº 1.332/1995",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7e4d329b014ee35c9083b8765bf21bfb.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º denomina a transversal 213 como Rua João Barbosa de Souza. O ato não delimita CEPs.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2452",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 1.347/1995",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ddb3343f11bb555a0cab90ff23f5481f.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º denomina a Avenida 100 como Avenida Professora Zilda Diniz Fontes.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2467",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua 207",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-124",
+      "nota_trecho": "A Rua 207 fica entre a 208 e a 206. Sai da via que o IBGE chama de 212 e a planta municipal marca como 212 B junto à quadra 73. Cruza a 212A e chega à Avenida Coronel Fernando Barbosa entre as quadras 71 e 58.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 051/002 e 052/004 chegam à 212A. As faces 050/002 e 049/005 seguem até a avenida."
+        },
+        {
+          "titulo": "IBGE, setores 0025 e 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "As folhas de 2010 distinguem a 212 da 212 A entre a 208 e a 206. A 212 B está entre a 209 e a 208."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta marca 212 B junto à quadra municipal 73. Nesse trecho entre a 208 e a 206, o IBGE indica 212."
+        }
+      ]
+    },
+    {
+      "via": "Rua 208",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-118",
+      "nota_trecho": "A Rua 208 vai da antiga 213 à Avenida Coronel Fernando Barbosa. Separa os setores censitários 0070 e 0071. No encontro perto das quadras 71 e 72, o IBGE indica 212B do lado da 209 e 212A do lado da 207.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 212B liga a 209 à 208 pelas faces 002/003 e 003/001. A 211 e a C 1 saem da 209 rumo à avenida."
+        },
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "A 207 se inicia na 212, entre a 208 e a 206. As três vias cruzam a 212A e chegam à Avenida Coronel Fernando Barbosa."
+        },
+        {
+          "titulo": "IBGE, setores 0025 e 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "As folhas de 2010 distinguem a 212 da 212 A entre a 208 e a 206. A 212 B está entre a 209 e a 208."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta marca 212 B junto à quadra municipal 73. Nesse trecho entre a 208 e a 206, o IBGE indica 212."
+        },
+        {
+          "titulo": "Lei nº 1.332/1995",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7e4d329b014ee35c9083b8765bf21bfb.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º denomina a transversal 213 como Rua João Barbosa de Souza. O ato não delimita CEPs.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2452",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua 209",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-130",
+      "nota_trecho": "A Rua 209 liga a Rua 212 à Avenida Coronel Fernando Barbosa. Encontra a 212B, a 211 e a C-1. A Vila Santos Dumont também tem uma ficha da 209, CEP 75654-190. Falta delimitar a cobertura dos dois CEPs por lado da rua.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 212B liga a 209 à 208 pelas faces 002/003 e 003/001. A 211 e a C 1 saem da 209 rumo à avenida."
+        },
+        {
+          "titulo": "IBGE, setores 0025 e 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "A folha 0025 mostra a sequência das ligações com a 212B, a 211 e a C 1."
+        },
+        {
+          "titulo": "Lista por bairro da Prefeitura, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Há fichas da 209 e da 212 no Setor Aeroporto e na Vila Santos Dumont (p. 22). A lista não informa os limites por face."
+        }
+      ]
+    },
+    {
+      "via": "Rua 211",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-126",
+      "nota_trecho": "A Rua 211 sai da Rua 209 e chega à Avenida Coronel Fernando Barbosa perto da 208. Fica entre as quadras municipais 80 e 81. A C-1 passa pelo outro lado da quadra 80.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 003/003 e 004/001 acompanham a 211, paralela à C 1."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As ruas 211 e C-1 delimitam lados opostos da quadra municipal 80. A 211 passa também pela quadra 81."
+        },
+        {
+          "titulo": "IBGE, setores 0025 e 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "A folha 0025 distingue a 211 da C 1 e da 212 B."
+        }
+      ]
+    },
+    {
+      "via": "Rua C-1",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-128",
+      "nota_trecho": "A Rua C-1 liga a Rua 209 à Avenida Coronel Fernando Barbosa pela lateral da quadra 80. A Rua 211 fica no lado oposto. O IBGE registra a grafia C 1.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 004/003 e 005/001 ligam a 209 à avenida."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As ruas 211 e C-1 delimitam lados opostos da quadra municipal 80. A 211 passa também pela quadra 81."
+        },
+        {
+          "titulo": "IBGE, setores 0025 e 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "A folha 0025 identifica a Rua C 1 e a 211 em traçados paralelos."
+        }
+      ]
+    },
+    {
+      "via": "Rua 212",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-086",
+      "nota_trecho": "Entre a Rua 208 e a Rua 206, o IBGE indica Rua 212 e a planta municipal marca 212 B junto à quadra 73. A cobertura postal desse trecho está em aberto. A Rua 212 da Vila Santos Dumont tem ficha própria, CEP 75654-192.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta marca 212 B junto à quadra municipal 73. Nesse trecho entre a 208 e a 206, o IBGE indica 212."
+        },
+        {
+          "titulo": "IBGE, setores 0025 e 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "As folhas de 2010 distinguem a 212 da 212 A entre a 208 e a 206. A 212 B está entre a 209 e a 208."
+        },
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "A 207 se inicia na 212, entre a 208 e a 206. As três vias cruzam a 212A e chegam à Avenida Coronel Fernando Barbosa."
+        },
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "A 212 chega à 208 pelo lado da Avenida 101 e da 209."
+        },
+        {
+          "titulo": "Lista por bairro da Prefeitura, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Há fichas da 209 e da 212 no Setor Aeroporto e na Vila Santos Dumont (p. 22). A lista não informa os limites por face."
+        },
+        {
+          "titulo": "Lei nº 1.243/1994",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1817/Lei-1",
+          "pagina": 2,
+          "nota": "O art. 2º, II, alínea a, cita Avenida 212 em uma relação de obras. Faltam limites para identificar o trecho e demonstrar eventual mudança de nome.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2664",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1821/lei-1243-1994"
+        }
+      ]
+    },
+    {
+      "via": "Rua 212A",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-094",
+      "nota_trecho": "Nas faces do IBGE, a Rua 212A liga a 208 à 203. Cruza a 207, a 206 e a antiga Avenida 100. Do outro lado da 208, o IBGE registra a 212B até a 209. A continuidade do traçado não define a divisão postal.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "A 207 se inicia na 212, entre a 208 e a 206. As três vias cruzam a 212A e chegam à Avenida Coronel Fernando Barbosa."
+        },
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 212B liga a 209 à 208 pelas faces 002/003 e 003/001. A 211 e a C 1 saem da 209 rumo à avenida."
+        },
+        {
+          "titulo": "IBGE, setores 0025 e 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "As folhas de 2010 distinguem a 212 da 212 A entre a 208 e a 206. A 212 B está entre a 209 e a 208."
+        },
+        {
+          "titulo": "Lei nº 1.347/1995",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ddb3343f11bb555a0cab90ff23f5481f.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º denomina a Avenida 100 como Avenida Professora Zilda Diniz Fontes.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2467",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "O rótulo 212 A aparece junto à quadra municipal 59."
+        }
+      ]
+    },
+    {
+      "via": "Rua 212B",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-122",
+      "nota_trecho": "O IBGE situa a Rua 212B entre a 209 e a 208, no alinhamento da 212A. A planta municipal marca 212 B em outra posição, da 208 à 206, junto à quadra 73. Falta confirmar a quais faces se aplica o CEP 75654-122.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 212B liga a 209 à 208 pelas faces 002/003 e 003/001. A 211 e a C 1 saem da 209 rumo à avenida."
+        },
+        {
+          "titulo": "IBGE, setores 0025 e 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "As folhas de 2010 distinguem a 212 da 212 A entre a 208 e a 206. A 212 B está entre a 209 e a 208."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta marca 212 B junto à quadra municipal 73. Nesse trecho entre a 208 e a 206, o IBGE indica 212."
+        },
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "A 207 se inicia na 212, entre a 208 e a 206. As três vias cruzam a 212A e chegam à Avenida Coronel Fernando Barbosa."
+        }
+      ]
+    },
+    {
       "via": "Rua 204",
       "bairro": "Setor Aeroporto",
       "cep": "75654-112",

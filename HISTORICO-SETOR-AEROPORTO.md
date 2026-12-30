@@ -1,6 +1,6 @@
 # Setor Aeroporto · histórico e limites das vias
 
-[Rua 1 e Rua 1A](#rua-1-viela-1-e-rua-1a) · [Rua 22 e vias vizinhas](#rua-22-a-e-rua-22b) · [Ruas 202A, 203 e 203A](#ruas-202a-203-e-203a) · [Ruas 204, 204B e 205](#ruas-204-204b-e-205)
+[Rua 1 e Rua 1A](#rua-1-viela-1-e-rua-1a) · [Rua 22 e vias vizinhas](#rua-22-a-e-rua-22b) · [Ruas 202A, 203 e 203A](#ruas-202a-203-e-203a) · [Ruas 204, 204B e 205](#ruas-204-204b-e-205) · [Ruas 206, 207 e 208](#ruas-206-207-e-208)
 
 [Inventário do bairro](INVENTARIO-HISTORICO.md#setor-aeroporto) · [Caderno cartográfico](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) · [Conferência postal](CONFERENCIA-CEPS.md#rua-22-em-cinco-bairros)
 
@@ -124,8 +124,43 @@ As leis [1.076/1992](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-
 
 **O que falta.** Um registro postal público por face ou por faixa de numeração entre a 17 e a 18 que permita distinguir 75654-106 (204B) e 75654-098 (204A). A 204A do Setor Aeroporto III, 75654-148, conserva ficha própria. [Verificação dos exemplares das leis](LEGISLACAO.md#setor-aeroporto--quadra-66-e-rua-204-a)
 
+## Ruas 206, 207 e 208
+
+**As três ruas chegam à Avenida Coronel Fernando Barbosa.** A 206 sai da rotatória da Avenida 101, a 208 parte da antiga 213 e a 207 começa mais ao sul, na lateral da quadra municipal 73. A posição dessa quadra permite localizar a esquina mesmo com a divergência no nome da transversal.
+
+![As nove vias pesquisadas e as duas posições atribuídas à 212B](pesquisa-cartografica/aeroporto-ruas-206-207-e-208.svg)
+
+| Rua | CEP no Setor Aeroporto | Pontos identificados na malha do IBGE | CNEFE 2010 | CNEFE 2022 |
+|---|---|---|---:|---:|
+| 206 | 75654-116 | Rotatória da Avenida 101, antiga 213, 212, 212A e Avenida Coronel Fernando Barbosa | 15 | 19 |
+| 207 | 75654-124 | 212, 212A e Avenida Coronel Fernando Barbosa | 12 | 13 |
+| 208 | 75654-118 | Antiga 213, 212, encontro da 212B com a 212A e Avenida Coronel Fernando Barbosa | 20 | 25 |
+| 209 | 75654-130 | Da 212 até a avenida, cruzando a 212B e encontrando a 211 e a C-1 | 19 | 23 |
+| 211 | 75654-126 | Da 209 até a avenida entre as quadras municipais 80 e 81 | 11 | 12 |
+| C-1 | 75654-128 | Da 209 até a avenida pelo lado oposto da quadra 80 | 6 | 5 |
+| 212 | 75654-086 | Da Avenida 101 à Coronel Fernando Barbosa, passando pela 208, 207 e 206 | 53 | 65 |
+| 212A | 75654-094 | Da 208 à 203, cruzando a 207, a 206 e a antiga Avenida 100 | 17 | 26 |
+| 212B | 75654-122 | Da 209 à 208 no IBGE, com outra posição na planta municipal | 2 | 3 |
+
+A [lista municipal de dezembro, p. 14](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=14) e as consultas arquivadas dos Correios para as [vias numeradas](fontes/ceps/correios-2026-11-25-consolidado.csv#L280-L294) e a [C-1](fontes/ceps/correios-2026-11-25-consolidado.csv#L525) coincidem. Os pares de nome e CEP já constavam nas edições de novembro de 2024 e janeiro de 2025. As contagens do [CNEFE 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) e do [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) agrupam os nomes das vias nos setores pesquisados, sem atribuir os registros a cada CEP. Nos totais de 2022, a Vila Santos Dumont responde por quatro registros da 209 e dois da 212. Todos os registros contados em 2022 usam o antigo CEP geral 75650-000.
+
+### Duas posições para a 212B
+
+1. **Encontro da 207 com a lateral da quadra 73.** A [planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) imprime 212 B entre a 208 e a 206. A folha 0026 do [Censo de 2010](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip) e o [setor 0071 de 2022](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf) indicam 212. Na malha de 2022, comparar a face 053/003 com 051/001 e 052/001. A 207 começa entre essas duas últimas faces.
+2. **Encontro da 208 com a 212A.** A folha 0025 de 2010 e o [setor 0070 de 2022](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf) situam a 212 B entre a 209 e a 208. As faces 002/003 e 003/001 chegam à 208 no alinhamento da 212 A, que passa às faces 050/001 e 051/003 do setor 0071 e segue pela 207 e pela 206 em direção à 203.
+
+**Decisão postal.** As três fichas continuam separadas. Falta uma fonte postal por face ou faixa de numeração que identifique os endereços atendidos em cada cruzamento. A continuidade visual não basta para estender um CEP à outra via. A 209 e a 212 também têm [fichas na Vila Santos Dumont](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=22), respectivamente 75654-190 e 75654-192. A pesquisa mantém os limites postais entre os bairros em aberto.
+
+### Como conferir os traçados
+
+- A 206 começa nas faces 001/002 e 058/001 do [setor 0026](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf). Passa entre as quadras municipais 73 e 60 e alcança a avenida perto da antiga Avenida 100. A 208 acompanha o limite entre os setores 0070 e 0071. A 207 ocupa as faces 051/002, 052/004, 050/002 e 049/005 do setor 0071. A planta ajuda a localizar a 207 entre as quadras 71 e 58, embora o nome não esteja legível ali.
+- Na folha 0025 de 2010 e no setor 0070 de 2022, a 211 e a C 1 formam ligações paralelas. Conferir as faces 003/003 e 004/001 para a 211 e 004/003 e 005/001 para a C-1. Os números 80 e 81 são da planta municipal.
+- As leis [1.332/1995](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7e4d329b014ee35c9083b8765bf21bfb.pdf) e [1.347/1995](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ddb3343f11bb555a0cab90ff23f5481f.pdf) documentam a Rua João Barbosa de Souza, antiga 213, e a Avenida Professora Zilda Diniz Fontes, antiga 100. São referências de cruzamento. A [Lei nº 1.243/1994, art. 2º, II, a](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1817/Lei-1#page=2) cita **Avenida 212** em uma lista de obras sem extremos. As plantas fiscais de [2005, p. 3](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf#page=3) e [2013, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=4) repetem Rua 212 sem sufixo. A repetição não identifica as variantes A ou B.
+
+A pesquisa nos índices municipais, nas transcrições da Câmara e nas íntegras disponíveis não localizou ato que comprove mudança de nome das nove vias. A menção de 1994 ficou na ficha da 212 como pista, sem gerar nome anterior. [Documentos examinados](LEGISLACAO.md#setor-aeroporto--menção-a-avenida-212)
+
 ## Como retomar
 
 Cruzar as [faces de logradouros do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) com o CNEFE pelo setor, pela quadra e pela face. Preservar o tipo da via, o bairro e o sufixo. Os números municipais 24 e 68 vêm da planta e das leis, enquanto códigos como 030/004 identificam quadra e face censitárias. A pesquisa utilizou somente dados agregados de logradouros. As [fontes catalogadas](dados/pesquisa-historica.json) registram os exemplares consultados.
 
-Restam 10 fichas na triagem inicial do bairro. Seguir pelas ruas 206, 207 e 208 e comparar os encontros com a 212, a 212B e a antiga 213.
+Restam três fichas na triagem inicial do bairro. Conferir a Rua 19 na divisa com o Aeroporto III, a 216 junto à Vila Santos Dumont II e a localização da 214A sem confundi-la com a antiga 214.

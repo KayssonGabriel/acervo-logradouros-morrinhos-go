@@ -103,6 +103,34 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_aeroporto_preserva_as_transversais_das_ruas_206_a_208(self):
+        ids = set()
+        for termo, cep, ponto in [
+            ('Rua 206', '75654-116', 'rotatória'),
+            ('Rua 207', '75654-124', '71 e 58'),
+            ('Rua 208', '75654-118', '0070 e 0071'),
+            ('Rua 209', '75654-130', '75654-190'),
+            ('Rua 211', '75654-126', '80 e 81'),
+            ('Rua C 1', '75654-128', 'quadra 80'),
+            ('Rua 212', '75654-086', 'quadra 73'),
+            ('Rua 212-A', '75654-094', '208 à 203'),
+            ('Rua 212 B', '75654-122', 'outra posição'),
+        ]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo, bairro='Setor Aeroporto')['resultados']
+                ids.add(via['trecho_id'])
+                self.assertEqual(via['cep_publicado'], cep)
+                self.assertIn(ponto, via['nota_trecho'])
+                self.assertTrue(via['fontes_de_trecho'])
+                self.assertEqual(via['historico_nomes'], [])
+                if cep == '75654-086':
+                    self.assertTrue(any('Avenida 212' in f['nota'] for f in via['fontes_de_trecho']))
+        self.assertEqual(len(ids), 9)
+        for termo, cep in [('Rua 209', '75654-190'), ('Rua 212', '75654-192')]:
+            outra, = self.ler_json('/api/consulta', q=termo, bairro='Vila Santos Dumont')['resultados']
+            self.assertEqual(outra['cep_publicado'], cep)
+            self.assertNotIn(outra['trecho_id'], ids)
+
     def test_aeroporto_separa_204_204a_204b_e_205(self):
         ids = set()
         for termo, cep, ponto in [

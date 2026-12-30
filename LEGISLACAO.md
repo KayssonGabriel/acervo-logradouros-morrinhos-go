@@ -8,6 +8,12 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Setor Aeroporto · menção a Avenida 212
+
+A [Lei nº 1.243, de 25/02/1994, exemplar assinado da Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1817/Lei-1#page=2) trata de contratação para obras. O art. 2º, II, alínea a, inclui Avenida 212 entre os locais previstos para pavimentação no bairro. A [transcrição da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1243-de-25-de-fevereiro-de-1994.pdf) contém a expressão na primeira página. O art. 4º prevê vigência na publicação. A data de afixação não aparece no exemplar consultado.
+
+A relação não identifica cruzamentos, não menciona os sufixos A ou B e não altera a denominação de uma via. A [comparação das plantas](HISTORICO-SETOR-AEROPORTO.md#ruas-206-207-e-208) mantém a indicação como pista. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2664) · [Ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/1821/lei-1243-1994) · [Cópia de apoio](fontes/leis/apoio/lei-1243-1994-camara.pdf)
+
 ## Setor Aeroporto · quadra 66 e Rua 204-A
 
 A [Lei nº 1.076, de 19/03/1992](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.076-de-19-de-maro-de-1992.pdf) ([ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2507)), art. 1º, identifica a quadra 66 na esquina da 204-A com a 18-A. O PDF assinado da Prefeitura estabelece vigência na publicação. A cópia da Prefeitura não traz a data de afixação.
