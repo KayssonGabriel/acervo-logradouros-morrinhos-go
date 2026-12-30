@@ -102,4 +102,4 @@ Os [mapas de 2010](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_
 
 ## Ordem de retomada
 
-As 12 fichas do Setor Oeste na [fila de pesquisa histórica](INVENTARIO-HISTORICO.md#setor-oeste) já têm alguma pista. Ainda faltam a localização da Rua 16A e a identificação dos atos de origem das três ruas com A. O [Setor Aeroporto](INVENTARIO-HISTORICO.md#setor-aeroporto) tem 21 fichas na triagem inicial.
+As 12 fichas do Setor Oeste na [fila de pesquisa histórica](INVENTARIO-HISTORICO.md#setor-oeste) já têm alguma pista. Ainda faltam a localização da Rua 16A e a identificação dos atos de origem das três ruas com A. A [pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) documenta a continuação da antiga Rua 22 e distingue a Rua 1A da Rua 18A do Oeste.

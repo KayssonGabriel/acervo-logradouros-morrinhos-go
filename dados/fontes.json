@@ -1,6 +1,222 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 1",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-060",
+      "nota_trecho": "A Rua 1 liga a Rua 1A à Avenida Genoveva Rezende Carneiro, perto da antiga CRISA. O IBGE já mostrava essa ligação em 2010. A Viela 1, perto da Avenida 101-A, fica em outra parte do bairro.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 023/004 e 024/002 ficam na ligação entre a Rua 1A e a avenida."
+        },
+        {
+          "titulo": "IBGE, setor 0028 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000028/A3_521380605000028_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 006/003 e 007/002 pertencem à Viela 1, entre a Avenida 101-A e a Rua 21."
+        }
+      ]
+    },
+    {
+      "via": "Rua 1A",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-074",
+      "nota_trecho": "A Rua 1A cruza a antiga Rua 22 junto à CRISA. A Prefeitura menciona o trecho entre as ruas 18 e 22 em 1996 e o trecho entre as ruas 19 e 20 em 2023. São referências de obras em partes da rua. A Rua 18A do Setor Oeste fica em outro local.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 2,
+          "nota": "O art. 2º, IV, inclui a Rua 01-A entre as ruas 18 e 22 no Setor Aeroporto.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 2.060/2004 de Morrinhos",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/85ae0739d42ffad48aa834a2a5bc1b89.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º identifica a esquina com a Rua 22 pelo imóvel da CRISA. Em 2004 o texto usa Setor Oeste.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1710",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 2.993/2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2754/Lei-n-2993-2013",
+          "pagina": 1,
+          "nota": "O art. 1º, I, alínea c, situa a esquina com a Rua 20 no Setor Aeroporto.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=889",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/2628/lei-2993-2013"
+        },
+        {
+          "titulo": "Lei nº 3.906/2023",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "O art. 1º, parágrafo único, II, prevê 96 metros de pavimentação junto ao antigo britador, da Rua 19 à Rua 20.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 1A encontra a Rua 22, a Rua 22 B e a Rua 1 em pontos distintos."
+        },
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces da Rua 1 A seguem até a Avenida Fernando Barbosa."
+        }
+      ]
+    },
+    {
+      "via": "Rua 22-A",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-079",
+      "nota_trecho": "A Rua 22-A liga a Avenida 101-A à Avenida Doutor Gumercindo Otero. O IBGE identifica o lado sul no Setor Aeroporto e o lado norte na Vila Nossa Senhora do Carmo. Os Correios registram 75654-079 no Aeroporto e 75656-216 na Vila. Falta a delimitação postal por número. A Rua 22B fica em outra quadra.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 2,
+          "nota": "O art. 2º, I, situa a Rua 22-A entre as duas avenidas na Vila Nossa Senhora do Carmo. O inciso IV cita o encontro da Avenida 100 com a 22-A no Aeroporto.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 3.990/2024",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/710bbdf6eae29107154c2a5bfe7535d8.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º, I, alínea a, identifica expressamente a Rua 22-A no Setor Aeroporto.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2779",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0028 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000028/A3_521380605000028_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 004/004 fica no lado da Vila e a 005/002 no lado do Aeroporto, conforme o CNEFE de 2022."
+        },
+        {
+          "titulo": "IBGE, setor 0099 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000099/A3_521380605000099_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 008/002 completa o lado do Aeroporto entre a Avenida 100 e a Avenida Doutor Gumercindo Otero."
+        }
+      ]
+    },
+    {
+      "via": "Rua 22B",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-078",
+      "nota_trecho": "A Rua 22B liga a Rua 203A à Rua 1A, entre a antiga Rua 22 e a Rua 18. A quadra censitária 030 separa a 22B da 22. Não foi localizado ato que estenda à 22B a mudança de nome da Rua 22.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 029/002 e 030/004 identificam a Rua 22 B. A face 030/002 fica na Rua 22."
+        },
+        {
+          "titulo": "Lei nº 3.625/2021",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7c39b8555edafdac34c0ef47ff91844b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome de Rua Evangelista Valério Cardoso à Rua 22 da Rua Pernambuco até a Rua 101 B. O ato não distribui os CEPs por quadra.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=95",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua 22",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-081",
+      "nota_trecho": "Os Correios mantêm Rua 22 e Rua Evangelista Valério Cardoso com CEPs distintos no Setor Aeroporto. Há referências antigas à Rua 22 nas quadras municipais 24 e 68, dentro do percurso descrito em 2021. Ainda falta identificar quais endereços usam o CEP 75654-081.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura, boletim Novos CEPs",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/10/NOVOS-CEPS.pdf",
+          "pagina": 1,
+          "nota": "O item 23 publica Rua 22, Setor Aeroporto, com o CEP 75654-081. Em dezembro de 2025 a lista mantém também Rua Evangelista Valério Cardoso no mesmo bairro."
+        },
+        {
+          "titulo": "Lei nº 1.277/1994",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1857/Lei-n-1277-94",
+          "pagina": 1,
+          "nota": "O art. 1º situa o Centro Espírita Adolfo Bezerra de Menezes na quadra 24 da Rua 22.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2697",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1860/lei-1277-1994"
+        },
+        {
+          "titulo": "Lei nº 1.857/2001",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/713/Lei-n-1857-2001",
+          "pagina": 1,
+          "nota": "O art. 1º identifica a sede do Clube do Cidadão na Rua 22 do Setor Aeroporto em 2001.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1994",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/714/lei-1857-2001"
+        },
+        {
+          "titulo": "Lei nº 2.551/2009",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/947/Lei-n-2551-2009",
+          "pagina": 1,
+          "nota": "O art. 1º situa a quadra 68 na esquina com a Rua 204-A.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1415",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/947/lei-2551-2009"
+        },
+        {
+          "titulo": "IBGE, setor 0026 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf",
+          "pagina": 1,
+          "nota": "O setor mostra o cruzamento da Rua 22 com a Rua 204 A."
+        },
+        {
+          "titulo": "Lei nº 3.625/2021",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7c39b8555edafdac34c0ef47ff91844b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome de Rua Evangelista Valério Cardoso à Rua 22 da Rua Pernambuco até a Rua 101 B. O ato não distribui os CEPs por quadra.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=95",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua Evangelista Valério Cardoso",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-058",
+      "nota_trecho": "A Lei nº 3.625/2021 denomina a antiga Rua 22 entre a Rua Pernambuco e a 101-B. O percurso passa pelo Setor Aeroporto. A lista anterior usava Rua Agenor Vicente da Silva neste CEP. A Rua 22 também tem ficha postal no bairro (75654-081). Falta delimitar a cobertura de cada CEP por quadra.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.625/2021",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7c39b8555edafdac34c0ef47ff91844b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome de Rua Evangelista Valério Cardoso à Rua 22 da Rua Pernambuco até a Rua 101 B. O ato não distribui os CEPs por quadra.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=95",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 2.792/2011",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2ffcfecefecdc61223f9936c67fe509b.pdf",
+          "pagina": 1,
+          "nota": "A lei de 2011 usa Agenor Vicente de Souza para a Rua 22 do Setor Oeste. A grafia diverge da lista postal antiga.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1057",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "No encontro da antiga Rua 22 com a Rua 1A, o CNEFE identifica faces do Setor Aeroporto. O cadastro de 2022 ainda usava o CEP geral."
+        }
+      ]
+    },
+    {
       "via": "Rua 18A",
       "bairro": "Setor Oeste",
       "cep": "75650-044",

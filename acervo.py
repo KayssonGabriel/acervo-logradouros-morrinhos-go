@@ -497,6 +497,7 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
         numerada = via_numerada(nome)
         parametros = [f'% {nome} %', f'% {numerada or expandir(nome)} %']
         equivalencia_numerica = ''
+        filtro_sufixo = ''
         if numerada:
             db.create_function('via_numerada', 1, via_numerada, deterministic=True)
             if numerada.isdigit():
@@ -505,10 +506,13 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
             else:
                 equivalencia_numerica = ' OR via_numerada(nome_chave) = ?'
                 parametros.append(numerada)
+                # O hífen vira espaço na chave. A busca por Rua 22 não inclui Rua 22-A.
+                filtro_sufixo = 'AND nome_chave NOT GLOB ?'
+                parametros.append(f"* {numerada.split()[-1]} [a-z]")
         candidatos = f'''
             SELECT DISTINCT trecho_id, 4 AS peso FROM {nomes}
-                WHERE (' ' || nome_chave || ' ') LIKE ? OR (' ' || nome_chave || ' ') LIKE ?
-                      {equivalencia_numerica}
+                WHERE ((' ' || nome_chave || ' ') LIKE ? OR (' ' || nome_chave || ' ') LIKE ?
+                      {equivalencia_numerica}) {filtro_sufixo}
         '''
     if nome and not variantes:
         for tid, revisao in REVISOES.items():

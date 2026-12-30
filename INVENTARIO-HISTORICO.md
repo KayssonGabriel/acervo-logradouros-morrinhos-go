@@ -2,7 +2,7 @@
 
 **985 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 10 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 28 | Verificar a continuidade da via na planta e no limite de bairro. |
-| Variante postal | 30 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 289 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 617 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Nota territorial | 34 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
+| Menção no mapa | 290 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 611 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -22,7 +22,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---:|---:|---:|---:|
 | Centro | 44 | 11 | 31 | 0 | 2 |
 | Setor Oeste | 12 | 0 | 12 | 0 | 0 |
-| Setor Aeroporto | 35 | 0 | 14 | 21 | 0 |
+| Setor Aeroporto | 35 | 0 | 19 | 16 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
 | Vila Nunes | 10 | 0 | 8 | 2 | 0 |
 | Vila Santos Dumont | 40 | 0 | 9 | 31 | 0 |
@@ -103,7 +103,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Sol Nascente | 12 | 0 | 3 | 9 | 0 |
 | Sol Nascente 2ª Etapa | 5 | 0 | 1 | 4 | 0 |
 | Vila Mutirão | 9 | 0 | 5 | 4 | 0 |
-| Vila Nossa Senhora do Carmo | 13 | 0 | 4 | 9 | 0 |
+| Vila Nossa Senhora do Carmo | 13 | 0 | 5 | 8 | 0 |
 | Vila Nova I | 14 | 0 | 0 | 14 | 0 |
 | Vila Nova II | 6 | 0 | 1 | 5 | 0 |
 | Vila Nova III | 7 | 0 | 6 | 1 | 0 |
@@ -187,15 +187,15 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-052 | Avenida Doutor Gumercindo Otero | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#gumercindo-otero) |
 | 75654-054 | Rua 20 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) |
 | 75654-056 | Rua 19 | Triagem inicial | — | — |
-| 75654-058 | Rua Evangelista Valério Cardoso | Variante postal | Rua Agenor Vicente da Silva | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22) |
-| 75654-060 | Rua 1 | Triagem inicial | — | — |
+| 75654-058 | Rua Evangelista Valério Cardoso | Nota territorial | Rua Agenor Vicente da Silva | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22) |
+| 75654-060 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
 | 75654-062 | Rua 17 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-17-18-tres-bairros) |
-| 75654-074 | Rua 1A | Triagem inicial | — | — |
+| 75654-074 | Rua 1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
 | 75654-076 | Rua 21 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) |
-| 75654-078 | Rua 22B | Triagem inicial | — | — |
-| 75654-079 | Rua 22-A | Triagem inicial | — | — |
+| 75654-078 | Rua 22B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
+| 75654-079 | Rua 22-A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
 | 75654-080 | Rua 202A | Triagem inicial | — | — |
-| 75654-081 | Rua 22 | Triagem inicial | — | — |
+| 75654-081 | Rua 22 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
 | 75654-082 | Rua 18 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-17-18-tres-bairros) |
 | 75654-086 | Rua 212 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
 | 75654-088 | Rua 203A | Triagem inicial | — | — |
@@ -1476,7 +1476,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75656-210 | Rua 2 | Triagem inicial | — | — |
 | 75656-212 | Avenida Soldado PM Adonai do Carmo Oliveira | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-101a-quartel) |
 | 75656-214 | Rua 3 | Triagem inicial | — | — |
-| 75656-216 | Rua 22A | Triagem inicial | — | — |
+| 75656-216 | Rua 22A | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
 | 75656-218 | Rua 4 | Triagem inicial | — | — |
 | 75656-220 | Rua 7 | Triagem inicial | — | — |
 | 75656-222 | Rua 9 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-belino-carmo) |

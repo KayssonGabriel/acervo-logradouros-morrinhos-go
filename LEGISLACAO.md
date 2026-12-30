@@ -8,6 +8,20 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Setor Aeroporto · cruzamentos das ruas 1A, 22 e 22-A
+
+O [relatório do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) relaciona as quadras 24 e 68 ao percurso da [Lei nº 3.625/2021](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7c39b8555edafdac34c0ef47ff91844b.pdf). Os atos abaixo servem para localização. O acervo preserva os nomes originais e não os classifica como mudanças de denominação. As três primeiras cópias assinadas foram obtidas na Câmara. As duas últimas são da Prefeitura. Nos cinco atos, a vigência depende da publicação.
+
+| Lei e data do ato | Artigo | Referência territorial | Publicação na certidão | Origem |
+|---|---|---|---|---|
+| [1.277](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1857/Lei-n-1277-94#page=1) · 18/08/1994 | 1º, p. 1 | Centro Espírita Adolfo Bezerra de Menezes na quadra 24 da Rua 22 | Sem data visível | [Ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2697) · [Cópia da Câmara](fontes/leis/apoio/lei-1277-1994-camara.pdf) |
+| [1.857](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/713/Lei-n-1857-2001#page=1) · 20/09/2001 | 1º, p. 1 | Clube do Cidadão na Rua 22 do Aeroporto | Sem data visível | [Ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1994) · [Cópia da Câmara](fontes/leis/apoio/lei-1857-2001-camara.pdf) |
+| [2.551](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/947/Lei-n-2551-2009#page=1) · 22/10/2009 | 1º, p. 1 | Quadra 68 da Rua 22 no encontro com a 204-A. Altera o art. 1º, § 2º, da Lei nº 2.539/2009 | 26/10/2009 | [Ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1415) · [Cópia da Câmara](fontes/leis/apoio/lei-2551-2009-camara.pdf) |
+| [3.906](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf#page=2) · 15/06/2023 | 1º, parágrafo único, II, a, p. 2 | Previsão de pavimentação da Rua 1A da Rua 19 até a 20, junto ao antigo britador | 16/06/2023 | [Ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266) · [Cópia da Prefeitura](fontes/leis/apoio/lei-3906-2023-prefeitura.pdf) |
+| [3.990](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/710bbdf6eae29107154c2a5bfe7535d8.pdf#page=1) · 20/03/2024 | 1º, I, a, p. 1 | Rua 22-A no Setor Aeroporto | 25/03/2024 | [Ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2779) · [Cópia da Prefeitura](fontes/leis/apoio/lei-3990-2024-prefeitura.pdf) |
+
+O [art. 2º da Lei nº 1.418/1996, p. 2](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=2) também identifica a Rua 22-A entre as avenidas 101-A e Doutor Gumercindo Otero (I) e a Rua 01-A entre as ruas 18 e 22 (IV). A [Lei nº 2.060/2004, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/85ae0739d42ffad48aa834a2a5bc1b89.pdf) cita a esquina da CRISA. A [Lei nº 2.993/2013, art. 1º, I, c](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2754/Lei-n-2993-2013) cita a esquina da Rua 1-A com a Rua 20.
+
 ## Ruas 18A, 20A e 21A do Setor Oeste
 
 A [revisão dos cruzamentos](HISTORICO-SETOR-OESTE.md#ruas-18a-20a-e-21a) distingue as três vias das antigas ruas 18, 20 e 21. Dois atos de Morrinhos identificam esquinas, sem denominar as ruas com A. Ambos têm uma página, assinaturas e certidão de afixação no exemplar municipal.

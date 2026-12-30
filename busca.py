@@ -208,6 +208,8 @@ def pontuador(nome):
             return 0
         texto = expandir(candidato)
         if numerada:
+            if not numerada.isdigit() and re.fullmatch(rf'{numerada} [a-z]', texto):
+                return 0
             # A quadra e o lote da agência postal não identificam ruas numeradas.
             texto = re.split(r'\b(?:quadra|qd|lote|lt) \d', texto, maxsplit=1)[0]
         palavras = set(texto.split())

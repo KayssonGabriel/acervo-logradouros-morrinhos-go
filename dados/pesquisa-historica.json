@@ -1,6 +1,159 @@
 {
   "fontes": [
     {
+      "id": "lei-3990-2024-prefeitura",
+      "titulo": "Lei nº 3.990/2024, Rua 22-A no Setor Aeroporto",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/710bbdf6eae29107154c2a5bfe7535d8.pdf",
+      "arquivo": "lei-3990-2024-prefeitura.pdf",
+      "publicacao": "2024",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "da9c66588779e5933214a209f5698837ac59d6c8f1c91860f75addf6622c1f6f",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2779",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-3906-2023-prefeitura",
+      "titulo": "Lei nº 3.906/2023, pavimentação da Rua 1A entre as ruas 19 e 20",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+      "arquivo": "lei-3906-2023-prefeitura.pdf",
+      "publicacao": "2023",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        4
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "153c3bf76e6dfda4a10731339ae8d67fa2fb301a513a46ea343df4a04fcefde4",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-1277-1994-camara",
+      "titulo": "Lei nº 1.277/1994, Rua 22 na quadra 24",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1857/Lei-n-1277-94",
+      "arquivo": "lei-1277-1994-camara.pdf",
+      "publicacao": "1994",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "bc273a5470a3f88165d998235c55a57980010109a85e37e75854f841d5f5ee2d",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2697",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1860/lei-1277-1994"
+    },
+    {
+      "id": "lei-1857-2001-camara",
+      "titulo": "Lei nº 1.857/2001, Clube do Cidadão na Rua 22",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/713/Lei-n-1857-2001",
+      "arquivo": "lei-1857-2001-camara.pdf",
+      "publicacao": "2001",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "fd538eba8219d80a07411b848e81b6e7a42558d4cd1be38af225c7a24e6d88ac",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1994",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/714/lei-1857-2001"
+    },
+    {
+      "id": "lei-2551-2009-camara",
+      "titulo": "Lei nº 2.551/2009, Rua 22 na esquina da Rua 204-A",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/947/Lei-n-2551-2009",
+      "arquivo": "lei-2551-2009-camara.pdf",
+      "publicacao": "2009",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "5672777276c8769924bc7880573271b9acf2b1b4c85cefa7f26c777875fdacf0",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1415",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/947/lei-2551-2009"
+    },
+    {
+      "id": "ibge-0026-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0026 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf",
+      "arquivo": "A3_521380605000026_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "e02522380d871dd8f86d8470cd45fd9e6ebd8190eecf418271e6950ff3f16160"
+    },
+    {
+      "id": "ibge-0028-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0028 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000028/A3_521380605000028_MSU.pdf",
+      "arquivo": "A3_521380605000028_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "64d26a9f1b284fd9713cd8605553acf5f6e20c255baf885979a6c57e7648d7ec"
+    },
+    {
+      "id": "ibge-0071-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0071 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+      "arquivo": "A3_521380605000071_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "c21ed61557664f2ae578e34a2477374f574a62401b72c754a874e8dc22d8ef39"
+    },
+    {
+      "id": "ibge-0099-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0099 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000099/A3_521380605000099_MSU.pdf",
+      "arquivo": "A3_521380605000099_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "7a2e535778ab63880feebf628af1034af0e1ee0ecdc47ca9481e3f0ec1e67b55"
+    },
+    {
+      "id": "ibge-0100-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0100 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+      "arquivo": "A3_521380605000100_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "90dcd1fd9af01e0aca9e3cd7b6e74e7190690b0007bab96189fe6495fa79a562"
+    },
+    {
       "id": "lei-2060-2004-prefeitura",
       "titulo": "Lei nº 2.060/2004 de Morrinhos, Rua 1-A e Rua 22 junto à CRISA",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/85ae0739d42ffad48aa834a2a5bc1b89.pdf",
@@ -104,7 +257,7 @@
     },
     {
       "id": "lei-1418-1996-prefeitura",
-      "titulo": "Lei nº 1.418/1996, art. 2º, V, Jardim Santa Fé",
+      "titulo": "Lei nº 1.418/1996, art. 2º, I, IV e V, Vila Nossa Senhora do Carmo, Setor Aeroporto e Jardim Santa Fé",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
       "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378",
       "pdf_prefeitura_assinado": true,
@@ -486,7 +639,7 @@
     },
     {
       "id": "lei-2993-2013",
-      "titulo": "Lei nº 2.993/2013, art. 1º, II, e 2º",
+      "titulo": "Lei nº 2.993/2013, art. 1º, I e II, e art. 2º",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2754/Lei-n-2993-2013",
       "sha256": "6a02128d09b89f7322f55cf17953ae69baa6dad0b6a5cf3f5803f7e1f14930a4",
       "camara": "https://leis.morrinhos.go.leg.br/leis/2628/lei-2993-2013",

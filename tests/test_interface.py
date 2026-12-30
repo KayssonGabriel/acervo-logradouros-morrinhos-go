@@ -103,6 +103,38 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_aeroporto_distingue_as_ruas_1_e_22_e_suas_vizinhas(self):
+        ids = set()
+        for cep, termo, referencia in [
+            ('75654-060', 'Rua 1', 'Viela 1'),
+            ('75654-074', 'Rua 01-A', 'ruas 19 e 20'),
+            ('75654-079', 'Rua 22A', '75656-216'),
+            ('75654-078', 'Rua 22 B', 'Rua 203A'),
+            ('75654-081', 'Rua 22', 'quadras municipais 24 e 68'),
+            ('75654-058', 'Rua Evangelista Valério Cardoso', '75654-081'),
+        ]:
+            with self.subTest(cep=cep):
+                via, = self.ler_json('/api/consulta', q=termo, bairro='Setor Aeroporto')['resultados']
+                self.assertEqual(via['cep_publicado'], cep)
+                ids.add(via['trecho_id'])
+                self.assertIn(referencia, via['nota_trecho'])
+                self.assertTrue(via['fontes_de_trecho'])
+                self.assertEqual(via['historico_nomes'], [])
+                if cep == '75654-058':
+                    self.assertIn('Rua Agenor Vicente da Silva', via['variantes_postais'])
+        self.assertEqual(len(ids), 6)
+        for termo in ('Rua 22, Setor Aeroporto', 'R. vinte e dois, Setor Aeroporto'):
+            exata, = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual(exata['cep_publicado'], '75654-081')
+        conflito = self.ler_json('/api/consulta', q='Rua 22, CEP 75654-079')
+        self.assertEqual(conflito['resultados'], [])
+        anterior, = self.ler_json('/api/consulta', q='Rua Agenor Vicente da Silva',
+                                  bairro='Setor Aeroporto')['resultados']
+        self.assertEqual(anterior['cep_publicado'], '75654-058')
+        vila, = self.ler_json('/api/consulta', q='Rua 22-A', bairro='Vila Nossa Senhora do Carmo')['resultados']
+        self.assertEqual(vila['cep_publicado'], '75656-216')
+        self.assertNotIn(vila['trecho_id'], ids)
+
     def test_ruas_18a_20a_e_21a_do_oeste_preservam_o_sufixo(self):
         for numero, cep, vizinha, referencia in [
             ('18', '75650-044', '75650-046', 'antiga Rua 17'),
