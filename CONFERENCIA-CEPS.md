@@ -474,6 +474,10 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Cordeiro, Desmembramento Doutor Adedimas e Setor Cristina
+
+A [tabela de correspondência](HISTORICO-CORDEIRO-ADEDIMAS.md) identifica os 12 CEPs que mantiveram a numeração entre janeiro e dezembro de 2025. A busca reconhece o bairro anterior em cada ficha. O [mapa](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) destaca a inversão das ruas 2 e 3 e o conflito de identificação entre FC 01 e David Troncoso Carrera a leste de Rodrigo. A consulta arquivada do 75652-330 não retornou endereço. A eventual substituição pelo 75652-367 continua em aberto.
+
 ## Geraldino de Freitas, Rodrigo Freitas e Correia Bueno
 
 O [relatório](HISTORICO-GERALDINO-E-RODRIGO.md) e o [mapa](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) distinguem a Geraldino do Correia Bueno (75652-564) dos registros do Aeroporto II (75652-362) e do Cordeiro (75652-352). A divergência entre as faces 003/002 e 045/004 do setor 0023P não permite atribuir o antigo CEP 75652-342 a um lado da rua. O 75652-336 já aparecia em paralelo na lista de novembro de 2024. No Correia Bueno, os CEPs de Casimiro Luiz Ferreira (75652-554) e Jonas Romano (75652-552) permanecem separados.

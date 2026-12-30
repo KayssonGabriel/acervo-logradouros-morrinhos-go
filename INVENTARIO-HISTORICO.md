@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 44 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 327 | Verificar a continuidade da via na planta e no limite de bairro. |
-| Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 210 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 363 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Nome em fonte | 45 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 337 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Variante postal | 27 | Comparar edições e conferir se a lei trata do mesmo trecho. |
+| Menção no mapa | 206 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 357 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -87,7 +87,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Aeroporto II | 11 | 1 | 8 | 2 | 0 |
 | Setor Aeroporto III | 14 | 0 | 8 | 6 | 0 |
 | Setor Arca de Noé | 20 | 0 | 4 | 16 | 0 |
-| Setor Cordeiro | 18 | 0 | 12 | 6 | 0 |
+| Setor Cordeiro | 18 | 1 | 17 | 0 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
 | Setor Cristo Redentor | 15 | 0 | 14 | 1 | 0 |
 | Setor Cristo Redentor - II Etapa | 21 | 0 | 21 | 0 | 0 |
@@ -421,7 +421,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75652-390 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [3](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [4](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
 | 75652-392 | Viela MV-3 | Nome em fonte | Rua MV-3 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
-| 75652-394 | Rua MV-1 | Nota territorial | Viela MV-1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-394 | Rua MV-1 | Nota territorial | Viela MV-1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 | 75652-400 | Viela MV-4 | Nome em fonte | Rua MV-4 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 | 75652-402 | Viela MV-5 | Nome em fonte | Rua MV-5 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 | 75652-404 | Viela MV-20 | Nome em fonte | Rua MV-20 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
@@ -439,7 +439,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-428 | Viela MV-12 | Nome em fonte | Rua MV-12 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 | 75652-430 | Viela MV-15 | Nome em fonte | Rua MV-15 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 | 75652-432 | Viela MV-13 | Nome em fonte | Rua MV-13 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
-| 75652-434 | Viela MV-1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-434 | Viela MV-1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 | 75652-436 | Rua MV-14 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mv14) |
 | 75652-438 | Rua CP-3A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 
@@ -971,17 +971,17 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-550 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
-| 75652-552 | Rua Jonas Romano | Nota territorial | — | — |
-| 75652-554 | Rua Casimiro Luiz Ferreira | Nome em fonte | Rua Cassimiro Luiz Ferreira | — |
-| 75652-556 | Rua Maria Amabini de Moraes | Nome em fonte | Rua Maria Amabine de Morais | — |
-| 75652-558 | Rua Doutor Antônio J Melo | Nota territorial | — | — |
-| 75652-560 | Rua Maria Eduarda Rodrigues | Nota territorial | — | — |
-| 75652-562 | Rua Vitória da Paixão A Barbosa | Nota territorial | — | — |
-| 75652-564 | Rua Geraldino de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) |
-| 75652-566 | Rua Gilda D Fontes | Nota territorial | — | — |
-| 75652-568 | Rua Leila Regina | Nota territorial | — | — |
-| 75652-570 | Rua Doutor Guilherme Xavier Almeida | Nome em fonte | Rua Doutor Guilherme Xavier de Almeida | — |
+| 75652-550 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-552 | Rua Jonas Romano | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-554 | Rua Casimiro Luiz Ferreira | Nome em fonte | Rua Cassimiro Luiz Ferreira | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-556 | Rua Maria Amabini de Moraes | Nome em fonte | Rua Maria Amabine de Morais | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-558 | Rua Doutor Antônio J Melo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-560 | Rua Maria Eduarda Rodrigues | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-562 | Rua Vitória da Paixão A Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-564 | Rua Geraldino de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-566 | Rua Gilda D Fontes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-568 | Rua Leila Regina | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-570 | Rua Doutor Guilherme Xavier Almeida | Nome em fonte | Rua Doutor Guilherme Xavier de Almeida | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
 
 ### Residencial Califórnia
 
@@ -1144,15 +1144,15 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75652-360 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
-| 75652-362 | Rua Geraldino de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) |
-| 75652-364 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
-| 75652-365 | Rua FC-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
-| 75652-367 | Rua Dimas Vítor Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-dimas-vitor) |
-| 75652-369 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-362 | Rua Geraldino de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-364 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) [3](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [4](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
+| 75652-365 | Rua FC-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-367 | Rua Dimas Vítor Souza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-dimas-vitor) |
+| 75652-369 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) [3](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-370 | Avenida Firmo Antônio de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) |
-| 75652-372 | Rua Irenéa de Freitas Chaves | Nome em fonte | Rua Irinea de Freitas Chaves / Rua Irinéia de Freitas Chaves | — |
+| 75652-372 | Rua Irenéa de Freitas Chaves | Nome em fonte | Rua Irinea de Freitas Chaves / Rua Irinéia de Freitas Chaves | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
 | 75652-374 | Rua MV-3 | Triagem inicial | — | — |
-| 75652-376 | Rua Mariquinha de Freitas | Nota territorial | — | — |
+| 75652-376 | Rua Mariquinha de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
 | 75652-378 | Avenida Central | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-central-quatro-bairros) |
 
 ### Setor Aeroporto III
@@ -1203,23 +1203,23 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-320 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
-| 75652-324 | Avenida Firmo Antônio de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) |
+| 75652-320 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
+| 75652-324 | Avenida Firmo Antônio de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
 | 75652-325 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
-| 75652-326 | Rua José Daniel da Silva | Triagem inicial | — | — |
-| 75652-328 | Rua Davi Troncoso Carrera | Triagem inicial | — | — |
-| 75652-330 | Rua Dimas Vítor Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-dimas-vitor) |
-| 75652-332 | Rua Pedro Braga | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-14-pedro-jose-braga) |
-| 75652-334 | Rua FC-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
-| 75652-336 | Rua Rodrigo Freitas de Moraes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#carmem-lucia) |
-| 75652-344 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
+| 75652-326 | Rua José Daniel da Silva | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
+| 75652-328 | Rua Davi Troncoso Carrera | Nome em fonte | Rua David Troncoso Carrera | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
+| 75652-330 | Rua Dimas Vítor Souza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-dimas-vitor) |
+| 75652-332 | Rua Pedro Braga | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-14-pedro-jose-braga) |
+| 75652-334 | Rua FC-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-336 | Rua Rodrigo Freitas de Moraes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#carmem-lucia) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [3](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-344 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
 | 75652-348 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
-| 75652-352 | Rua Geraldino de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) |
+| 75652-352 | Rua Geraldino de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
 | 75652-354 | Rua Professor José Cândido | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
-| 75652-380 | Rua MV-1 | Variante postal | Viela MV-1 | — |
-| 75652-382 | Rua 1 | Triagem inicial | — | — |
-| 75652-384 | Rua 3 | Triagem inicial | — | — |
-| 75652-386 | Rua 2 | Triagem inicial | — | — |
+| 75652-380 | Rua MV-1 | Nota territorial | Viela MV-1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
+| 75652-382 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
+| 75652-384 | Rua 3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
+| 75652-386 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
 | 75652-500 | Rua BV 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
 
 ### Setor Cordeiro II

@@ -144,6 +144,44 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_cordeiro_preserva_os_nomes_do_edital_e_da_planta(self):
+        for nome, fim in [('Rua David Troncoso Carrera', '328'), ('Rua Davi Troncoso Carrera', '328'),
+                          ('Rua da AABB', '322'), ('Rua José Elias Borges, Setor Cordeiro', '322'),
+                          ('Rua Pedro Braga', '332'), ('Rua José Daniel da Silva', '326')]:
+            with self.subTest(nome=nome):
+                via, = self.ler_json('/api/consulta', q=nome)['resultados']
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                if fim == '322':
+                    self.assertIn('Rua da AABB', [n['nome'] for n in via['nomes_historicos']])
+                    self.assertTrue(via['historico_nomes'])
+                else:
+                    self.assertFalse(via['historico_nomes'])
+        oeste, = self.ler_json('/api/consulta', q='Rua Pedro José Braga')['resultados']
+        self.assertEqual(oeste['cep_publicado'], '75650-022')
+        dimas = self.ler_json('/api/consulta', q='Rua Dimas Vítor de Souza')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in dimas], ['75652-367', '75652-330'])
+
+    def test_cordeiro_limita_os_bairros_anteriores_as_fichas_conferidas(self):
+        for bairro, ceps in [('Desmembramento Doutor Adedimas', {320, 322, 324, 326, 328, 330, 332, 336}),
+                             ('Setor Cristina', {380, 382, 384, 386})]:
+            vias = self.ler_json('/api/consulta', q=bairro)['resultados']
+            self.assertCountEqual([v['cep_publicado'] for v in vias], [f'75652-{n}' for n in ceps])
+        for termo in ['Rua 2, Setor Cristina, 75652-384', 'Rua 3, Setor Cristina, 75652-386',
+                      'Rua Davi Troncoso Carrera, Adedimas, 75652-344', 'Rua 1 Setor Cordeiro II']:
+            self.assertFalse(self.ler_json('/api/consulta', q=termo)['resultados'], termo)
+
+    def test_cristina_inversao_na_planta_nao_troca_os_ceps(self):
+        for n, fim in [(1, 382), (2, 386), (3, 384)]:
+            for bairro in ['Cristina', 'Setor Cristina', 'Setor Cordeiro']:
+                via, = self.ler_json('/api/consulta', q=f'Rua {n} {bairro}')['resultados']
+                self.assertEqual(via['cep_publicado'], f'75652-{fim}')
+                if n != 1:
+                    self.assertIn('inverte', via['nota_trecho'])
+        viela, = self.ler_json('/api/consulta', q='Viela MV-1 Setor Cristina')['resultados']
+        self.assertEqual(viela['cep_publicado'], '75652-380')
+        ramal, = self.ler_json('/api/consulta', q='Rua MV-1A')['resultados']
+        self.assertEqual(ramal['cep_publicado'], '75652-434')
+
     def test_aeroporto_ii_grafias_de_irenea_na_mesma_ficha(self):
         grafias = ['Rua Irinea de Freitas Chaves', 'Rua Irinéia de Freitas Chaves']
         ids = set()

@@ -1,6 +1,20 @@
 {
   "fontes": [
     {
+      "id": "convite-34-2015-meios-fios",
+      "titulo": "Prefeitura de Morrinhos, Convite nº 34/2015, levantamento de meios-fios em Renato Fernandes e Cristina",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-34-15-Edital.pdf",
+      "arquivo": "convite-34-2015.pdf",
+      "publicacao": "2015",
+      "tipo": "edital municipal",
+      "paginas": [
+        18,
+        19
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "22f3914290b11d54e826f8a400d4300985070dede4902b884e88a0982f4510ab"
+    },
+    {
       "id": "lei-2403-2008-camara",
       "titulo": "Lei nº 2.403/2008, quadra A-2 do Loteamento Carmen Lucia",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3266/Lei-n-2403-2008",
@@ -2663,6 +2677,38 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "grafia-2015-75652-328",
+      "nome": "Rua David Troncoso Carrera",
+      "localidade": "Setor Cordeiro",
+      "fonte_id": "convite-34-2015-meios-fios",
+      "pagina": 18,
+      "pagina_correspondencia": 18,
+      "ano": 2015,
+      "nome_correspondente": "Rua Davi Troncoso Carrera",
+      "vinculo_postal": {
+        "nome": "Rua Davi Troncoso Carrera",
+        "bairro": "Setor Cordeiro",
+        "cep": "75652-328"
+      },
+      "nota_vinculo": "Nas páginas 18 e 19, a Prefeitura usa David para a transversal às ruas José Daniel da Silva, Dimas Vitor de Souza e Pedro Braga. As três aparecem com Davi no mesmo grupo de vias do Desmembramento Doutor Adedimas na lista de janeiro de 2025 e do Cordeiro em dezembro. A variante de grafia não estende o CEP à FC-1."
+    },
+    {
+      "id": "grafia-2025-75652-322",
+      "nome": "Rua da AABB",
+      "localidade": "Setor Cordeiro",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua José Elias Borges",
+      "vinculo_postal": {
+        "nome": "Rua José Elias Borges",
+        "bairro": "Setor Cordeiro",
+        "cep": "75652-322"
+      },
+      "nota_vinculo": "A planta identifica o acesso à AABB entre a Avenida Coronel Fernando Barbosa e a Avenida F. O mapa 0134 do IBGE imprime Rua da AABB e Rua José Elias Borges nesse eixo, descrito no art. 1º da Lei nº 2.585/2009. A referência é da rua, sem confirmar o portão do clube."
+    },
     {
       "id": "grafia-2010-75652-372",
       "nome": "Rua Irinea de Freitas Chaves",

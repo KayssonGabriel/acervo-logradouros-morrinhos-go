@@ -138,7 +138,11 @@ NOMES_DE_BAIRRO = {
                      for prefixo in ('', 'setor ')
                      for etapa in ('ii', '2', 'ii etapa', '2 etapa', '2a etapa', 'segunda etapa')),
                     'setor cristo redentor ii etapa'),
-    # As listas de janeiro e dezembro de 2025 permitem buscar dois CEPs pelo bairro anterior.
+    # A busca por bairro anterior fica restrita às fichas com o mesmo CEP nas duas listas.
+    **dict.fromkeys(('cordeiro', 'setor cordeiro'), 'setor cordeiro'),
+    **dict.fromkeys(('adedimas', 'doutor adedimas', 'desmembramento doutor adedimas'),
+                    'desmembramento doutor adedimas'),
+    **dict.fromkeys(('cristina', 'setor cristina'), 'setor cristina'),
     **dict.fromkeys(('cordeiro ii', 'cordeiro 2', 'setor cordeiro ii', 'setor cordeiro 2'),
                     'setor cordeiro ii'),
     **dict.fromkeys(('zeze romano', 'desmembramento zeze romano'), 'desmembramento zeze romano'),
