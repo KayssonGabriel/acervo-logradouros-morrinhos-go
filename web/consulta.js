@@ -95,7 +95,8 @@ function documento(titulo, textos, fonte, rotulo = 'Abrir fonte') {
     const link = elemento('a', rotuloFonte);
     let url;
     try { url = new URL(fonte.url, location.origin); } catch { return linha; }
-    if (url.protocol === 'https:' || (url.origin === location.origin && url.pathname.startsWith('/fontes/leis/'))) {
+    if (url.protocol === 'https:' || (url.origin === location.origin && (url.pathname.startsWith('/fontes/leis/') ||
+        url.pathname === '/fontes/mapas/521380605000029.pdf'))) {
       if (fonte.pagina && (url.pathname.toLowerCase().endsWith('.pdf') || fonte.pdf_camara_assinado ||
           (url.hostname === 'repositorio.bc.ufg.br' && url.pathname.endsWith('/content')))) {
         url.hash = `page=${fonte.pagina}`;

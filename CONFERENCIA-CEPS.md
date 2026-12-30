@@ -48,7 +48,7 @@ Em 25/11/2026, novas tentativas de acesso ao Busca CEP terminaram com a conexão
 | Avenida 2 | Jardim América | 75650-282 | Variante postal vinculada | Rua 2, Jardim América, 75650-282. [Conferência das listas e dos mapas](#avenida-2-e-rua-2-no-jardim-américa) |
 | Avenida Antônio Tito | Genoveva Alves | 75656-542 | Endereço atual diferente | Avenida Antônio Gonçalves Leite, Genoveva Alves, 75656-542 — variante postal anterior vinculada à ficha da Lei nº 1.658/1999 |
 | Avenida B | Setor Oeste | 75650-010 | Endereço atual diferente | Avenida B, Vila Nunes, 75650-010 — conferir ato, planta e limites antes de vincular os trechos |
-| Avenida Coronel Fernando Barbosa | Setor Oeste | 75650-002 | Endereço atual diferente | Avenida Coronel Fernando Barbosa, Vila Nunes, 75650-002 — conferir ato, planta e limites antes de vincular os trechos |
+| Avenida Coronel Fernando Barbosa | Setor Oeste | 75650-002 | Endereço atual diferente | Avenida Coronel Fernando Barbosa, Vila Nunes, 75650-002 — [o IBGE indica bairros diferentes em faces opostas. Falta delimitar os CEPs por lado](HISTORICO-VILA-BELA-E-VILA-NUNES.md) |
 | Avenida Coronel Fernando Barbosa | Desmembramento Doutor Adedimas | 75652-320 | Endereço atual diferente | Avenida Coronel Fernando Barbosa, Setor Cordeiro, 75652-320 — conferir ato, planta e limites antes de vincular os trechos |
 | Avenida Coronel Fernando Barbosa | Setor Carmem Lúcia | 75652-340 | Não localizado | Falta identificar a quadra ou face atendida pela antiga ficha. [Pesquisa complementar](#carmem-lúcia-quadra-a-2-e-faces-postais) |
 | Avenida Dias Coelho | Vila Santos Dumont | 75654-246 | Não localizado | As edições municipais foram conciliadas. A consulta direta segue sem resultado. |
@@ -96,7 +96,7 @@ Em 25/11/2026, novas tentativas de acesso ao Busca CEP terminaram com a conexão
 | Rua 18 | Vila Nova | 75650-368 | Endereço atual diferente | Rua 18, Vila Nova III, 75650-368 — conferir ato, planta e limites antes de vincular os trechos |
 | Rua 19 | Vila Nova | 75650-370 | Endereço atual diferente | Rua 19, Vila Nova III, 75650-370 — conferir ato, planta e limites antes de vincular os trechos |
 | Rua 1A | Setor Oeste | 75650-044 | Divergência na lista anterior | A lista atual e os Correios identificam Rua 18A, Setor Oeste. A Rua 1A tem ficha própria no Setor Aeroporto. [Conferência](#rua-1-a-no-setor-aeroporto) |
-| Rua 2 | Setor Oeste | 75650-006 | Endereço atual diferente | Rua 2, Vila Nunes, 75650-006 — conferir ato, planta e limites antes de vincular os trechos |
+| Rua 2 | Setor Oeste | 75650-006 | Endereço atual diferente | Rua 2, Vila Nunes, 75650-006 — [a Lei nº 3.152/2015 cita a quadra 22. Falta delimitar a transição postal para São Pedro](HISTORICO-VILA-BELA-E-VILA-NUNES.md) |
 | Rua 2 | Vila Nova | 75650-344 | Endereço atual diferente | Busca direta retornou Rua 2, Vila Nova II, Morrinhos/GO, 75650-226. CEP substituto exibido pelo portal |
 | Rua 2 | Morro da Saudade I | 75650-520 | Endereço atual diferente | Rua 2, Morro da Saudade, 75650-520 — conferir ato, planta e limites antes de vincular os trechos |
 | Rua 2 | Setor Cristina | 75652-386 | Endereço atual diferente | Rua 2, Setor Cordeiro, 75652-386 — conferir ato, planta e limites antes de vincular os trechos |

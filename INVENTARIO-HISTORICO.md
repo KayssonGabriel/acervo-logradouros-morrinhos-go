@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 10 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 53 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 11 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 73 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 289 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 593 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 288 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 573 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -23,8 +23,8 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Centro | 44 | 11 | 31 | 0 | 2 |
 | Setor Oeste | 12 | 0 | 12 | 0 | 0 |
 | Setor Aeroporto | 35 | 0 | 35 | 0 | 0 |
-| Vila Bela | 21 | 0 | 3 | 18 | 0 |
-| Vila Nunes | 10 | 0 | 8 | 2 | 0 |
+| Vila Bela | 21 | 1 | 20 | 0 | 0 |
+| Vila Nunes | 10 | 0 | 10 | 0 | 0 |
 | Vila Santos Dumont | 40 | 0 | 9 | 31 | 0 |
 | Vila Santos Dumont II | 15 | 0 | 4 | 11 | 0 |
 | São Francisco de Assis | 27 | 2 | 14 | 11 | 0 |
@@ -224,25 +224,25 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-002 | Rua 2 | Triagem inicial | — | — |
-| 75654-004 | Rua 1 | Triagem inicial | — | — |
-| 75654-006 | Rua F | Triagem inicial | — | — |
-| 75654-008 | Rua E | Triagem inicial | — | — |
-| 75654-010 | Rua 3 | Triagem inicial | — | — |
-| 75654-012 | Rua D | Triagem inicial | — | — |
-| 75654-014 | Rua P | Triagem inicial | — | — |
-| 75654-016 | Rua A | Triagem inicial | — | — |
-| 75654-018 | Rua M | Triagem inicial | — | — |
-| 75654-020 | Rua 24 | Triagem inicial | — | — |
-| 75654-022 | Rua L | Triagem inicial | — | — |
-| 75654-024 | Rua N | Triagem inicial | — | — |
-| 75654-026 | Rua B | Triagem inicial | — | — |
-| 75654-028 | Rua C | Triagem inicial | — | — |
-| 75654-030 | Rua João Júlio de Oliveira | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-ruas-12-18-21) |
-| 75654-032 | Rua G | Triagem inicial | — | — |
-| 75654-034 | Rua H | Triagem inicial | — | — |
-| 75654-036 | Rua I | Triagem inicial | — | — |
-| 75654-038 | Rua J | Triagem inicial | — | — |
+| 75654-002 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75654-004 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75654-006 | Rua F | Nota territorial | — | — |
+| 75654-008 | Rua E | Nota territorial | — | — |
+| 75654-010 | Rua 3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75654-012 | Rua D | Nota territorial | — | — |
+| 75654-014 | Rua P | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75654-016 | Rua A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75654-018 | Rua M | Nota territorial | — | — |
+| 75654-020 | Rua 24 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75654-022 | Rua L | Nota territorial | — | — |
+| 75654-024 | Rua N | Nota territorial | — | — |
+| 75654-026 | Rua B | Nota territorial | — | — |
+| 75654-028 | Rua C | Nota territorial | — | — |
+| 75654-030 | Rua João Júlio de Oliveira | Nome em fonte | Rua 21 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-ruas-12-18-21) [2](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75654-032 | Rua G | Nota territorial | — | — |
+| 75654-034 | Rua H | Nota territorial | — | — |
+| 75654-036 | Rua I | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75654-038 | Rua J | Nota territorial | — | — |
 | 75654-040 | Rua Evangelista Valério Cardoso | Variante postal | Rua Agenor Vicente da Silva | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22) |
 | 75654-042 | Avenida Genoveva Rezende Carneiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#genoveva-macom) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pista-pedro-carlota) |
 
@@ -251,9 +251,9 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75650-001 | Avenida Genoveva Rezende Carneiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#genoveva-macom) [2](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) |
-| 75650-002 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75650-002 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
 | 75650-004 | Avenida Engenheiro Flávio Cascão | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-d-flavio-cascao) |
-| 75650-006 | Rua 2 | Triagem inicial | — | — |
+| 75650-006 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
 | 75650-008 | Praça Lions | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-lions) |
 | 75650-009 | Rua 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-abel-hanum) |
 | 75650-010 | Avenida B | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-avenida-armidio) |
@@ -1411,7 +1411,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-272 | Rua 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
 | 75652-274 | Rua 8 | Triagem inicial | — | — |
 | 75652-276 | Rua Gumercindo Inocêncio de Oliveira | Triagem inicial | — | — |
-| 75652-280 | Rua 2 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
+| 75652-280 | Rua 2 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) [2](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
 | 75652-282 | Rua 6 | Triagem inicial | — | — |
 | 75652-284 | Viela 1 | Triagem inicial | — | — |
 | 75652-286 | Rua 7 | Triagem inicial | — | — |

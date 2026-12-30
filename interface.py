@@ -29,11 +29,12 @@ NOMES_DE_EXIBICAO = {
     (ato['id'], ato['atribuido']): ato['nome_exibicao']
     for ato in ATOS_CATALOGADOS if ato.get('nome_exibicao')
 }
-LEIS_LOCAIS = {
+PDFS_LOCAIS = {
     '/' + ato['arquivo']: RAIZ / ato['arquivo']
     for ato in ATOS_CATALOGADOS
     if re.fullmatch(r'fontes/leis/lei-[0-9]+-[0-9]{4}\.pdf', ato['arquivo'])
 }
+PDFS_LOCAIS['/fontes/mapas/521380605000029.pdf'] = RAIZ / 'fontes/mapas/521380605000029.pdf'
 ROTAS = {'/api/consulta', '/api/bairros', '/api/fontes'}
 TAMANHO_PAGINA = 20
 with (RAIZ / 'fontes/ceps/correios-2026-11-25-consolidado.csv').open(encoding='utf-8-sig', newline='') as arquivo:
@@ -66,7 +67,7 @@ CAMPOS_POSTAIS = ('referencia', 'pagina', 'nome_original', 'bairro_original', 'c
 
 
 def url_publica(url):
-    if url in LEIS_LOCAIS:
+    if url in PDFS_LOCAIS:
         return url
     partes = urlsplit(url)
     if partes.scheme == 'https' and partes.hostname and not (partes.username or partes.password):
@@ -270,8 +271,8 @@ class InterfaceHandler(BaseHTTPRequestHandler):
             if alvo.path in ARQUIVOS:
                 arquivo, mime = ARQUIVOS[alvo.path]
                 self.responder(HTTPStatus.OK, (RAIZ / 'web' / arquivo).read_bytes(), mime)
-            elif alvo.path in LEIS_LOCAIS:
-                self.responder(HTTPStatus.OK, LEIS_LOCAIS[alvo.path].read_bytes(), 'application/pdf')
+            elif alvo.path in PDFS_LOCAIS:
+                self.responder(HTTPStatus.OK, PDFS_LOCAIS[alvo.path].read_bytes(), 'application/pdf')
             elif alvo.path in ROTAS:
                 self.json(HTTPStatus.OK, self.consultar_api(alvo))
             else:

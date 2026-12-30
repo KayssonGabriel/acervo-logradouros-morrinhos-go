@@ -1,6 +1,69 @@
 {
   "fontes": [
     {
+      "id": "ibge-0029-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0029 de Morrinhos",
+      "url": "/fontes/mapas/521380605000029.pdf",
+      "arquivo": "521380605000029.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "dacf608d9a887ee099516038c5446ee4d5bc603d61228505a118da0e694f1940",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000029/A3/521380605000029.pdf"
+    },
+    {
+      "id": "ibge-0101-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+      "arquivo": "A3_521380605000101_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "4bfe50234ced326e5f87764ffc1a620cdae696aeb285ca08e9cb769381a9667d"
+    },
+    {
+      "id": "lei-2853-2011-prefeitura",
+      "titulo": "Lei nº 2.853/2011, uso de espaço público junto à Rua A na Vila Bela",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/4beef942acb7f9c7d99c2dbed63ad3e2.pdf",
+      "arquivo": "lei-2853-2011-prefeitura.pdf",
+      "publicacao": "2011",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "9450af90bd2633c9ef3add2f204bf0faf296c0d2f2e703bf9843a90a4ec41585",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1122"
+    },
+    {
+      "id": "lei-3152-2015-camara",
+      "titulo": "Lei nº 3.152/2015, referência à Rua 02 na Vila Nunes",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/65/Lei-n-3152-2015",
+      "arquivo": "lei-3152-2015-camara.pdf",
+      "publicacao": "2015",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "efff339b50cac2015c2129c810b6747d90ba772b9297111866b41efda59b2255",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/65/lei-3152-2015",
+      "ficha_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.152-Utilidade-Publica-Igreja-Petencostal-Assembleia-de-Deus-Ministerio-Morrinhos.pdf"
+    },
+    {
       "id": "lei-4116-2025-prefeitura",
       "titulo": "Lei nº 4.116/2025, Ginásio de Esportes Nego Romano entre as ruas 214 e 214-A",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf",
@@ -1251,6 +1314,22 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "vila-bela-rua-21-ibge-2010",
+      "nome": "Rua 21",
+      "localidade": "Vila Bela",
+      "fonte_id": "ibge-0029-2010",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2010,
+      "nome_correspondente": "Rua João Júlio de Oliveira",
+      "vinculo_postal": {
+        "nome": "Rua João Júlio de Oliveira",
+        "bairro": "Vila Bela",
+        "cep": "75654-030"
+      },
+      "nota_vinculo": "A folha do setor 0029 registra João Júlio de Oliveira ou 21 na lateral das quadras das ruas G, H, I e J. O cadastro do IBGE de 2010 usa os dois nomes juntos na Vila Bela. A Lei nº 506/1983 menciona o Setor Oeste. Esta referência cartográfica não amplia o alcance da lei nem define limites de CEP."
+    },
     {
       "id": "couto-pvg-2005",
       "nome": "Rua Couto Magalhães",

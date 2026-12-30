@@ -103,6 +103,39 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_rua_21_da_vila_bela_tem_mapa_sem_estender_a_lei_do_oeste(self):
+        vila, = self.ler_json('/api/consulta', q='Rua 21, Vila Bela')['resultados']
+        atual, = self.ler_json('/api/consulta', q='João Júlio de Oliveira', bairro='Vila Bela')['resultados']
+        self.assertEqual(vila['trecho_id'], atual['trecho_id'])
+        self.assertEqual(vila['cep_publicado'], '75654-030')
+        self.assertFalse(vila['historico_nomes'])
+        nome, = vila['nomes_historicos']
+        self.assertEqual((nome['nome'], nome['ano']), ('Rua 21', 2010))
+        self.assertIn('IBGE', nome['fonte'])
+        with urlopen(self.url + nome['url'], timeout=5) as resposta:
+            self.assertEqual(resposta.headers.get_content_type(), 'application/pdf')
+            self.assertTrue(resposta.read(5).startswith(b'%PDF-'))
+        oeste, = self.ler_json('/api/consulta', q='Rua 21, Setor Oeste')['resultados']
+        self.assertEqual(oeste['cep_publicado'], '75650-048')
+        self.assertEqual(oeste['historico_nomes'][0]['numero'], '506')
+        self.assertNotEqual(oeste['trecho_id'], vila['trecho_id'])
+
+    def test_vilas_preservam_homonimos_e_trechos_a_localizar(self):
+        for termo, fim in [('Rua 2', '002'), ('Rua 3', '010'), ('Rua P', '014')]:
+            via, = self.ler_json('/api/consulta', q=termo, bairro='Vila Bela')['resultados']
+            self.assertEqual(via['cep_publicado'], '75654-' + fim)
+            self.assertIn('Falta uma planta', via['nota_trecho'])
+            self.assertFalse(via['historico_nomes'])
+        for termo, fim in [('Rua 1', '004'), ('Rua I', '036'), ('Rua L', '022'), ('Rua 24', '020')]:
+            via, = self.ler_json('/api/consulta', q=termo, bairro='Vila Bela')['resultados']
+            self.assertEqual(via['cep_publicado'], '75654-' + fim)
+            self.assertTrue(via['fontes_de_trecho'])
+        nunes, = self.ler_json('/api/consulta', q='Rua 02', bairro='Vila Nunes')['resultados']
+        self.assertEqual(nunes['cep_publicado'], '75650-006')
+        self.assertIn('quadra 22', nunes['nota_trecho'])
+        self.assertTrue(nunes['fontes_de_trecho'][0]['pdf_camara_assinado'])
+        self.assertFalse(nunes['historico_nomes'])
+
     def test_aeroporto_preserva_limites_e_praca_da_segunda_etapa(self):
         for q, cep, pista in [('Rua 19', '75654-056', '75654-150'),
                               ('Rua 214-A', '75654-089', '117,15 m'),

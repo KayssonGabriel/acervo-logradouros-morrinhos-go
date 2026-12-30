@@ -8,6 +8,14 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Rua A da Vila Bela e Rua 2 da Vila Nunes
+
+A [Lei nº 2.853/2011, art. 1º, I](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/4beef942acb7f9c7d99c2dbed63ad3e2.pdf#page=1), de 14/12/2011, identifica a Rua A da Vila Bela junto à Praça Luis Falone, em frente à Praça Lions. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1122).
+
+A [Lei nº 3.152/2015, art. 1º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/65/Lei-n-3152-2015#page=1), de 26/10/2015, cita a Rua 02 e a quadra 22 na Vila Nunes. A [Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.152-Utilidade-Publica-Igreja-Petencostal-Assembleia-de-Deus-Ministerio-Morrinhos.pdf) disponibiliza uma transcrição. O [exemplar assinado](fontes/leis/apoio/lei-3152-2015-camara.pdf) veio da [Câmara](https://leis.morrinhos.go.leg.br/leis/65/lei-3152-2015). Ambos os atos servem para localizar vias, sem alterar seus nomes.
+
+A [Lei nº 506/1983](fontes/leis/lei-506-1983.pdf) identifica a Rua 21 do Setor Oeste. A variante na Vila Bela provém da [folha 0029 do IBGE de 2010](fontes/mapas/521380605000029.pdf). A [análise dos trechos](HISTORICO-VILA-BELA-E-VILA-NUNES.md) separa a evidência cartográfica do alcance do ato.
+
 ## Praça Carmo Pereira Arantes e referências das ruas 19, 214-A e 216
 
 A [Lei nº 2.360, de 23/08/2007](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3175/Lei-n-2360-2007), art. 1º, denomina a Praça Carmo Pereira Arantes no “Setor Santos Dummont II”, entre a 216, a Sebastião Dias Coelho e a Avenida 102. A certidão registra a publicação em 30/08/2007 e o art. 2º fixa a vigência nessa data. A [ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/2974/lei-2360-2020) contém 2020 no campo de assinatura. A [transcrição da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.360-Nome-de-Praa.-Carmo-Pereira-Arantes.pdf) e o [exemplar assinado](fontes/leis/lei-2360-2007.pdf) concordam quanto ao ano de 2007. A pesquisa preserva a praça separada das três vias.

@@ -1,6 +1,383 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 1",
+      "bairro": "Vila Bela",
+      "cep": "75654-004",
+      "nota_trecho": "A Rua 1 liga a Rua D à Rua B, paralela à antiga Rua 19. A Rua 1 da Vila Nunes fica em outro trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 010/002 e 011/004, entre a Rua L e a antiga Rua 19."
+        }
+      ]
+    },
+    {
+      "via": "Rua 24",
+      "bairro": "Vila Bela",
+      "cep": "75654-020",
+      "nota_trecho": "A Rua 24 vai da Avenida Genoveva Rezende Carneiro à Avenida Coronel Fernando Barbosa. Encontra as ruas N e M. A Rua 2 da Vila Nunes tem outro nome e CEP no lado oposto da avenida.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 015/001 acompanha a via entre as duas avenidas. As faces 016/003 e 014/003 ficam do outro lado."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais 5 e 6 ficam entre a Rua A e a Rua 24."
+        }
+      ]
+    },
+    {
+      "via": "Rua A",
+      "bairro": "Vila Bela",
+      "cep": "75654-016",
+      "nota_trecho": "A Rua A vai da Avenida Genoveva Rezende Carneiro até a rotatória da Praça Lions. Em 2011, a Prefeitura situou a Praça Luis Falone na Rua A, em frente à Lions.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua A encontra a Rua L e as ruas N e M antes da rotatória."
+        },
+        {
+          "titulo": "Lei nº 2.853/2011",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/4beef942acb7f9c7d99c2dbed63ad3e2.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º, I, localiza a praça na rotatória da Avenida Professor José do Nascimento. A lei trata do uso do espaço público.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1122"
+        }
+      ]
+    },
+    {
+      "via": "Rua B",
+      "bairro": "Vila Bela",
+      "cep": "75654-026",
+      "nota_trecho": "A Rua B vai da Avenida Genoveva Rezende Carneiro à antiga Rua 19. Cruza a Rua L e encontra a Rua 1 perto da Praça Lions.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "As quadras 010 e 011 são separadas pela Rua 1 e confrontam com a B."
+        }
+      ]
+    },
+    {
+      "via": "Rua C",
+      "bairro": "Vila Bela",
+      "cep": "75654-028",
+      "nota_trecho": "A Rua C fica entre a Avenida Genoveva Rezende Carneiro e a Rua L. Ao contrário da B e da D, não há face com esse nome até a antiga Rua 19.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 018/001 e 019/003 entre a B e a D."
+        }
+      ]
+    },
+    {
+      "via": "Rua D",
+      "bairro": "Vila Bela",
+      "cep": "75654-012",
+      "nota_trecho": "A Rua D cruza a Rua L e encontra a Rua 1 no percurso da Avenida Genoveva Rezende Carneiro até a antiga Rua 19.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 009/003 acompanha a D no lado oposto ao encontro com a Rua 1."
+        }
+      ]
+    },
+    {
+      "via": "Rua E",
+      "bairro": "Vila Bela",
+      "cep": "75654-008",
+      "nota_trecho": "A Rua E liga a Avenida Genoveva Rezende Carneiro à antiga Rua 19 e cruza a Rua L entre a D e a F.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces das quadras 020 e 021 de um lado da L e 008 e 009 do outro."
+        }
+      ]
+    },
+    {
+      "via": "Rua F",
+      "bairro": "Vila Bela",
+      "cep": "75654-006",
+      "nota_trecho": "A Rua F liga a Avenida Genoveva Rezende Carneiro à antiga Rua 19. No encontro com a F, o IBGE passa de Rua L para João Júlio de Oliveira em direção à Rua G.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 008/004 é da Rua L. A 007/004 é da João Júlio de Oliveira."
+        }
+      ]
+    },
+    {
+      "via": "Rua G",
+      "bairro": "Vila Bela",
+      "cep": "75654-032",
+      "nota_trecho": "A Rua G liga a Avenida Genoveva Rezende Carneiro à Rua João Júlio de Oliveira. As duas faces ficam em setores censitários diferentes.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadra 022, face 001, do lado da Rua F."
+        },
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadra 022, face 004, do lado da H."
+        }
+      ]
+    },
+    {
+      "via": "Rua H",
+      "bairro": "Vila Bela",
+      "cep": "75654-034",
+      "nota_trecho": "A Rua H liga a Avenida Genoveva Rezende Carneiro à Rua João Júlio de Oliveira, entre a G e a I.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 021/004 e 022/002."
+        }
+      ]
+    },
+    {
+      "via": "Rua I",
+      "bairro": "Vila Bela",
+      "cep": "75654-036",
+      "nota_trecho": "A Rua I, com a letra i, fica entre a H e a J. Liga a Avenida Genoveva Rezende Carneiro à Rua João Júlio de Oliveira. A Rua 1 fica entre a D e a B.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 020/004 e 021/002."
+        }
+      ]
+    },
+    {
+      "via": "Rua J",
+      "bairro": "Vila Bela",
+      "cep": "75654-038",
+      "nota_trecho": "A Rua J fica entre a Rua I e a antiga Rua 22. Liga a Avenida Genoveva Rezende Carneiro à Rua João Júlio de Oliveira.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 019/004 e 020/002 junto à João Júlio."
+        }
+      ]
+    },
+    {
+      "via": "Rua L",
+      "bairro": "Vila Bela",
+      "cep": "75654-022",
+      "nota_trecho": "A Rua L vai da Rua A até a Rua F. Cruza a B, a D e a E e recebe a C. A partir da F, o IBGE identifica João Júlio de Oliveira no mesmo alinhamento.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A 008/004 chega à Rua F como L. A 007/004 segue como João Júlio de Oliveira."
+        }
+      ]
+    },
+    {
+      "via": "Rua M",
+      "bairro": "Vila Bela",
+      "cep": "75654-018",
+      "nota_trecho": "A Rua M liga a Rua A à Rua 24 entre a Rua N e a Praça Lions. A aproximação com a Rua L na Rua A não comprova outro nome para a mesma via.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 013/005 e 014/002."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais 5 e 6 ficam entre a Rua A e a Rua 24."
+        }
+      ]
+    },
+    {
+      "via": "Rua N",
+      "bairro": "Vila Bela",
+      "cep": "75654-024",
+      "nota_trecho": "A Rua N liga a Rua A à Rua 24 entre a Avenida Genoveva Rezende Carneiro e a Rua M.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 014/004 e 016/002."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais 5 e 6 ficam entre a Rua A e a Rua 24."
+        }
+      ]
+    },
+    {
+      "via": "Rua João Júlio de Oliveira",
+      "bairro": "Vila Bela",
+      "cep": "75654-030",
+      "nota_trecho": "O IBGE registra a Vila Bela e o Setor Oeste em lados opostos de parte da via. Na Vila Bela, a designação Rua 21 está documentada em 2010. O limite postal com o CEP 75650-048 continua em aberto.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 019/003 a 022/003 acompanham as quadras entre a antiga Rua 22 e a G."
+        },
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 023/004 acompanha o outro lado. A 022/002 fica entre G e F, junto à Rua L."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2",
+      "bairro": "Vila Bela",
+      "cep": "75654-002",
+      "nota_trecho": "A lista municipal e os Correios registram a Rua 2 na Vila Bela. Falta uma planta ou um endereço público que identifique a quadra. A Rua 2 da Vila Nunes tem CEP 75650-006.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A folha não individualiza a Rua 2 na Vila Bela."
+        },
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "A folha mostra o entorno da João Júlio de Oliveira sem identificar a Rua 2 na Vila Bela."
+        }
+      ]
+    },
+    {
+      "via": "Rua 3",
+      "bairro": "Vila Bela",
+      "cep": "75654-010",
+      "nota_trecho": "A lista municipal e os Correios registram a Rua 3 na Vila Bela. Falta uma planta ou um endereço público que identifique a quadra. A Rua 3 do Setor São Pedro tem CEP 75652-290.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A folha não individualiza a Rua 3 na Vila Bela."
+        },
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "A folha mostra o entorno da João Júlio de Oliveira sem identificar a Rua 3 na Vila Bela."
+        }
+      ]
+    },
+    {
+      "via": "Rua P",
+      "bairro": "Vila Bela",
+      "cep": "75654-014",
+      "nota_trecho": "A lista municipal e os Correios registram a Rua P na Vila Bela. Falta uma planta ou um endereço público que identifique a quadra. A proximidade da Praça Lions não basta para identificar a Rua P.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A folha não individualiza a Rua P na Vila Bela."
+        },
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "A folha mostra o entorno da João Júlio de Oliveira sem identificar a Rua P na Vila Bela."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2",
+      "bairro": "Vila Nunes",
+      "cep": "75650-006",
+      "nota_trecho": "A Rua 2 da Vila Nunes fica entre a Avenida Coronel Fernando Barbosa e a Avenida D no mapa do IBGE. A Lei nº 3.152/2015 cita a quadra 22. Além da Avenida D, o cadastro de 2022 identifica a Rua 2 no Setor São Pedro.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.152/2015",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/65/Lei-n-3152-2015",
+          "pagina": 1,
+          "nota": "O art. 1º registra Rua 02, quadra 22, Vila Nunes. O ato trata de utilidade pública.",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/65/lei-3152-2015",
+          "ficha_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.152-Utilidade-Publica-Igreja-Petencostal-Assembleia-de-Deus-Ministerio-Morrinhos.pdf"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A quadra municipal 22 fica junto à Avenida D e em frente à quadra 20."
+        },
+        {
+          "titulo": "IBGE, setor 0101 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 003/002 e 004/004 ficam entre a Fernando Barbosa e a D. O IBGE usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Coronel Fernando Barbosa",
+      "bairro": "Vila Nunes",
+      "cep": "75650-002",
+      "nota_trecho": "A Rua 2 encontra a Avenida Coronel Fernando Barbosa junto à quadra municipal 22. Em 2022, o IBGE registrou Vila Nunes de um lado da avenida e Setor Oeste do outro. Falta determinar o limite postal de cada lado.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0101 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "O cadastro censitário registra Vila Nunes na face 003/001, junto à Rua 2."
+        },
+        {
+          "titulo": "IBGE, setor 0010 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000010/A3_521380605000010_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 015/002 fica entre a Rua 24 e a Avenida Genoveva Rezende Carneiro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A avenida segue em direção à rotatória da Praça Lions."
+        }
+      ]
+    },
+    {
       "via": "Rua 19",
       "bairro": "Setor Aeroporto",
       "cep": "75654-056",
