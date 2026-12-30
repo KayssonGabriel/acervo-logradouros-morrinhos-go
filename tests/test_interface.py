@@ -144,6 +144,35 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_zeze_romano_recupera_so_as_duas_referencias_postais_documentadas(self):
+        for termo in ('Zezé Romano', 'Desmembramento Zeze Romano'):
+            vias = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-740', '75652-742'})
+            for via in vias:
+                atual, = self.ler_json('/api/consulta', q=via['cep_publicado'])['resultados']
+                self.assertEqual(via['trecho_id'], atual['trecho_id'])
+                self.assertEqual(via['bairro'], 'Setor Cordeiro II')
+                self.assertIn('Desmembramento Zezé Romano', via['nota_trecho'])
+                self.assertFalse(via['historico_nomes'])
+        for termo, fim in [('Rua Sebastião Godoy Zezé Romano', 742),
+                           ('Rua Felicidade Estrela de Godoy, Zezé Romano', 740)]:
+            via, = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual(via['cep_publicado'], f'75652-{fim}')
+        for termo in ('Rua CP-12 Zezé Romano', 'Zezé Romano 75652-744',
+                      'Rua Sebastião Godoy, Zezé Romano, 75652-750'):
+            self.assertFalse(self.ler_json('/api/consulta', q=termo)['resultados'])
+
+    def test_cordeiro_ii_preserva_os_tres_ceps_e_a_cp12_de_cristina_park(self):
+        for termo in ('Cordeiro II', 'Setor Cordeiro 2', 'Cordeiro 2', 'Setor Cordeiro II'):
+            vias = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-740', '75652-742', '75652-744'})
+        vias = self.ler_json('/api/consulta', q='Rua CP-12')['resultados']
+        self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-733', '75652-744'})
+        via, = self.ler_json('/api/consulta', q='CP12, Cordeiro II')['resultados']
+        self.assertEqual(via['cep_publicado'], '75652-744')
+        self.assertTrue(any(f.get('pdf_camara_assinado') and f['pagina'] == 3
+                            for f in via['fontes_de_trecho']))
+
     def test_dona_ondina_preserva_divisas_e_grafias_do_ibge(self):
         for bairro in ('Dona Ondina', 'Residencial Dona Ondina'):
             vias = self.ler_json('/api/consulta', q=bairro)['resultados']

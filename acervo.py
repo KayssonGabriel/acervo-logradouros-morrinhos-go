@@ -39,8 +39,11 @@ NOTAS_DE_TRECHO = {
     for ref in revisao.get('referencias_vias', [])
     if ref.get('nota_trecho')
 }
+ENDERECOS_POR_BAIRRO_ANTERIOR = {}
 for endereco, pesquisa in PESQUISAS_DE_TRECHO.items():
     NOTAS_DE_TRECHO[endereco] = ' '.join(filter(None, (NOTAS_DE_TRECHO.get(endereco), pesquisa['nota_trecho'])))
+    if anterior := pesquisa.get('bairro_em_lista_anterior'):
+        ENDERECOS_POR_BAIRRO_ANTERIOR.setdefault(chave(anterior), []).append(endereco)
 
 HISTORICO_DA_VIA = {
     (ref['via'], ref['bairro'], ref['cep']): (tid, revisao['fonte'])
@@ -576,14 +579,19 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
         parametros.append(cep)
     if bairros and pendencia_cep != 'marco_postal':
         marcadores = ', '.join('?' for _ in bairros)
+        # O bairro de uma lista antiga só recupera os endereços revisados individualmente.
+        anteriores = [endereco for b in bairros for endereco in ENDERECOS_POR_BAIRRO_ANTERIOR.get(b, ())]
+        por_endereco = ' OR (c.nome_postal_publicado, c.bairro, c.cep_publicado) = (?, ?, ?)' * len(anteriores)
         filtros.append(f'''(c.trecho_id IN (
             SELECT t.id FROM trecho t JOIN bairro b ON b.id = t.bairro_id WHERE b.chave IN ({marcadores})
             UNION
             SELECT trecho_id FROM ato_nome WHERE normalizar(bairro_no_ato) IN ({marcadores})
             UNION
             SELECT trecho_canonico_id FROM observacao_postal_v1 WHERE normalizar(bairro_original) IN ({marcadores})
-        ) OR ({referencia}))''')
+        ) OR ({referencia}){por_endereco})''')
         parametros.extend(bairros * 3)
+        for endereco in anteriores:
+            parametros.extend(endereco)
     db.create_function('normalizar', 1, chave, deterministic=True)
     restricoes = 'WHERE ' + ' AND '.join(filtros) if filtros else ''
     peso = 'candidatos.peso' if candidatos else '4'

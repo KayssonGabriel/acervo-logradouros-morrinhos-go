@@ -1,6 +1,177 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Felicidade Estrela de Godoy",
+      "bairro": "Setor Cordeiro II",
+      "cep": "75652-740",
+      "nota_trecho": "As listas de novembro de 2024 e janeiro de 2025 indicam Desmembramento Zezé Romano para esta rua e este CEP. Em dezembro de 2025, o bairro consta como Setor Cordeiro II. A quadra 21 fica entre CP-10 e CP-11. Falta delimitar a cobertura deste CEP e dos códigos 75652-710 e 75652-720.",
+      "bairro_em_lista_anterior": "Desmembramento Zezé Romano",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "A Prefeitura informa Setor Cordeiro II."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 3,
+          "nota": "Mesmo nome e CEP no Desmembramento Zezé Romano."
+        },
+        {
+          "titulo": "Lista municipal de novembro de 2024",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2024/11/DNE_Lista_de_Logradouros_Ordem_Alfabetica_241113_172319.pdf",
+          "pagina": 11,
+          "nota": "A edição anterior também usa Desmembramento Zezé Romano."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras 18-A a 21 com as quadras 39 e 41 junto à CR-8. A planta não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 037 tem frente para Felicidade Estrela de Godoy, CP-11, Sebastião de Godoy e CP-10, nas faces 001 a 004, respectivamente."
+        },
+        {
+          "titulo": "Caixa Econômica Federal, edital nº 0062/0325, item 97",
+          "url": "https://venda-imoveis.caixa.gov.br/editais/EA00620325CPVERE.PDF",
+          "pagina": 29,
+          "nota": "A Caixa cita Cristina Park II e Setor Cordeiro II na CP-11, quadra 21. O edital não atribui CEP às vias do entorno."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, planta de urbanização das quadras 18-A a 18-C",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pagina": 3,
+          "nota": "O desenho mostra a CP-12 e a Rua Felicidade Estrela de Godoy em lados diferentes das três quadras.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013"
+        },
+        {
+          "titulo": "Agehab, Residencial Cristina Park",
+          "url": "https://goias.gov.br/agehab/residencial-cristina-park/",
+          "nota": "A página usa Setor Cordeiro e cita a quadra 18-A na Rua Felicidade. Não especifica a segunda etapa do setor."
+        },
+        {
+          "titulo": "Lei nº 3.554/2020, Parque Municipal Solar dos Buritis",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/935385eb44e487f13bd3c8ee5f8c83aa.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º situa o parque na esquina da Alameda Jonas Inocêncio de Oliveira com a Rua Felicidade Estrela de Godoy em Cristina Park, sem indicar CEP.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=182"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 026/001 e 026/002 localizam o encontro com a Alameda Jonas Inocêncio de Oliveira."
+        }
+      ]
+    },
+    {
+      "via": "Rua Sebastião Godoy",
+      "bairro": "Setor Cordeiro II",
+      "cep": "75652-742",
+      "nota_trecho": "As listas de novembro de 2024 e janeiro de 2025 indicam Desmembramento Zezé Romano para esta rua e este CEP. Em dezembro de 2025, o bairro consta como Setor Cordeiro II. O IBGE escreve Sebastião de Godoy na face sul da quadra 21. Falta distinguir este CEP de 75652-738 e 75652-750 por face ou numeração.",
+      "bairro_em_lista_anterior": "Desmembramento Zezé Romano",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "A Prefeitura informa Setor Cordeiro II."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 3,
+          "nota": "Mesmo nome e CEP no Desmembramento Zezé Romano."
+        },
+        {
+          "titulo": "Lista municipal de novembro de 2024",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2024/11/DNE_Lista_de_Logradouros_Ordem_Alfabetica_241113_172319.pdf",
+          "pagina": 15,
+          "nota": "A edição anterior também usa Desmembramento Zezé Romano."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras 18-A a 21 com as quadras 39 e 41 junto à CR-8. A planta não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 037 tem frente para Felicidade Estrela de Godoy, CP-11, Sebastião de Godoy e CP-10, nas faces 001 a 004, respectivamente."
+        },
+        {
+          "titulo": "Caixa Econômica Federal, edital nº 0062/0325, item 97",
+          "url": "https://venda-imoveis.caixa.gov.br/editais/EA00620325CPVERE.PDF",
+          "pagina": 29,
+          "nota": "A Caixa cita Cristina Park II e Setor Cordeiro II na CP-11, quadra 21. O edital não atribui CEP às vias do entorno."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 034/006 fica junto ao encontro com a CP-12, no extremo da quadra municipal 20."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-12",
+      "bairro": "Setor Cordeiro II",
+      "cep": "75652-744",
+      "nota_trecho": "O boletim de outubro de 2025 já registra a CP-12 em Cordeiro II. A planta traz CP 12 junto às quadras 18-A a 20 e também junto à quadra 39, perto da CR-8. Falta comprovar a qual trecho se aplica este CEP e onde começa a cobertura de 75652-733. A lista antiga de Zezé Romano não inclui a CP-12.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "A Prefeitura informa Setor Cordeiro II."
+        },
+        {
+          "titulo": "Boletim municipal de outubro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/10/NOVOS-CEPS.pdf",
+          "pagina": 1,
+          "nota": "O boletim informa Cordeiro II."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras 18-A a 21 com as quadras 39 e 41 junto à CR-8. A planta não delimita os CEPs."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, planta de urbanização das quadras 18-A a 18-C",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pagina": 3,
+          "nota": "O desenho mostra a CP-12 e a Rua Felicidade Estrela de Godoy em lados diferentes das três quadras.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 033/003 e 034/004 acompanham a diagonal junto às quadras 19 e 20."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces 026/001 e 026/002 com a segunda inscrição CP 12 na planta municipal."
+        }
+      ]
+    },
+    {
       "via": "Rua Sebastião Godoy",
       "bairro": "Residencial Dona Ondina",
       "cep": "75652-750",

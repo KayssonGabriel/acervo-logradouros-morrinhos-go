@@ -24,7 +24,8 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 5. **Condomínio Recanto das Araras.** A [revisão das sete fichas](HISTORICO-RECANTO-DAS-ARARAS.md) situou as seis ruas JC. Falta confirmar o alcance do CEP 75650-442 na entrada junto à GO-213.
 6. **Monte Verde e Jardim Portugal.** A [conferência das 23 fichas do Monte Verde](HISTORICO-MONTE-VERDE.md) registrou 16 variantes cartográficas. A Lei nº 1.467/1996 documenta a Rua Carmindo. Falta situar a Rua Eurico junto à FC-5.
 7. **Cristina Park e Cristina Park 2.** A [revisão de 27 fichas](HISTORICO-CRISTINA-PARK.md) distingue as CP-6 e CP-7 das ruas com sufixo A e registra duas variantes de grafia. Seis nomes comuns às duas etapas ainda precisam de limites postais.
-8. **Residencial Dona Ondina.** A [revisão das dez vias](HISTORICO-DONA-ONDINA.md) situou as ruas RDO e identificou cinco faces com divergência de localidade no censo. Prosseguir pelo Setor Cordeiro II, verificando os limites das ruas Sebastião Godoy, Felicidade Estrela de Godoy e CP-12 junto a Cristina Park.
+8. **Residencial Dona Ondina.** A [revisão das dez vias](HISTORICO-DONA-ONDINA.md) situou as ruas RDO e identificou cinco faces com divergência de localidade no censo.
+9. **Setor Cordeiro II.** A [revisão das três ruas](HISTORICO-CORDEIRO-II.md) recuperou duas fichas pelo bairro anterior e localizou a quadra 21. Prosseguir pela II Etapa do Setor Cristo Redentor, começando pelas ruas CR-8, CR-9 e CR-10 e pela inscrição CP 12 junto à quadra 39.
 
 ### Como encerrar uma rodada
 

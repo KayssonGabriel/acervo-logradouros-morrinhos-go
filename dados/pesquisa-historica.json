@@ -1,6 +1,20 @@
 {
   "fontes": [
     {
+      "id": "caixa-0062-0325-morrinhos",
+      "titulo": "Caixa Econômica Federal, licitação nº 0062/0325, quadra 21 de Cristina Park II",
+      "url": "https://venda-imoveis.caixa.gov.br/editais/EA00620325CPVERE.PDF",
+      "arquivo": "EA00620325CPVERE.PDF",
+      "publicacao": "2025-12-19",
+      "tipo": "edital público",
+      "paginas": [
+        29,
+        29
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "f74e14e5f274729e2c17c0fe0d595ea5996c60c2e9b2234a9bdb7cbd7f73355f"
+    },
+    {
       "id": "ibge-0062-2022",
       "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
       "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",

@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,9 +11,9 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 195 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 198 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 259 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Menção no mapa | 256 | Ler o recorte e distinguir a via de uma referência do entorno. |
 | Triagem inicial | 450 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
@@ -475,7 +475,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-728 | Rua CP-9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
 | 75652-730 | Rua CP-10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
 | 75652-732 | Rua CP-11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
-| 75652-733 | Rua CP-12 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
+| 75652-733 | Rua CP-12 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [3](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
 | 75652-734 | Rua Coronel Bento Godoy | Nome em fonte | Rua Coronel Bento de Godoy | [1](pesquisa-cartografica/trechos-em-pesquisa.html#coronel-bento-godoy) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
 | 75652-736 | Rua Joaquim Godoy | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
 | 75652-738 | Rua Sebastião Godoy | Nome em fonte | Rua Sebastião de Godoy | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
@@ -1226,9 +1226,9 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-740 | Rua Felicidade Estrela de Godoy | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
-| 75652-742 | Rua Sebastião Godoy | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) |
-| 75652-744 | Rua CP-12 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
+| 75652-740 | Rua Felicidade Estrela de Godoy | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
+| 75652-742 | Rua Sebastião Godoy | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) |
+| 75652-744 | Rua CP-12 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
 
 ### Setor Cristo Redentor
 

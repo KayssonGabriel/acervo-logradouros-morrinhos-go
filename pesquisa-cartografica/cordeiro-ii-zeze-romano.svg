@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="704" viewBox="0 0 1200 704" role="img" aria-labelledby="t d">
+  <title id="t">Setor Cordeiro II e Cristina Park II em Morrinhos, Goiás</title>
+  <desc id="d">A quadra 21 da planta municipal corresponde à quadra 037 do setor 0127 do IBGE. O edital da Caixa menciona os dois bairros na CP-11. A planta também indica CP 12 em dois pontos distintos, sem indicar a divisão postal.</desc>
+  <style>
+    text{font:17px Arial,sans-serif;fill:#173d47}
+    .titulo{font-size:32px;font-weight:bold}
+    .sub{font-size:15px;fill:#48606a}
+    .via{font-size:16px;font-weight:bold;paint-order:stroke;stroke:#fcfbf6;stroke-width:6px;stroke-linejoin:round;text-anchor:middle}
+    .q{font-weight:bold;font-size:24px;text-anchor:middle}
+    .face{text-anchor:middle;font-size:15px;fill:#206355}
+    .cab{font-size:16px;font-weight:bold;fill:#226356;letter-spacing:1px}
+    .linha{fill:none;stroke:#79999b;stroke-width:3;stroke-linejoin:round}
+    .cp{stroke:#b34b19;stroke-width:5;fill:none;stroke-linejoin:round}
+  </style>
+  <rect width="1200" height="704" fill="#fcfbf6"/>
+  <text x="40" y="48" class="titulo">Cordeiro II e Cristina Park II</text>
+  <text x="40" y="79">Morrinhos, GO · Dois recortes da planta municipal · Norte para cima · Sem escala</text>
+  <path d="M40 105H1160M725 128V510M40 526H1160" stroke="#c9d5d1" fill="none"/>
+  <text x="40" y="143" class="cab">OESTE · QUADRAS 18-A A 21</text>
+  <text x="756" y="143" class="cab">LESTE · PERTO DA CR-8</text>
+  <path fill="#d9eee6" d="M465 213L583 201 610 420 491 467Z"/>
+  <path class="linha" d="M46 258L678 191M79 255L84 283M117 250L126 313M234 238L251 393M350 225L373 480M465 213L491 467M583 201L610 420M407 500L687 390"/>
+  <path class="cp" d="M47 258L407 500"/>
+  <path fill="none" stroke="#0a7564" stroke-width="5" d="M583 201L610 420"/>
+  <text class="via" x="318" y="230" transform="rotate(-6 318 230)">Rua Felicidade Estrela de Godoy</text>
+  <text class="via" x="243" y="302" transform="rotate(-84 243 302)">CP-8</text>
+  <text class="via" x="366" y="349" transform="rotate(-85 366 349)">CP-9</text>
+  <text class="via" x="482" y="332" transform="rotate(-84 482 332)">CP-10</text>
+  <text class="via" x="601" y="312" transform="rotate(-83 601 312)">CP-11</text>
+  <text class="via" x="563" y="445" transform="rotate(-21 563 445)">Rua Sebastião Godoy</text>
+  <text class="via" x="193" y="360" transform="rotate(34 193 360)">CP 12</text>
+  <text class="q" x="179" y="291">18-A</text>
+  <text class="q" x="300" y="326">19</text>
+  <text class="q" x="421" y="337">20</text>
+  <text class="q" x="536" y="310">21</text>
+  <text class="face" x="536" y="332">IBGE 037</text>
+  <text class="face" x="524" y="240">001</text>
+  <text class="face" x="568" y="278">002</text>
+  <text class="face" x="546" y="407">003</text>
+  <text class="face" x="507" y="381">004</text>
+  <text class="sub" x="41" y="458">A Caixa usa os dois bairros</text>
+  <text class="sub" x="41" y="480">na CP-11, junto à quadra 21.</text>
+  <path d="M750 252L905 211 1151 227M914 212Q943 313 1093 373" class="linha"/>
+  <path d="M807 238Q839 338 885 359L1093 373" class="cp"/>
+  <path d="M769 190Q793 395 925 408L1140 450" fill="none" stroke="#60a7c2" stroke-width="4"/>
+  <text class="via" x="990" y="222" transform="rotate(4 990 222)">Rua CR-8</text>
+  <text class="q" x="893" y="304">39</text>
+  <text class="q" x="1068" y="294">41</text>
+  <text class="via" x="966" y="370" transform="rotate(4 966 370)">CP 12</text>
+  <text x="755" y="482" class="sub">Outra inscrição CP 12 junto ao córrego,</text>
+  <text x="755" y="502" class="sub">na borda da quadra 39.</text>
+  <text x="40" y="566" class="cab">O QUE A PLANTA PERMITE CONCLUIR</text>
+  <text x="40" y="601">A planta indica CP 12 nos dois trechos em laranja. Falta localizar os CEPs 75652-744 e 75652-733 por face ou numeração.</text>
+  <text x="40" y="630">Na quadra 21, os números de três dígitos identificam faces do IBGE. A cor verde destaca o trecho citado no edital da Caixa.</text>
+  <text x="40" y="675" class="sub">Prefeitura de Morrinhos, planta de 2025 · Lei nº 2.965/2013, anexo, p. 3 · IBGE, folha 0127 · Caixa, edital nº 0062/0325, p. 29</text>
+</svg>
