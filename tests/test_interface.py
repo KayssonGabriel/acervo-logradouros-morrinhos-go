@@ -144,6 +144,36 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_paralelas_da_lei_1333_nao_substituem_numeradas_a_leste(self):
+        for n, romana, cep, outro in [('2', 'II', '75652-306', '75652-280'),
+                                      ('3', 'III', '75652-308', '75652-290')]:
+            with self.subTest(romana=romana):
+                resultados = self.ler_json('/api/consulta', q=f'Rua {n}, Setor São Pedro')['resultados']
+                por_cep = {v['cep_publicado']: v for v in resultados}
+                self.assertEqual(set(por_cep), {cep, outro})
+                self.assertFalse(por_cep[outro]['historico_nomes'])
+                via, = self.ler_json('/api/consulta', q=f'Rua {romana}, Setor São Pedro')['resultados']
+                self.assertEqual(via['trecho_id'], por_cep[cep]['trecho_id'])
+                self.assertEqual(via['nome_exibicao'], f'Rua {romana}')
+                ato, = via['historico_nomes']
+                self.assertEqual(ato['nome_atribuido'], f'Rua {n}')
+                self.assertTrue(ato['pdf_camara_assinado'])
+                self.assertTrue(ato['ficha_prefeitura'].endswith('=2453'))
+                self.assertIsNone(ato['data_publicacao'])
+                self.assertIsNone(ato['vigencia_desde'])
+
+    def test_rua_1_de_sao_pedro_e_faces_da_gumercindo(self):
+        for termo, cep in [('Rua 1, Setor São Pedro', '75652-272'), ('Rua I, Setor São Pedro', '75652-304'),
+                           ('Rua 1, Vila Nunes', '75650-009')]:
+            via, = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual(via['cep_publicado'], cep)
+            self.assertFalse(via['historico_nomes'])
+            self.assertTrue(via['nota_trecho'])
+        vias = self.ler_json('/api/consulta', q='Rua Gumercindo Inocêncio de Oliveira')['resultados']
+        self.assertEqual({v['cep_publicado']: len(v['historico_nomes']) for v in vias},
+                         {'75652-124': 1, '75652-276': 0})
+        self.assertTrue(all('São Pedro' in v['nota_trecho'] for v in vias))
+
     def test_sao_pedro_ruas_6_e_8_preservam_a_divergencia_da_planta(self):
         for numero, bairro, cep in [(6, 'Setor São Pedro', '75652-282'),
                                     (8, 'Setor São Pedro', '75652-274'),

@@ -474,6 +474,10 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Rua 1 e Rua Gumercindo Inocêncio de Oliveira
+
+A lista municipal e os Correios distinguem Rua 1 e Rua I no Setor São Pedro. As Leis nº 1.333/1995 e nº 1.421/1996 identificam duas ruas com o número arábico 1 em locais diferentes. Mantivemos o 75652-272 sem dividir a cobertura por suposição. O 75652-304 não tem posição confirmada. A Gumercindo, por outro lado, forma um eixo com registros de bairros distintos em faces opostas. [Nove fichas e evidências](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-gumercindo-rua-1).
+
 ## São Pedro e Jardim Santa Fé · Ruas 6 e 8
 
 A [planta de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) repete Rua 8. Na ligação da Avenida E à Rua 2, o IBGE indica Rua 6 (75652-282). A Lei nº 1.421/1996 situa a Rua 08 entre a antiga Avenida B e a Rua 1, onde há registros de São Pedro (75652-274). Na quadra seguinte há registros do Jardim Santa Fé (75652-122). A pesquisa preserva os três códigos e documenta a dúvida sobre os limites postais. [Oito fichas e fontes](HISTORICO-SAO-PEDRO-VIELA.md) · [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8).

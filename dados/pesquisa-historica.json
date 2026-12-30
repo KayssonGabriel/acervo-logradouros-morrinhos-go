@@ -1,6 +1,86 @@
 {
   "fontes": [
     {
+      "id": "lei-1333-1995-prefeitura",
+      "titulo": "Lei nº 1.333/1995, ruas de acesso à Rua 5 e à Avenida F (transcrição municipal)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1333-de-16-de-maro-de-1995.pdf",
+      "arquivo": "lei-1333-1995-prefeitura.pdf",
+      "publicacao": "1995",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "eda94ecf92b8ea552a4f50d85ebfd6935ccb9daef8e2ba732f2acbae302695bb",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2453",
+      "pdf_prefeitura_assinado": false
+    },
+    {
+      "id": "lei-1421-1996-camara",
+      "titulo": "Lei nº 1.421/1996, confrontações com a Rua 01 e a Rua Gumercindo I. de Oliveira",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1512/Lei-n-1421-96",
+      "arquivo": "lei-1421-1996-camara.pdf",
+      "publicacao": "1996",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6bc7496444bc002fd5da03bc11d0cd9c620826c7b2fb41a0d6683e0e17d7e79d",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1513/lei-1421-1996",
+      "pdf_camara_assinado": true
+    },
+    {
+      "id": "lei-1664-1999-camara",
+      "titulo": "Lei nº 1.664/1999, passagens das quadras 42 e 43",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1169/Lei-n-1664-1999",
+      "arquivo": "lei-1664-1999-camara.pdf",
+      "publicacao": "1999",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "af96d996bb8ac187e6fea09c27ea05e422093897a06a99a262aeb1af0f3c7a92",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1168/lei-1664-1999",
+      "pdf_camara_assinado": true
+    },
+    {
+      "id": "lei-1978-2003-camara",
+      "titulo": "Texto nº 1.978/2003 da Câmara, com anotação de veto",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1636/Lei-n-1978-2003",
+      "arquivo": "lei-1978-2003-camara.pdf",
+      "publicacao": "2003",
+      "tipo": "texto legislativo com anotação de veto",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "1b91b4cb51202abe9b464b08d38707455ee155ac89966af2d987e993db67a93a",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1641/lei-1978-2003",
+      "pdf_camara_assinado": false
+    },
+    {
+      "id": "lei-977-1991-camara",
+      "titulo": "Lei nº 977/1991, escola na Vila São Pedro",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2901/Lei-n-977-1991",
+      "arquivo": "lei-977-1991-camara.pdf",
+      "publicacao": "1991",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "601981d332eb3689dfbd74805c538713a656c04dd0c8c8024c604ca0cd7e1780",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2716/lei-977-1991",
+      "pdf_camara_assinado": true
+    },
+    {
       "id": "lei-1421-1996-prefeitura",
       "titulo": "Lei nº 1.421/1996, área entre a Rua 08, a Rua 01, a Avenida B e a Rua Gumercindo I. de Oliveira (transcrição municipal)",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1421-de-10-de-maio-de-1996.pdf",

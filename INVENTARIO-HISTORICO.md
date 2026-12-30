@@ -1,8 +1,8 @@
 # Histórico a confirmar por bairro
 
-**983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
+**981 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 49 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 357 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 363 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 27 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 191 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 348 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 184 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 347 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -99,7 +99,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Professor Olyntho Cândido | 11 | 0 | 11 | 0 | 0 |
 | Setor Solar do Bosque | 11 | 0 | 2 | 9 | 0 |
 | Setor Sul dos Pomares | 11 | 0 | 2 | 9 | 0 |
-| Setor São Pedro | 19 | 1 | 16 | 2 | 0 |
+| Setor São Pedro | 17 | 1 | 15 | 1 | 0 |
 | Sol Nascente | 12 | 0 | 3 | 9 | 0 |
 | Sol Nascente 2ª Etapa | 5 | 0 | 1 | 4 | 0 |
 | Vila Mutirão | 9 | 0 | 5 | 4 | 0 |
@@ -255,7 +255,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-004 | Avenida Engenheiro Flávio Cascão | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-d-flavio-cascao) |
 | 75650-006 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
 | 75650-008 | Praça Lions | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-lions) |
-| 75650-009 | Rua 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-abel-hanum) |
+| 75650-009 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-abel-hanum) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-gumercindo-rua-1) |
 | 75650-010 | Avenida B | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-avenida-armidio) |
 | 75650-011 | Rua Professor Felício Chaves | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) [2](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
 | 75650-012 | Rua 15 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-abel-hanum) |
@@ -1406,24 +1406,22 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-272 | Rua 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
+| 75652-272 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-gumercindo-rua-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
 | 75652-274 | Rua 8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8) |
-| 75652-276 | Rua Gumercindo Inocêncio de Oliveira | Triagem inicial | — | — |
-| 75652-280 | Rua 2 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) [2](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75652-276 | Rua Gumercindo Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-gumercindo-rua-1) |
+| 75652-280 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-gumercindo-rua-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) [3](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
 | 75652-282 | Rua 6 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8) |
 | 75652-284 | Viela 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8) |
 | 75652-286 | Rua 7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8) |
 | 75652-288 | Avenida Firmo Antônio de Freitas | Nome em fonte | Avenida F | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-beraldino-e-firmo) |
-| 75652-290 | Rua 3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
+| 75652-290 | Rua 3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-gumercindo-rua-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
 | 75652-292 | Rua 4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8) |
 | 75652-294 | Avenida E | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8) |
 | 75652-296 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8) |
 | 75652-298 | Rua Heleniene Cândido dos Santos | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-ceramica) |
 | 75652-300 | Rua Tereza de Freitas Felter | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-ceramica) |
 | 75652-302 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
-| 75652-304 | Rua I | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
-| 75652-306 | Rua II | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
-| 75652-308 | Rua III | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
+| 75652-304 | Rua I | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-gumercindo-rua-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
 | 75652-310 | Rua José Elias Borges | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-elias-borges-aabb) |
 
 ### Sol Nascente

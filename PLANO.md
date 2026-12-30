@@ -10,8 +10,8 @@ A base pública reúne **1.142 fichas e 1.065 CEPs distintos**. Uma via pode atr
 
 | Pergunta | Situação atual | Como avançar |
 |---|---|---|
-| Qual é a história do nome? | 75 fichas com mudança documentada, 84 com denominação documentada e **983 com histórico a confirmar** | Procurar o ato, situar o trecho e registrar os nomes que as fontes comprovarem. Separar os quatro registros de serviços ou áreas de cobertura. |
-| O CEP atende ao trecho do ato? | Das 159 fichas com ato, **69 ainda não têm CEP individual associado** | Conferir quadra, lado, cruzamento, numeração ou acesso público. Conservar a ressalva nos CEPs de referência. |
+| Qual é a história do nome? | 75 fichas com mudança documentada, 86 com denominação documentada e **981 com histórico a confirmar** | Procurar o ato, situar o trecho e registrar os nomes que as fontes comprovarem. Separar os quatro registros de serviços ou áreas de cobertura. |
+| O CEP atende ao trecho do ato? | Das 161 fichas com ato, **69 ainda não têm CEP individual associado** | Conferir quadra, lado, cruzamento, numeração ou acesso público. Conservar a ressalva nos CEPs de referência. |
 
 As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois nomes identificam a mesma praça e permitir a busca pelos dois. A data e o motivo da denominação podem continuar em aberto.
 
@@ -35,7 +35,8 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 16. **Cordeiro, Cristo Redentor e Bela Vista.** A [comparação da Professor José Cândido e da BV-1](HISTORICO-CORDEIRO-BV-1.md) situa as faces de quadra e registra a grafia BV I.
 17. **Da Avenida F à quadra 63.** A [revisão de onze fichas](HISTORICO-BERALDINO-E-FIRMO.md) liga Avenida F aos cinco bairros da Firmo e localiza a Vila Vida entre CR-2 e CR-5.
 18. **Cristo Redentor e II Etapa.** A [revisão de seis fichas](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) reúne as grafias de Manoel Mendonça e compara as faces da Ermelinda e as passagens.
-19. **São Pedro e Jardim Santa Fé.** A [revisão de oito fichas](HISTORICO-SAO-PEDRO-VIELA.md) distingue as ruas 6 e 8 e localiza a Viela 1. Prosseguir pela Rua Gumercindo Inocêncio de Oliveira (75652-276), comparando a antiga Rua 09 do Jardim Santa Fé com a confrontação da Lei nº 1.421/1996. Verificar também a Rua 1 nas quadras 35 e 32 e o homônimo junto à Rua 5.
+19. **São Pedro e Jardim Santa Fé.** A [revisão de oito fichas](HISTORICO-SAO-PEDRO-VIELA.md) distingue as ruas 6 e 8 e localiza a Viela 1.
+20. **São Pedro e Vila Nunes.** A [conferência das duas ruas 1 e da Gumercindo](HISTORICO-SAO-PEDRO-GUMERCINDO.md) documentou as ruas II e III e distinguiu os lados da Rua Nove no IBGE. Prosseguir pela Avenida Coronel Fernando Barbosa (75652-302), confrontando o trecho da Rua 5 com os registros da Vila Nunes e da Vila Santos Dumont.
 
 ### Como encerrar uma rodada
 

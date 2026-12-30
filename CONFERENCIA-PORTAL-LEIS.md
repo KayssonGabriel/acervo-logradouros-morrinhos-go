@@ -51,6 +51,10 @@ A pesquisa pela Rua 216 em 30/12/2026 revelou outro ato com duas versões. A [Pr
 
 O [mapa da Rua 216](pesquisa-cartografica/trechos-em-pesquisa.html#praca-carmo-pereira) mostra as vias que o art. 1º cita. A antiga Avenida C aparece na [Lei nº 1.344/1995](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/749962ff51576c16af2092b51df5913a.pdf). O buscador preserva os três CEPs como referências do entorno.
 
+## Vila São Pedro · Confrontação de exemplares
+
+A [Lei nº 1.333/1995 na Câmara](https://leis.morrinhos.go.leg.br/leis/1597/lei-1333-1995) tem [exemplar assinado](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1586/Lei-n-1333-95) e [transcrição na Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1333-de-16-de-maro-de-1995.pdf). Ambos trazem março no cabeçalho e abril no fecho. A ficha eletrônica indica 16/03/1995. Sem certidão que esclareça a publicação, mantivemos essa data apenas como referência do cabeçalho. Consultamos também os exemplares assinados das Leis nº [977/1991](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2901/Lei-n-977-1991), [1.421/1996](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1512/Lei-n-1421-96) e [1.664/1999](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1169/Lei-n-1664-1999). A [via da Câmara de 2003](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1636/Lei-n-1978-2003) tem anotação de veto e não foi usada como comprovação de sanção. [Relatório](HISTORICO-SAO-PEDRO-GUMERCINDO.md).
+
 ## Cópias assinadas da Câmara e atos anteriores a 1991
 
 A conferência de 27/11/2026 comparou as transcrições da Prefeitura com os anexos da Câmara e examinou as 40 páginas das 38 leis que estavam sem exemplar assinado publicado pela Prefeitura. As quatro leis abaixo têm cópia assinada disponibilizada pela Câmara. O histórico usa esses anexos como fonte principal e mantém o link municipal para o cotejo. A publicação municipal de uma via assinada continua pendente para os quatro atos.
@@ -147,7 +151,7 @@ A revisão abrangeu as **146 leis** que alimentam as **175 ocorrências** do his
 
 O histórico e a página Fontes agora abrem os exemplares assinados confirmados. Foram alterados **46 links** e substituídas **44 cópias locais**. A última coluna preserva a referência anterior quando houve troca. As datas de publicação e de vigência seguem a documentação já registrada para cada ato.
 
-Para **38 leis**, o PDF assinado publicado pela Prefeitura ainda não foi localizado. Em **34**, de 1960 a 1988, a busca no índice municipal exportado e no catálogo de mídias da Prefeitura por número e ano não encontrou exemplar. Nas outras **quatro**, o exemplar municipal consultado é uma transcrição com os nomes das autoridades digitados. Nessas fichas, a interface identifica o link como **Consultar exemplar disponível**. [Índice da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/cidadao/legislacao/leis)
+Na revisão original, **38 leis** não tinham exemplar assinado localizado na Prefeitura. Os números da tabela abaixo se referem a esse levantamento. Com a inclusão da Lei nº 1.333/1995, o catálogo passou a reunir 149 leis e 184 ocorrências. Para 108 leis há exemplar assinado da Prefeitura, para sete há exemplar assinado da Câmara e para 34 permanece a cópia local catalogada. [Índice da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/cidadao/legislacao/leis)
 
 | Lei | Exemplar utilizado no acervo | Referência anterior ou pendência |
 | --- | --- | --- |
