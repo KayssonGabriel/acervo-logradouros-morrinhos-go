@@ -2,7 +2,7 @@
 
 **981 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) · [Parque das Laranjeiras](HISTORICO-PARQUE-DAS-LARANJEIRAS.md) · [Jardim Helena e Solar do Bosque](HISTORICO-JARDIM-HELENA-E-SOLAR-DO-BOSQUE.md) · [Ipês e Aldeia](HISTORICO-IPES-E-ALDEIA.md) · [Sul dos Pomares](HISTORICO-SUL-DOS-POMARES.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) · [Parque das Laranjeiras](HISTORICO-PARQUE-DAS-LARANJEIRAS.md) · [Jardim Helena e Solar do Bosque](HISTORICO-JARDIM-HELENA-E-SOLAR-DO-BOSQUE.md) · [Ipês e Aldeia](HISTORICO-IPES-E-ALDEIA.md) · [Sul dos Pomares](HISTORICO-SUL-DOS-POMARES.md) · [Arca de Noé](HISTORICO-ARCA-DE-NOE.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 52 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 447 | Verificar a continuidade da via na planta e no limite de bairro. |
-| Variante postal | 23 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 170 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 278 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Nota territorial | 467 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Variante postal | 20 | Comparar edições e conferir se a lei trata do mesmo trecho. |
+| Menção no mapa | 169 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 262 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -86,7 +86,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Sem bairro informado | 1 | 0 | 0 | 0 | 1 |
 | Setor Aeroporto II | 11 | 2 | 8 | 1 | 0 |
 | Setor Aeroporto III | 14 | 0 | 8 | 6 | 0 |
-| Setor Arca de Noé | 20 | 0 | 4 | 16 | 0 |
+| Setor Arca de Noé | 20 | 0 | 20 | 0 | 0 |
 | Setor Cordeiro | 18 | 2 | 16 | 0 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
 | Setor Cristo Redentor | 15 | 1 | 14 | 0 | 0 |
@@ -1178,26 +1178,26 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-372 | Avenida Noé José Pereira | Triagem inicial | — | — |
-| 75654-374 | Rua Maria Alves Pereira | Triagem inicial | — | — |
-| 75654-376 | Rua KM | Triagem inicial | — | — |
-| 75654-378 | Rua WN | Triagem inicial | — | — |
-| 75654-380 | Avenida Angelo Auricchio | Variante postal | Avenida dos Trabalhadores | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-angelo-auricchio) [2](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-parque-jatoba) |
-| 75654-382 | Rua Norma Grace Simiema | Triagem inicial | — | — |
-| 75654-384 | Avenida Francisco Rosa Campos | Variante postal | Rua Francisco Rosa Campos | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-renato-arca) |
-| 75654-386 | Rua Antônio Cascão | Triagem inicial | — | — |
-| 75654-388 | Rua Rosa Cascão | Triagem inicial | — | — |
-| 75654-390 | Rua Joaquim Luiz Cascão | Triagem inicial | — | — |
-| 75654-392 | Rua Maria Rosa | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-renato-arca) |
-| 75654-394 | Rua Joaquina Alves Coutinho | Variante postal | Rua Joaquim Alves Coutinho | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-renato-arca) |
-| 75654-396 | Rua Fortaleza | Triagem inicial | — | — |
-| 75654-398 | Rua 25 de Maio | Triagem inicial | — | — |
-| 75654-400 | Rua 8 de Agosto | Triagem inicial | — | — |
-| 75654-402 | Rua Vera Cruz | Triagem inicial | — | — |
-| 75654-404 | Rua HP | Triagem inicial | — | — |
-| 75654-406 | Rua 30 de Agosto | Triagem inicial | — | — |
-| 75654-408 | Rua José Nelson | Triagem inicial | — | — |
-| 75654-410 | Rua HF | Triagem inicial | — | — |
+| 75654-372 | Avenida Noé José Pereira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-374 | Rua Maria Alves Pereira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-376 | Rua KM | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-378 | Rua WN | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-380 | Avenida Angelo Auricchio | Nota territorial | Avenida dos Trabalhadores | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-angelo-auricchio) [3](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-parque-jatoba) |
+| 75654-382 | Rua Norma Grace Simiema | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-384 | Avenida Francisco Rosa Campos | Nota territorial | Rua Francisco Rosa Campos | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-renato-arca) |
+| 75654-386 | Rua Antônio Cascão | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-388 | Rua Rosa Cascão | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-390 | Rua Joaquim Luiz Cascão | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-392 | Rua Maria Rosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-renato-arca) |
+| 75654-394 | Rua Joaquina Alves Coutinho | Nota territorial | Rua Joaquim Alves Coutinho | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-renato-arca) |
+| 75654-396 | Rua Fortaleza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-398 | Rua 25 de Maio | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-400 | Rua 8 de Agosto | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-402 | Rua Vera Cruz | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-404 | Rua HP | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-406 | Rua 30 de Agosto | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-408 | Rua José Nelson | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
+| 75654-410 | Rua HF | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#arca-de-noe-ruas-e-quadras) |
 
 ### Setor Cordeiro
 

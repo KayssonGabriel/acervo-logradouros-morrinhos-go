@@ -1,6 +1,1045 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Avenida Presidente Getúlio Vargas",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-370",
+      "nota_trecho": "A Perimetral passa pela WN, pela KM e pela Rua Maria Alves Pereira. Para o mesmo CEP, a lista de dezembro e a consulta municipal arquivada indicam Jadir Machado da Silva. A consulta individual dos Correios indica Presidente Getúlio Vargas. As leis de 2014 e 2020 descrevem percursos com limites diferentes. Falta delimitar as pistas e faces.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Avenida Jadir Machado da Silva, Setor Arca de Noé, CEP 75654-370."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L109",
+          "nota": "Avenida Jadir Machado da Silva, Setor Arca de Noé, CEP 75654-370."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Avenida Perimetral, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Correios, consulta individual arquivada em 30/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-30-anel-viario-e-ruas.csv#L2",
+          "nota": "Avenida Presidente Getúlio Vargas, Setor Arca de Noé, 75654-370. A captura não informa a data da consulta."
+        },
+        {
+          "titulo": "Lei nº 3.066/2014",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9ec9079ea0d5122e64a32af79fe77792.pdf",
+          "pagina": 1,
+          "nota": "Trecho da Avenida Perimetral entre a Avenida do Trabalhador e a Estrada do Café.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=797"
+        },
+        {
+          "titulo": "Lei nº 3.586/2020",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8c45d82999372c0f4198dabffd5a0bf8.pdf",
+          "pagina": 1,
+          "nota": "Anel Viário entre a Avenida Perimetral e a Estrada do Café.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=213"
+        },
+        {
+          "titulo": "Prefeitura, obras do anel viário",
+          "url": "https://morrinhos.go.gov.br/prefeitura-de-morrinhos-avanca-com-obras-de-construcao-do-anel-viario/",
+          "nota": "Situa a Avenida do Trabalhador no Arca de Noé."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Noé José Pereira",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-372",
+      "nota_trecho": "A avenida contorna o setor da Avenida dos Trabalhadores até a Perimetral. Na esquina da Maria Rosa, a Lei nº 4.179/2025 usa Avenida José Pereira. A redação da Lei nº 4.224/2025 traz o nome completo, com as mesmas medidas. O IBGE registra o bairro dos dois lados da avenida junto à curva final.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Avenida Noé José Pereira, Setor Arca de Noé, CEP 75654-372."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L112",
+          "nota": "Avenida Noé José Pereira, Setor Arca de Noé, CEP 75654-372."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Avenida Noé José Pereira, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 4.179/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a5013a188e23a43cf8e598e2820e4f67.pdf",
+          "pagina": 1,
+          "nota": "Art. 2º, I. Avenida José Pereira junto à Rua Maria Rosa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3023"
+        },
+        {
+          "titulo": "Lei nº 4.224/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0c0bc0d7daeb11cf0630e2853beed48c.pdf",
+          "pagina": 2,
+          "nota": "Art. 1º. A nova redação identifica a Noé José Pereira e registra Coutino e Coutinho em lotes vizinhos.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3064"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Avenida José Pereira"
+      ]
+    },
+    {
+      "via": "Rua Maria Alves Pereira",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-374",
+      "nota_trecho": "Da Avenida Noé José Pereira à Perimetral, cruza a Avenida Francisco Rosa Campos e a Rua Norma Grace Simiema. A Rua Maria Rosa fica na quadra vizinha e termina na Francisco Rosa Campos.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Maria Alves Pereira, Setor Arca de Noé, CEP 75654-374."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L819",
+          "nota": "Rua Maria Alves Pereira, Setor Arca de Noé, CEP 75654-374."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Maria Alves Pereira, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua KM",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-376",
+      "nota_trecho": "Liga a Avenida Francisco Rosa Campos à Perimetral e cruza a Rua Norma Grace Simiema. No IBGE, passa entre as quadras 019 e 020 e depois entre 018 e 021. A WN segue em paralelo.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua KM, Setor Arca de Noé, CEP 75654-376."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L792",
+          "nota": "Rua KM, Setor Arca de Noé, CEP 75654-376."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua KM, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua WN",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-378",
+      "nota_trecho": "Liga a Avenida Francisco Rosa Campos à Perimetral e encontra a Rua Norma Grace Simiema. O IBGE registra WN ao longo da quadra 022, em frente às quadras 020 e 021. A Rua KM fica na passagem seguinte.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua WN, Setor Arca de Noé, CEP 75654-378."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L973",
+          "nota": "Rua WN, Setor Arca de Noé, CEP 75654-378."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua WN, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Angelo Auricchio",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-380",
+      "nota_trecho": "O IBGE registra Avenida dos Trabalhadores no lado dos Ipês, entre a Noé José Pereira e a Perimetral, com a HF no caminho. A Prefeitura também usa Avenida do Trabalhador ao descrever o início do anel viário no Arca de Noé. Em dezembro de 2025, a lista municipal usa Avenida Angelo Auricchio.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Avenida Angelo Auricchio, Setor Arca de Noé, CEP 75654-380."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L35",
+          "nota": "Avenida Angelo Auricchio, Setor Arca de Noé, CEP 75654-380."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Avenida dos Trabalhadores, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Prefeitura, obras do anel viário",
+          "url": "https://morrinhos.go.gov.br/prefeitura-de-morrinhos-avanca-com-obras-de-construcao-do-anel-viario/",
+          "nota": "Situa a Avenida do Trabalhador no Arca de Noé."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Avenida do Trabalhador"
+      ]
+    },
+    {
+      "via": "Rua Norma Grace Simiema",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-382",
+      "nota_trecho": "A Rua Norma Grace Simiema vai da WN à Avenida Noé José Pereira, cruzando a KM e a Rua Maria Alves Pereira. O IBGE a distingue da Avenida Francisco Rosa Campos, que corre em paralelo.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Norma Grace Simiema, Setor Arca de Noé, CEP 75654-382."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L835",
+          "nota": "Rua Norma Grace Simiema, Setor Arca de Noé, CEP 75654-382."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Norma Grace Simiema, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Francisco Rosa Campos",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-384",
+      "nota_trecho": "Da Rua José Nelson à Avenida Noé José Pereira, passa pelas ruas Joaquina Alves Coutinho e Maria Rosa. A Lei nº 4.179/2025 usa Avenida e a Lei nº 4.224/2025 usa Rua para a mesma frente de 16,09 m. A Lei nº 4.301/2026 situa a praça na esquina da Maria Rosa. O CEP é da avenida.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Avenida Francisco Rosa Campos, Setor Arca de Noé, CEP 75654-384."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L94",
+          "nota": "Avenida Francisco Rosa Campos, Setor Arca de Noé, CEP 75654-384."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Francisco Rosa Campos, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 4.179/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a5013a188e23a43cf8e598e2820e4f67.pdf",
+          "pagina": 4,
+          "nota": "Art. 2º, XXIV. Frente da APM 02 na Avenida Francisco Rosa Campos, entre Maria Rosa e Joaquina Alves Coutinho.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3023"
+        },
+        {
+          "titulo": "Lei nº 4.224/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0c0bc0d7daeb11cf0630e2853beed48c.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A mesma frente agora aparece na Rua Francisco Rosa Campos.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3064"
+        },
+        {
+          "titulo": "Lei nº 4.301/2026",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b4fe27f20ead39406f0b42e9377109e7.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A praça fica na esquina de Maria Rosa com Francisco Rosa Campos.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3142"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Antônio Cascão",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-386",
+      "nota_trecho": "A Rua Antônio Cascão liga as avenidas Noé José Pereira e Francisco Rosa Campos. Entre elas encontra primeiro a Rua Joaquim Luiz Cascão e depois a Rua Rosa Cascão.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Antônio Cascão, Setor Arca de Noé, CEP 75654-386."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L455",
+          "nota": "Rua Antônio Cascão, Setor Arca de Noé, CEP 75654-386."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Antônio Cascão, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Rosa Cascão",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-388",
+      "nota_trecho": "Entre a Rua Antônio Cascão e a curva da Avenida Noé José Pereira, separa as quadras censitárias 014 e 015. A Rua Joaquim Luiz Cascão fica do outro lado da quadra 014.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Rosa Cascão, Setor Arca de Noé, CEP 75654-388."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L901",
+          "nota": "Rua Rosa Cascão, Setor Arca de Noé, CEP 75654-388."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Rosa Cascão, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Joaquim Luiz Cascão",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-390",
+      "nota_trecho": "Entre a Rua Antônio Cascão e a Avenida Noé José Pereira, separa as quadras censitárias 013 e 014. A Rua Rosa Cascão fica na passagem seguinte.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Joaquim Luiz Cascão, Setor Arca de Noé, CEP 75654-390."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L768",
+          "nota": "Rua Joaquim Luiz Cascão, Setor Arca de Noé, CEP 75654-390."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Joaquim Luiz Cascão, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Maria Rosa",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-392",
+      "nota_trecho": "A Rua Maria Rosa liga as avenidas Noé José Pereira e Francisco Rosa Campos, ao lado da área pública APM 02. Na outra lateral fica a Rua Joaquina Alves Coutinho. A praça tem referência na esquina com a Francisco Rosa Campos.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Maria Rosa, Setor Arca de Noé, CEP 75654-392."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L824",
+          "nota": "Rua Maria Rosa, Setor Arca de Noé, CEP 75654-392."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Maria Rosa, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 4.179/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a5013a188e23a43cf8e598e2820e4f67.pdf",
+          "pagina": 4,
+          "nota": "Art. 2º, XXIV. Frente da APM 02 na Avenida Francisco Rosa Campos, entre Maria Rosa e Joaquina Alves Coutinho.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3023"
+        },
+        {
+          "titulo": "Lei nº 4.224/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0c0bc0d7daeb11cf0630e2853beed48c.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A mesma frente agora aparece na Rua Francisco Rosa Campos.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3064"
+        },
+        {
+          "titulo": "Lei nº 4.301/2026",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b4fe27f20ead39406f0b42e9377109e7.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A praça fica na esquina de Maria Rosa com Francisco Rosa Campos.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3142"
+        },
+        {
+          "titulo": "Prefeitura, ordem de serviço da praça do Arca de Noé",
+          "url": "https://morrinhos.go.gov.br/prefeitura-assina-ordem-de-servico-para-construcao-da-praca-do-setor-arca-de-noe/",
+          "nota": "Identifica as ruas Maria Rosa e Joaquina Alves Coutino."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Joaquina Alves Coutinho",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-394",
+      "nota_trecho": "A Lei nº 4.224/2025, p. 2, usa Coutino e Coutinho na mesma rua, junto à Avenida Noé José Pereira. Os Correios usam Joaquina Alves Coutino e a lista de dezembro usa Joaquina Alves Coutinho. Joaquim Alves Coutinho é a forma das listas anteriores. Não foi localizada lei de mudança de nome.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Joaquina Alves Coutinho, Setor Arca de Noé, CEP 75654-394."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L770",
+          "nota": "Rua Joaquina Alves Coutino, Setor Arca de Noé, CEP 75654-394."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Joaquim Alves Coutinho, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 4.179/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a5013a188e23a43cf8e598e2820e4f67.pdf",
+          "pagina": 4,
+          "nota": "Art. 2º, XXIV. Frente da APM 02 na Avenida Francisco Rosa Campos, entre Maria Rosa e Joaquina Alves Coutinho.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3023"
+        },
+        {
+          "titulo": "Lei nº 4.224/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0c0bc0d7daeb11cf0630e2853beed48c.pdf",
+          "pagina": 2,
+          "nota": "Art. 1º. A nova redação identifica a Noé José Pereira e registra Coutino e Coutinho em lotes vizinhos.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3064"
+        },
+        {
+          "titulo": "Lei nº 4.180/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/bb5820a45ce5cae732a3a50dfd6f5a48.pdf",
+          "pagina": 3,
+          "nota": "Art. 2º. Rua Joaquina Alves Coutinho junto às ruas 25 de Maio e Fortaleza.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3024"
+        },
+        {
+          "titulo": "Lei nº 4.216/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f5d56dfa0356afd6fe0e1650bfd74ddb.pdf",
+          "pagina": 2,
+          "nota": "Art. 1º. Esquinas de Joaquina Alves Coutino com 25 de Maio e Fortaleza nas páginas 2 e 3.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3059"
+        },
+        {
+          "titulo": "Prefeitura, ordem de serviço da praça do Arca de Noé",
+          "url": "https://morrinhos.go.gov.br/prefeitura-assina-ordem-de-servico-para-construcao-da-praca-do-setor-arca-de-noe/",
+          "nota": "Identifica as ruas Maria Rosa e Joaquina Alves Coutino."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Rua Joaquina Alves Coutino"
+      ]
+    },
+    {
+      "via": "Rua Fortaleza",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-396",
+      "nota_trecho": "Liga a Rua Vera Cruz à Rua Joaquina Alves Coutinho. A Lei nº 4.216/2025 descreve a esquina com Joaquina Alves Coutino na p. 3. A Rua 25 de Maio fica no outro lado da quadra censitária 007.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Fortaleza, Setor Arca de Noé, CEP 75654-396."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L656",
+          "nota": "Rua Fortaleza, Setor Arca de Noé, CEP 75654-396."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Fortaleza, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 4.180/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/bb5820a45ce5cae732a3a50dfd6f5a48.pdf",
+          "pagina": 3,
+          "nota": "Art. 2º. Rua Joaquina Alves Coutinho junto às ruas 25 de Maio e Fortaleza.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3024"
+        },
+        {
+          "titulo": "Lei nº 4.216/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f5d56dfa0356afd6fe0e1650bfd74ddb.pdf",
+          "pagina": 3,
+          "nota": "Art. 1º. Esquinas de Joaquina Alves Coutino com 25 de Maio e Fortaleza nas páginas 2 e 3.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3059"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 25 de Maio",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-398",
+      "nota_trecho": "Liga a Rua Vera Cruz à Rua Joaquina Alves Coutinho, entre as ruas 8 de Agosto e Fortaleza. A Lei nº 4.216/2025, p. 2, identifica a esquina com Joaquina Alves Coutino.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua 25 de Maio, Setor Arca de Noé, CEP 75654-398."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L314",
+          "nota": "Rua 25 de Maio, Setor Arca de Noé, CEP 75654-398."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua 25 de Maio, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 4.180/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/bb5820a45ce5cae732a3a50dfd6f5a48.pdf",
+          "pagina": 3,
+          "nota": "Art. 2º. Rua Joaquina Alves Coutinho junto às ruas 25 de Maio e Fortaleza.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3024"
+        },
+        {
+          "titulo": "Lei nº 4.216/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f5d56dfa0356afd6fe0e1650bfd74ddb.pdf",
+          "pagina": 2,
+          "nota": "Art. 1º. Esquinas de Joaquina Alves Coutino com 25 de Maio e Fortaleza nas páginas 2 e 3.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3059"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 8 de Agosto",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-400",
+      "nota_trecho": "Liga a Rua Vera Cruz à Rua Joaquina Alves Coutinho entre as quadras censitárias 008 e 009. Fica entre a Avenida Noé José Pereira e a Rua 25 de Maio.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua 8 de Agosto, Setor Arca de Noé, CEP 75654-400."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L431",
+          "nota": "Rua 8 de Agosto, Setor Arca de Noé, CEP 75654-400."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua 8 de Agosto, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Vera Cruz",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-402",
+      "nota_trecho": "A Rua Vera Cruz liga as avenidas Noé José Pereira e Francisco Rosa Campos. Encontra as ruas 8 de Agosto, 25 de Maio e Fortaleza de um lado e a HP do outro. O nome da rua não indica o bairro Jardim Vera Cruz.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua Vera Cruz, Setor Arca de Noé, CEP 75654-402."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L966",
+          "nota": "Rua Vera Cruz, Setor Arca de Noé, CEP 75654-402."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua Vera Cruz, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua HP",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-404",
+      "nota_trecho": "A Rua HP liga a Rua 30 de Agosto à Rua Vera Cruz entre as quadras censitárias 004 e 005. A Rua HF está em outra quadra, junto à Avenida dos Trabalhadores.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua HP, Setor Arca de Noé, CEP 75654-404."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L715",
+          "nota": "Rua HP, Setor Arca de Noé, CEP 75654-404."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua HP, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 30 de Agosto",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-406",
+      "nota_trecho": "Da Avenida Noé José Pereira à Avenida Francisco Rosa Campos, a Rua 30 de Agosto encontra a HP. A Rua José Nelson segue em paralelo e encontra a HF.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua 30 de Agosto, Setor Arca de Noé, CEP 75654-406."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L347",
+          "nota": "Rua 30 de Agosto, Setor Arca de Noé, CEP 75654-406."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua 30 de Agosto, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua José Nelson",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-408",
+      "nota_trecho": "Da Avenida Noé José Pereira à Avenida Francisco Rosa Campos, a Rua José Nelson encontra a HF. A Rua 30 de Agosto segue em paralelo e encontra a HP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua José Nelson, Setor Arca de Noé, CEP 75654-408."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L783",
+          "nota": "Rua José Nelson, Setor Arca de Noé, CEP 75654-408."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua José Nelson, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua HF",
+      "bairro": "Setor Arca de Noé",
+      "cep": "75654-410",
+      "nota_trecho": "A Rua HF liga a Avenida dos Trabalhadores, atual Avenida Angelo Auricchio na lista postal, à Rua José Nelson, entre as quadras censitárias 002 e 022. A Rua HP liga outras duas vias.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Rua HF, Setor Arca de Noé, CEP 75654-410."
+        },
+        {
+          "titulo": "Correios, consulta municipal arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L714",
+          "nota": "Rua HF, Setor Arca de Noé, CEP 75654-410."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Rua HF, no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Alameda A",
       "bairro": "Setor Sul dos Pomares",
       "cep": "75654-294",

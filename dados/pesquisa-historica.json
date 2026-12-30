@@ -1,6 +1,100 @@
 {
   "fontes": [
     {
+      "id": "ibge-0121-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0121 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000121/A3_521380605000121_MSU.pdf",
+      "arquivo": "A3_521380605000121_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "716c11460f6a25f01bf24832f2299f32795d11195c2214fe1be243bf9bfcf893"
+    },
+    {
+      "id": "lei-4179-2025-prefeitura",
+      "titulo": "Lei nº 4.179/2025, APM 02 e as ruas Maria Rosa e Joaquina Alves Coutinho",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a5013a188e23a43cf8e598e2820e4f67.pdf",
+      "arquivo": "lei-4179-2025-prefeitura.pdf",
+      "publicacao": "2025-07-30",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        6
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "de6e3818f9cdce6f46f01fa57563f2910bcdacf0c16e2b41d946b2a6a87efe04",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3023",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-4180-2025-prefeitura",
+      "titulo": "Lei nº 4.180/2025, APM 03 entre as ruas 25 de Maio e Fortaleza",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/bb5820a45ce5cae732a3a50dfd6f5a48.pdf",
+      "arquivo": "lei-4180-2025-prefeitura.pdf",
+      "publicacao": "2025-07-30",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        6
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "0e0241c0d07a23f0792a018ab4485361f58009028884f8f4d918ee7a737d4f87",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3024",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-4216-2025-prefeitura",
+      "titulo": "Lei nº 4.216/2025, esquinas da Rua Joaquina Alves Coutino com a Rua 25 de Maio e a Rua Fortaleza",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f5d56dfa0356afd6fe0e1650bfd74ddb.pdf",
+      "arquivo": "lei-4216-2025-prefeitura.pdf",
+      "publicacao": "2025-09-17",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "985c7017bbc3f3aa877794978104cacd3004c75ce9f9f3543fe00f4325dabd80",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3059",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-4224-2025-prefeitura",
+      "titulo": "Lei nº 4.224/2025, APM 02 entre as avenidas Francisco Rosa Campos e Noé José Pereira",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/0c0bc0d7daeb11cf0630e2853beed48c.pdf",
+      "arquivo": "lei-4224-2025-prefeitura.pdf",
+      "publicacao": "2025-10-08",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        4
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "c5c7f52968d6d8fcbf86a96c3ef10e86c86134fedd8894cbd6b57c47221a33d8",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3064",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-4245-2025-prefeitura",
+      "titulo": "Lei nº 4.245/2025, alteração dos arts. 3º a 9º e inclusão do art. 10 na Lei nº 4.179/2025",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b6b90a7aab595748e455a25efa541a8b.pdf",
+      "arquivo": "lei-4245-2025-prefeitura.pdf",
+      "publicacao": "2025-11-05",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "0fc9c470c02d5fe08a3f2aa3385a0b5d5e5873bd6c34eedba8d460e3b4c2b886",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3084",
+      "pdf_prefeitura_assinado": true
+    },
+    {
       "id": "drenagem-ipes-2017",
       "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",

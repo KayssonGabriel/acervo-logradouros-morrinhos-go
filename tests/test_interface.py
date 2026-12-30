@@ -144,6 +144,28 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_arca_de_noe_preserva_grafias_e_esquinas(self):
+        for nome, fim in [('Rua Joaquina Alves Coutino', 394), ('Rua Joaquina Alves Coutinho', 394),
+                          ('Rua Joaquim Alves Coutinho', 394), ('Avenida José Pereira', 372),
+                          ('Rua Francisco Rosa Campos', 384), ('Avenida do Trabalhador', 380),
+                          ('Rua HF', 410), ('Rua HP', 404), ('Rua WN', 378), ('Rua KM', 376)]:
+            with self.subTest(nome=nome):
+                resposta = self.ler_json('/api/consulta', q=nome + ', Setor Arca de Noé')
+                self.assertEqual(resposta['criterio'], 'texto')
+                via, = resposta['resultados']
+                self.assertEqual(via['cep_publicado'], f'75654-{fim}')
+                if fim == 394:
+                    self.assertTrue(any(f.get('pdf_prefeitura_assinado') and f['pagina'] == 2
+                                        and '4.224' in f['titulo'] for f in via['fontes_de_trecho']))
+        for fim in range(370, 411, 2):
+            with self.subTest(cep=fim):
+                via, = self.ler_json('/api/consulta', q=f'75654-{fim}')['resultados']
+                self.assertEqual(via['bairro'], 'Setor Arca de Noé')
+                self.assertTrue(any('000121_MSU.pdf' in f['url'] for f in via['fontes_de_trecho']))
+                if fim == 370:
+                    self.assertIn('Presidente Getúlio Vargas', via['nota_trecho'])
+                    self.assertIn('Jadir Machado da Silva', via['nota_trecho'])
+
     def test_pomares_preserva_os_ceps_na_divisa_dos_ipes(self):
         for nome, fim in [('Avenida Perimetral 1', 296), ('Via Perimetral 1', 296),
                           ('Avenida do Trabalhador', 310), ('Avenida dos Trabalhadores', 310),
