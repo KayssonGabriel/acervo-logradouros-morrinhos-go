@@ -1,31 +1,39 @@
 {
   "pesquisas_de_trecho": [
     {
-      "via": "Avenida Doutor Eduval Pereira Maia",
+      "via": "Avenida Angelo Auricchio",
       "bairro": "Jardim Helena",
-      "cep": "75654-698",
-      "nota_trecho": "No Jardim Helena, o CNEFE registra 16 endereços da avenida nas quadras censitárias 007 e 008 do setor 0122. As faces do Parque das Laranjeiras estão no setor 0123. Falta comprovar se algum dos dois CEPs atende a parte desenhada no Residencial Aldeia.",
+      "cep": "75654-690",
+      "nota_trecho": "A lista de janeiro de 2025 usava Avenida dos Trabalhadores. A face 010/001 do setor censitário 0122 identifica a Avenida do Trabalhador a partir da SB-8. O mesmo eixo tem outros CEPs no Solar do Bosque e nos Ipês.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 6,
-          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
-          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L76",
-          "nota": "Avenida Doutor Eduval Pereira Maia, Jardim Helena, CEP 75654-698."
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L32",
+          "nota": "Avenida Angelo Auricchio, Jardim Helena, CEP 75654-690."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 4,
+          "nota": "Avenida dos Trabalhadores no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 1.834/2001, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/fc1a2e7cdb52187d91b639e527f904b8.pdf",
+          "pagina": 1,
+          "nota": "Percurso entre a rotatória da Coronel Fernando Barbosa e o Distrito Agroindustrial. O ato não separa os CEPs por bairro.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1971"
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
-          "pagina": 1,
-          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
-        },
-        {
-          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
-          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
           "pagina": 1,
           "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
         },
@@ -44,6 +52,1036 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Angelo Auricchio",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-710",
+      "nota_trecho": "A Agehab situa a entrega de moradias do Solar do Bosque na Avenida dos Trabalhadores, nome da lista de janeiro de 2025. A planta marca SB-1 junto à quadra 01. Falta comprovar se essa indicação corresponde à avenida ou a uma via lateral.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L36",
+          "nota": "Avenida Angelo Auricchio, Setor Solar do Bosque, CEP 75654-710."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Avenida dos Trabalhadores no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 1.834/2001, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/fc1a2e7cdb52187d91b639e527f904b8.pdf",
+          "pagina": 1,
+          "nota": "Percurso entre a rotatória da Coronel Fernando Barbosa e o Distrito Agroindustrial. O ato não separa os CEPs por bairro.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1971"
+        },
+        {
+          "titulo": "Governo de Goiás, entrega de moradias no Solar do Bosque",
+          "url": "https://agencia.go.gov.br/governo-de-goias-entrega-97-casas-em-morrinhos/",
+          "nota": "A Agehab cita a Avenida dos Trabalhadores no residencial."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Angelo Auricchio",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-424",
+      "nota_trecho": "A Avenida dos Trabalhadores da lista de janeiro de 2025 aparece como Avenida Angelo Auricchio em dezembro. A planta identifica o eixo junto às quadras 01 e 02 dos Ipês. O IBGE mostra o encontro com a RI-1. O CEP deste bairro permanece separado dos do Jardim Helena e do Solar do Bosque.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L34",
+          "nota": "Avenida Angelo Auricchio, Residencial dos Ipês, CEP 75654-424."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Avenida dos Trabalhadores no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 1.834/2001, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/fc1a2e7cdb52187d91b639e527f904b8.pdf",
+          "pagina": 1,
+          "nota": "Percurso entre a rotatória da Coronel Fernando Barbosa e o Distrito Agroindustrial. O ato não separa os CEPs por bairro.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1971"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Loir Carneiro de Castro",
+      "bairro": "Jardim Helena",
+      "cep": "75654-694",
+      "nota_trecho": "A Prefeitura e os Correios usam Loir. O IBGE registra Lair Carneiro de Castro em sete endereços da face 007/004 do setor 0122, no Jardim Helena. A grafia com “a” é uma pista de busca. Falta uma planta com o nome postal nessa quadra para confirmar a equivalência.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L798",
+          "nota": "Rua Loir Carneiro de Castro, Jardim Helena, CEP 75654-694."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ],
+      "sugestoes_pesquisa": [
+        "Rua Lair Carneiro de Castro",
+        "Lair Carneiro de Castro"
+      ]
+    },
+    {
+      "via": "Rua Idelma Carneiro",
+      "bairro": "Jardim Helena",
+      "cep": "75654-700",
+      "nota_trecho": "No setor 0122 do IBGE, a Rua Idelma Carneiro encontra a SB-8 e a Rua Vereador Antonio da Lucinda na face 009/003. A face 008/003 segue até a Avenida Doutor Eduval Pereira Maia.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L724",
+          "nota": "Rua Idelma Carneiro, Jardim Helena, CEP 75654-700."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Vereador Antonio da Lucinda",
+      "bairro": "Jardim Helena",
+      "cep": "75654-704",
+      "nota_trecho": "O IBGE localiza a rua entre a Idelma Carneiro e a via indicada como Sem Denominação 7. O Censo de 2022 registra 10 endereços na face 008/002 e 14 na 009/002 do setor 0122, todos no Jardim Helena.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L967",
+          "nota": "Rua Vereador Antonio da Lucinda, Jardim Helena, CEP 75654-704."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-8",
+      "bairro": "Jardim Helena",
+      "cep": "75654-708",
+      "nota_trecho": "Na SB-8, o Censo de 2022 registra 20 endereços do Jardim Helena entre a Idelma Carneiro e a via Sem Denominação 7 e mais três até a Avenida do Trabalhador. O Solar do Bosque também tem registros nessa diagonal. Falta a divisão postal por lado ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L911",
+          "nota": "Rua SB-8, Jardim Helena, CEP 75654-708."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-8",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-728",
+      "nota_trecho": "O Censo de 2022 registra 14 endereços da SB-8 no Solar do Bosque. Oito ficam junto à área da CREDEC e seis na diagonal em frente ao Jardim Helena. O CEP 75654-708 pertence ao Jardim Helena. O censo não delimita os CEPs por lado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L912",
+          "nota": "Rua SB-8, Setor Solar do Bosque, CEP 75654-728."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-2",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-726",
+      "nota_trecho": "A Lei nº 4.116/2025, art. 1º, IV, identifica a Rua SB-02 na quadra 07 do Solar do Bosque. A planta mostra a SB-2 entre a área da CREDEC e as quadras 01 a 05. A lei trata de doação e não atribui CEP ao imóvel.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L904",
+          "nota": "Rua SB-2, Setor Solar do Bosque, CEP 75654-726."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 4.116/2025, art. 1º, IV",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf",
+          "pagina": 1,
+          "nota": "A Prefeitura identifica a Rua SB-02 na quadra 07 do Solar do Bosque.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-3",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-724",
+      "nota_trecho": "Na planta municipal, a Rua SB-3 margeia a quadra 01 entre a SB-2 e a via indicada como SB-1. O IBGE registra nove endereços como SB 03 na face 001/005 do setor 0122.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L905",
+          "nota": "Rua SB-3, Setor Solar do Bosque, CEP 75654-724."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-4",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-722",
+      "nota_trecho": "A SB-4 separa as quadras municipais 01 e 02. O Censo de 2022 registra 17 endereços como SB 04 no Solar do Bosque.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L906",
+          "nota": "Rua SB-4, Setor Solar do Bosque, CEP 75654-722."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-5",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-720",
+      "nota_trecho": "A SB-5 separa as quadras municipais 02 e 03. No Solar do Bosque, o Censo de 2022 traz 14 registros com a letra O em “SB O5”. A planta e a lista postal identificam a via com o algarismo 5.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L907",
+          "nota": "Rua SB-5, Setor Solar do Bosque, CEP 75654-720."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Rua SB O5",
+        "SB O5"
+      ]
+    },
+    {
+      "via": "Rua SB-6",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-718",
+      "nota_trecho": "A SB-6 separa as quadras municipais 03 e 04. O Censo de 2022 registra 14 endereços como SB 06 no Solar do Bosque.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L908",
+          "nota": "Rua SB-6, Setor Solar do Bosque, CEP 75654-718."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-7",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-714",
+      "nota_trecho": "A SB-7 acompanha a borda sul da quadra municipal 04. A SB-7A se ramifica entre as quadras 05 e 06. O Censo de 2022 distingue as duas vias e registra oito endereços em cada uma.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L909",
+          "nota": "Rua SB-7, Setor Solar do Bosque, CEP 75654-714."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-7A",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-716",
+      "nota_trecho": "A SB-7A liga a SB-7 à SB-8 entre as quadras municipais 05 e 06. A planta e o Censo de 2022 a distinguem da SB-7, que tem o CEP 75654-714.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L910",
+          "nota": "Rua SB-7A, Setor Solar do Bosque, CEP 75654-716."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-9",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-712",
+      "nota_trecho": "A SB-9 encontra a SB-10 e segue em diagonal junto à quadra municipal 02 da parte oeste do Solar do Bosque. O Censo de 2022 registra 28 endereços da SB-9 no residencial.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L913",
+          "nota": "Rua SB-9, Setor Solar do Bosque, CEP 75654-712."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua SB-10",
+      "bairro": "Setor Solar do Bosque",
+      "cep": "75654-730",
+      "nota_trecho": "Na parte oeste do Solar do Bosque, a SB-10 liga a SB-8 à SB-9. A quadra censitária 004 do setor 0122 tem uma face em cada uma dessas três ruas. O censo registra 11 endereços da SB-10 no residencial.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L903",
+          "nota": "Rua SB-10, Setor Solar do Bosque, CEP 75654-730."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Clovis Carneiro",
+      "bairro": "Jardim Helena",
+      "cep": "75654-706",
+      "nota_trecho": "As listas de janeiro e dezembro de 2025 e a consulta arquivada dos Correios identificam a Rua Clovis Carneiro no Jardim Helena. A planta mostra as quadras sem o nome da rua. Falta localizar a via entre os cruzamentos do bairro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L574",
+          "nota": "Rua Clovis Carneiro, Jardim Helena, CEP 75654-706."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Elmo Carneiro",
+      "bairro": "Jardim Helena",
+      "cep": "75654-696",
+      "nota_trecho": "As listas de janeiro e dezembro de 2025 e a consulta arquivada dos Correios identificam a Rua Elmo Carneiro no Jardim Helena. A planta mostra as quadras sem o nome da rua. Falta localizar a via entre os cruzamentos do bairro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L617",
+          "nota": "Rua Elmo Carneiro, Jardim Helena, CEP 75654-696."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Osmira Carneiro",
+      "bairro": "Jardim Helena",
+      "cep": "75654-702",
+      "nota_trecho": "As listas de janeiro e dezembro de 2025 e a consulta arquivada dos Correios identificam a Rua Osmira Carneiro no Jardim Helena. A planta mostra as quadras sem o nome da rua. Falta localizar a via entre os cruzamentos do bairro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L838",
+          "nota": "Rua Osmira Carneiro, Jardim Helena, CEP 75654-702."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Roseli Carneiro de Castro",
+      "bairro": "Jardim Helena",
+      "cep": "75654-692",
+      "nota_trecho": "As listas de janeiro e dezembro de 2025 e a consulta arquivada dos Correios identificam a Rua Roseli Carneiro de Castro no Jardim Helena. A planta mostra as quadras sem o nome da rua. Falta localizar a via entre os cruzamentos do bairro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L902",
+          "nota": "Rua Roseli Carneiro de Castro, Jardim Helena, CEP 75654-692."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Doutor Eduval Pereira Maia",
+      "bairro": "Jardim Helena",
+      "cep": "75654-698",
+      "nota_trecho": "No Jardim Helena, a avenida acompanha as faces 007/002 e 008/004 do setor 0122, com 7 e 9 registros no Censo de 2022. A face 008/004 vai da Rua Idelma Carneiro à via que o IBGE identifica como Sem Denominação 7. Falta delimitar a cobertura no Residencial Aldeia.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L76",
+          "nota": "Avenida Doutor Eduval Pereira Maia, Jardim Helena, CEP 75654-698."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Mesmo nome e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
         }
       ]
     },

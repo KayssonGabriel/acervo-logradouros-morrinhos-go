@@ -41,10 +41,13 @@ NOTAS_DE_TRECHO = {
 }
 ENDERECOS_POR_BAIRRO_ANTERIOR = {}
 ENDERECOS_POR_VARIANTE = {}
+SUGESTOES_POR_NOME = {}
 for endereco, pesquisa in PESQUISAS_DE_TRECHO.items():
     NOTAS_DE_TRECHO[endereco] = ' '.join(filter(None, (NOTAS_DE_TRECHO.get(endereco), pesquisa['nota_trecho'])))
     for alias in pesquisa.get('nomes_pesquisa', []):
         ENDERECOS_POR_VARIANTE.setdefault(expandir(chave(alias)), set()).add(endereco)
+    for sugestao in pesquisa.get('sugestoes_pesquisa', []):
+        SUGESTOES_POR_NOME.setdefault(expandir(chave(sugestao)), set()).add(endereco)
     if anterior := pesquisa.get('bairro_em_lista_anterior'):
         ENDERECOS_POR_BAIRRO_ANTERIOR.setdefault(chave(anterior), []).append(endereco)
 
@@ -493,12 +496,19 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
         candidatos, parametros = None, []
     elif variantes:
         db.create_function('pontuar', 1, pontuador(nome), deterministic=True)
+        # Uma grafia ainda em estudo só pode sugerir a ficha postal indicada.
+        pistas = ''
+        parametros = []
+        for endereco in SUGESTOES_POR_NOME.get(expandir(nome), ()):
+            pistas += ''' UNION ALL SELECT trecho_id, 1 FROM consulta_atual
+                WHERE (nome_postal_publicado, bairro, cep_publicado) = (?, ?, ?)'''
+            parametros.extend(endereco)
         candidatos = f'''
             SELECT trecho_id, max(peso) AS peso FROM (
                 SELECT trecho_id, pontuar(nome_chave) AS peso FROM {nomes}
+                {pistas}
             ) WHERE peso > 0 GROUP BY trecho_id
         '''
-        parametros = []
     else:
         numerada = via_numerada(nome)
         parametros = [f'% {nome} %', f'% {numerada or expandir(nome)} %']

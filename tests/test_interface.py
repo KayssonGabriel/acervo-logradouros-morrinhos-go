@@ -144,6 +144,30 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_lair_sugere_loir_sem_criar_vinculo_historico(self):
+        for termo in ('Rua Lair Carneiro de Castro', 'Lair Carneiro de Castro, Jardim Helena'):
+            dados = self.ler_json('/api/consulta', q=termo)
+            self.assertEqual(dados['criterio'], 'aproximada')
+            via, = dados['resultados']
+            self.assertEqual(via['cep_publicado'], '75654-694')
+            self.assertIn('007/004', via['nota_trecho'])
+            self.assertFalse(via.get('nomes_historicos'))
+        oficial = self.ler_json('/api/consulta', q='Rua Loir Carneiro de Castro')
+        self.assertEqual(oficial['criterio'], 'texto')
+        self.assertEqual(oficial['resultados'][0]['trecho_id'], via['trecho_id'])
+        for sufixo in (', Centro', ', CEP 75654-692'):
+            self.assertFalse(self.ler_json('/api/consulta', q='Rua Lair Carneiro de Castro' + sufixo)['resultados'])
+
+    def test_solar_do_bosque_e_jardim_helena_preservam_os_dois_ceps_da_sb8(self):
+        vias = self.ler_json('/api/consulta', q='Rua SB-08')['resultados']
+        self.assertEqual({(v['bairro'], v['cep_publicado']) for v in vias},
+                         {('Jardim Helena', '75654-708'), ('Setor Solar do Bosque', '75654-728')})
+        for termo, fim in [('Rua SB-02', 726), ('Rua SB O5', 720), ('Rua SB-7', 714),
+                           ('Rua SB-7A', 716), ('Rua SB-8, Jardim Helena', 708)]:
+            via, = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual(via['cep_publicado'], f'75654-{fim}')
+            self.assertTrue(via['fontes_de_trecho'] and via['nota_trecho'])
+
     def test_queridinha_da_planta_e_da_lista_sao_a_mesma_ficha(self):
         via, = self.ler_json('/api/consulta', q='Rua da Queridinha')['resultados']
         postal, = self.ler_json('/api/consulta', q='Rua Queridinha')['resultados']

@@ -1,6 +1,20 @@
 {
   "fontes": [
     {
+      "id": "ibge-0122-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+      "arquivo": "A2_521380605000122_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "0208147c1c21bf5720463f33bcf8fa440e03b2f1e6239d643cb8043e223e547e"
+    },
+    {
       "id": "ibge-0024-2010",
       "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
       "url": "/fontes/mapas/521380605000024.pdf",
