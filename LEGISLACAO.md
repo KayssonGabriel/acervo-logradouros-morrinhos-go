@@ -200,6 +200,10 @@ A [Lei nº 1.894, de 21/03/2002, art. 1º](https://nucleogov.s3.us-east-2.amazon
 
 A [ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1852) oferece o [PDF assinado](fontes/leis/apoio/lei-1894-2002-prefeitura.pdf), idêntico ao [anexo da Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/734/Lei-n-1894-2002). A [transcrição municipal](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.894-02-Utilidade-Pblica-Orquidfolos.pdf) também traz o endereço. As Leis nº [2.212/2005](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.212-Planta-de-Valores-Mobilirios.pdf#page=3) e [3.011/2013](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf#page=3) identificam a rua no Centro para fins fiscais.
 
+## Residencial dos Ipês e quadra 10
+
+A [Lei nº 2.187/2005, art. 1º, I](fontes/leis/apoio/lei-2187-2005-prefeitura.pdf) trata das áreas da quadra 10. A [Lei nº 2.796/2011, art. 1º, I](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1391/Lei-n-2796-2011) cita a RI-2 e a RI-16 na quadra 10-A. O [anexo da Lei nº 2.937/2013, pp. 3 e 4](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2569/Lei-n-2937-2013#page=3) relaciona as quadras 10-A, 10-B e 10-C. O [projeto de 2017](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf) permite distinguir as vias sem concluir que a RI-16 tenha mudado de nome. [Fontes municipais, cópias assinadas e comparação](HISTORICO-IPES-E-ALDEIA.md).
+
 ## Rua 2 e Rua 4 junto à Sergipe
 
 Na [Rua 4 do Centro](HISTORICO-CENTRO.md#rua-4-do-centro), as duas grafias se encontram na curva entre a Goiás e a Sergipe. A previsão de prolongamento em 2011 e a denominação de 2021 não comprovam mudança de nome nesse percurso.

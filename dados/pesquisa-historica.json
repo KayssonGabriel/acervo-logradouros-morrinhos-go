@@ -1,6 +1,67 @@
 {
   "fontes": [
     {
+      "id": "drenagem-ipes-2017",
+      "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+      "arquivo": "drenagem-ipes-2017.pdf",
+      "publicacao": "2017-08",
+      "tipo": "projeto de engenharia",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "12bde2d7caca44395e5e877752428e912ccf1312d683f42dfa1895e5466f31b2"
+    },
+    {
+      "id": "tomada-precos-08-2018-ipes",
+      "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 08/2018, pavimentação no Residencial dos Ipês",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-08-18-Edital.pdf",
+      "arquivo": "tomada-precos-08-2018-ipes.pdf",
+      "publicacao": "2018",
+      "tipo": "edital municipal",
+      "paginas": [
+        1,
+        19
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "9485ab71592405a34124a73b6973dc23c6c59a0711a36988e886bd4aa852fbca"
+    },
+    {
+      "id": "lei-2937-2013-camara",
+      "titulo": "Lei nº 2.937/2013, anexo único, quadras 10-A, 10-B e 10-C dos Ipês",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2569/Lei-n-2937-2013",
+      "arquivo": "lei-2937-2013-camara.pdf",
+      "publicacao": "2013-03-26",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        4
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "67d7d14e710e681e475ca1ebe056ff6c6cbd00872238272c93ea575da83bc1e7",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2522/lei-2937-2013",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=834",
+      "pdf_camara_assinado": true
+    },
+    {
+      "id": "lei-2187-2005-prefeitura",
+      "titulo": "Lei nº 2.187/2005, art. 1º, I, quadra 10 dos Ipês (transcrição da Prefeitura)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.187-Desafetao-para-lotes.pdf",
+      "arquivo": "lei-2187-2005-prefeitura.pdf",
+      "publicacao": "2005",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "c7b7bd79cac2213be3af5348c70f4cd6c37e02b68b813baa97201e6ab389d79e",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1670",
+      "pdf_prefeitura_assinado": false
+    },
+    {
       "id": "ibge-0122-2022",
       "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
       "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
@@ -3067,6 +3128,154 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "aldeia-ra-1-2025",
+      "nome": "Rua RA-1",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre a quadra 16 e a área verde D, junto à RA-9.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-2-2025",
+      "nome": "Rua RA-2",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Junto às quadras 09 e 11, com acesso à RA-11. A RI-2 dos Ipês tem outra identificação na planta.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-3-2025",
+      "nome": "Rua RA-3",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre a área verde A e a quadra 11, da RA-8 à RA-11.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-4-2025",
+      "nome": "Rua RA-4",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre a quadra 10 e a área verde A, da RA-8 à RA-11.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-5-2025",
+      "nome": "Rua RA-5",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre as quadras 05 e 06, da RA-8 à RA-11.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-6-2025",
+      "nome": "Rua RA-6",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre as quadras 04 e 05, da RA-8 à RA-11.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-7-2025",
+      "nome": "Rua RA-7",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre as quadras 07 e 08, até a rotatória da Avenida Dr. Eduval Pereira Maia.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-8-2025",
+      "nome": "Rua RA-8",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Cruza a Avenida Dr. Eduval Pereira Maia entre as duas rotatórias e chega à RA-2, junto à quadra 09. A RI-8 fica na divisa com os Ipês.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-9-2025",
+      "nome": "Rua RA-9",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre as quadras 15 e 16, junto à RA-1.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-10-2025",
+      "nome": "Rua RA-10",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre a área de uso público C e a quadra 16.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-11-2025",
+      "nome": "Rua RA-11",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Cruza a Avenida Dr. Eduval Pereira Maia na rotatória e segue junto às quadras 12 e 13 até a RI-2.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-12-2025",
+      "nome": "Rua RA-12",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Entre as quadras 02 e 03, até a Avenida Dr. Eduval Pereira Maia.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "aldeia-ra-13-2025",
+      "nome": "Rua RA-13",
+      "localidade": "Residencial Aldeia",
+      "ano": 2025,
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "nota_pesquisa": "A planta municipal identifica a via no Residencial Aldeia. Junto à quadra 02, paralela à Avenida Coronel Fernando Barbosa.",
+      "pendencia": "A lista municipal de dezembro de 2025 e as consultas arquivadas dos Correios não identificam CEP para esta rua."
+    },
+    {
+      "id": "ipes-ri-16-2011",
+      "titulo": "Lei nº 2.796/2011, art. 1º, I",
+      "nome": "Rua RI-16",
+      "localidade": "Residencial dos Ipês",
+      "ano": 2011,
+      "fonte_id": "lei-2796-2011-camara",
+      "pagina": 1,
+      "nota_pesquisa": "O art. 1º, I, da Lei nº 2.796/2011 menciona a RI-16 na esquina com a RI-2, na quadra 10-A dos Ipês. No projeto de 2017, as duas esquinas dessa quadra com a RI-2 ficam na RI-6 e na RI-8.",
+      "pendencia": "Falta localizar essa esquina em uma planta de 2011 com os lotes numerados. O acervo não atribui CEP à RI-16.",
+      "referencias_pesquisa": [
+        {
+          "fonte_id": "drenagem-ipes-2017",
+          "pagina": 1
+        }
+      ],
+      "consulta_relacionada": "Rua RI-2"
+    },
     {
       "id": "grafia-2025-75654-582",
       "nome": "Rua da Queridinha",

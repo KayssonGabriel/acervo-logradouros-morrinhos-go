@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1160" viewBox="0 0 1360 1160" role="img" aria-labelledby="t d">
+<title id="t">Residencial Aldeia · Morrinhos, Goiás</title>
+<desc id="d">Ruas RA-1 a RA-13 e as duas rotatórias da Avenida Eduval Pereira Maia. A RA-8 fica no interior do loteamento. A RI-8 segue pelas quadras 14 e 15 na divisa com os Ipês.</desc>
+<style>text{font:21px Arial,sans-serif;fill:#163944}.ttl{font-size:36px;font-weight:bold}.sub{font-size:25px;font-weight:bold}.tag,.ra,.ri{font-size:21px;font-weight:bold;text-anchor:middle;paint-order:stroke;stroke:#eef4f1;stroke-width:6px;stroke-linejoin:round}.ra{fill:#046459}.ri{fill:#24588d}.quad{font-size:19px;font-weight:bold;text-anchor:middle;fill:#546d71}.sm{font-size:18px}</style>
+<rect width="1360" height="1160" fill="#fafaf7"/>
+<text class="ttl" x="40" y="57">Residencial Aldeia · Morrinhos, GO</text>
+<text x="40" y="98">Localização das ruas da planta municipal publicada em 2025. O desenho não comprova a abertura das vias.</text>
+<rect x="40" y="134" width="1280" height="900" rx="16" fill="#eef4f1"/>
+<g transform="translate(53,150)">
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M325 17 L28 714 M325 17 L381 115 L769 365 L1032 817 L553 775 M366 692 L302 834 L28 714 M375 667 L366 692 L554 775 M546 771 L554 752 M132 554 L269 245 M216 593 L347 282 M268 155 L718 363 L554 752 M399 679 L529 369 M475 715 L603 404 M102 540 L554 752 L763 761 M74 616 L278 710 M38 694 L246 786 M656 506 L793 731 M621 594 L695 717 M731 630 L681 758 M763 761 L762 793" stroke="#8ba5a1" stroke-width="6"/>
+<path d="M235 819 L489 192" stroke="#627f7d" stroke-width="12"/>
+<path d="M235 229 L685 443" stroke="#007264" stroke-width="9"/>
+<path d="M768 364 L1058 855 M768 364 L1038 96 M763 761 L1033 488" stroke="#2d6395" stroke-width="8"/>
+<circle cx="465" cy="255" r="29" fill="#eef4f1" stroke="#627f7d" stroke-width="8"/>
+<circle cx="308" cy="636" r="29" fill="#eef4f1" stroke="#627f7d" stroke-width="8"/>
+</g><text x="704" y="690" class="tag" transform="rotate(-69 704 690)">RA-1</text>
+<text x="609" y="632" class="tag" transform="rotate(-67 609 632)">RA-2</text>
+<text x="548" y="551" class="tag" transform="rotate(-68 548 551)">RA-3</text>
+<text x="471" y="530" class="tag" transform="rotate(-67 471 530)">RA-4</text>
+<text x="291" y="431" class="tag" transform="rotate(-66 291 431)">RA-5</text>
+<text x="207" y="388" class="tag" transform="rotate(-65 207 388)">RA-6</text>
+<text x="355" y="190" class="tag" transform="rotate(25 355 190)">RA-7</text>
+<text x="479" y="340" class="ra" transform="rotate(25 479 340)">RA-8</text>
+<text x="708" y="574" class="tag" transform="rotate(58 708 574)">RA-9</text>
+<text x="648" y="657" class="tag" transform="rotate(59 648 657)">RA-10</text>
+<text x="188" y="575" class="tag" transform="rotate(25 188 575)">RA-11</text>
+<text x="170" y="653" class="tag" transform="rotate(25 170 653)">RA-12</text>
+<text x="138" y="737" class="tag" transform="rotate(25 138 737)">RA-13</text>
+<text x="308" y="754" class="quad" transform="rotate(0 308 754)">01</text>
+<text x="158" y="691" class="quad" transform="rotate(0 158 691)">02</text>
+<text x="186" y="626" class="quad" transform="rotate(0 186 626)">03</text>
+<text x="195" y="360" class="quad" transform="rotate(0 195 360)">04</text>
+<text x="245" y="424" class="quad" transform="rotate(0 245 424)">05</text>
+<text x="326" y="472" class="quad" transform="rotate(0 326 472)">06</text>
+<text x="330" y="237" class="quad" transform="rotate(0 330 237)">07</text>
+<text x="356" y="137" class="quad" transform="rotate(0 356 137)">08</text>
+<text x="584" y="366" class="quad" transform="rotate(0 584 366)">09</text>
+<text x="426" y="498" class="quad" transform="rotate(0 426 498)">10</text>
+<text x="575" y="599" class="quad" transform="rotate(0 575 599)">11</text>
+<text x="443" y="714" class="quad" transform="rotate(0 443 714)">12</text>
+<text x="649" y="780" class="quad" transform="rotate(0 649 780)">13</text>
+<text x="893" y="741" class="quad" transform="rotate(0 893 741)">14</text>
+<text x="783" y="520" class="quad" transform="rotate(0 783 520)">15</text>
+<text x="668" y="610" class="quad" transform="rotate(0 668 610)">16</text>
+<text x="505" y="534" class="quad" transform="rotate(0 505 534)">A</text>
+<text x="555" y="272" class="quad" transform="rotate(0 555 272)">B</text>
+<text x="624" y="692" class="quad" transform="rotate(0 624 692)">C</text>
+<text x="735" y="709" class="quad" transform="rotate(0 735 709)">D</text>
+<text x="392" y="450" class="tag" transform="rotate(-68 392 450)">Av. Dr. Eduval Pereira Maia</text>
+<text x="172" y="811" class="tag" transform="rotate(24 172 811)">Av. Coronel Fernando Barbosa</text>
+<text x="924" y="609" class="ri" transform="rotate(59 924 609)">RI-8</text>
+<text x="839" y="692" class="ri" transform="rotate(-45 839 692)">RI-2</text>
+<text x="910" y="211" class="ri" transform="rotate(-45 910 211)">RI-1</text>
+<text x="1060" y="373" class="ri" transform="rotate(0 1060 373)">Residencial dos Ipês</text>
+<text x="1110" y="59" class="tag" transform="rotate(0 1110 59)">N ↑</text>
+<text x="65" y="63" class="sm" transform="rotate(0 65 63)">Sem escala</text>
+</g><text x="45" y="1080" class="sub">RA-8 · Entre as rotatórias, no cruzamento com a Avenida Dr. Eduval Pereira Maia</text><text x="45" y="1123" class="sub">RI-8 · Na divisa, ao lado das quadras 14 e 15 de Aldeia</text></svg>

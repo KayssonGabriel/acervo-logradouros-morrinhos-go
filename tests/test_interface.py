@@ -144,6 +144,43 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_ipes_distingue_as_quatro_vias_da_quadra_10(self):
+        for termo, fim in [('RI-1', 444), ('Rua RI1A', 442), ('R. RI-01 A', 442),
+                           ('RI-2', 438), ('Rua RI02A', 440), ('RI-2-A', 440)]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo + ', Jardim dos Ipês')['resultados']
+                self.assertEqual(via['cep_publicado'], f'75654-{fim}')
+                self.assertEqual(via['bairro'], 'Residencial dos Ipês')
+                self.assertTrue(any('PROJETO-MEIO-FIO' in f['url'] for f in via['fontes_de_trecho']))
+        self.assertEqual(self.ler_json('/api/consulta', q='Residencial Jardim dos Ipês')['total'], 13)
+        for termo, esperados in [('Rua RI-8', {'75654-436', '75654-500'}),
+                                 ('Via Perimetral 1', {'75654-420', '75654-296'})]:
+            itens = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual({v['cep_publicado'] for v in itens}, esperados)
+
+    def test_aldeia_e_ri_16_nao_herdam_ceps_das_vias_vizinhas(self):
+        for numero in range(1, 14):
+            dados = self.ler_json('/api/consulta', q=f'Rua RA-{numero}, Aldeia')
+            self.assertEqual(dados['resultados'], [])
+            item, = dados['referencias_historicas']
+            self.assertEqual(item['nome'], f'Rua RA-{numero}')
+            self.assertEqual(item['tipo_fonte'], 'planta municipal')
+            self.assertNotIn('cep_publicado', item)
+        for termo in ('RA8', 'Rua RA-08 Residencial Aldeia'):
+            item, = self.ler_json('/api/consulta', q=termo)['referencias_historicas']
+            self.assertIn('Eduval', item['nota'])
+        dados = self.ler_json('/api/consulta', q='RI-16', bairro='Residencial dos Ipês')
+        self.assertEqual(dados['resultados'], [])
+        nota, = dados['referencias_historicas']
+        self.assertTrue(nota['fontes'][0]['pdf_camara_assinado'])
+        self.assertIn('art. 1º', nota['fontes'][0]['titulo'])
+        self.assertIn('10-A', nota['nota'])
+        for termo in ('RA-8, Residencial dos Ipês', 'Rua RA-8, CEP 75654-500',
+                      'RI-16, Aldeia', 'Rua RI-16, CEP 75654-432'):
+            dados = self.ler_json('/api/consulta', q=termo)
+            self.assertNotIn('referencias_historicas', dados)
+            self.assertEqual(dados['resultados'], [])
+
     def test_lair_sugere_loir_sem_criar_vinculo_historico(self):
         for termo in ('Rua Lair Carneiro de Castro', 'Lair Carneiro de Castro, Jardim Helena'):
             dados = self.ler_json('/api/consulta', q=termo)

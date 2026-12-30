@@ -2,7 +2,7 @@
 
 **981 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) · [Parque das Laranjeiras](HISTORICO-PARQUE-DAS-LARANJEIRAS.md) · [Jardim Helena e Solar do Bosque](HISTORICO-JARDIM-HELENA-E-SOLAR-DO-BOSQUE.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) · [Parque das Laranjeiras](HISTORICO-PARQUE-DAS-LARANJEIRAS.md) · [Jardim Helena e Solar do Bosque](HISTORICO-JARDIM-HELENA-E-SOLAR-DO-BOSQUE.md) · [Ipês e Aldeia](HISTORICO-IPES-E-ALDEIA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 52 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 426 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 438 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 24 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 170 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 298 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 286 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -82,7 +82,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Residencial Santa Terezinha | 3 | 0 | 3 | 0 | 0 |
 | Residencial Valéria Reis | 10 | 0 | 0 | 10 | 0 |
 | Residencial dos Buritis | 2 | 0 | 1 | 1 | 0 |
-| Residencial dos Ipês | 13 | 0 | 2 | 11 | 0 |
+| Residencial dos Ipês | 13 | 0 | 13 | 0 | 0 |
 | Sem bairro informado | 1 | 0 | 0 | 0 | 1 |
 | Setor Aeroporto II | 11 | 2 | 8 | 1 | 0 |
 | Setor Aeroporto III | 14 | 0 | 8 | 6 | 0 |
@@ -98,7 +98,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Noroeste | 17 | 2 | 10 | 5 | 0 |
 | Setor Professor Olyntho Cândido | 11 | 0 | 11 | 0 | 0 |
 | Setor Solar do Bosque | 11 | 0 | 11 | 0 | 0 |
-| Setor Sul dos Pomares | 11 | 0 | 2 | 9 | 0 |
+| Setor Sul dos Pomares | 11 | 0 | 3 | 8 | 0 |
 | Setor São Pedro | 17 | 1 | 16 | 0 | 0 |
 | Sol Nascente | 12 | 0 | 3 | 9 | 0 |
 | Sol Nascente 2ª Etapa | 5 | 0 | 1 | 4 | 0 |
@@ -965,7 +965,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-500 | Rua RI-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) |
+| 75654-500 | Rua RI-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) |
 
 ### Residencial Antônio Correia Bueno
 
@@ -1119,19 +1119,19 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-420 | Via Perimetral 1 | Triagem inicial | — | — |
-| 75654-422 | Rua RI-5 | Triagem inicial | — | — |
-| 75654-424 | Avenida Angelo Auricchio | Nota territorial | Avenida dos Trabalhadores | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-angelo-auricchio) |
-| 75654-426 | Rua RI-9 | Triagem inicial | — | — |
-| 75654-428 | Rua RI-3 | Triagem inicial | — | — |
-| 75654-430 | Rua RI-4 | Triagem inicial | — | — |
-| 75654-432 | Rua RI-6 | Triagem inicial | — | — |
-| 75654-434 | Rua RI-7 | Triagem inicial | — | — |
-| 75654-436 | Rua RI-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) |
-| 75654-438 | Rua RI-2 | Triagem inicial | — | — |
-| 75654-440 | Rua RI-2A | Triagem inicial | — | — |
-| 75654-442 | Rua RI-1A | Triagem inicial | — | — |
-| 75654-444 | Rua RI-1 | Triagem inicial | — | — |
+| 75654-420 | Via Perimetral 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-422 | Rua RI-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-424 | Avenida Angelo Auricchio | Nota territorial | Avenida dos Trabalhadores | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-angelo-auricchio) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-426 | Rua RI-9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-428 | Rua RI-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-430 | Rua RI-4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-432 | Rua RI-6 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-434 | Rua RI-7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-436 | Rua RI-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) |
+| 75654-438 | Rua RI-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-440 | Rua RI-2A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-442 | Rua RI-1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
+| 75654-444 | Rua RI-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
 
 ### Sem bairro informado
 
@@ -1393,7 +1393,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-290 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-fernando-barbosa-250) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75654-292 | Via Perimetral 2 | Triagem inicial | — | — |
 | 75654-294 | Alameda A | Triagem inicial | — | — |
-| 75654-296 | Via Perimetral 1 | Triagem inicial | — | — |
+| 75654-296 | Via Perimetral 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) |
 | 75654-298 | Rua 1 | Triagem inicial | — | — |
 | 75654-300 | Rua 2 | Triagem inicial | — | — |
 | 75654-302 | Rua 5 | Triagem inicial | — | — |

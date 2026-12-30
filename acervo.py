@@ -630,11 +630,13 @@ def preparar_consulta_atual(db):
             db.execute(comando)
 
 
-def pesquisar_sem_vinculo(nome):
+def pesquisar_sem_vinculo(nome, bairro=None):
     """Apresenta apenas ocorrências revisadas, sem criar um trecho ou atribuir CEP."""
     termo = expandir(nome)
     for item in CATALOGO_HISTORICO['ocorrencias_conferidas']:
         if not item.get('nota_pesquisa') or item.get('vinculo_postal') or item.get('trecho_ato'):
+            continue
+        if bairro and chave(item.get('localidade')) not in variantes_bairro(bairro):
             continue
         completo = expandir(item['nome'])
         curto = re.sub(r'^rua (?:d[ao] )?', '', completo)
@@ -650,7 +652,7 @@ def pesquisar_sem_vinculo(nome):
             referencias.append({'titulo': ref.get('titulo', fonte['titulo']), 'pagina': ref['pagina'],
                                 'fonte_id': fonte['id'], 'url': fonte['url']})
         resumo = {'nome': item['nome'], 'ano': item.get('ano'), 'nota': item['nota_pesquisa'],
-                  'fontes': referencias}
+                  'fontes': referencias, 'tipo_fonte': FONTES_HISTORICAS[item['fonte_id']].get('tipo')}
         for campo in ('nome_correspondente', 'pendencia', 'consulta_relacionada'):
             if item.get(campo):
                 resumo[campo] = item[campo]
@@ -662,13 +664,13 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
         raise ValueError('Filtro de pendência de CEP inválido.')
     preparar_consulta_atual(db)
     entrada = interpretar(termo, bairro)
+    nome, bairro = entrada.nome, entrada.bairro
     if entrada.conflito or (entrada.nome in NOMES_DE_BAIRRO and entrada.bairro
                            and not set(variantes_bairro(entrada.nome)).intersection(variantes_bairro(entrada.bairro))):
         registros = []
     else:
         if not entrada.nome and not entrada.cep and (termo.strip() or not pendencia_cep):
             raise ValueError('Informe um nome, um CEP ou selecione uma pendência.')
-        nome, bairro = entrada.nome, entrada.bairro
         if nome in NOMES_DE_BAIRRO:
             nome, bairro = '', nome
         registros = localizar(db, nome, bairro, entrada.cep, pendencia_cep=pendencia_cep)
@@ -774,9 +776,9 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
         resultados.append(resultado)
     resposta = {'versao': 1, 'criterio': criterio, 'cep_geral_informado': entrada.cep_geral,
                 'conflito_entrada': entrada.conflito, 'resultados': resultados}
-    if not total and entrada.nome and not (entrada.conflito or entrada.cep or entrada.cep_geral
-                                           or entrada.bairro or bairro or pendencia_cep or deslocamento):
-        referencias = list(pesquisar_sem_vinculo(entrada.nome))
+    if not total and nome and not (entrada.conflito or entrada.cep or entrada.cep_geral
+                                  or pendencia_cep or deslocamento):
+        referencias = list(pesquisar_sem_vinculo(nome, bairro))
         if referencias:
             resposta['referencias_historicas'] = referencias
     if limite is not None:

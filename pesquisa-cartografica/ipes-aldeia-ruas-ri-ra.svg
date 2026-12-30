@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1450" viewBox="0 0 1360 1450" role="img" aria-labelledby="t d">
+<title id="t">Residencial dos Ipês · Morrinhos, GO</title>
+<desc id="d">Esquema da planta de drenagem de 2017. A RI-1A fica entre 10-C e 10-B e a RI-2A entre 10-B e 10-A. Na divisa com Aldeia, a RI-8 e a RI-2 se encontram entre as quadras 10-A e 12.</desc>
+<style>text{font:21px Arial,sans-serif;fill:#163944}.ttl{font-size:36px;font-weight:bold}.sub{font-size:25px;font-weight:bold}.tag,.minor,.focus{font-size:20px;font-weight:bold;text-anchor:middle;paint-order:stroke;stroke:#eef4f1;stroke-width:6px;stroke-linejoin:round}.focus{fill:#05584f}.minor{font-size:17px}.quad{font-size:24px;font-weight:bold;text-anchor:middle;fill:#49676e}.sm{font-size:18px}.sb{font-size:26px;font-weight:bold;fill:#00655b}.jh{font-size:26px;font-weight:bold;fill:#295d9e}</style>
+<rect width="1360" height="1450" fill="#fafaf7"/>
+<text class="ttl" x="40" y="57">Residencial dos Ipês · Morrinhos, GO</text>
+<text x="40" y="98">Esquema sem escala, com a Avenida dos Trabalhadores no alto, como no projeto municipal de 2017.</text>
+<rect x="40" y="134" width="1280" height="855" rx="16" fill="#eef4f1"/>
+<text x="77" y="185" class="sub">01   Quadras e cruzamentos dos Ipês</text>
+<text x="77" y="222" class="sm">Os números dentro dos blocos identificam quadras municipais. As linhas não delimitam a entrega postal.</text>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 289 H1220 M127 289 V876 H1000 V289 M578 289 V876 M127 389 H1000 M127 489 H1000 M127 589 H1000 M127 689 H1000 M578 782 H1000" stroke="#7c9a9d" stroke-width="6"/>
+<path d="M127 876 H1000" stroke="#2d6395" stroke-width="9"/>
+<path d="M274 689 V876 M422 689 V876" stroke="#007264" stroke-width="9"/>
+<path d="M1178 289 V919" stroke="#7c9a9d" stroke-width="5"/>
+<path d="M578 876 V944" stroke="#7c9a9d" stroke-width="5" stroke-dasharray="7 7"/>
+<path d="M1000 567 H1210" stroke="#9bb1b3" stroke-width="4"/>
+</g><text x="578" y="282" class="tag" transform="rotate(0 578 282)">Avenida dos Trabalhadores · Avenida Angelo Auricchio</text>
+<text x="127" y="491" class="tag" transform="rotate(-90 127 491)">RI-1</text>
+<text x="578" y="491" class="tag" transform="rotate(-90 578 491)">RI-2</text>
+<text x="1000" y="491" class="tag" transform="rotate(-90 1000 491)">RI-9</text>
+<text x="1178" y="491" class="tag" transform="rotate(-90 1178 491)">Via Perimetral 1</text>
+<text x="274" y="782" class="focus" transform="rotate(-90 274 782)">RI-1A</text>
+<text x="422" y="782" class="focus" transform="rotate(-90 422 782)">RI-2A</text>
+<text x="352" y="395" class="tag" transform="rotate(0 352 395)">RI-3</text>
+<text x="785" y="395" class="tag" transform="rotate(0 785 395)">RI-3</text>
+<text x="352" y="495" class="tag" transform="rotate(0 352 495)">RI-4</text>
+<text x="785" y="495" class="tag" transform="rotate(0 785 495)">RI-4</text>
+<text x="352" y="595" class="tag" transform="rotate(0 352 595)">RI-5</text>
+<text x="785" y="595" class="tag" transform="rotate(0 785 595)">RI-5</text>
+<text x="352" y="695" class="tag" transform="rotate(0 352 695)">RI-6</text>
+<text x="785" y="695" class="tag" transform="rotate(0 785 695)">RI-6</text>
+<text x="785" y="788" class="tag" transform="rotate(0 785 788)">RI-7</text>
+<text x="352" y="348" class="quad" transform="rotate(0 352 348)">01</text>
+<text x="785" y="348" class="quad" transform="rotate(0 785 348)">02</text>
+<text x="352" y="448" class="quad" transform="rotate(0 352 448)">05</text>
+<text x="785" y="448" class="quad" transform="rotate(0 785 448)">04</text>
+<text x="352" y="548" class="quad" transform="rotate(0 352 548)">06</text>
+<text x="785" y="548" class="quad" transform="rotate(0 785 548)">07</text>
+<text x="352" y="648" class="quad" transform="rotate(0 352 648)">09</text>
+<text x="785" y="648" class="quad" transform="rotate(0 785 648)">08</text>
+<text x="201" y="790" class="quad" transform="rotate(0 201 790)">10-C</text>
+<text x="346" y="790" class="quad" transform="rotate(0 346 790)">10-B</text>
+<text x="496" y="790" class="quad" transform="rotate(0 496 790)">10-A</text>
+<text x="785" y="744" class="quad" transform="rotate(0 785 744)">11</text>
+<text x="785" y="837" class="quad" transform="rotate(0 785 837)">12</text>
+<text x="348" y="883" class="tag" transform="rotate(0 348 883)">RI-8</text>
+<text x="785" y="883" class="tag" transform="rotate(0 785 883)">RI-8</text>
+<text x="1089" y="741" class="minor" transform="rotate(0 1089 741)">Faixa junto</text>
+<text x="1089" y="767" class="minor" transform="rotate(0 1089 767)">à Perimetral</text>
+<text x="1250" y="602" class="tag" transform="rotate(-90 1250 602)">Setor Sul dos Pomares</text>
+<text x="348" y="928" class="minor" transform="rotate(0 348 928)">Aldeia · Quadra 15</text>
+<text x="785" y="928" class="minor" transform="rotate(0 785 928)">Aldeia · Quadra 14</text>
+<text x="578" y="965" class="minor" transform="rotate(0 578 965)">RI-2 na planta geral</text>
+<circle cx="578" cy="689" r="16" fill="#9c4816"/><text x="578" y="695" style="font-size:17px;font-weight:bold;fill:white;text-anchor:middle">A</text><circle cx="578" cy="876" r="16" fill="#9c4816"/><text x="578" y="882" style="font-size:17px;font-weight:bold;fill:white;text-anchor:middle">B</text><rect x="40" y="1016" width="1280" height="387" rx="16" fill="#eef4f1"/><text x="77" y="1067" class="sub" transform="rotate(0 77 1067)">02   O que falta identificar na quadra 10-A</text>
+<text x="77" y="1124" class="sb" transform="rotate(0 77 1124)">A   RI-2 com RI-6</text>
+<text x="77" y="1172" class="jh" transform="rotate(0 77 1172)">B   RI-2 com RI-8</text>
+<text x="77" y="1222" class="sm" transform="rotate(0 77 1222)">A lei de 2011 cita a RI-16 na esquina com a RI-2.</text>
+<text x="77" y="1253" class="sm" transform="rotate(0 77 1253)">Sem a posição do lote 09, as duas esquinas</text>
+<text x="77" y="1284" class="sm" transform="rotate(0 77 1284)">continuam em análise.</text>
+<text x="677" y="1124" class="sub" transform="rotate(0 677 1124)">Dois CEPs na RI-8</text>
+<text x="677" y="1163" class="sm" transform="rotate(0 677 1163)">75654-436    Residencial dos Ipês</text>
+<text x="677" y="1193" class="sm" transform="rotate(0 677 1193)">75654-500    Residencial Aldeia</text>
+<text x="677" y="1223" class="sm" transform="rotate(0 677 1223)"></text>
+<text x="677" y="1253" class="sm" transform="rotate(0 677 1253)">A RA-8 cruza a Avenida Dr. Eduval Pereira Maia</text>
+<text x="677" y="1283" class="sm" transform="rotate(0 677 1283)">dentro de Aldeia, fora deste recorte.</text>
+<text x="77" y="1360" class="sm" transform="rotate(0 77 1360)">Fontes municipais · Lei nº 2.796/2011, art. 1º, I · Projeto de drenagem de 2017, prancha 2/4 · Planta geral de 2025.</text>
+</svg>

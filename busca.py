@@ -133,6 +133,9 @@ GRAFIAS_MARCELANIA = {
 }
 
 NOMES_DE_BAIRRO = {
+    # O edital nº 08/2018 usa as duas formas nas páginas 1 e 19.
+    **dict.fromkeys(('residencial jardim dos ipes', 'jardim dos ipes', 'residencial dos ipes'),
+                    'residencial dos ipes'),
     # A planta e as listas distinguem a II Etapa do setor sem indicação de etapa.
     **dict.fromkeys((prefixo + 'cristo redentor ' + etapa
                      for prefixo in ('', 'setor ')
@@ -222,8 +225,8 @@ def interpretar(termo, bairro):
     nome = chave(nome_informado)
     # O edital nº 13/2018 usa BV I na abertura e BV 01 no memorial da mesma obra.
     nome = re.sub(r'^((?:r(?:ua)? )?bv )i(?= |$)', r'\g<1>1', nome)
-    # A letra distingue CP-7A de CP-7, inclusive nas grafias CP07A e CP-7-A.
-    nome = re.sub(r'\bcp\s*0*(\d+)\s*a\b', r'cp \1a', nome)
+    # A letra distingue CP-7A, RI-1A e RI-2A das vias sem sufixo.
+    nome = re.sub(r'\b(cp|ri)\s*0*(\d+)\s*a\b', r'\1 \2a', nome)
     digitos = next(iter(ceps), None)
     cep = f'{digitos[:5]}-{digitos[5:]}' if digitos else None
     cep_geral = bool(cep == '75650-000' and nome)

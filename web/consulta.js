@@ -428,7 +428,8 @@ async function buscar(novaPagina = 1, moverFoco = false, selecionarId = null) {
       } else if (filtro.pendencia_cep) {
         mostrarMensagem('Nenhuma pendência com esses filtros', 'Altere o bairro ou remova o nome para ampliar a lista.');
       } else if (dados.referencias_historicas?.length) {
-        contador.textContent = 'Nome em fonte histórica';
+        contador.textContent = dados.referencias_historicas.every(item => item.tipo_fonte === 'planta municipal')
+          ? 'Nome na planta municipal' : 'Nome em fonte histórica';
         mensagem.replaceChildren();
         for (const item of dados.referencias_historicas) {
           const titulo = [item.nome, item.ano || item.nome_correspondente].filter(Boolean).join(' · ');

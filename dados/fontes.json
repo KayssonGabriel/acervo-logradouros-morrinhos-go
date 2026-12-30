@@ -1,6 +1,774 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua RI-1",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-444",
+      "nota_trecho": "A RI-1 liga a Avenida dos Trabalhadores, hoje cadastrada como Avenida Angelo Auricchio, à RI-8. Passa pelas quadras 01, 05, 06, 09 e 10-C. A RI-1A fica entre as quadras 10-C e 10-B e tem outro CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L880",
+          "nota": "Rua RI-1, Residencial dos Ipês, CEP 75654-444."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 08/2018, pavimentação no Residencial dos Ipês",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-08-18-Edital.pdf",
+          "pagina": 19,
+          "nota": "O edital distingue a RI-1 da RI-1A e a RI-2 da RI-2A."
+        },
+        {
+          "titulo": "Lei nº 2.937/2013, anexo único",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2569/Lei-n-2937-2013",
+          "pagina": 3,
+          "nota": "Quadras 10-A, 10-B e 10-C nas páginas 3 e 4 do exemplar assinado.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=834",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2522/lei-2937-2013"
+        },
+        {
+          "titulo": "Lei nº 2.187/2005, art. 1º, I, quadra 10 dos Ipês (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.187-Desafetao-para-lotes.pdf",
+          "pagina": 1,
+          "nota": "Áreas públicas da quadra 10 antes da subdivisão indicada no projeto.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1670"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-1A",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-442",
+      "nota_trecho": "No projeto de drenagem da Prefeitura, a RI-1A liga a RI-6 à RI-8, entre as quadras 10-C e 10-B. É paralela à RI-1 e à RI-2A. A planta geral reúne as três subdivisões na quadra 10.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L881",
+          "nota": "Rua RI-1A, Residencial dos Ipês, CEP 75654-442."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 08/2018, pavimentação no Residencial dos Ipês",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-08-18-Edital.pdf",
+          "pagina": 19,
+          "nota": "O edital distingue a RI-1 da RI-1A e a RI-2 da RI-2A."
+        },
+        {
+          "titulo": "Lei nº 2.937/2013, anexo único",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2569/Lei-n-2937-2013",
+          "pagina": 3,
+          "nota": "Quadras 10-A, 10-B e 10-C nas páginas 3 e 4 do exemplar assinado.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=834",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2522/lei-2937-2013"
+        },
+        {
+          "titulo": "Lei nº 2.187/2005, art. 1º, I, quadra 10 dos Ipês (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.187-Desafetao-para-lotes.pdf",
+          "pagina": 1,
+          "nota": "Áreas públicas da quadra 10 antes da subdivisão indicada no projeto.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1670"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-2",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-438",
+      "nota_trecho": "A RI-2 vai da Avenida dos Trabalhadores até a RI-8, junto à quadra 10-A. A planta geral também indica RI-2 entre as quadras 14 e 15 de Aldeia. Falta comprovar a cobertura postal além da RI-8. A RI-16 citada na Lei nº 2.796/2011 continua sem identificação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L882",
+          "nota": "Rua RI-2, Residencial dos Ipês, CEP 75654-438."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 08/2018, pavimentação no Residencial dos Ipês",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-08-18-Edital.pdf",
+          "pagina": 19,
+          "nota": "O edital distingue a RI-1 da RI-1A e a RI-2 da RI-2A."
+        },
+        {
+          "titulo": "Lei nº 2.937/2013, anexo único",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2569/Lei-n-2937-2013",
+          "pagina": 3,
+          "nota": "Quadras 10-A, 10-B e 10-C nas páginas 3 e 4 do exemplar assinado.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=834",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2522/lei-2937-2013"
+        },
+        {
+          "titulo": "Lei nº 2.187/2005, art. 1º, I, quadra 10 dos Ipês (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.187-Desafetao-para-lotes.pdf",
+          "pagina": 1,
+          "nota": "Áreas públicas da quadra 10 antes da subdivisão indicada no projeto.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1670"
+        },
+        {
+          "titulo": "Lei nº 2.796/2011, art. 1º, I",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1391/Lei-n-2796-2011",
+          "pagina": 1,
+          "nota": "A lei identifica a RI-2 e cita RI-16 na quadra 10-A. A segunda via não foi identificada no projeto de 2017.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1061",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1390/lei-2796-2011"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-2A",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-440",
+      "nota_trecho": "A RI-2A liga a RI-6 à RI-8 entre as quadras 10-B e 10-A. A RI-2 passa na outra lateral da quadra 10-A. O projeto de 2017 e o edital de 2018 distinguem as duas ruas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L883",
+          "nota": "Rua RI-2A, Residencial dos Ipês, CEP 75654-440."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 08/2018, pavimentação no Residencial dos Ipês",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-08-18-Edital.pdf",
+          "pagina": 19,
+          "nota": "O edital distingue a RI-1 da RI-1A e a RI-2 da RI-2A."
+        },
+        {
+          "titulo": "Lei nº 2.937/2013, anexo único",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2569/Lei-n-2937-2013",
+          "pagina": 3,
+          "nota": "Quadras 10-A, 10-B e 10-C nas páginas 3 e 4 do exemplar assinado.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=834",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2522/lei-2937-2013"
+        },
+        {
+          "titulo": "Lei nº 2.187/2005, art. 1º, I, quadra 10 dos Ipês (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.187-Desafetao-para-lotes.pdf",
+          "pagina": 1,
+          "nota": "Áreas públicas da quadra 10 antes da subdivisão indicada no projeto.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1670"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-3",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-428",
+      "nota_trecho": "O projeto da Prefeitura mostra a RI-3 entre a RI-1 e a RI-9. A RI-2 divide o percurso em dois trechos, entre as quadras 01 e 05 e entre as quadras 02 e 04.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L884",
+          "nota": "Rua RI-3, Residencial dos Ipês, CEP 75654-428."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-4",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-430",
+      "nota_trecho": "Entre a RI-1 e a RI-2, a RI-4 separa as quadras 05 e 06. Segue até a RI-9 entre as quadras 04 e 07. O IBGE registra 28 endereços na RI-4 nos Ipês.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L885",
+          "nota": "Rua RI-4, Residencial dos Ipês, CEP 75654-430."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-5",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-422",
+      "nota_trecho": "A RI-5 passa entre as quadras 06 e 09, cruza a RI-2 e segue entre as quadras 07 e 08 até a RI-9. No projeto de 2017, é o início das obras de drenagem na RI-1 e na RI-2.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L886",
+          "nota": "Rua RI-5, Residencial dos Ipês, CEP 75654-422."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-6",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-432",
+      "nota_trecho": "A RI-6 liga a RI-1 à RI-9 e encontra a RI-1A e a RI-2A antes de cruzar a RI-2. A obra de drenagem na RI-6 abrange o trecho da RI-2 à RI-9. A lei de 2011 menciona RI-16 na esquina da quadra 10-A, sem comprovar equivalência com a RI-6.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L887",
+          "nota": "Rua RI-6, Residencial dos Ipês, CEP 75654-432."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 08/2018, pavimentação no Residencial dos Ipês",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-08-18-Edital.pdf",
+          "pagina": 19,
+          "nota": "O edital distingue a RI-1 da RI-1A e a RI-2 da RI-2A."
+        },
+        {
+          "titulo": "Lei nº 2.796/2011, art. 1º, I",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1391/Lei-n-2796-2011",
+          "pagina": 1,
+          "nota": "A lei identifica a RI-2 e cita RI-16 na quadra 10-A. A segunda via não foi identificada no projeto de 2017.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1061",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1390/lei-2796-2011"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-7",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-434",
+      "nota_trecho": "A RI-7 liga a RI-2 à RI-9 entre as quadras municipais 11 e 12. É o mesmo trecho do quadro de obras de 2017. O Censo de 2022 registra 13 endereços nas duas faces da rua.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L888",
+          "nota": "Rua RI-7, Residencial dos Ipês, CEP 75654-434."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 08/2018, pavimentação no Residencial dos Ipês",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-08-18-Edital.pdf",
+          "pagina": 19,
+          "nota": "O edital distingue a RI-1 da RI-1A e a RI-2 da RI-2A."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-9",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-426",
+      "nota_trecho": "A RI-9 liga a Avenida dos Trabalhadores à RI-8, passando pelas quadras 02, 04, 07, 08, 11 e 12. É o limite das obras de drenagem da RI-6 e da RI-7 no projeto municipal.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L891",
+          "nota": "Rua RI-9, Residencial dos Ipês, CEP 75654-426."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 9,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Via Perimetral 1",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-420",
+      "nota_trecho": "A planta mostra a Via Perimetral 1 na divisa com o Setor Sul dos Pomares. No setor 0122 do IBGE, a face 026/002 reúne quatro registros dos Ipês. O CEP 75654-296 do bairro vizinho permanece separado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L1014",
+          "nota": "Via Perimetral 1, Residencial dos Ipês, CEP 75654-420."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 9,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, obras no Setor Sul dos Pomares",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "O item V indica os trechos das ruas 1, 2 e 6 junto à Via Perimetral 1.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Via Perimetral 1",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-296",
+      "nota_trecho": "A Lei nº 3.906/2023 identifica a Via Perimetral 1 nos trechos das ruas 1, 2 e 6 do Setor Sul dos Pomares. O IBGE registra cinco endereços da Perimetral 1 nesse bairro e quatro nos Ipês. A divisão postal por numeração continua em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L1015",
+          "nota": "Via Perimetral 1, Setor Sul dos Pomares, CEP 75654-296."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 15,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, obras no Setor Sul dos Pomares",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "O item V indica os trechos das ruas 1, 2 e 6 junto à Via Perimetral 1.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Avenida Angelo Auricchio",
       "bairro": "Jardim Helena",
       "cep": "75654-690",
@@ -119,13 +887,13 @@
       "via": "Avenida Angelo Auricchio",
       "bairro": "Residencial dos Ipês",
       "cep": "75654-424",
-      "nota_trecho": "A Avenida dos Trabalhadores da lista de janeiro de 2025 aparece como Avenida Angelo Auricchio em dezembro. A planta identifica o eixo junto às quadras 01 e 02 dos Ipês. O IBGE mostra o encontro com a RI-1. O CEP deste bairro permanece separado dos do Jardim Helena e do Solar do Bosque.",
+      "nota_trecho": "A Avenida dos Trabalhadores da planta e do projeto de drenagem passa pelas quadras 01 e 02, entre a RI-1 e a RI-9, e cruza a RI-2. A lista de janeiro de 2025 trazia esse nome. A edição de dezembro mantém o CEP e usa Avenida Angelo Auricchio.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 11,
-          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
@@ -136,15 +904,13 @@
           "titulo": "Lista municipal por bairro, janeiro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
           "pagina": 8,
-          "nota": "Avenida dos Trabalhadores no mesmo bairro e CEP."
+          "nota": "Avenida dos Trabalhadores no mesmo CEP."
         },
         {
-          "titulo": "Lei nº 1.834/2001, art. 1º",
-          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/fc1a2e7cdb52187d91b639e527f904b8.pdf",
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
           "pagina": 1,
-          "nota": "Percurso entre a rotatória da Coronel Fernando Barbosa e o Distrito Agroindustrial. O ato não separa os CEPs por bairro.",
-          "pdf_prefeitura_assinado": true,
-          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1971"
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
@@ -167,6 +933,14 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        },
+        {
+          "titulo": "Lei nº 1.834/2001, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/fc1a2e7cdb52187d91b639e527f904b8.pdf",
+          "pagina": 1,
+          "nota": "Percurso entre a rotatória da Coronel Fernando Barbosa e o Distrito Agroindustrial. O ato não separa os CEPs por bairro.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1971"
         }
       ]
     },
@@ -1230,13 +2004,13 @@
       "via": "Rua RI-8",
       "bairro": "Residencial Aldeia",
       "cep": "75654-500",
-      "nota_trecho": "A planta mostra a RI-8 junto à quadra 14 do Residencial Aldeia, na divisa com os Ipês. Na mesma planta, a RA-8 cruza a Avenida Dr. Eduval Pereira Maia dentro de Aldeia. A RA-8 e a RI-8 devem permanecer distintas.",
+      "nota_trecho": "A RI-8 fica na divisa com os Ipês, junto às quadras 14 e 15 de Aldeia. A RI-2 chega entre essas quadras. A RA-8 cruza a Avenida Dr. Eduval Pereira Maia dentro de Aldeia e tem outro traçado. Falta delimitar a entrega do CEP 75654-500 por lado ou número.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 10,
-          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
@@ -1247,7 +2021,13 @@
           "titulo": "Lista municipal por bairro, janeiro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
           "pagina": 8,
-          "nota": "O registro também consta na edição de janeiro."
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
@@ -1277,13 +2057,13 @@
       "via": "Rua RI-8",
       "bairro": "Residencial dos Ipês",
       "cep": "75654-436",
-      "nota_trecho": "A planta situa a Rua RI-8 na divisa com o Residencial Aldeia. As faces 011/003 e 022/003 do setor 0122 têm registros do Residencial dos Ipês. Falta confirmar a divisão postal entre os CEPs 75654-436 e 75654-500.",
+      "nota_trecho": "No projeto dos Ipês, a RI-8 vai da RI-1 à RI-9 e encontra a RI-1A, a RI-2A e a RI-2. O Censo de 2022 registra 25 endereços da RI-8 nos Ipês. Falta a divisão postal por lado ou numeração na divisa com Aldeia.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 11,
-          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
@@ -1294,7 +2074,22 @@
           "titulo": "Lista municipal por bairro, janeiro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
           "pagina": 9,
-          "nota": "O registro também consta na edição de janeiro."
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-MEIO-FIO-V4-A1-1.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras dos Ipês. O quadro de ruas delimita apenas as obras."
+        },
+        {
+          "titulo": "Lei nº 2.796/2011, art. 1º, I",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1391/Lei-n-2796-2011",
+          "pagina": 1,
+          "nota": "A lei identifica a RI-2 e cita RI-16 na quadra 10-A. A segunda via não foi identificada no projeto de 2017.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1061",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1390/lei-2796-2011"
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
