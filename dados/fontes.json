@@ -1,6 +1,404 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 29",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-130",
+      "nota_trecho": "A Lei nº 1.775/2000 identifica a frente da quadra 56 na Rua 29. A planta mostra as quadras 46, 51, 56 e 60 no lado do Jardim Santa Fé, até a Rua 27. A rua também atende outros bairros. Falta delimitar o CEP por numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais têm numeração diferente das quadras censitárias."
+        },
+        {
+          "titulo": "Lei nº 1.775/2000",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1014/Lei-n-1775-2000",
+          "pagina": 1,
+          "nota": "Arts. 1º e 2º. Frente na Rua 29, quadra 56, e ampliação da Rua 25.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2088",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1013/lei-1775-2000"
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 3,
+          "nota": "Art. 2º, V. As ruas 25 e 26 chegam à Rua 29.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0079 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000079/A3_521380605000079_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras 009 a 011, entre as ruas 27, 26 e 25 e o encontro indicado como Rua 11."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 005/003 em frente ao Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Limites das faces observadas, sem faixas de CEP."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidade da face censitária. O CEP informado é o geral antigo."
+        }
+      ]
+    },
+    {
+      "via": "Rua 29",
+      "bairro": "Setor Cordeiro",
+      "cep": "75652-325",
+      "nota_trecho": "Os Correios registram uma Rua 29 no Setor Cordeiro. A lista municipal de dezembro de 2025 traz a Rua 29 em outros três bairros. Falta localizar a via no Cordeiro. A variante JJ-1 foi encontrada apenas no Setor José Jesuíno.",
+      "fontes": [
+        {
+          "titulo": "Correios, consulta arquivada por bairro",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L324",
+          "nota": "Registro no Setor Cordeiro, sem limites de entrega."
+        },
+        {
+          "titulo": "Lista alfabética da Prefeitura, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf",
+          "pagina": 7,
+          "nota": "A edição registra os outros três bairros da Rua 29."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Não foi localizada Rua 29 no Cordeiro nessa base."
+        }
+      ]
+    },
+    {
+      "via": "Rua 29",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-196",
+      "nota_trecho": "Entre a CR-3 e a Alameda Jonas, a Rua 29 passa pela CR-4. O IBGE registra Cristo Redentor nas faces 008/001 e 006/001 do setor 0112 e Jardim Santa Fé na face oposta. A Lei nº 3.598/2021 trata da CR-3 até a Rua 29. Falta delimitar a entrega por lado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais têm numeração diferente das quadras censitárias."
+        },
+        {
+          "titulo": "Lei nº 3.598/2021",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/466b5cefaee48efd90e8726797d6705d.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A Rua 29 é o limite do trecho da CR-3 que parte da Avenida F.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=68"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces voltadas à Rua 29 dos dois lados da CR-4."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Limites das faces observadas, sem faixas de CEP."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidade da face censitária. O CEP informado é o geral antigo."
+        }
+      ]
+    },
+    {
+      "via": "Rua 29",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-070",
+      "nota_trecho": "O IBGE registra “29 OU JJ 1” na face 001 da quadra censitária 033 do setor 0098, junto à JJ-2. A busca por JJ-1 recupera somente esta ficha. A lista municipal e os Correios usam Rua 29. A dupla grafia não comprova renomeação nem define todo o trecho postal.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais têm numeração diferente das quadras censitárias."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadra censitária 033, junto às ruas JJ-2 e JJ-3."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Face 0098/033/001 com o nome 29 OU JJ 1."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Dez registros com o nome 29 OU JJ 1 em José Jesuíno."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Rua JJ 1",
+        "JJ 1",
+        "Rua 29 ou JJ 1",
+        "29 ou JJ 1"
+      ]
+    },
+    {
+      "via": "Rua Doutor Antonio Carneiro",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-188",
+      "nota_trecho": "A Rua Dr. Antônio Carneiro vai da Avenida F à CR-2 nas faces do IBGE. Na quadra 21, a escola fica na esquina com Joviano Antônio Fernandes e a lei do posto de saúde cita a esquina com a CR-1. A planta mostra as duas esquinas na mesma quadra. A praça homônima do Setor Oeste é outro logradouro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais têm numeração diferente das quadras censitárias."
+        },
+        {
+          "titulo": "Lei nº 2.947/2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2605/Lei-n-2947-2013",
+          "pagina": 1,
+          "nota": "Art. 1º. Escola na esquina de Joviano Antônio Fernandes com Antônio Carneiro, primeira etapa.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=844",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2546/lei-2947-2013"
+        },
+        {
+          "titulo": "Lei nº 2.981/2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2745/Lei-n-2981-2013",
+          "pagina": 1,
+          "nota": "Art. 1º. Mantém a esquina e altera a denominação da escola.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=878",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2619/lei-2981-2013"
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 01/2014",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/01-14-TP-Obras-de-construcao-UBS.pdf",
+          "pagina": 1,
+          "nota": "O edital da unidade de saúde cita a esquina com Joviano Antônio Fernandes."
+        },
+        {
+          "titulo": "Lei nº 3.125/2015",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a9f20bfef8792d30094b5f9e2be65eb2.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. O prédio do PSF fica na esquina da CR-1 com Dr. Antônio Carneiro.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=681"
+        },
+        {
+          "titulo": "Prefeitura, planta da unidade de saúde, outubro de 2019",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/UBS-SETOR-CRISTO-1.pdf",
+          "pagina": 1,
+          "nota": "A planta de situação mostra a quadra 21 entre a Rua Joviano Antônio Fernandes e a CR-01."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 5,
+          "nota": "Setor 010, Cristo Redentor. O quadro registra os nomes em uso para fins fiscais.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+          "pagina": 1,
+          "nota": "Da Avenida F até a Rua Manoel Mendonça."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontro com Joviano, CR-1 e CR-2."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Limites das faces observadas, sem faixas de CEP."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Rua Antônio Carneiro"
+      ]
+    },
+    {
+      "via": "Rua Doutor Sílvio de Melo",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-192",
+      "nota_trecho": "A planta de valores de 2013 traz “Rua Dr. Sylvio de Mello”. A lista postal usa “Rua Doutor Sílvio de Melo”. As faces do IBGE vão da Alameda Jonas à CR-3, passando pela Rua Antônio Carneiro e pela Avenida Antônio Alves Rabelo. A Rua 28 aparece do outro lado da CR-3. Falta prova de mudança de nome.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais têm numeração diferente das quadras censitárias."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 5,
+          "nota": "Setor 010, Cristo Redentor. O quadro registra os nomes em uso para fins fiscais.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+          "pagina": 1,
+          "nota": "Da Alameda Jonas à Avenida Antônio Alves Rabelo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entre a avenida e Beraldino Jesuíno de Souza."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 003/003 até a CR-3, perto da Rua 28."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Limites das faces observadas, sem faixas de CEP."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Rua Dr. Sylvio de Mello",
+        "Dr. Sylvio de Mello",
+        "Sylvio de Mello",
+        "Rua Sylvio de Mello"
+      ]
+    },
+    {
+      "via": "Rua Joviano Antonio Fernandes",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-202",
+      "nota_trecho": "O IBGE mostra a Rua Joviano Antônio Fernandes entre a Alameda Jonas e a Rua Beraldino Jesuíno de Souza. A esquina com Antônio Carneiro fica na quadra 21 da primeira etapa. A Lei nº 2.981/2013 alterou o nome da escola e manteve o endereço. O CEP da via não comprova o da entrada da unidade de saúde.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras municipais têm numeração diferente das quadras censitárias."
+        },
+        {
+          "titulo": "Lei nº 2.947/2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2605/Lei-n-2947-2013",
+          "pagina": 1,
+          "nota": "Art. 1º. Escola na esquina de Joviano Antônio Fernandes com Antônio Carneiro, primeira etapa.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=844",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2546/lei-2947-2013"
+        },
+        {
+          "titulo": "Lei nº 2.981/2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2745/Lei-n-2981-2013",
+          "pagina": 1,
+          "nota": "Art. 1º. Mantém a esquina e altera a denominação da escola.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=878",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2619/lei-2981-2013"
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 01/2014",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/01-14-TP-Obras-de-construcao-UBS.pdf",
+          "pagina": 1,
+          "nota": "O edital da unidade de saúde cita a esquina com Joviano Antônio Fernandes."
+        },
+        {
+          "titulo": "Lei nº 3.125/2015",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a9f20bfef8792d30094b5f9e2be65eb2.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. O prédio do PSF fica na esquina da CR-1 com Dr. Antônio Carneiro.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=681"
+        },
+        {
+          "titulo": "Prefeitura, planta da unidade de saúde, outubro de 2019",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/UBS-SETOR-CRISTO-1.pdf",
+          "pagina": 1,
+          "nota": "A planta de situação mostra a quadra 21 entre a Rua Joviano Antônio Fernandes e a CR-01."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 5,
+          "nota": "Setor 010, Cristo Redentor. O quadro registra os nomes em uso para fins fiscais.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 008/001 acompanha a quadra municipal 21."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via encontra Beraldino Jesuíno de Souza."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Limites das faces observadas, sem faixas de CEP."
+        }
+      ]
+    },
+    {
       "via": "Alameda Jonas Inocêncio de Oliveira",
       "bairro": "Jardim Santa Fé",
       "cep": "75652-134",

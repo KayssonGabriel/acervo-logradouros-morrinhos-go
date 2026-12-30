@@ -8,6 +8,19 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Rua 29 e quadra 21 do Cristo Redentor
+
+As fichas municipais consultadas disponibilizam transcrições. Os exemplares assinados pelo Executivo foram localizados na Câmara. A Lei nº 1.775/2000, arts. 1º e 2º, menciona a Rua 29 e a ampliação da Rua 25. As Leis nº 2.947 e 2.981/2013, art. 1º, registram a mesma esquina da escola na Rua Joviano Antônio Fernandes. O anexo da Lei nº 3.011/2013, p. 5, conserva “Rua Dr. Sylvio de Mello”. São referências de localização e grafia.
+
+| Ato e referência | Prefeitura | Câmara e acervo |
+|---|---|---|
+| Lei nº 1.775/2000, frente da quadra 56 para a Rua 29 no Jardim Santa Fé | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2088) · [Texto](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/LEI-N-1.775-DE-20-DE-OUTUBRO-DE-2000.pdf) | [Ficha](https://leis.morrinhos.go.leg.br/leis/1013/lei-1775-2000) · [PDF assinado](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1014/Lei-n-1775-2000#page=1) · [Cópia](fontes/leis/apoio/lei-1775-2000-camara.pdf) |
+| Lei nº 2.947/2013, escola na quadra 21 do Cristo Redentor | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=844) · [Texto](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.947-Nome-de-predio.-Kleyton-de-Sousa-Peres.pdf) | [Ficha](https://leis.morrinhos.go.leg.br/leis/2546/lei-2947-2013) · [PDF assinado](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2605/Lei-n-2947-2013#page=1) · [Cópia](fontes/leis/apoio/lei-2947-2013-camara.pdf) |
+| Lei nº 2.981/2013, nova redação do nome da escola na quadra 21 | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=878) · [Texto](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.981-Altera-nome-de-Escola-Kleyton-de-Sousa-Peres.pdf) | [Ficha](https://leis.morrinhos.go.leg.br/leis/2619/lei-2981-2013) · [PDF assinado](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2745/Lei-n-2981-2013#page=1) · [Cópia](fontes/leis/apoio/lei-2981-2013-camara.pdf) |
+| Lei nº 3.011/2013, Planta de Valores Imobiliários, setor 010 | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907) · [Texto](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.011-Planta-de-Valores-Imobiliarios-do-Municipio.pdf) | [Ficha](https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013) · [PDF assinado](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013#page=5) · [Cópia](fontes/leis/apoio/lei-3011-2013-camara.pdf) |
+
+A [planta municipal da unidade de saúde](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/UBS-SETOR-CRISTO-1.pdf) identifica na mesma quadra a esquina da CR-1 citada na Lei nº 3.125/2015. [Comparação com o edital e as faces do IBGE](HISTORICO-CRISTO-REDENTOR.md#duas-esquinas-da-quadra-21).
+
 ## Quadra 41 da Alameda Jonas no Cristo Redentor
 
 O art. 1º de cada lei de 12/09/2022 identifica a quadra 41 da Alameda Jonas Inocêncio Oliveira, na segunda etapa. São atos de desafetação usados como referência territorial. A grafia sem “de” também é pesquisável. Nenhum dos atos define o CEP ou altera a denominação da alameda.

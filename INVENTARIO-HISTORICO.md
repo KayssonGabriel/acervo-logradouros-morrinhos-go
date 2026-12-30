@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 223 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 230 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 247 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 434 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 427 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -58,7 +58,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Renascer | 3 | 0 | 1 | 2 | 0 |
 | Jardim Romano | 42 | 1 | 5 | 36 | 0 |
 | Jardim Romano II | 3 | 0 | 1 | 2 | 0 |
-| Jardim Santa Fé | 10 | 0 | 4 | 6 | 0 |
+| Jardim Santa Fé | 10 | 0 | 5 | 5 | 0 |
 | Jardim Santa Terezinha I | 7 | 0 | 3 | 4 | 0 |
 | Jardim Santa Terezinha II | 8 | 0 | 2 | 6 | 0 |
 | Jardim Santa Terezinha III | 2 | 0 | 0 | 2 | 0 |
@@ -87,13 +87,13 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Aeroporto II | 11 | 0 | 6 | 5 | 0 |
 | Setor Aeroporto III | 14 | 0 | 8 | 6 | 0 |
 | Setor Arca de Noé | 20 | 0 | 4 | 16 | 0 |
-| Setor Cordeiro | 18 | 0 | 10 | 8 | 0 |
+| Setor Cordeiro | 18 | 0 | 11 | 7 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
-| Setor Cristo Redentor | 15 | 0 | 10 | 5 | 0 |
+| Setor Cristo Redentor | 15 | 0 | 14 | 1 | 0 |
 | Setor Cristo Redentor - II Etapa | 21 | 0 | 21 | 0 | 0 |
 | Setor Felício Chaves | 8 | 0 | 3 | 5 | 0 |
 | Setor Irinéia de Freitas | 8 | 0 | 3 | 5 | 0 |
-| Setor José Jesuíno Filho | 15 | 0 | 3 | 12 | 0 |
+| Setor José Jesuíno Filho | 15 | 0 | 4 | 11 | 0 |
 | Setor Leste Universitário | 5 | 0 | 0 | 5 | 0 |
 | Setor Noroeste | 17 | 2 | 10 | 5 | 0 |
 | Setor Professor Olyntho Cândido | 11 | 0 | 5 | 6 | 0 |
@@ -789,7 +789,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-120 | Rua Professor Felício Chaves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
 | 75652-122 | Rua 8 | Triagem inicial | — | — |
 | 75652-128 | Rua 28 | Triagem inicial | — | — |
-| 75652-130 | Rua 29 | Triagem inicial | — | — |
+| 75652-130 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-132 | Rua CR-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) |
 | 75652-134 | Alameda Jonas Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) |
 
@@ -1205,7 +1205,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75652-320 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
 | 75652-324 | Avenida Firmo Antônio de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) |
-| 75652-325 | Rua 29 | Triagem inicial | — | — |
+| 75652-325 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-326 | Rua José Daniel da Silva | Triagem inicial | — | — |
 | 75652-328 | Rua Davi Troncoso Carrera | Triagem inicial | — | — |
 | 75652-330 | Rua Dimas Vítor Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-dimas-vitor) |
@@ -1237,14 +1237,14 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-180 | Avenida Firmo Antônio de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pista-luiz-nunes-de-melo) |
 | 75652-184 | Rua Beraldino Jesuíno de Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#beraldino-jesuino) |
 | 75652-186 | Avenida Antônio Alves Rabelo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
-| 75652-188 | Rua Doutor Antonio Carneiro | Triagem inicial | — | — |
+| 75652-188 | Rua Doutor Antonio Carneiro | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-190 | Alameda Jonas Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) [3](pesquisa-cartografica/trechos-em-pesquisa.html#pista-luiz-nunes-de-melo) |
-| 75652-192 | Rua Doutor Sílvio de Melo | Triagem inicial | — | — |
+| 75652-192 | Rua Doutor Sílvio de Melo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-194 | Rua Professor José Cândido | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
-| 75652-196 | Rua 29 | Triagem inicial | — | — |
+| 75652-196 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-198 | Rua CR-4 | Nota territorial | — | — |
 | 75652-200 | Morro Manoel Mendonça | Triagem inicial | — | — |
-| 75652-202 | Rua Joviano Antonio Fernandes | Triagem inicial | — | — |
+| 75652-202 | Rua Joviano Antonio Fernandes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-204 | Rua CR-1 | Nota territorial | — | — |
 | 75652-206 | Rua CR-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) |
 | 75652-208 | Rua CR-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) |
@@ -1306,7 +1306,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-070 | Rua 29 | Triagem inicial | — | — |
+| 75652-070 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-071 | Alameda Jonas Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) |
 | 75652-072 | Rua JJ 02 | Triagem inicial | — | — |
 | 75652-074 | Rua 27 | Triagem inicial | — | — |

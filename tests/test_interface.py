@@ -144,6 +144,39 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_rua_29_limita_jj_1_a_jose_jesuino(self):
+        vias = self.ler_json('/api/consulta', q='Rua 29')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in vias],
+                              ['75652-070', '75652-130', '75652-196', '75652-325'])
+        por_cep = {v['cep_publicado']: v for v in vias}
+        self.assertIn('Falta localizar', por_cep['75652-325']['nota_trecho'])
+        for termo in ('JJ1', 'Rua JJ-01', 'Rua 29 ou JJ-1', 'JJ-1, Setor José Jesuíno Filho'):
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(via['trecho_id'], por_cep['75652-070']['trecho_id'])
+                self.assertFalse(via['historico_nomes'])
+        for termo in ('Rua JJ-1, Jardim Santa Fé', 'JJ1 75652-325', 'Rua JJ-1, Setor Cristo Redentor'):
+            self.assertFalse(self.ler_json('/api/consulta', q=termo)['resultados'])
+        outra, = self.ler_json('/api/consulta', q='Rua JJ-10')['resultados']
+        self.assertEqual(outra['cep_publicado'], '75652-092')
+
+    def test_cristo_redentor_grafia_fiscal_e_duas_esquinas_da_quadra_21(self):
+        for termo, cep, trecho in [('Rua Dr. Sylvio de Mello', '75652-192', 'CR-3'),
+                                   ('Sílvio de Melo', '75652-192', 'CR-3'),
+                                   ('Rua Antônio Carneiro', '75652-188', 'quadra 21'),
+                                   ('Rua Joviano Antônio Fernandes', '75652-202', 'quadra 21')]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(via['cep_publicado'], cep)
+                self.assertIn(trecho, via['nota_trecho'])
+                self.assertFalse(via['historico_nomes'])
+                self.assertTrue(any(f.get('pdf_camara_assinado') and f.get('pagina') == 5
+                                    for f in via['fontes_de_trecho']))
+                if cep != '75652-192':
+                    self.assertTrue(any(f.get('pdf_prefeitura_assinado') and
+                                        f.get('ficha_prefeitura', '').endswith('=681')
+                                        for f in via['fontes_de_trecho']))
+
     def test_cristo_redentor_lotes_doados_e_variantes_documentadas(self):
         for termo, fim in [('Rua 01, Cristo Redentor II', 164), ('Rua 2, Cristo Redentor II', 166),
                            ('Rua Divino Bidon', 168), ('R. Francisco V. Alves', 170),
