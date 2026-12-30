@@ -1,6 +1,171 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 204",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-112",
+      "nota_trecho": "A Rua 204 liga as ruas 210 e 212. Cruza a 215, a 214 e a 213. Entre a 215 e a 213, corre paralela à Rua 205. As ruas 204A e 204B ficam do outro lado da Avenida 101B.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0026 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf",
+          "pagina": 1,
+          "nota": "A 204 passa pelas quadras censitárias 021, 022, 044, 045, 055 e 056, da Rua 210 à 213."
+        },
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 046/001 e 054/003 prolongam a 204 da Rua 213 à 212."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A quadra 62 fica entre as ruas 204 e 205. A 205 passa ao lado da quadra 74 e a 204 segue pela 46."
+        },
+        {
+          "titulo": "Lei nº 2.822/2011",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f29bd6e79889ca4eeab8a898bcfcbd2c.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º identifica a transversal 210 como Reverendo Archibald Tipple.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1087",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 1.332/1995",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7e4d329b014ee35c9083b8765bf21bfb.pdf",
+          "pagina": 1,
+          "nota": "A Rua 213, transversal às ruas 204 e 205, recebeu o nome de Rua João Barbosa de Souza pelo art. 1º.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2452",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua 204B",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-106",
+      "nota_trecho": "A Rua 204B aparece entre a Rua 216 e a Rua 17 no IBGE. Da Rua 17 à Rua 18, a planta municipal e o mapa de 2010 indicam 204B. O mapa de 2022 mostra 204B e 204A nesse trecho. Falta confirmar se ali vale o CEP 75654-106 ou o da Rua 204A, 75654-098.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "Na folha 521380605000026.pdf, a Rua 204 B vai da Rua 216 à Rua 18, passando pela 17."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A Rua 204 B aparece entre as quadras 65 e 51, da Rua 17 à 18. A 204A passa junto à quadra 66."
+        },
+        {
+          "titulo": "IBGE, setor 0026 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf",
+          "pagina": 1,
+          "nota": "A folha imprime 204 B e 204 A entre a 17 e a 18. A base de faces classifica 008/003 e 017/001 como 204 A e, entre a 17 e a 216, 007/003 e 020/001 como 204 B."
+        },
+        {
+          "titulo": "IBGE, faces de logradouros de 2022 (ZIP de Goiás)",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Malha de Morrinhos, código 5213806, setor 0026. Os nomes das faces têm finalidade estatística."
+        }
+      ]
+    },
+    {
+      "via": "Rua 204A",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-098",
+      "nota_trecho": "A Rua 204A encontra a Rua 18A na quadra municipal 66 e a antiga Rua 22 na quadra 68. Entre a Rua 18 e a Rua 17, o IBGE mostra 204A e 204B. A planta municipal indica 204B. A divisão dos CEPs nesse trecho ainda precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.076/1992",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.076-de-19-de-maro-de-1992.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º documenta a esquina da Rua 204-A com a 18-A. A Lei nº 1.980/2003 revogou a concessão anterior.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2507",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 1.980/2003",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1041/Lei-n-1980-2003",
+          "pagina": 1,
+          "nota": "O art. 1º repete a localização na quadra 66. O art. 4º revoga a Lei nº 1.076/1992.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1777",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1040/lei-1980-2003"
+        },
+        {
+          "titulo": "Lei nº 2.551/2009",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/947/Lei-n-2551-2009",
+          "pagina": 1,
+          "nota": "O art. 1º localiza a quadra 68 na esquina da antiga Rua 22 com a 204-A.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1415",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/947/lei-2551-2009"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A Rua 204 B aparece entre as quadras 65 e 51, da Rua 17 à 18. A 204A passa junto à quadra 66."
+        },
+        {
+          "titulo": "IBGE, setor 0026 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf",
+          "pagina": 1,
+          "nota": "A folha imprime 204 B e 204 A entre a 17 e a 18. A base de faces classifica 008/003 e 017/001 como 204 A e, entre a 17 e a 216, 007/003 e 020/001 como 204 B."
+        },
+        {
+          "titulo": "IBGE, setor 0026 em 2010 (ZIP de Morrinhos)",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+          "nota": "Na folha 521380605000026.pdf, a Rua 204 B vai da Rua 216 à Rua 18, passando pela 17."
+        },
+        {
+          "titulo": "IBGE, faces de logradouros de 2022 (ZIP de Goiás)",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Malha de Morrinhos, código 5213806, setor 0026. Os nomes das faces têm finalidade estatística."
+        }
+      ]
+    },
+    {
+      "via": "Rua 205",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-114",
+      "nota_trecho": "A Rua 205 liga a antiga Rua 215 à antiga Rua 213 e cruza a 214. A Rua 204 segue paralela e se estende por mais uma quadra em cada ponta. A Rua 205A citada nas obras de 1995 fica do outro lado da Avenida 101B.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0026 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 205 acompanha as faces 055/001, 056/001, 057/003 e 058/004 entre as ruas 213 e 215."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A quadra 62 fica entre as ruas 204 e 205. A 205 passa ao lado da quadra 74 e a 204 segue pela 46."
+        },
+        {
+          "titulo": "Lei nº 1.332/1995",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7e4d329b014ee35c9083b8765bf21bfb.pdf",
+          "pagina": 1,
+          "nota": "A Rua 213, transversal às ruas 204 e 205, recebeu o nome de Rua João Barbosa de Souza pelo art. 1º.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2452",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 1.341/1995",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1",
+          "pagina": 2,
+          "nota": "O art. 2º, III, usa a Rua 205-A como limite das obras nas ruas 22 e 18-A. O sufixo identifica outra via.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1851/lei-1341-1995"
+        }
+      ]
+    },
+    {
       "via": "Rua 202A",
       "bairro": "Setor Aeroporto",
       "cep": "75654-080",
@@ -69,7 +234,7 @@
           "nota": "O art. 1º de 1994 menciona a Rua 203 na esquina da Rua 17, quadra 134. A Lei nº 1.324/1995 substituiu essa descrição.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2711",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1830/lei-1292-1994"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1830/lei-1292-1994"
         },
         {
           "titulo": "Lei nº 1.324/1995",
@@ -78,7 +243,7 @@
           "nota": "A nova redação do art. 1º da Lei nº 1.292/1994 situa o imóvel na Rua 17 com a Rua 203-A. O ato altera a descrição do terreno e não renomeia a rua.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2444",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1589/lei-1324-1995"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1589/lei-1324-1995"
         }
       ]
     },
@@ -95,7 +260,7 @@
           "nota": "A nova redação do art. 1º da Lei nº 1.292/1994 situa o imóvel na Rua 17 com a Rua 203-A. O ato altera a descrição do terreno e não renomeia a rua.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2444",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1589/lei-1324-1995"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1589/lei-1324-1995"
         },
         {
           "titulo": "Lei nº 1.292/1994",
@@ -104,7 +269,7 @@
           "nota": "O art. 1º de 1994 menciona a Rua 203 na esquina da Rua 17, quadra 134. A Lei nº 1.324/1995 substituiu essa descrição.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2711",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1830/lei-1292-1994"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1830/lei-1292-1994"
         },
         {
           "titulo": "Lei nº 1.341/1995",
@@ -113,7 +278,7 @@
           "nota": "O art. 2º, III, usa a Rua 203-A como limite de obras nas ruas 22, 19 e 18-A.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1851/lei-1341-1995"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1851/lei-1341-1995"
         },
         {
           "titulo": "Lei nº 1.418/1996",
@@ -192,7 +357,7 @@
           "nota": "O art. 1º, I, alínea c, situa a esquina com a Rua 20 no Setor Aeroporto.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=889",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/2628/lei-2993-2013"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2628/lei-2993-2013"
         },
         {
           "titulo": "Lei nº 3.906/2023",
@@ -293,7 +458,7 @@
           "nota": "O art. 1º situa o Centro Espírita Adolfo Bezerra de Menezes na quadra 24 da Rua 22.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2697",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1860/lei-1277-1994"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1860/lei-1277-1994"
         },
         {
           "titulo": "Lei nº 1.857/2001",
@@ -302,7 +467,7 @@
           "nota": "O art. 1º identifica a sede do Clube do Cidadão na Rua 22 do Setor Aeroporto em 2001.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1994",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/714/lei-1857-2001"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/714/lei-1857-2001"
         },
         {
           "titulo": "Lei nº 2.551/2009",
@@ -311,7 +476,7 @@
           "nota": "O art. 1º situa a quadra 68 na esquina com a Rua 204-A.",
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1415",
           "pdf_camara_assinado": true,
-          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/947/lei-2551-2009"
+          "camara": "https://leis.morrinhos.go.leg.br/leis/947/lei-2551-2009"
         },
         {
           "titulo": "IBGE, setor 0026 em 2022",

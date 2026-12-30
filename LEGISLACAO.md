@@ -8,6 +8,14 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Setor Aeroporto · quadra 66 e Rua 204-A
+
+A [Lei nº 1.076, de 19/03/1992](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.076-de-19-de-maro-de-1992.pdf) ([ficha municipal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2507)), art. 1º, identifica a quadra 66 na esquina da 204-A com a 18-A. O PDF assinado da Prefeitura estabelece vigência na publicação. A cópia da Prefeitura não traz a data de afixação.
+
+A [Lei nº 1.980, de 20/03/2003, exemplar assinado da Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1041/Lei-n-1980-2003) ([ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/1040/lei-1980-2003)), art. 1º, mantém a descrição da esquina. O art. 4º revoga expressamente a Lei nº 1.076/1992. A certidão e o art. 3º situam a publicação e o início da vigência em 26/03/2003.
+
+**Divergência do arquivo municipal.** A [ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1777) identifica a Lei nº 1.980. O [PDF municipal com 1.980 no nome do arquivo](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/1.980-Altera-Lei-1909-Unif.Desem_.rea-do-aeroporto.pdf) contém a Lei nº 1.979, sobre o aeródromo. Por isso, a referência à quadra 66 usa o exemplar da Câmara. Os dois atos sobre a esquina estão no [catálogo histórico](dados/pesquisa-historica.json) como fontes de localização. Nenhum estabelece o limite postal entre as ruas 17 e 18. [Comparação dos mapas](HISTORICO-SETOR-AEROPORTO.md#ruas-204-204b-e-205)
+
 ## Setor Aeroporto · ruas 202A, 203 e 203A
 
 Os quatro atos complementam o [estudo dos cruzamentos](HISTORICO-SETOR-AEROPORTO.md#ruas-202a-203-e-203a). Os exemplares assinados estão no [acervo de apoio](fontes/leis/apoio/) e no [catálogo de fontes](dados/pesquisa-historica.json). As fichas continuam sem alteração de nome comprovada.

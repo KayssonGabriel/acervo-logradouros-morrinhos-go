@@ -1,6 +1,39 @@
 {
   "fontes": [
     {
+      "id": "lei-1076-1992-prefeitura",
+      "titulo": "Lei nº 1.076/1992, esquina das ruas 204-A e 18-A na quadra 66",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.076-de-19-de-maro-de-1992.pdf",
+      "arquivo": "lei-1076-1992-prefeitura.pdf",
+      "publicacao": "1992",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "338590939575d4ad0f8cbd6f17ca20ac88462f68769917d030c77401ee572594",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2507",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-1980-2003-camara",
+      "titulo": "Lei nº 1.980/2003, quadra 66 e revogação da Lei nº 1.076/1992",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1041/Lei-n-1980-2003",
+      "arquivo": "lei-1980-2003-camara.pdf",
+      "publicacao": "2003",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "44b31e4990b7f1e649fbe582dc3c06d742a61c69229445009b2e33ea5a0b8b80",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1777",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1040/lei-1980-2003"
+    },
+    {
       "id": "lei-3228-2017-prefeitura",
       "titulo": "Lei nº 3.228/2017, UBS na esquina das ruas 21 e 202-A",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8ffa9e00aba209992b4b2c680b2fdcf8.pdf",

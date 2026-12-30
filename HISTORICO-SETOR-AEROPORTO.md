@@ -1,6 +1,6 @@
 # Setor Aeroporto · histórico e limites das vias
 
-[Rua 1 e Rua 1A](#rua-1-viela-1-e-rua-1a) · [Rua 22 e vias vizinhas](#rua-22-a-e-rua-22b) · [Ruas 202A, 203 e 203A](#ruas-202a-203-e-203a)
+[Rua 1 e Rua 1A](#rua-1-viela-1-e-rua-1a) · [Rua 22 e vias vizinhas](#rua-22-a-e-rua-22b) · [Ruas 202A, 203 e 203A](#ruas-202a-203-e-203a) · [Ruas 204, 204B e 205](#ruas-204-204b-e-205)
 
 [Inventário do bairro](INVENTARIO-HISTORICO.md#setor-aeroporto) · [Caderno cartográfico](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) · [Conferência postal](CONFERENCIA-CEPS.md#rua-22-em-cinco-bairros)
 
@@ -89,8 +89,43 @@ Em 1994, o [art. 1º da Lei nº 1.292](https://nucleoleg.s3.us-east-2.amazonaws.
 
 Na pesquisa dos atos municipais e dos índices da Prefeitura e da Câmara, não foi localizada lei que atribua outro nome às três ruas. As menções entram como fontes de localização. Uma mudança de nome exigiria ato ou correspondência documental que identificasse a mesma via. [Exemplares e divergência de data](LEGISLACAO.md#setor-aeroporto--ruas-202a-203-e-203a)
 
+## Ruas 204, 204B e 205
+
+**A Rua 204 e a Rua 205 são paralelas entre as antigas ruas 215 e 213.** A 204 se estende uma quadra a mais em cada ponta. A 204B fica do outro lado da Avenida 101B. A dúvida abrange um único quarteirão, entre a Rua 17 e a Rua 18, onde também aparece o nome 204A.
+
+![Traçados da 204, 205 e 204B, com destaque para o quarteirão entre a 17 e a 18](pesquisa-cartografica/aeroporto-ruas-204-204b-e-205.svg)
+
+| Via no Setor Aeroporto | CEP | Limites ou pontos de referência | CNEFE 2010 | CNEFE 2022 |
+|---|---|---|---:|---:|
+| Rua 204 | 75654-112 | Rua 210 até a 212, passando pelas ruas 215, 214 e 213 | 11 | 16 |
+| Rua 204B | 75654-106 | Rua 216 até a 17 no cadastro de faces de 2022. A folha de 2010 segue até a 18 | 6 | 7 |
+| Rua 205 | 75654-114 | Rua 215 até a 213, passando pela 214 | 3 | 3 |
+
+A [lista oficial da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=13) traz a 204 na página 13 e a 204A, a 204B e a 205 na [página 14](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=14). As edições de novembro de 2024 e janeiro de 2025 e as [consultas arquivadas dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L271-L275) conservam os mesmos nomes e CEPs. A pesquisa das leis, dos índices municipais e das transcrições da Câmara não localizou outro nome documentado para essas três vias. O espaço e o hífen nas grafias da 204B preservam a letra B.
+
+### Onde as ruas 204 e 205 se encontram com as transversais
+
+Na [planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf), a Rua 205 passa ao lado da quadra 74 e a 204 ao lado da 46. Ambas passam pela quadra 62. No [setor 0026](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf), as faces da 204 acompanham as quadras censitárias 021, 022, 044, 045, 055 e 056. As faces 046/001 e 054/003 do [setor 0071](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf) completam o traçado da 213 à 212. A 205 acompanha as faces 055/001, 056/001, 057/003 e 058/004 do 0026. A [Lei nº 1.341/1995, art. 2º, III](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1#page=2) usa a **205-A** como limite das obras nas ruas 22 e 18-A. Essas referências pertencem a outro trecho.
+
+Para localizar os cruzamentos com os nomes das leis, a 210 corresponde a [Reverendo Archibald Tipple](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f29bd6e79889ca4eeab8a898bcfcbd2c.pdf), a 215 a [Dr. Jorivê Guarany Costa](fontes/leis/lei-790-1988.pdf), a 214 a [João Ferreira Macedo](fontes/leis/lei-805-1988.pdf) e a 213 a [João Barbosa de Souza](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7e4d329b014ee35c9083b8765bf21bfb.pdf). Esses atos denominam as transversais. Os nomes não foram incorporados como variantes da 204 ou da 205.
+
+### A divergência entre a 204B e a 204A
+
+| Fonte | Entre a 216 e a 17 | Entre a 17 e a 18 |
+|---|---|---|
+| [IBGE 2010, folha 521380605000026.pdf, pasta MSU do ZIP](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip) | Rua 204 B | Rua 204 B |
+| [IBGE 2022, mapa 0026](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf) | Rua 204 B | Imprime 204 B perto da 17 e 204 A na direção da 18 |
+| [IBGE 2022, faces de quadra](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) | 204 B em 007/003 e 020/001 | 204 A em 008/003 e 017/001 |
+| [Prefeitura, planta de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) | Sem rótulo conclusivo no recorte | 204 B entre as quadras municipais 65 e 51 |
+
+O [CNEFE de 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) já registra os dois nomes. No [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip), os sete registros de 204 B aparecem na face 020/001. As faces 008/003 e 017/001 somam onze registros de 204 A. Os registros contados em 2022 ainda usam o CEP geral 75650-000. A contagem por nome ajuda a localizar o uso, mas não define o CEP atual.
+
+As leis [1.076/1992](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.076-de-19-de-maro-de-1992.pdf) e [1.980/2003](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1041/Lei-n-1980-2003) situam a 204-A na confluência com a 18-A, quadra 66. A [Lei nº 2.551/2009](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/947/Lei-n-2551-2009) identifica a esquina com a antiga 22, quadra 68. A [Lei nº 1.418/1996, art. 2º, IV](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=2) usa a 204-A como limite de pavimentação da 18-A. A **18-A** é distinta da **18**, que delimita o quarteirão em dúvida.
+
+**O que falta.** Um registro postal público por face ou por faixa de numeração entre a 17 e a 18 que permita distinguir 75654-106 (204B) e 75654-098 (204A). A 204A do Setor Aeroporto III, 75654-148, conserva ficha própria. [Verificação dos exemplares das leis](LEGISLACAO.md#setor-aeroporto--quadra-66-e-rua-204-a)
+
 ## Como retomar
 
 Cruzar as [faces de logradouros do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) com o CNEFE pelo setor, pela quadra e pela face. Preservar o tipo da via, o bairro e o sufixo. Os números municipais 24 e 68 vêm da planta e das leis, enquanto códigos como 030/004 identificam quadra e face censitárias. A pesquisa utilizou somente dados agregados de logradouros. As [fontes catalogadas](dados/pesquisa-historica.json) registram os exemplares consultados.
 
-Restam 13 fichas na triagem inicial do bairro. Começar pelas ruas 204, 204B e 205, verificando os sufixos e os extremos das obras de 1995 e 1996.
+Restam 10 fichas na triagem inicial do bairro. Seguir pelas ruas 206, 207 e 208 e comparar os encontros com a 212, a 212B e a antiga 213.

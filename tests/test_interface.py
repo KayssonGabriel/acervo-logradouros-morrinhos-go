@@ -103,6 +103,30 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_aeroporto_separa_204_204a_204b_e_205(self):
+        ids = set()
+        for termo, cep, ponto in [
+            ('Rua 204', '75654-112', '210 e 212'),
+            ('Rua 204-A', '75654-098', 'quadra municipal 66'),
+            ('Rua 204 B', '75654-106', 'Falta confirmar'),
+            ('Rua 205', '75654-114', 'cruza a 214'),
+        ]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo, bairro='Setor Aeroporto')['resultados']
+                self.assertEqual(via['cep_publicado'], cep)
+                ids.add(via['trecho_id'])
+                self.assertIn(ponto, via['nota_trecho'])
+                self.assertTrue(via['fontes_de_trecho'])
+                self.assertEqual(via['historico_nomes'], [])
+                if cep == '75654-098':
+                    self.assertTrue(any(f.get('ficha_camara', '').endswith('/1040/lei-1980-2003')
+                                        for f in via['fontes_de_trecho']))
+        self.assertEqual(len(ids), 4)
+        vizinha, = self.ler_json('/api/consulta', q='Rua 204A', bairro='Setor Aeroporto III')['resultados']
+        self.assertEqual(vizinha['cep_publicado'], '75654-148')
+        self.assertNotIn(vizinha['trecho_id'], ids)
+        self.assertNotIn('quadra municipal 66', vizinha.get('nota_trecho', ''))
+
     def test_aeroporto_preserva_os_sufixos_de_202a_e_203a(self):
         ids = set()
         for termo, cep, ponto in [
