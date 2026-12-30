@@ -1,6 +1,38 @@
 {
   "fontes": [
     {
+      "id": "lei-3312-2018-prefeitura",
+      "titulo": "Lei nº 3.312/2018, prédio da UBS na quadra 01 da Rua Felício Chaves, Setor Oeste",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/cd164b61a44b543433af9167e95e63ce.pdf",
+      "arquivo": "lei-3312-2018-prefeitura.pdf",
+      "publicacao": "2018-03-05",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6f6c6527203226fc9b4700b1d9be5c7bb0fd43bf9b26e5eafa13b55c3b8ede3e",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=428",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-2076-2004-prefeitura",
+      "titulo": "Lei nº 2.076/2004, duplicação parcial da Rua 25 na quadra 50 do Jardim Santa Fé",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/41bc11e0ef95a04f171d9e738ace1e1c.pdf",
+      "arquivo": "lei-2076-2004-prefeitura.pdf",
+      "publicacao": "2004-04-26",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "80f85811f90609607f5ed647f9fab7af177b78f62a916dbb22a973fcfa486d86",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1724",
+      "pdf_prefeitura_assinado": true
+    },
+    {
       "id": "lei-1398-1996-camara",
       "titulo": "Lei nº 1.398/1996, prolongamento da Rua 27 e Cemitério São Francisco de Assis",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1563/Lei-n-1398-96",

@@ -144,6 +144,34 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_pedro_nunes_tres_bairros_sem_incluir_a_avenida_coronel(self):
+        vias = self.ler_json('/api/consulta', q='Rua Doutor Pedro Nunes')['resultados']
+        self.assertEqual({v['bairro']: v['cep_publicado'] for v in vias}, {
+            'Centro': '75650-142', 'Jardim Santa Fé': '75652-110', 'São Francisco de Assis': '75650-172'})
+        for via in vias:
+            self.assertTrue(any('novas-regras-de-transito' in f['url'] for f in via['fontes_de_trecho']))
+
+    def test_felicio_chaves_limita_lei_da_rua_11_ao_oeste(self):
+        vias = self.ler_json('/api/consulta', q='Rua Professor Felício Chaves')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in vias],
+                              ['75650-011', '75650-026', '75652-120', '75652-144'])
+        for via in vias:
+            self.assertEqual(bool(via['historico_nomes']), via['cep_publicado'] == '75650-026')
+        for nome, cep in [('Rua 11', '75652-119'), ('Rua Professor Felício Chaves', '75652-120')]:
+            via, = self.ler_json('/api/consulta', q=nome + ', Jardim Santa Fé')['resultados']
+            self.assertEqual(via['cep_publicado'], cep)
+            self.assertIn('Avenida D', via['nota_trecho'])
+
+    def test_santa_fe_quadras_da_rua_25_e_nomes_anteriores(self):
+        for nome, fim in [('Rua 25', '118'), ('Rua 9', '124'), ('Avenida D', '112'), ('Avenida F', '126')]:
+            with self.subTest(nome=nome):
+                via, = self.ler_json('/api/consulta', q=nome + ', Jardim Santa Fé')['resultados']
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                self.assertTrue(via['nota_trecho'])
+                if fim == '118':
+                    self.assertTrue(any(f.get('ficha_prefeitura', '').endswith('id=1724')
+                                        and f.get('pdf_prefeitura_assinado') for f in via['fontes_de_trecho']))
+
     def test_jose_jesuino_ruas_jj_preservam_ceps_distintos(self):
         for numero, fim in enumerate(('078', '080', '088', '082', '084', '090', '092', '094'), 4):
             with self.subTest(numero=numero):

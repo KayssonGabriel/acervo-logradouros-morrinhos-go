@@ -1,6 +1,659 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Doutor Pedro Nunes",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-110",
+      "nota_trecho": "O encontro da Rua Doutor Pedro Nunes com a Rua 27 fica junto ao Centro Esportivo João Vilela. A quadra 57 do Jardim Santa Fé se aproxima desse encontro. Falta identificar a face ou a numeração do CEP 75652-110. A via também tem CEPs no Centro e em São Francisco de Assis.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L611",
+          "nota": "Rua Doutor Pedro Nunes, Jardim Santa Fé, CEP 75652-110."
+        },
+        {
+          "titulo": "Prefeitura, trânsito na Rua 27, 13/12/2021",
+          "url": "https://morrinhos.go.gov.br/novas-regras-de-transito-ja-estao-em-vigor-na-rua-27/",
+          "nota": "O comunicado identifica o cruzamento da Rua 27 com a Rua Dr. Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 005/003 vai da Rua 1 ou da Feira até a Avenida D, junto ao estádio."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0007 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 001/001 fica entre as ruas 27 e 26."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0006 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000006/A3_521380605000006_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 001/001 segue entre as ruas 26 e 25."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Rua Doutor Pedro Nunes",
+      "bairro": "Centro",
+      "cep": "75650-142",
+      "nota_trecho": "As leis de 1997 e 2013 citam a Doutor Pedro Nunes junto ao Cemitério São Miguel. Ela também encontra a Rua 27 junto ao estádio. A Avenida Coronel Pedro Nunes é outra via. Os limites do CEP do Centro em relação aos bairros vizinhos continuam em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 1,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L610",
+          "nota": "Rua Doutor Pedro Nunes, Centro, CEP 75650-142."
+        },
+        {
+          "titulo": "Lei nº 1.503/1997, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/74a8dcc4e3b63f4ad760e942e2ec4fc8.pdf",
+          "pagina": 1,
+          "nota": "Usa a Dr. Pedro Nunes como limite da Rua do Bom Retiro junto ao Cemitério São Miguel.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2294"
+        },
+        {
+          "titulo": "Lei nº 2.959/2013, art. 1º e parágrafo único",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8ee4299646c2f8859db232711247f6c2.pdf",
+          "pagina": 1,
+          "nota": "Autoriza a desafetação de 1.523,56 m² para ampliar o cemitério. O ato não muda o nome da rua nem especifica o CEP.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=856"
+        },
+        {
+          "titulo": "Prefeitura, trânsito na Rua 27, 13/12/2021",
+          "url": "https://morrinhos.go.gov.br/novas-regras-de-transito-ja-estao-em-vigor-na-rua-27/",
+          "nota": "O comunicado identifica o cruzamento da Rua 27 com a Rua Dr. Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 005/003 vai da Rua 1 ou da Feira até a Avenida D, junto ao estádio."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0007 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 001/001 fica entre as ruas 27 e 26."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0006 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000006/A3_521380605000006_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 001/001 segue entre as ruas 26 e 25."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Rua Doutor Pedro Nunes",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-172",
+      "nota_trecho": "O IBGE mostra a Rua Doutor Pedro Nunes junto às ruas 27, 26 e 25, em frente ao estádio e nas proximidades do cemitério. A planta situa São Francisco de Assis na região. Falta comprovar a divisão postal com o Jardim Santa Fé e o Centro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 13,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L612",
+          "nota": "Rua Doutor Pedro Nunes, São Francisco de Assis, CEP 75650-172."
+        },
+        {
+          "titulo": "Prefeitura, trânsito na Rua 27, 13/12/2021",
+          "url": "https://morrinhos.go.gov.br/novas-regras-de-transito-ja-estao-em-vigor-na-rua-27/",
+          "nota": "O comunicado identifica o cruzamento da Rua 27 com a Rua Dr. Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 005/003 vai da Rua 1 ou da Feira até a Avenida D, junto ao estádio."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0007 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 001/001 fica entre as ruas 27 e 26."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0006 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000006/A3_521380605000006_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 001/001 segue entre as ruas 26 e 25."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Rua Professor Felício Chaves",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-120",
+      "nota_trecho": "O eixo da Rua 11 atravessa a Avenida D. Em 2010, o IBGE escreveu Professor Felício Chaves ao norte e Rua 11 ao sul da avenida. No Jardim Santa Fé, a Rua 11 tem CEP próprio, 75652-119. Falta localizar a parte atendida pelo 75652-120. A lei de 1973 menciona somente o Setor Oeste.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L866",
+          "nota": "Rua Professor Felício Chaves, Jardim Santa Fé, CEP 75652-120."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0102 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "Professor Felício Chaves nas faces 016/003 e 017/005, entre a Avenida Professor José do Nascimento e a Avenida D."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face oposta, 023/004, traz Rua 11. Ao sul da Avenida D, a face 022/004 também traz 11."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades e nomes de vias no censo. Os registros não delimitam a distribuição postal atual."
+        },
+        {
+          "titulo": "Lei nº 120/1973, art. 1º",
+          "url": "/fontes/leis/lei-120-1973.pdf",
+          "pagina": 1,
+          "nota": "O texto restringe a mudança da Rua 11 para Rua Prefeito Felício Chaves ao Setor Oeste."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Rua Professor Felício Chaves",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-144",
+      "nota_trecho": "A lista municipal e os Correios registram Professor Felício Chaves na II Etapa. Não foi localizado o ponto em que esse CEP começa no sentido do Jardim Santa Fé. A continuidade da Rua 11 na planta não comprova que o nome ou o CEP se estendam à Alameda Jonas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L867",
+          "nota": "Rua Professor Felício Chaves, Setor Cristo Redentor - II Etapa, CEP 75652-144."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0102 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "Professor Felício Chaves nas faces 016/003 e 017/005, entre a Avenida Professor José do Nascimento e a Avenida D."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face oposta, 023/004, traz Rua 11. Ao sul da Avenida D, a face 022/004 também traz 11."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades e nomes de vias no censo. Os registros não delimitam a distribuição postal atual."
+        },
+        {
+          "titulo": "Lei nº 120/1973, art. 1º",
+          "url": "/fontes/leis/lei-120-1973.pdf",
+          "pagina": 1,
+          "nota": "O texto restringe a mudança da Rua 11 para Rua Prefeito Felício Chaves ao Setor Oeste."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Rua Professor Felício Chaves",
+      "bairro": "Vila Nunes",
+      "cep": "75650-011",
+      "nota_trecho": "Na Vila Nunes, o CNEFE registra Felício Chaves nas faces entre a Avenida Professor José do Nascimento e a Avenida D, passando pela Rua 15. O IBGE indica Rua 11 na face oposta, no Setor Oeste. Falta delimitar a faixa de entrega por número.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 21,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L868",
+          "nota": "Rua Professor Felício Chaves, Vila Nunes, CEP 75650-011."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0102 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "Professor Felício Chaves nas faces 016/003 e 017/005, entre a Avenida Professor José do Nascimento e a Avenida D."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face oposta, 023/004, traz Rua 11. Ao sul da Avenida D, a face 022/004 também traz 11."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades e nomes de vias no censo. Os registros não delimitam a distribuição postal atual."
+        },
+        {
+          "titulo": "Lei nº 120/1973, art. 1º",
+          "url": "/fontes/leis/lei-120-1973.pdf",
+          "pagina": 1,
+          "nota": "O texto restringe a mudança da Rua 11 para Rua Prefeito Felício Chaves ao Setor Oeste."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Rua Prefeito Felício Chaves",
+      "bairro": "Setor Oeste",
+      "cep": "75650-026",
+      "nota_trecho": "A Lei nº 120/1973 alterou o nome da Rua 11 no Setor Oeste. A lista de janeiro ainda usava Professor para este CEP. A de dezembro e os Correios usam Prefeito. Entre a Avenida Professor José do Nascimento e a Avenida D, o IBGE ainda indica Rua 11 na face do Setor Oeste. A lei não menciona os bairros vizinhos.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L863",
+          "nota": "Rua Prefeito Felício Chaves, Setor Oeste, CEP 75650-026."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Em janeiro de 2025, Professor Felício Chaves no mesmo CEP do Setor Oeste."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0102 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "Professor Felício Chaves nas faces 016/003 e 017/005, entre a Avenida Professor José do Nascimento e a Avenida D."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face oposta, 023/004, traz Rua 11. Ao sul da Avenida D, a face 022/004 também traz 11."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades e nomes de vias no censo. Os registros não delimitam a distribuição postal atual."
+        },
+        {
+          "titulo": "Lei nº 120/1973, art. 1º",
+          "url": "/fontes/leis/lei-120-1973.pdf",
+          "pagina": 1,
+          "nota": "O texto restringe a mudança da Rua 11 para Rua Prefeito Felício Chaves ao Setor Oeste."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        },
+        {
+          "titulo": "Lei nº 3.312/2018, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/cd164b61a44b543433af9167e95e63ce.pdf",
+          "pagina": 1,
+          "nota": "Localiza a UBS Tereza Leite de Souza na quadra 01 da Rua Felício Chaves, Setor Oeste. O nome dado pela lei é o do prédio.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=428"
+        }
+      ]
+    },
+    {
+      "via": "Rua 25",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-118",
+      "nota_trecho": "A duplicação parcial da Rua 25 alcançou a quadra 50, conforme a Lei nº 2.076/2004. As leis de 2000 e 2021 também identificam a via na quadra 56. Essas duas quadras ficam entre a Avenida Firmo Antônio de Freitas e a Rua 29, com cruzamento na Rua 28. A Rua 25 que encontra a Doutor Pedro Nunes é distinta.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 7,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L311",
+          "nota": "Rua 25, Jardim Santa Fé, CEP 75652-118."
+        },
+        {
+          "titulo": "Lei nº 2.076/2004, arts. 1º e 2º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/41bc11e0ef95a04f171d9e738ace1e1c.pdf",
+          "pagina": 1,
+          "nota": "Vincula a quadra 50 à duplicação parcial da Rua 25.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1724"
+        },
+        {
+          "titulo": "Lei nº 1.775/2000, arts. 1º e 2º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1014/Lei-n-1775-2000",
+          "pagina": 1,
+          "nota": "Descreve na quadra 56 uma área remanescente da ampliação da Rua 25.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2088",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1013/lei-1775-2000"
+        },
+        {
+          "titulo": "Lei nº 3.696/2021, art. 1º e parágrafo único",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3ce0a406d0807392490c1d205aa96183.pdf",
+          "pagina": 1,
+          "nota": "Situa a Rua 25 na quadra 56.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=743"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0079 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000079/A3_521380605000079_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entre a Avenida F e a Rua 29, comparar as faces 012/002 e 011/002 com 013/004 e 010/004."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Rua Gumercindo Inocêncio de Oliveira",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-124",
+      "nota_trecho": "No Jardim Santa Fé, a rua cruza as ruas 11, 25 e 26 e chega à Rua 27. A folha de 2010 usa Gumercindo Inocêncio de Oliveira, nome dado à Rua 09 em 1984. As faces do IBGE de 2022 voltam a usar Nove. Não foi localizado ato que desfaça a mudança.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L696",
+          "nota": "Rua Gumercindo Inocêncio de Oliveira, Jardim Santa Fé, CEP 75652-124."
+        },
+        {
+          "titulo": "Lei nº 521/1984, art. 1º",
+          "url": "/fontes/leis/lei-521-1984.pdf",
+          "pagina": 1,
+          "nota": "Denominação da Rua 09 no Jardim Santa Fé."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "Rua Nove nas faces 018/003, 019/003, 020/003 e 006/003."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0079 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000079/A3_521380605000079_MSU.pdf",
+          "pagina": 1,
+          "nota": "Na margem oposta, as faces 015/001, 014/001 e 007/001 também registram Nove."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Engenheiro Flávio Cascão",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-112",
+      "nota_trecho": "A antiga Avenida D passa pelo encontro com a Rua 11 e segue até a região do Centro Esportivo João Vilela. A Lei nº 1.295/1994 cita Jardim Santa Fé e São Pedro. A planta e o IBGE ainda usam a letra D. Os CEPs por bairro permanecem separados.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 7,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L86",
+          "nota": "Avenida Engenheiro Flávio Cascão, Jardim Santa Fé, CEP 75652-112."
+        },
+        {
+          "titulo": "Lei nº 1.295/1994, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1867/Lei-n-1295-94",
+          "pagina": 1,
+          "nota": "Avenida D do Jardim Santa Fé, passando pelo Setor São Pedro.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2714",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1871/lei-1295-1994"
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "Permite comparar os nomes em torno da Avenida D e o encontro da Rua 27 com a Doutor Pedro Nunes."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "Avenida D nas faces 022/001, 021/001 e 005/004."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Firmo Antônio de Freitas",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-126",
+      "nota_trecho": "A Lei nº 1.432/1996 alcança toda a extensão da antiga Avenida F no Jardim Santa Fé. O IBGE indica F nos cruzamentos com as ruas 11, 25, 26 e 27. O mesmo nome postal em outros bairros não amplia o alcance declarado na lei.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 7,
+          "nota": "Logradouro, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L89",
+          "nota": "Avenida Firmo Antônio de Freitas, Jardim Santa Fé, CEP 75652-126."
+        },
+        {
+          "titulo": "Lei nº 1.432/1996, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8f98b24bf265f97111c49e95996c2db8.pdf",
+          "pagina": 1,
+          "nota": "Mudança de nome em toda a extensão da Avenida F no Jardim Santa Fé.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2392"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0079 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000079/A3_521380605000079_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 012/001, 013/001 e 008/001 entre as ruas 11 e 27."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçados, quadras e referências do entorno, sem divisão por CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        }
+      ]
+    },
+    {
       "via": "Rua JJ 04",
       "bairro": "Setor José Jesuíno Filho",
       "cep": "75652-078",
@@ -812,7 +1465,7 @@
       "via": "Rua 11",
       "bairro": "Jardim Santa Fé",
       "cep": "75652-119",
-      "nota_trecho": "No Jardim Santa Fé, a Rua 11 cruza as ruas 8 e 28 e chega à Rua 29. O IBGE usa 11 e a planta municipal imprime Alameda Jonas em parte do percurso. A Lei nº 120/1973 trata da Rua 11 do Setor Oeste. Falta delimitar a transição dos nomes em Santa Fé.",
+      "nota_trecho": "No Jardim Santa Fé, a Rua 11 cruza as ruas 8 e 28 e chega à Rua 29. O IBGE usa 11 e a planta municipal imprime Alameda Jonas em parte do percurso. A Lei nº 120/1973 trata da Rua 11 do Setor Oeste. Falta delimitar a transição dos nomes em Santa Fé. A folha de 2010 distingue a Rua 11 ao sul da Avenida D e a Professor Felício Chaves ao norte. A lista mantém o CEP 75652-120 separado para Professor Felício Chaves.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -868,6 +1521,12 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0102 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "Professor Felício Chaves nas faces 016/003 e 017/005, entre a Avenida Professor José do Nascimento e a Avenida D."
         }
       ]
     },

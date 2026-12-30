@@ -11,9 +11,9 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 259 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 265 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 240 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Menção no mapa | 234 | Ler o recorte e distinguir a via de uma referência do entorno. |
 | Triagem inicial | 405 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
@@ -152,7 +152,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-134 | Praça do Coreto | Nome em fonte | Praça Coronel Hermenegildo Lopes de Moraes | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-scussolino) |
 | 75650-136 | Rua Alagoas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alagoas-centro-jk) |
 | 75650-138 | Rua Paraíba | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#matriz-entorno) |
-| 75650-142 | Rua Doutor Pedro Nunes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
+| 75650-142 | Rua Doutor Pedro Nunes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) |
 | 75650-144 | Praça Doutor Raul Nunes | Nome em fonte | Praça da Fonte Luminosa | — |
 | 75650-146 | Rua Rio de Janeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-rio-de-janeiro) |
 | 75650-148 | Rua 10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-10) |
@@ -257,7 +257,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-008 | Praça Lions | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-lions) |
 | 75650-009 | Rua 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-abel-hanum) |
 | 75650-010 | Avenida B | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-avenida-armidio) |
-| 75650-011 | Rua Professor Felício Chaves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
+| 75650-011 | Rua Professor Felício Chaves | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) [2](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
 | 75650-012 | Rua 15 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-abel-hanum) |
 | 75650-013 | Avenida G | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-g) |
 
@@ -330,7 +330,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75650-170 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
-| 75650-172 | Rua Doutor Pedro Nunes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
+| 75650-172 | Rua Doutor Pedro Nunes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) |
 | 75650-174 | Rua Rio de Janeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-rio-de-janeiro) |
 | 75650-176 | Rua Porto Alegre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#porto-alegre) |
 | 75650-178 | Rua Camponesa | Nome em fonte | Rua Camponeza | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
@@ -782,11 +782,11 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-110 | Rua Doutor Pedro Nunes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
+| 75652-110 | Rua Doutor Pedro Nunes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) |
 | 75652-114 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-116 | Rua 26 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
-| 75652-119 | Rua 11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
-| 75652-120 | Rua Professor Felício Chaves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
+| 75652-119 | Rua 11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) |
+| 75652-120 | Rua Professor Felício Chaves | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) [2](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
 | 75652-122 | Rua 8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-128 | Rua 28 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-130 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
@@ -1256,7 +1256,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75652-140 | Rua Ermelinda Gonzaga de Aquino | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) |
 | 75652-142 | Alameda Jonas Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) |
-| 75652-144 | Rua Professor Felício Chaves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
+| 75652-144 | Rua Professor Felício Chaves | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) [2](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
 | 75652-146 | Rua CR-1 | Nota territorial | — | — |
 | 75652-148 | Rua Beraldino Jesuíno de Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#beraldino-jesuino) |
 | 75652-150 | Rua CR-2 | Nota territorial | — | — |

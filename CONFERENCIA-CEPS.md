@@ -474,6 +474,12 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Doutor Pedro Nunes e Felício Chaves
+
+Os [três CEPs da Doutor Pedro Nunes](fontes/ceps/correios-2026-11-25-consolidado.csv#L610-L612) continuam separados. A [Prefeitura](https://morrinhos.go.gov.br/novas-regras-de-transito-ja-estao-em-vigor-na-rua-27/) confirma a esquina com a Rua 27. O [mapa](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-pedro-nunes-felicio-chaves) localiza o encontro, sem divisão postal por face.
+
+Para o CEP 75650-026 do Setor Oeste, a lista municipal de janeiro de 2025 traz Professor Felício Chaves e a de dezembro traz Prefeito Felício Chaves. Nos [outros três bairros](fontes/ceps/correios-2026-11-25-consolidado.csv#L866-L868), o título continua Professor. Em Santa Fé, a Rua 11 (75652-119) e a Professor Felício Chaves (75652-120) têm registros próprios. A [comparação das faces e leis](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md#doutor-pedro-nunes-e-felício-chaves-no-jardim-santa-fé) explica por que as duas fichas foram mantidas.
+
 ## Ruas JJ e Professor Olyntho Cândido
 
 As [20 fichas revisadas](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md#ruas-jj-4-a-jj-11-e-ligações-com-o-setor-professor-olyntho-cândido) mantêm seus CEPs. O [mapa](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) distingue a JJ-4 da JJ-7 apesar da legenda repetida na quadra 04. Maria Ferreira de Souza e Antônio Rosa Ribeiro Falcão têm dois CEPs cada. Falta identificar a divisão por face ou número.
