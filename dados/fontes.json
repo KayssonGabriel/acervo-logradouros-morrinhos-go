@@ -1,6 +1,375 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Avenida Firmo Antônio de Freitas",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-180",
+      "nota_trecho": "Entre a Alameda Jonas e a Rua Beraldino, o CNEFE de 2022 identifica 41 registros da Avenida F no Cristo Redentor, ao sul. As leis de 1993 e 2000 relacionam a obra nessa avenida ao limite com São Pedro. A lei de 1996 denomina a via no Jardim Santa Fé. A divisão postal por número continua em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L92",
+          "nota": "Avenida Firmo Antônio de Freitas, Setor Cristo Redentor, CEP 75652-180."
+        },
+        {
+          "titulo": "Lei nº 1.171/1993, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.171-de-20-de-maio-de-1993.pdf",
+          "pagina": 1,
+          "nota": "Avenida F junto à Vila São Pedro e ao Cristo Redentor, primeira etapa. A Lei nº 1.753/2000 revogou a autorização de permuta.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2596"
+        },
+        {
+          "titulo": "Lei nº 1.753/2000, arts. 1º e 5º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1753-de-17-de-agosto-de-2000.pdf",
+          "pagina": 1,
+          "nota": "A mesma área de 1.200 m² serviu à duplicação da Avenida Firmo de Freitas. O art. 5º cita a Lei nº 1.171/1993.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2066"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+          "pagina": 1,
+          "nota": "Avenida F entre São Pedro e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Beraldino chega à CR-2 a partir da Avenida F."
+        },
+        {
+          "titulo": "Lei nº 3.436/2019, arts. 1º e 2º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a8e60ef23941fde872179d1667009913.pdf",
+          "pagina": 1,
+          "nota": "Prevê a continuidade da pista dupla junto à Alameda Jonas Inocêncio de Oliveira, no Jardim Atlético Banco do Brasil.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=220"
+        },
+        {
+          "titulo": "Lei nº 3.598/2021, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/466b5cefaee48efd90e8726797d6705d.pdf",
+          "pagina": 1,
+          "nota": "Situa a CR3 entre a Avenida F e a Rua 29 no Cristo Redentor.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=68"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Firmo Antônio de Freitas",
+      "bairro": "Setor São Pedro",
+      "cep": "75652-288",
+      "nota_trecho": "As leis de 1993 e 2000 descrevem a mesma área da duplicação junto à Vila São Pedro e ao Cristo Redentor. O CNEFE de 2022 situa 51 registros da Avenida F no São Pedro, no lado norte. A grafia do mapa serve à busca. Falta a faixa de entrega do CEP por número.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L93",
+          "nota": "Avenida Firmo Antônio de Freitas, Setor São Pedro, CEP 75652-288."
+        },
+        {
+          "titulo": "Lei nº 1.171/1993, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.171-de-20-de-maio-de-1993.pdf",
+          "pagina": 1,
+          "nota": "Avenida F junto à Vila São Pedro e ao Cristo Redentor, primeira etapa. A Lei nº 1.753/2000 revogou a autorização de permuta.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2596"
+        },
+        {
+          "titulo": "Lei nº 1.753/2000, arts. 1º e 5º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1753-de-17-de-agosto-de-2000.pdf",
+          "pagina": 1,
+          "nota": "A mesma área de 1.200 m² serviu à duplicação da Avenida Firmo de Freitas. O art. 5º cita a Lei nº 1.171/1993.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2066"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+          "pagina": 1,
+          "nota": "Avenida F entre São Pedro e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado norte da Avenida F no São Pedro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Firmo Antônio de Freitas",
+      "bairro": "Setor Aeroporto II",
+      "cep": "75652-370",
+      "nota_trecho": "As ruas Rodrigo e Geraldino chegam à Firmo Antônio de Freitas no levantamento de 2016. O IBGE chama a avenida de F. Os 25 registros do Aeroporto II no CNEFE de 2022 incluem faces junto ao antigo Adedimas. Falta delimitar a transição para o CEP 75652-324 do Cordeiro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L90",
+          "nota": "Avenida Firmo Antônio de Freitas, Setor Aeroporto II, CEP 75652-370."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Avenida F nas transversais do antigo Adedimas e do Aeroporto II."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "A Firmo Antônio de Freitas é limite das obras de Rodrigo e Geraldino no Aeroporto II.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Lei nº 3.436/2019, arts. 1º e 2º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a8e60ef23941fde872179d1667009913.pdf",
+          "pagina": 1,
+          "nota": "Prevê a continuidade da pista dupla junto à Alameda Jonas Inocêncio de Oliveira, no Jardim Atlético Banco do Brasil.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=220"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Beraldino Jesuíno de Souza",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-184",
+      "nota_trecho": "A Beraldino Jesuíno de Souza segue da Avenida F à CR-10 nos mapas do IBGE. O CNEFE de 2022 reúne 91 registros sob Cristo Redentor, sem separar as etapas. A quadra 63 fica na II Etapa. Falta localizar o limite entre 75652-184 e 75652-148. Beraldino Vicente de Souza é outra rua.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L512",
+          "nota": "Rua Beraldino Jesuíno de Souza, Setor Cristo Redentor, CEP 75652-184."
+        },
+        {
+          "titulo": "Vila Vida, projeto de calçadas, maio de 2019",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-6.pdf",
+          "pagina": 1,
+          "nota": "A legenda identifica a esquina da Beraldino Jesuíno de Souza com a CR2."
+        },
+        {
+          "titulo": "Convite nº 02/2020, memorial de cálculo",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/02-20-EDITAL-1.pdf",
+          "pagina": 21,
+          "nota": "Identifica a esquina com a CR 02 na quadra 63 do Cristo Redentor. O caderno da página 16 usa o antigo CEP geral."
+        },
+        {
+          "titulo": "Lei nº 4.116/2025, art. 1º, II",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf",
+          "pagina": 1,
+          "nota": "Localiza a quadra 63 na segunda etapa, junto à CR-5, entre Beraldino e Alameda Jonas.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 001 fica entre CR-2, Alameda Jonas, CR-5 e Beraldino."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face oposta à Vila Vida."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Beraldino chega à CR-2 a partir da Avenida F."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Avenida F encontra a CR-3. A Beraldino segue até a CR-2."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado oeste da Beraldino até a CR-10."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Beraldino Jesuíno de Souza",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-148",
+      "nota_trecho": "O projeto de 2019 e o edital de 2020 situam a Vila Vida na esquina da Beraldino com a CR-2. A Lei nº 4.116/2025 identifica a quadra 63 na II Etapa, junto à CR-5. O IBGE mostra a face leste da Beraldino entre essas ruas. A localização não confirma o CEP da entrada nem determina onde começa o 75652-148.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L513",
+          "nota": "Rua Beraldino Jesuíno de Souza, Setor Cristo Redentor - II Etapa, CEP 75652-148."
+        },
+        {
+          "titulo": "Vila Vida, projeto de calçadas, maio de 2019",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-6.pdf",
+          "pagina": 1,
+          "nota": "A legenda identifica a esquina da Beraldino Jesuíno de Souza com a CR2."
+        },
+        {
+          "titulo": "Convite nº 02/2020, memorial de cálculo",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/02-20-EDITAL-1.pdf",
+          "pagina": 21,
+          "nota": "Identifica a esquina com a CR 02 na quadra 63 do Cristo Redentor. O caderno da página 16 usa o antigo CEP geral."
+        },
+        {
+          "titulo": "Lei nº 4.116/2025, art. 1º, II",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf",
+          "pagina": 1,
+          "nota": "Localiza a quadra 63 na segunda etapa, junto à CR-5, entre Beraldino e Alameda Jonas.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 001 fica entre CR-2, Alameda Jonas, CR-5 e Beraldino."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face oposta à Vila Vida."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Beraldino chega à CR-2 a partir da Avenida F."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Avenida F encontra a CR-3. A Beraldino segue até a CR-2."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado oeste da Beraldino até a CR-10."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Rua Professor José Cândido",
       "bairro": "Setor Cordeiro",
       "cep": "75652-354",
@@ -569,7 +938,7 @@
       "via": "Avenida Firmo Antônio de Freitas",
       "bairro": "Setor Cordeiro",
       "cep": "75652-324",
-      "nota_trecho": "Na lista de janeiro de 2025, este CEP constava no Desmembramento Doutor Adedimas. O edital de 2015 cita a avenida como limite das obras de José Daniel, Dimas Vítor e Pedro Braga. O IBGE indica Avenida F nas faces 039/003 a 042/003. Falta localizar a divisão entre o CEP do Cordeiro e o 75652-370 do Aeroporto II.",
+      "nota_trecho": "Na lista de janeiro de 2025, este CEP constava no Desmembramento Doutor Adedimas. O edital de 2015 cita a avenida como limite das obras de José Daniel, Dimas Vítor e Pedro Braga. O IBGE indica Avenida F nas faces 039/003 a 042/003. Falta localizar a divisão entre o CEP do Cordeiro e o 75652-370 do Aeroporto II. A Lei nº 3.436/2019 descreve a continuidade da pista dupla na área da AABB. A grafia Avenida F do IBGE é pesquisável pelos cruzamentos de Pedro Braga e José Daniel com a via identificada no edital.",
       "bairro_em_lista_anterior": "Desmembramento Doutor Adedimas",
       "fontes": [
         {
@@ -622,6 +991,14 @@
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-34-15-Edital.pdf",
           "pagina": 19,
           "nota": "O levantamento de meios-fios identifica os cruzamentos da obra. As metragens não delimitam a entrega postal."
+        },
+        {
+          "titulo": "Lei nº 3.436/2019, arts. 1º e 2º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a8e60ef23941fde872179d1667009913.pdf",
+          "pagina": 1,
+          "nota": "Prevê a continuidade da pista dupla junto à Alameda Jonas Inocêncio de Oliveira, no Jardim Atlético Banco do Brasil.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=220"
         }
       ]
     },
@@ -5516,7 +5893,7 @@
       "via": "Avenida Firmo Antônio de Freitas",
       "bairro": "Jardim Santa Fé",
       "cep": "75652-126",
-      "nota_trecho": "A Lei nº 1.432/1996 alcança toda a extensão da antiga Avenida F no Jardim Santa Fé. O IBGE indica F nos cruzamentos com as ruas 11, 25, 26 e 27. O mesmo nome postal em outros bairros não amplia o alcance declarado na lei.",
+      "nota_trecho": "A Lei nº 1.432/1996 alcança toda a extensão da antiga Avenida F no Jardim Santa Fé. O IBGE indica F nos cruzamentos com as ruas 11, 25, 26 e 27. O mesmo nome postal em outros bairros não amplia o alcance declarado na lei. O CNEFE de 2022 registra 95 ocorrências de Avenida F no Jardim Santa Fé. As leis de 1993 e 2000 situam outra parte do percurso junto a São Pedro e ao Cristo Redentor.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -5553,6 +5930,22 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Para conferir as faces, usar o setor, a quadra censitária e o lado da quadra. A planta municipal tem numeração própria."
+        },
+        {
+          "titulo": "Lei nº 1.171/1993, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.171-de-20-de-maio-de-1993.pdf",
+          "pagina": 1,
+          "nota": "Avenida F junto à Vila São Pedro e ao Cristo Redentor, primeira etapa. A Lei nº 1.753/2000 revogou a autorização de permuta.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2596"
+        },
+        {
+          "titulo": "Lei nº 1.753/2000, arts. 1º e 5º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1753-de-17-de-agosto-de-2000.pdf",
+          "pagina": 1,
+          "nota": "A mesma área de 1.200 m² serviu à duplicação da Avenida Firmo de Freitas. O art. 5º cita a Lei nº 1.171/1993.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2066"
         }
       ]
     },
@@ -7799,7 +8192,7 @@
       "via": "Rua CR-2",
       "bairro": "Setor Cristo Redentor",
       "cep": "75652-206",
-      "nota_trecho": "A CR-2 passa entre as quadras 67 e 63. A CR-5 passa pelo lado oposto da 63. A confluência citada na lei da Praça Manoel de Freitas continua sem localização precisa. Falta delimitar a cobertura de cada CEP por face ou numeração. A Lei nº 1.418/1996 cita a ligação com a Alameda Jonas na primeira etapa.",
+      "nota_trecho": "A CR-2 passa entre as quadras 67 e 63. A CR-5 passa pelo lado oposto da 63. A confluência citada na lei da Praça Manoel de Freitas continua sem localização precisa. Falta delimitar a cobertura de cada CEP por face ou numeração. A Lei nº 1.418/1996 cita a ligação com a Alameda Jonas na primeira etapa. O projeto de 2019 e o edital de 2020 identificam a esquina da Beraldino com a CR-2 na quadra 63. A CR-5 fica no lado oposto da mesma quadra. O projeto de calçadas não individualiza o CEP de acesso.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -7845,6 +8238,18 @@
           "nota": "Art. 2º, VI. A primeira etapa inclui obras na CR-01 desde a Rua Dr. Antônio Carneiro e na CR-02 desde a Avenida Antônio A. Rabelo até a alameda.",
           "pdf_prefeitura_assinado": true,
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
+        },
+        {
+          "titulo": "Vila Vida, projeto de calçadas, maio de 2019",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-6.pdf",
+          "pagina": 1,
+          "nota": "A legenda identifica a esquina da Beraldino Jesuíno de Souza com a CR2."
+        },
+        {
+          "titulo": "Convite nº 02/2020, memorial de cálculo",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/02-20-EDITAL-1.pdf",
+          "pagina": 21,
+          "nota": "Identifica a esquina com a CR 02 na quadra 63 do Cristo Redentor. O caderno da página 16 usa o antigo CEP geral."
         }
       ]
     },
@@ -7852,7 +8257,7 @@
       "via": "Rua CR-2",
       "bairro": "Setor Cristo Redentor - II Etapa",
       "cep": "75652-150",
-      "nota_trecho": "A CR-2 passa entre as quadras 67 e 63. A CR-5 passa pelo lado oposto da 63. A confluência citada na lei da Praça Manoel de Freitas continua sem localização precisa. O boletim de outubro de 2025 trocou a identificação da rua. Em dezembro e nos Correios, 75652-150 corresponde à CR-2 e 75652-151 à CR-3. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "nota_trecho": "A CR-2 passa entre as quadras 67 e 63. A CR-5 passa pelo lado oposto da 63. A confluência citada na lei da Praça Manoel de Freitas continua sem localização precisa. O boletim de outubro de 2025 trocou a identificação da rua. Em dezembro e nos Correios, 75652-150 corresponde à CR-2 e 75652-151 à CR-3. Falta delimitar a cobertura de cada CEP por face ou numeração. O projeto de 2019 e o edital de 2020 identificam a esquina da Beraldino com a CR-2 na quadra 63. A CR-5 fica no lado oposto da mesma quadra. O projeto de calçadas não individualiza o CEP de acesso.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -7896,6 +8301,18 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        },
+        {
+          "titulo": "Vila Vida, projeto de calçadas, maio de 2019",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-6.pdf",
+          "pagina": 1,
+          "nota": "A legenda identifica a esquina da Beraldino Jesuíno de Souza com a CR2."
+        },
+        {
+          "titulo": "Convite nº 02/2020, memorial de cálculo",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/02-20-EDITAL-1.pdf",
+          "pagina": 21,
+          "nota": "Identifica a esquina com a CR 02 na quadra 63 do Cristo Redentor. O caderno da página 16 usa o antigo CEP geral."
         }
       ]
     },
@@ -8118,7 +8535,7 @@
       "via": "Rua CR-5",
       "bairro": "Setor Cristo Redentor",
       "cep": "75652-208",
-      "nota_trecho": "As Leis nº 4.039/2024 e nº 4.116/2025 situam a Vila Vida na quadra 63 da II Etapa, na CR-5, entre Beraldino Jesuíno de Souza e a Alameda Jonas Inocêncio de Oliveira. Os atos não informam o CEP da instituição. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "nota_trecho": "As Leis nº 4.039/2024 e nº 4.116/2025 situam a Vila Vida na quadra 63 da II Etapa, na CR-5, entre Beraldino Jesuíno de Souza e a Alameda Jonas Inocêncio de Oliveira. Os atos não informam o CEP da instituição. Falta delimitar a cobertura de cada CEP por face ou numeração. O projeto de 2019 e o edital de 2020 identificam a esquina da Beraldino com a CR-2 na quadra 63. A CR-5 fica no lado oposto da mesma quadra. O projeto de calçadas não individualiza o CEP de acesso.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -8166,6 +8583,18 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        },
+        {
+          "titulo": "Vila Vida, projeto de calçadas, maio de 2019",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-6.pdf",
+          "pagina": 1,
+          "nota": "A legenda identifica a esquina da Beraldino Jesuíno de Souza com a CR2."
+        },
+        {
+          "titulo": "Convite nº 02/2020, memorial de cálculo",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/02-20-EDITAL-1.pdf",
+          "pagina": 21,
+          "nota": "Identifica a esquina com a CR 02 na quadra 63 do Cristo Redentor. O caderno da página 16 usa o antigo CEP geral."
         }
       ]
     },
@@ -8173,7 +8602,7 @@
       "via": "Rua CR-5",
       "bairro": "Setor Cristo Redentor - II Etapa",
       "cep": "75652-152",
-      "nota_trecho": "As Leis nº 4.039/2024 e nº 4.116/2025 situam a Vila Vida na quadra 63 da II Etapa, na CR-5, entre Beraldino Jesuíno de Souza e a Alameda Jonas Inocêncio de Oliveira. Os atos não informam o CEP da instituição. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "nota_trecho": "As Leis nº 4.039/2024 e nº 4.116/2025 situam a Vila Vida na quadra 63 da II Etapa, na CR-5, entre Beraldino Jesuíno de Souza e a Alameda Jonas Inocêncio de Oliveira. Os atos não informam o CEP da instituição. Falta delimitar a cobertura de cada CEP por face ou numeração. O projeto de 2019 e o edital de 2020 identificam a esquina da Beraldino com a CR-2 na quadra 63. A CR-5 fica no lado oposto da mesma quadra. O projeto de calçadas não individualiza o CEP de acesso.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -8221,6 +8650,18 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        },
+        {
+          "titulo": "Vila Vida, projeto de calçadas, maio de 2019",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-6.pdf",
+          "pagina": 1,
+          "nota": "A legenda identifica a esquina da Beraldino Jesuíno de Souza com a CR2."
+        },
+        {
+          "titulo": "Convite nº 02/2020, memorial de cálculo",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/02-20-EDITAL-1.pdf",
+          "pagina": 21,
+          "nota": "Identifica a esquina com a CR 02 na quadra 63 do Cristo Redentor. O caderno da página 16 usa o antigo CEP geral."
         }
       ]
     },

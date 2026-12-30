@@ -1,6 +1,98 @@
 {
   "fontes": [
     {
+      "id": "lei-1171-1993-prefeitura",
+      "titulo": "Lei nº 1.171/1993, Avenida F entre Vila São Pedro e Cristo Redentor (transcrição municipal)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.171-de-20-de-maio-de-1993.pdf",
+      "arquivo": "lei-1171-1993-prefeitura.pdf",
+      "publicacao": "1993",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "47321893b3858d4648c8e4fc55116fe0d0878f5c3a3be7ecc3d51aef3226ba43",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2596",
+      "pdf_prefeitura_assinado": false
+    },
+    {
+      "id": "lei-1753-2000-prefeitura",
+      "titulo": "Lei nº 1.753/2000, duplicação da Avenida Firmo de Freitas (transcrição municipal)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1753-de-17-de-agosto-de-2000.pdf",
+      "arquivo": "lei-1753-2000-prefeitura.pdf",
+      "publicacao": "2000",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "7c8e04762af1b91ac10084cd86d6fcf8e388684fd089dde69ee1ac82981dd165",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2066",
+      "pdf_prefeitura_assinado": false
+    },
+    {
+      "id": "lei-3436-2019-prefeitura",
+      "titulo": "Lei nº 3.436/2019, duplicação da Avenida Firmo Antônio de Freitas junto à Alameda Jonas",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a8e60ef23941fde872179d1667009913.pdf",
+      "arquivo": "lei-3436-2019-prefeitura.pdf",
+      "publicacao": "2019",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "372c3ee060b3d4fb5867b5be4ace4f9cd28dc587907c3d77f7c78befc697da31",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=220",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-3598-2021-prefeitura",
+      "titulo": "Lei nº 3.598/2021, Rua CR3 entre a Avenida F e a Rua 29",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/466b5cefaee48efd90e8726797d6705d.pdf",
+      "arquivo": "lei-3598-2021-prefeitura.pdf",
+      "publicacao": "2021",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "24f6d58d246238a90c034ff19626966a08d47d1e1dc88d8af01d9143ff6ad52e",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=68",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "vila-vida-locacao-2019",
+      "titulo": "Prefeitura, Vila Vida, levantamento e locação de maio de 2019",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-6.pdf",
+      "arquivo": "vila-vida-locacao-2019.pdf",
+      "publicacao": "2019",
+      "tipo": "planta municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "116d0548f871fe60e2e815394db1557206359c013c2cdfd55f70bff2580fd080"
+    },
+    {
+      "id": "convite-02-2020-vila-vida",
+      "titulo": "Prefeitura, Convite nº 02/2020, calçadas da Vila Vida",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/02-20-EDITAL-1.pdf",
+      "arquivo": "convite-02-2020-vila-vida.pdf",
+      "publicacao": "2020",
+      "tipo": "edital municipal",
+      "paginas": [
+        1,
+        21
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6454820919a34ed14d2c07263ad531ecbf60ec1495d6fe7f507214939a9c6430"
+    },
+    {
       "id": "tomada-precos-13-2018",
       "titulo": "Tomada de Preços nº 13/2018, pavimentação da BV I no Bela Vista",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
@@ -2739,6 +2831,70 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "avenida-f-2022-75652-180",
+      "nome": "Avenida F",
+      "localidade": "Setor Cristo Redentor",
+      "fonte_id": "ibge-0109-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Avenida Firmo Antônio de Freitas",
+      "vinculo_postal": {
+        "nome": "Avenida Firmo Antônio de Freitas",
+        "bairro": "Setor Cristo Redentor",
+        "cep": "75652-180"
+      },
+      "nota_vinculo": "As Leis nº 1.171/1993 e nº 1.753/2000 descrevem a intervenção junto à primeira etapa do Cristo Redentor. A Avenida F aparece no lado sul do mapa e no cadastro censitário. O vínculo identifica o alinhamento para pesquisa. A Lei nº 1.432/1996 trata do Jardim Santa Fé."
+    },
+    {
+      "id": "avenida-f-2022-75652-288",
+      "nome": "Avenida F",
+      "localidade": "Setor São Pedro",
+      "fonte_id": "ibge-0109-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Avenida Firmo Antônio de Freitas",
+      "vinculo_postal": {
+        "nome": "Avenida Firmo Antônio de Freitas",
+        "bairro": "Setor São Pedro",
+        "cep": "75652-288"
+      },
+      "nota_vinculo": "As Leis nº 1.171/1993 e nº 1.753/2000 descrevem a intervenção junto a São Pedro. As faces do lado norte da Avenida F têm essa localidade no CNEFE. O vínculo identifica o alinhamento para pesquisa. A Lei nº 1.432/1996 trata do Jardim Santa Fé."
+    },
+    {
+      "id": "avenida-f-2022-75652-370",
+      "nome": "Avenida F",
+      "localidade": "Setor Aeroporto II",
+      "fonte_id": "ibge-0134-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Avenida Firmo Antônio de Freitas",
+      "vinculo_postal": {
+        "nome": "Avenida Firmo Antônio de Freitas",
+        "bairro": "Setor Aeroporto II",
+        "cep": "75652-370"
+      },
+      "nota_vinculo": "O anexo I da Lei nº 3.205/2016 chama de Firmo Antônio de Freitas a avenida que o IBGE identifica como F nos encontros com Rodrigo e Geraldino. O vínculo identifica o alinhamento para pesquisa. A Lei nº 1.432/1996 trata do Jardim Santa Fé."
+    },
+    {
+      "id": "avenida-f-2022-75652-324",
+      "nome": "Avenida F",
+      "localidade": "Setor Cordeiro",
+      "fonte_id": "ibge-0134-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Avenida Firmo Antônio de Freitas",
+      "vinculo_postal": {
+        "nome": "Avenida Firmo Antônio de Freitas",
+        "bairro": "Setor Cordeiro",
+        "cep": "75652-324"
+      },
+      "nota_vinculo": "O Convite nº 34/2015 situa a Firmo nos encontros com Pedro Braga e José Daniel. O IBGE indica Avenida F nas mesmas transversais. A lista de janeiro registrava o bairro Adedimas para este CEP. O vínculo identifica o alinhamento para pesquisa. A Lei nº 1.432/1996 trata do Jardim Santa Fé."
+    },
     {
       "id": "grafia-2015-75652-328",
       "nome": "Rua David Troncoso Carrera",

@@ -144,6 +144,37 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_avenida_f_encontra_cinco_bairros_sem_estender_a_lei(self):
+        vias = self.ler_json('/api/consulta', q='Avenida F')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in vias],
+                              ['75652-' + fim for fim in ('126', '180', '288', '324', '370')])
+        for via in vias:
+            if via['cep_publicado'] == '75652-126':
+                self.assertTrue(via['historico_nomes'])
+            else:
+                self.assertFalse(via['historico_nomes'])
+                self.assertIn('Avenida F', [n['nome'] for n in via['nomes_historicos']])
+
+    def test_avenida_f_respeita_bairro_e_nao_inclui_rua_f(self):
+        for bairro, fim in [('Cristo Redentor', '180'), ('Setor São Pedro', '288'),
+                            ('Cordeiro', '324'), ('Aeroporto II', '370')]:
+            with self.subTest(bairro=bairro):
+                via, = self.ler_json('/api/consulta', q='Av. F, ' + bairro)['resultados']
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                self.assertTrue(via['nota_trecho'])
+        rua, = self.ler_json('/api/consulta', q='Rua F Vila Bela')['resultados']
+        self.assertEqual(rua['cep_publicado'], '75654-006')
+
+    def test_beraldino_jesuino_distingue_as_etapas_e_a_vicente(self):
+        ruas = self.ler_json('/api/consulta', q='Rua Beraldino Jesuíno')['resultados']
+        self.assertCountEqual([r['cep_publicado'] for r in ruas], ['75652-184', '75652-148'])
+        via, = self.ler_json('/api/consulta', q='Rua Beraldino Jesuíno Cristo Redentor II')['resultados']
+        self.assertEqual(via['cep_publicado'], '75652-148')
+        self.assertIn('quadra 63', via['nota_trecho'])
+        self.assertTrue(any(f['url'].endswith('/PROJETO-6.pdf') for f in via['fontes_de_trecho']))
+        outras = self.ler_json('/api/consulta', q='Rua Beraldino Vicente de Souza')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in outras], ['75652-366', '75652-446', '75652-482'])
+
     def test_bv_romano_preserva_os_trechos_da_bv_1(self):
         def resultados(nome):
             return self.ler_json('/api/consulta', q=nome)['resultados']

@@ -474,6 +474,12 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Avenida F e Rua Beraldino Jesuíno de Souza
+
+As [cinco fichas da Firmo Antônio de Freitas](fontes/ceps/correios-2026-11-25-consolidado.csv#L89-L93) são recuperadas por Avenida F. A [comparação das leis e dos mapas](HISTORICO-BERALDINO-E-FIRMO.md) distingue a denominação de 1996 no Jardim Santa Fé do uso cartográfico nos demais bairros.
+
+A [planta da Vila Vida](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/PROJETO-6.pdf) e o [memorial do Convite nº 02/2020](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/02-20-EDITAL-1.pdf#page=21) localizam a esquina da Beraldino com a CR-2 na quadra 63. A CR-5 delimita a mesma quadra ao sul. Os [dois CEPs da Beraldino](fontes/ceps/correios-2026-11-25-consolidado.csv#L512-L513) permanecem separados por etapa. O endereço de uma obra não permite atribuir à instituição o CEP da rua lateral. [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-beraldino-e-firmo).
+
 ## Professor José Cândido e BV-1 no Cordeiro
 
 Os [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L869-L870) registram a Professor José Cândido no Cordeiro (75652-354) e no Cristo Redentor (75652-194). A Prefeitura traz apenas o segundo CEP nas edições de dezembro de 2025 [por bairro](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16) e [por nome](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=19).

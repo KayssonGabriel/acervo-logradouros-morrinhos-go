@@ -32,7 +32,8 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 13. **Jardim Portugal, Jardim Hadassa e ruas FC.** A [comparação por face](HISTORICO-JARDIM-PORTUGAL.md) situa a quadra 017 do Jardim Portugal e identifica uma divergência da FC-5 no Aeroporto II.
 14. **Geraldino, Rodrigo e Correia Bueno.** A [conferência de 21 fichas](HISTORICO-GERALDINO-E-RODRIGO.md) distingue a Geraldino do Correia Bueno e localiza uma divergência nas faces 003/002 e 045/004 no Aeroporto II.
 15. **Setor Cordeiro, Adedimas e Cristina.** A [revisão de 17 fichas](HISTORICO-CORDEIRO-ADEDIMAS.md) identifica as referências de bairro de janeiro de 2025 e a divergência das ruas 2 e 3 junto à AABB.
-16. **Cordeiro, Cristo Redentor e Bela Vista.** A [comparação da Professor José Cândido e da BV-1](HISTORICO-CORDEIRO-BV-1.md) situa as faces de quadra e registra a grafia BV I. Prosseguir pela Rua Beraldino Jesuíno de Souza (75652-184 e 75652-148) e pela Avenida Firmo Antônio de Freitas (75652-180), conferindo a divisão entre as etapas do Cristo Redentor.
+16. **Cordeiro, Cristo Redentor e Bela Vista.** A [comparação da Professor José Cândido e da BV-1](HISTORICO-CORDEIRO-BV-1.md) situa as faces de quadra e registra a grafia BV I.
+17. **Da Avenida F à quadra 63.** A [revisão de onze fichas](HISTORICO-BERALDINO-E-FIRMO.md) liga Avenida F aos cinco bairros da Firmo e localiza a Vila Vida entre CR-2 e CR-5. Prosseguir pelo Morro Manoel Mendonça (75652-200), pela Rua Ermelinda Gonzaga de Aquino (75652-140) e pela Passagem de Pedestre (75652-158). Conferir tipos, grafias e conexões entre as etapas.
 
 ### Como encerrar uma rodada
 
