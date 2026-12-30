@@ -1,6 +1,158 @@
 {
   "fontes": [
     {
+      "id": "lei-3125-2015-prefeitura",
+      "titulo": "Lei nº 3.125/2015, esquina da CR-1 com a Rua Dr. Antônio Carneiro",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a9f20bfef8792d30094b5f9e2be65eb2.pdf",
+      "arquivo": "lei-3125-2015-prefeitura.pdf",
+      "publicacao": "2015",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6c75c40d55a6b247762e116e43f591fd03d978d696a70a093368a6016764d1db",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=681",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-3100-2015-prefeitura",
+      "titulo": "Lei nº 3.100/2015, frentes da quadra 41 na CR-08",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/80cbb98eace5c35635a322f4da35a3d5.pdf",
+      "arquivo": "lei-3100-2015-prefeitura.pdf",
+      "publicacao": "2015",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        7
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6e0bf2180cb00e71a9ac64ec4e82be9dbd68de94c4b69d28f9966a9233fc6c27",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=656",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-3782-2022-prefeitura",
+      "titulo": "Lei nº 3.782/2022, quiosque do Parque Municipal Solar dos Buritis na CR-8",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/43c1783d158bee2568d10f5212b98afc.pdf",
+      "arquivo": "lei-3782-2022-prefeitura.pdf",
+      "publicacao": "2022",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "3534bbbb8471e7314d29736f9fa0354367c19d489ae64e0eedb2da94f76bdf42",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=344",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-3797-2022-prefeitura",
+      "titulo": "Lei nº 3.797/2022, quadra 41 na Rua CR-08",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ecb16bd3fa00da1603c90886ec3925d2.pdf",
+      "arquivo": "lei-3797-2022-prefeitura.pdf",
+      "publicacao": "2022",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "1487a1d88c989dc9ce301e270071fc58238d11bcc94a722f73cb748064737e86",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=367",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-4039-2024-prefeitura",
+      "titulo": "Lei nº 4.039/2024, Vila Vida na quadra 63 da II Etapa",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a0a15dba1ad596ffe8d4bf96915bc746.pdf",
+      "arquivo": "lei-4039-2024-prefeitura.pdf",
+      "publicacao": "2024",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "d938e0692dfefa35e076c58360eaf845f1eb4287e4b3fadc6ce10613eda6c39e",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2829",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-4331-2026-prefeitura",
+      "titulo": "Lei nº 4.331/2026, quadra 47 da II Etapa entre CR-10, Alameda Jonas e CR-11",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ae27a9221082a414ac0319e0a1ec8b10.pdf",
+      "arquivo": "lei-4331-2026-prefeitura.pdf",
+      "publicacao": "2026",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "9faa151e21bfafbd3e5e23718e9141dde3675a503cbafc6f942b6d7f37c92c98",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3173",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "ibge-0096-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+      "arquivo": "A3_521380605000096_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "7cbf1b2be9913e5c187d4e611d28cf4e7fb6a5caeefba5e31c3b9270e2b1e7b7"
+    },
+    {
+      "id": "ibge-0110-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+      "arquivo": "A3_521380605000110_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "ae1749de5bc8c545db7a4b4b8a7b5ae82e95086593defba0424e1c49c7f726cd"
+    },
+    {
+      "id": "ibge-0112-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+      "arquivo": "A3_521380605000112_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "26bdaed39aafd522cb889f2bf963c7dd6ad4cb90894fba55012c3bd604087f64"
+    },
+    {
+      "id": "microrevestimento-cristo-2017",
+      "titulo": "Prefeitura de Morrinhos, memorial de reabilitação de vias urbanas, trechos do Setor Cristo",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+      "arquivo": "Memorial-Descritivo-Microrevestimento.pdf",
+      "publicacao": "2017",
+      "tipo": "memorial de obra",
+      "paginas": [
+        13,
+        13
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "cd4c9bea975f2ca309904fde3e810ed5a2f6df97f985da61a005c37d116e954d"
+    },
+    {
       "id": "caixa-0062-0325-morrinhos",
       "titulo": "Caixa Econômica Federal, licitação nº 0062/0325, quadra 21 de Cristina Park II",
       "url": "https://venda-imoveis.caixa.gov.br/editais/EA00620325CPVERE.PDF",

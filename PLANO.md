@@ -25,7 +25,8 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 6. **Monte Verde e Jardim Portugal.** A [conferência das 23 fichas do Monte Verde](HISTORICO-MONTE-VERDE.md) registrou 16 variantes cartográficas. A Lei nº 1.467/1996 documenta a Rua Carmindo. Falta situar a Rua Eurico junto à FC-5.
 7. **Cristina Park e Cristina Park 2.** A [revisão de 27 fichas](HISTORICO-CRISTINA-PARK.md) distingue as CP-6 e CP-7 das ruas com sufixo A e registra duas variantes de grafia. Seis nomes comuns às duas etapas ainda precisam de limites postais.
 8. **Residencial Dona Ondina.** A [revisão das dez vias](HISTORICO-DONA-ONDINA.md) situou as ruas RDO e identificou cinco faces com divergência de localidade no censo.
-9. **Setor Cordeiro II.** A [revisão das três ruas](HISTORICO-CORDEIRO-II.md) recuperou duas fichas pelo bairro anterior e localizou a quadra 21. Prosseguir pela II Etapa do Setor Cristo Redentor, começando pelas ruas CR-8, CR-9 e CR-10 e pela inscrição CP 12 junto à quadra 39.
+9. **Setor Cordeiro II.** A [revisão das três ruas](HISTORICO-CORDEIRO-II.md) recuperou duas fichas pelo bairro anterior e localizou a quadra 21.
+10. **Cristo Redentor.** A [revisão das ruas CR](HISTORICO-CRISTO-REDENTOR.md) cobre 18 fichas em três bairros postais. A quadra 41 ajuda a situar a CR-8, mas continua faltando o limite da CP-12 junto à quadra 39. Prosseguir pelas ruas 1 e 2, Divino Bidon e Francisco Vinuto Alves, distinguindo as ruas numeradas das vias com prefixo CR.
 
 ### Como encerrar uma rodada
 

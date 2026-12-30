@@ -133,6 +133,11 @@ GRAFIAS_MARCELANIA = {
 }
 
 NOMES_DE_BAIRRO = {
+    # A planta e as listas distinguem a II Etapa do setor sem indicação de etapa.
+    **dict.fromkeys((prefixo + 'cristo redentor ' + etapa
+                     for prefixo in ('', 'setor ')
+                     for etapa in ('ii', '2', 'ii etapa', '2 etapa', '2a etapa', 'segunda etapa')),
+                    'setor cristo redentor ii etapa'),
     # As listas de janeiro e dezembro de 2025 permitem buscar dois CEPs pelo bairro anterior.
     **dict.fromkeys(('cordeiro ii', 'cordeiro 2', 'setor cordeiro ii', 'setor cordeiro 2'),
                     'setor cordeiro ii'),

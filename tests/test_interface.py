@@ -144,6 +144,34 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_cristo_redentor_separa_as_etapas_e_as_ruas_numeradas(self):
+        for termo, fim in [('CR-03, Cristo Redentor II', 151), ('CR2 Cristo Redentor 2', 150),
+                           ('CR-3, Jardim Santa Fé', 132), ('CR-3, Setor Cristo Redentor', 182),
+                           ('Rua 2, Cristo Redentor II', 166), ('CR-10, Setor Cristo Redentor 2ª Etapa', 174),
+                           ('Rua CR 11, Cristo Redentor Segunda Etapa', 176)]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(via['cep_publicado'], f'75652-{fim}')
+                if fim in (151, 132):
+                    self.assertFalse(via['historico_nomes'])
+        for termo in ('CR-3 Cristo Redentor II 75652-150', 'CR-5, Cristo Redentor II 75652-208'):
+            self.assertFalse(self.ler_json('/api/consulta', q=termo)['resultados'])
+
+    def test_cristo_redentor_preserva_ceps_e_fontes_de_localizacao(self):
+        for i, finais in enumerate([(146, 204), (150, 206), (132, 151, 182), (153, 198),
+                                    (152, 208), (156, 210), (160,), (162,), (172,), (174,), (176,)], 1):
+            with self.subTest(rua=i):
+                vias = self.ler_json('/api/consulta', q=f'Rua CR-{i}')['resultados']
+                self.assertEqual({v['cep_publicado'] for v in vias}, {f'75652-{n}' for n in finais})
+                for v in vias:
+                    self.assertTrue(v['nota_trecho'])
+                    if i in (10, 11):
+                        self.assertIn('quadra 47', v['nota_trecho'])
+                        self.assertTrue(any(f.get('pdf_prefeitura_assinado') and
+                                            f.get('ficha_prefeitura', '').endswith('id=3173')
+                                            for f in v['fontes_de_trecho']))
+                        self.assertFalse(v['historico_nomes'])
+
     def test_zeze_romano_recupera_so_as_duas_referencias_postais_documentadas(self):
         for termo in ('Zezé Romano', 'Desmembramento Zeze Romano'):
             vias = self.ler_json('/api/consulta', q=termo)['resultados']

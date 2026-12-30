@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Ruas CR do Cristo Redentor](HISTORICO-CRISTO-REDENTOR.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 198 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 215 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 256 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 450 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 251 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 438 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -89,8 +89,8 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Arca de Noé | 20 | 0 | 4 | 16 | 0 |
 | Setor Cordeiro | 18 | 0 | 10 | 8 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
-| Setor Cristo Redentor | 15 | 0 | 7 | 8 | 0 |
-| Setor Cristo Redentor - II Etapa | 21 | 0 | 8 | 13 | 0 |
+| Setor Cristo Redentor | 15 | 0 | 10 | 5 | 0 |
+| Setor Cristo Redentor - II Etapa | 21 | 0 | 17 | 4 | 0 |
 | Setor Felício Chaves | 8 | 0 | 3 | 5 | 0 |
 | Setor Irinéia de Freitas | 8 | 0 | 3 | 5 | 0 |
 | Setor José Jesuíno Filho | 15 | 0 | 3 | 12 | 0 |
@@ -790,7 +790,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-122 | Rua 8 | Triagem inicial | — | — |
 | 75652-128 | Rua 28 | Triagem inicial | — | — |
 | 75652-130 | Rua 29 | Triagem inicial | — | — |
-| 75652-132 | Rua CR-3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) |
+| 75652-132 | Rua CR-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) |
 | 75652-134 | Alameda Jonas Inocêncio de Oliveira | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) |
 
 ### Jardim Santa Terezinha I
@@ -1242,13 +1242,13 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-192 | Rua Doutor Sílvio de Melo | Triagem inicial | — | — |
 | 75652-194 | Rua Professor José Cândido | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
 | 75652-196 | Rua 29 | Triagem inicial | — | — |
-| 75652-198 | Rua CR-4 | Triagem inicial | — | — |
+| 75652-198 | Rua CR-4 | Nota territorial | — | — |
 | 75652-200 | Morro Manoel Mendonça | Triagem inicial | — | — |
 | 75652-202 | Rua Joviano Antonio Fernandes | Triagem inicial | — | — |
-| 75652-204 | Rua CR-1 | Triagem inicial | — | — |
-| 75652-206 | Rua CR-2 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) |
-| 75652-208 | Rua CR-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) |
-| 75652-210 | Rua CR-6 | Triagem inicial | — | — |
+| 75652-204 | Rua CR-1 | Nota territorial | — | — |
+| 75652-206 | Rua CR-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) |
+| 75652-208 | Rua CR-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) |
+| 75652-210 | Rua CR-6 | Nota territorial | — | — |
 
 ### Setor Cristo Redentor - II Etapa
 
@@ -1257,24 +1257,24 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-140 | Rua Ermelinda Gonzaga de Aquino | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) |
 | 75652-142 | Alameda Jonas Inocêncio de Oliveira | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) |
 | 75652-144 | Rua Professor Felício Chaves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
-| 75652-146 | Rua CR-1 | Triagem inicial | — | — |
+| 75652-146 | Rua CR-1 | Nota territorial | — | — |
 | 75652-148 | Rua Beraldino Jesuíno de Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#beraldino-jesuino) |
-| 75652-150 | Rua CR-2 | Triagem inicial | — | — |
-| 75652-151 | Rua CR-3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) |
-| 75652-152 | Rua CR-5 | Triagem inicial | — | — |
-| 75652-153 | Rua CR-4 | Triagem inicial | — | — |
+| 75652-150 | Rua CR-2 | Nota territorial | — | — |
+| 75652-151 | Rua CR-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) |
+| 75652-152 | Rua CR-5 | Nota territorial | — | — |
+| 75652-153 | Rua CR-4 | Nota territorial | — | — |
 | 75652-154 | Avenida Antônio Alves Rabelo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
-| 75652-156 | Rua CR-6 | Triagem inicial | — | — |
+| 75652-156 | Rua CR-6 | Nota territorial | — | — |
 | 75652-158 | Passagem de Pedestre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
-| 75652-160 | Rua CR-7 | Triagem inicial | — | — |
-| 75652-162 | Rua CR-8 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
+| 75652-160 | Rua CR-7 | Nota territorial | — | — |
+| 75652-162 | Rua CR-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
 | 75652-164 | Rua 1 | Triagem inicial | — | — |
 | 75652-166 | Rua 2 | Triagem inicial | — | — |
 | 75652-168 | Rua Divino Bidon | Triagem inicial | — | — |
 | 75652-170 | Rua Francisco Vinuto Alves | Triagem inicial | — | — |
-| 75652-172 | Rua CR-9 | Triagem inicial | — | — |
-| 75652-174 | Rua CR-10 | Triagem inicial | — | — |
-| 75652-176 | Rua CR-11 | Triagem inicial | — | — |
+| 75652-172 | Rua CR-9 | Nota territorial | — | — |
+| 75652-174 | Rua CR-10 | Nota territorial | — | — |
+| 75652-176 | Rua CR-11 | Nota territorial | — | — |
 
 ### Setor Felício Chaves
 

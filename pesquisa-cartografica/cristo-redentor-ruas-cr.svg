@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1550" height="1240" viewBox="0 0 1550 1240" role="img" aria-labelledby="t d">
+  <title id="t">Ruas CR-1 a CR-11 em Morrinhos, Goiás</title>
+  <desc id="d">Faces do IBGE com destaque para as quadras municipais 63 e 47. A CR-3 liga a Avenida F à CR-1. A CR-11 liga a CR-10 à alameda. As cores não delimitam CEPs.</desc>
+  <defs><clipPath id="recorte"><rect x="35" y="119" width="1090" height="1048"/></clipPath></defs>
+  <style>
+    text{font:20px Arial,sans-serif;fill:#183e49}
+    .titulo{font-size:36px;font-weight:bold}
+    .sub{font-size:18px;fill:#416469}
+    polyline{fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-width:3}
+    .base{stroke:#a7b8b8;stroke-width:2} .norte{stroke:#137667} .sul{stroke:#a94419}
+    .aux{stroke:#137667;stroke-dasharray:6 6;stroke-width:2} .area{stroke:none;fill:#f8df9a}
+    .via,.q{font-weight:bold;text-anchor:middle;paint-order:stroke;stroke:#fcfbf6;stroke-width:6px;fill:#14685c}
+    .ref,.q{font-size:17px;fill:#37585f} .forte{fill:#a94419}
+    .rotulo{font-weight:bold;fill:#166a5a} .chamada{font-size:22px;font-weight:bold}
+  </style>
+  <rect width="1550" height="1240" fill="#fcfbf6"/>
+  <text x="40" y="55" class="titulo">Cristo Redentor · Ruas CR-1 a CR-11</text>
+  <text x="40" y="91">Morrinhos, GO · Norte para cima · Os números dentro das quadras seguem a planta municipal.</text>
+  <path d="M35 110H1515M1138 140V1155M35 1178H1515" stroke="#adbfbc" fill="none"/>
+  <g clip-path="url(#recorte)">
+    <polyline class="area" points="862,572 996,581 996,581 1014,633 1029,654 1029,654 1030,654 857,641 857,641 862,572 862,572"/>
+    <polyline class="area" points="694,1013 824,1023 824,1023 824,1023 825,1023 825,1023 826,1023 937,1032 979,1036 979,1036 966,1058 939,1082 853,1128 853,1128 737,1044 736,1043 736,1043 736,1043 694,1013 694,1013"/>
+    <polyline class="base" points="255,596 224,527"/>
+    <polyline class="base" points="590,552 585,621"/>
+    <polyline class="base" points="595,622 600,553"/>
+    <polyline class="base" points="852,571 847,641"/>
+    <polyline class="base" points="847,651 842,711"/>
+    <polyline class="base" points="842,721 837,788"/>
+    <polyline class="base" points="836,798 832,861"/>
+    <polyline class="base" points="581,841 585,780"/>
+    <polyline class="base" points="575,779 571,840"/>
+    <polyline class="base" points="352,822 325,761"/>
+    <polyline class="base" points="321,750 290,679"/>
+    <polyline class="base" points="580,701 575,769"/>
+    <polyline class="base" points="585,770 590,702"/>
+    <polyline class="base" points="591,692 595,632"/>
+    <polyline class="base" points="585,631 581,691"/>
+    <polyline class="base" points="286,669 259,606"/>
+    <polyline class="base" points="996,581 1014,633 1029,654"/>
+    <polyline class="base" points="857,641 862,572"/>
+    <polyline class="base" points="1037,665 1062,693 1076,717 1080,729"/>
+    <polyline class="base" points="852,712 857,651"/>
+    <polyline class="base" points="1082,739 1083,767 1074,804 1073,806"/>
+    <polyline class="base" points="847,789 852,722"/>
+    <polyline class="base" points="1070,816 1060,841 1045,877"/>
+    <polyline class="base" points="842,861 846,799"/>
+    <polyline class="base" points="1041,887 1016,947"/>
+    <polyline class="base" points="836,934 841,871"/>
+    <polyline class="base" points="1012,957 983,1026"/>
+    <polyline class="base" points="831,1014 836,944"/>
+    <polyline class="base" points="979,1036 966,1058 939,1082 853,1128"/>
+    <polyline class="base" points="843,1133 836,1137 811,1148 781,1153 757,1145 737,1131 700,1105"/>
+    <polyline class="base" points="692,1099 569,1013"/>
+    <polyline class="base" points="569,1013 570,1003"/>
+    <polyline class="base" points="570,993 575,926"/>
+    <polyline class="base" points="826,944 821,1013"/>
+    <polyline class="base" points="831,871 826,934"/>
+    <polyline class="base" points="576,916 580,851"/>
+    <polyline class="base" points="570,850 565,920 559,1006 557,1011"/>
+    <polyline class="base" points="345,832 357,859 367,876 379,892 553,1017"/>
+    <polyline class="base" points="559,1102 563,1023"/>
+    <polyline class="base" points="605,329 601,392"/>
+    <polyline class="base" points="601,392 422,380"/>
+    <polyline class="base" points="422,380 427,316"/>
+    <polyline class="base" points="421,390 600,402"/>
+    <polyline class="base" points="600,402 595,471"/>
+    <polyline class="base" points="416,459 421,390"/>
+    <polyline class="base" points="595,481 591,542"/>
+    <polyline class="base" points="411,530 416,469"/>
+    <polyline class="base" points="406,468 401,529"/>
+    <polyline class="base" points="220,516 193,454"/>
+    <polyline class="base" points="159,373 411,389"/>
+    <polyline class="base" points="411,389 406,458"/>
+    <polyline class="base" points="189,443 173,408 159,373"/>
+    <polyline class="base" points="417,315 412,379"/>
+    <polyline class="base" points="412,379 156,363"/>
+    <polyline class="base" points="156,363 148,324 159,296"/>
+    <polyline class="base" points="422,241 418,305"/>
+    <polyline class="base" points="629,104 749,114"/>
+    <polyline class="base" points="744,175 625,166"/>
+    <polyline class="base" points="625,166 629,104"/>
+    <polyline class="base" points="759,114 881,124"/>
+    <polyline class="base" points="881,124 879,185"/>
+    <polyline class="base" points="879,185 754,176"/>
+    <polyline class="base" points="753,187 879,197"/>
+    <polyline class="base" points="879,197 874,266"/>
+    <polyline class="base" points="874,266 749,256"/>
+    <polyline class="base" points="748,266 874,276"/>
+    <polyline class="base" points="874,276 869,339"/>
+    <polyline class="base" points="868,349 864,409"/>
+    <polyline class="base" points="864,409 738,400"/>
+    <polyline class="base" points="738,410 863,419"/>
+    <polyline class="base" points="863,419 858,489"/>
+    <polyline class="base" points="858,499 853,561"/>
+    <polyline class="base" points="601,543 605,482"/>
+    <polyline class="base" points="610,402 728,410"/>
+    <polyline class="base" points="605,472 610,402"/>
+    <polyline class="base" points="728,400 611,392"/>
+    <polyline class="base" points="611,392 615,330"/>
+    <polyline class="base" points="620,256 748,266"/>
+    <polyline class="base" points="615,320 620,256"/>
+    <polyline class="base" points="625,176 743,187"/>
+    <polyline class="base" points="739,255 620,246"/>
+    <polyline class="base" points="620,246 625,176"/>
+    <polyline class="base" points="891,125 980,131 1000,140"/>
+    <polyline class="base" points="978,197 889,186"/>
+    <polyline class="base" points="889,186 891,125"/>
+    <polyline class="base" points="1011,145 1152,205"/>
+    <polyline class="base" points="1128,261 988,201"/>
+    <polyline class="base" points="984,210 1124,270"/>
+    <polyline class="base" points="1095,338 1031,309 1031,309 1030,309 1030,309 1030,309 956,276"/>
+    <polyline class="base" points="1032,321 1091,347"/>
+    <polyline class="base" points="1091,347 1026,500"/>
+    <polyline class="base" points="1022,510 995,571"/>
+    <polyline class="base" points="863,562 867,499"/>
+    <polyline class="base" points="954,286 1023,317"/>
+    <polyline class="base" points="883,277 944,283"/>
+    <polyline class="base" points="868,489 883,277"/>
+    <polyline class="base" points="889,198 973,209"/>
+    <polyline class="base" points="946,273 884,267"/>
+    <polyline class="base" points="884,267 889,198"/>
+    <polyline class="base" points="207,861 216,858 238,859 271,843 294,836 345,832"/>
+    <polyline class="base" points="89,906 77,775 -12,668"/>
+    <polyline class="sul" points="341,822 319,824 294,825 294,826 293,826 293,826 271,832 270,833 270,833 257,839 251,842 251,842 237,849 213,850 170,866 151,882 89,906"/>
+    <polyline class="norte" points="600,553 717,561"/>
+    <polyline class="norte" points="712,630 595,622"/>
+    <polyline class="norte" points="727,562 852,571"/>
+    <polyline class="norte" points="847,641 722,631"/>
+    <polyline class="norte" points="721,641 847,651"/>
+    <polyline class="norte" points="842,711 717,701"/>
+    <polyline class="norte" points="716,711 842,721"/>
+    <polyline class="norte" points="837,788 712,779"/>
+    <polyline class="norte" points="711,789 836,798"/>
+    <polyline class="sul" points="832,861 707,851"/>
+    <polyline class="norte" points="585,780 701,788"/>
+    <polyline class="sul" points="697,850 581,841"/>
+    <polyline class="norte" points="325,761 446,769 446,769 447,769 447,769 575,779"/>
+    <polyline class="sul" points="571,840 352,822"/>
+    <polyline class="norte" points="290,679 394,687 394,687 394,687 446,691"/>
+    <polyline class="norte" points="442,759 321,750"/>
+    <polyline class="norte" points="450,691 580,701"/>
+    <polyline class="norte" points="575,769 445,759"/>
+    <polyline class="norte" points="590,702 706,711"/>
+    <polyline class="norte" points="702,778 585,770"/>
+    <polyline class="norte" points="595,632 711,640"/>
+    <polyline class="norte" points="707,701 591,692"/>
+    <polyline class="norte" points="862,572 996,581"/>
+    <polyline class="norte" points="1029,654 1030,654 857,641"/>
+    <polyline class="norte" points="857,651 1037,665"/>
+    <polyline class="norte" points="1080,729 948,719 852,712"/>
+    <polyline class="norte" points="852,722 1082,739"/>
+    <polyline class="norte" points="1073,806 847,789"/>
+    <polyline class="norte" points="846,799 1070,816"/>
+    <polyline class="sul" points="1045,877 842,861"/>
+    <polyline class="sul" points="841,871 1041,887"/>
+    <polyline class="sul" points="1016,947 972,944 836,934"/>
+    <polyline class="sul" points="836,944 1012,957"/>
+    <polyline class="sul" points="983,1026 831,1014"/>
+    <polyline class="sul" points="694,1013 824,1023 824,1023 824,1023 825,1023 825,1023 826,1023 937,1032 979,1036"/>
+    <polyline class="sul" points="853,1128 737,1044 736,1043 736,1043 736,1043 694,1013"/>
+    <polyline class="sul" points="734,1054 843,1133"/>
+    <polyline class="sul" points="675,1011 726,1049"/>
+    <polyline class="sul" points="570,1003 675,1011"/>
+    <polyline class="sul" points="575,926 691,934"/>
+    <polyline class="sul" points="686,1002 677,1001 570,993"/>
+    <polyline class="sul" points="701,935 826,944"/>
+    <polyline class="sul" points="821,1013 696,1003"/>
+    <polyline class="sul" points="706,861 831,871"/>
+    <polyline class="sul" points="826,934 701,925"/>
+    <polyline class="sul" points="580,851 696,860"/>
+    <polyline class="sul" points="691,924 576,916"/>
+    <polyline class="sul" points="356,832 570,850"/>
+    <polyline class="norte" points="595,471 416,459"/>
+    <polyline class="norte" points="416,469 595,481"/>
+    <polyline class="norte" points="591,542 411,530"/>
+    <polyline class="norte" points="193,454 406,468"/>
+    <polyline class="norte" points="401,529 220,516"/>
+    <polyline class="norte" points="406,458 189,443"/>
+    <polyline class="norte" points="858,489 733,480"/>
+    <polyline class="norte" points="732,490 858,499"/>
+    <polyline class="norte" points="853,561 728,552"/>
+    <polyline class="norte" points="605,482 722,490"/>
+    <polyline class="norte" points="718,551 601,543"/>
+    <polyline class="norte" points="723,480 605,472"/>
+    <polyline class="norte" points="1000,140 978,197"/>
+    <polyline class="norte" points="988,201 1011,145"/>
+    <polyline class="norte" points="956,276 984,210"/>
+    <polyline class="norte" points="1026,500 1017,500"/>
+    <polyline class="norte" points="1017,500 1032,321"/>
+    <polyline class="norte" points="867,499 933,504 934,504 934,504 1011,509 1022,510"/>
+    <polyline class="norte" points="995,571 863,562"/>
+    <polyline class="norte" points="1023,317 1007,499"/>
+    <polyline class="norte" points="1007,499 939,494"/>
+    <polyline class="norte" points="939,494 954,286"/>
+    <polyline class="norte" points="944,283 929,494"/>
+    <polyline class="norte" points="929,494 868,489"/>
+    <polyline class="norte" points="973,209 946,273"/>
+    <polyline class="aux" points="224,527 590,551"/>
+    <polyline class="aux" points="255,596 585,621"/>
+    <polyline class="aux" points="259,606 585,631"/>
+    <polyline class="aux" points="286,669 581,691"/>
+    <text class="via" x="510" y="474" transform="rotate(4 510 474)">CR-1</text>
+    <text class="via" x="518" y="544" transform="rotate(4 518 544)">CR-2</text>
+    <text class="via" x="941" y="389" transform="rotate(-86 941 389)">CR-3</text>
+    <text class="via" x="1020" y="398" transform="rotate(-86 1020 398)">CR-4</text>
+    <text class="via" x="507" y="621" transform="rotate(4 507 621)">CR-5</text>
+    <text class="via" x="497" y="693" transform="rotate(4 497 693)">CR-6</text>
+    <text class="via" x="501" y="771" transform="rotate(4 501 771)">CR-7</text>
+    <text class="via forte" x="457" y="838" transform="rotate(4 457 838)">CR-8</text>
+    <text class="via forte" x="696" y="937" transform="rotate(4 696 937)">CR-9</text>
+    <text class="via forte" x="689" y="1012" transform="rotate(4 689 1012)">CR-10</text>
+    <text class="via forte" x="774" y="1081" transform="rotate(36 774 1081)">CR-11</text>
+    <text class="via ref" x="938" y="143" transform="rotate(6 938 143)">Av. F</text>
+    <text class="via ref" x="1060" y="320" transform="rotate(24 1060 320)">Rua 29</text>
+    <text class="via ref" x="405" y="332" transform="rotate(-86 405 332)">Dr. Antônio Carneiro</text>
+    <text class="via ref" x="612" y="321" transform="rotate(-86 612 321)">Av. Antônio Alves Rabelo</text>
+    <text class="via ref" x="874" y="330" transform="rotate(-86 874 330)">Beraldino Jesuíno de Souza</text>
+    <text class="via ref" x="256" y="625" transform="rotate(66 256 625)">Al. Jonas Inocêncio de Oliveira</text>
+    <text class="via ref" x="1025" y="866" transform="rotate(-69 1025 866)">Al. Jonas Inocêncio de Oliveira</text>
+    <text class="via ref" x="183" y="876" transform="rotate(-18 183 876)">CR-8</text>
+    <text class="via ref" x="460" y="957" transform="rotate(40 460 957)">Al. Jonas</text>
+    <text class="via ref" x="279" y="875" transform="rotate(-13 279 875)">Felicidade</text>
+    <text class="q" x="508" y="442" transform="rotate(0 508 442)">21</text>
+    <text class="q" x="940" y="541" transform="rotate(0 940 541)">67</text>
+    <text class="q" x="935" y="619" transform="rotate(0 935 619)">63</text>
+    <text class="q" x="480" y="889" transform="rotate(0 480 889)">41</text>
+    <text class="q" x="907" y="1057" transform="rotate(0 907 1057)">47</text>
+    <text class="q" x="651" y="905" transform="rotate(0 651 905)">53</text>
+    <text class="q" x="766" y="916" transform="rotate(0 766 916)">52</text>
+    <text class="q" x="925" y="926" transform="rotate(0 925 926)">51</text>
+    <text class="q" x="632" y="976" transform="rotate(0 632 976)">48</text>
+    <text class="q" x="761" y="985" transform="rotate(0 761 985)">49</text>
+    <text class="q" x="900" y="997" transform="rotate(0 900 997)">50</text>
+  </g>
+  <rect x="46" y="126" width="334" height="164" fill="#fcfbf6" stroke="#d1dedb" rx="9"/>
+  <text x="68" y="163" class="rotulo">COMO LER O MAPA</text>
+  <path class="norte" d="M69 200h48"/><path class="sul" d="M69 235h48"/><path class="aux" d="M69 270h48"/>
+  <text x="134" y="207">CR-1 a CR-7</text><text x="134" y="242">CR-8 a CR-11</text>
+  <text x="134" y="277">Trecho esquemático</text>
+  <text x="1169" y="165" class="rotulo">QUADRAS EM DESTAQUE</text>
+  <rect x="1169" y="193" width="52" height="38" fill="#f8df9a" rx="6"/><text x="1195" y="219" class="q">63</text>
+  <text x="1236" y="220" class="chamada">Vila Vida</text>
+  <text x="1169" y="266">A CR-2 passa ao norte e a</text>
+  <text x="1169" y="294">CR-5, ao sul. Duas leis situam</text>
+  <text x="1169" y="322">a instituição na CR-5 da II Etapa.</text>
+  <text x="1169" y="357" class="sub">Leis 4.039/2024 e 4.116/2025</text>
+  <rect x="1169" y="404" width="52" height="38" fill="#f8df9a" rx="6"/><text x="1195" y="430" class="q">47</text>
+  <text x="1236" y="432" class="chamada">Triângulo da II Etapa</text>
+  <text x="1169" y="476">A CR-10, a CR-11 e a Alameda</text>
+  <text x="1169" y="504">Jonas formam os três lados da</text>
+  <text x="1169" y="532">quadra 008 do setor 0096.</text>
+  <text x="1169" y="568" class="sub">Lei 4.331/2026, art. 1º</text>
+  <text x="1169" y="649" class="rotulo">ENTORNO DO PARQUE</text>
+  <text x="1169" y="695">A quadra 41 tem frente para</text>
+  <text x="1169" y="723">a CR-8. Na direção do lago,</text>
+  <text x="1169" y="751">o IBGE indica CR-8 e Felicidade</text>
+  <text x="1169" y="779">em faces diferentes.</text>
+  <text x="1169" y="816" class="sub">Leis 3.100/2015 e 3.782/2022</text>
+  <text x="1169" y="894" class="rotulo">LIMITES POSTAIS</text>
+  <text x="1169" y="938">As linhas representam lados</text>
+  <text x="1169" y="966">de quadra. As cores distinguem</text>
+  <text x="1169" y="994">grupos de ruas. Para saber</text>
+  <text x="1169" y="1022">onde muda o CEP, ainda falta</text>
+  <text x="1169" y="1050">a distribuição por face ou</text>
+  <text x="1169" y="1078">por intervalo de numeração.</text>
+  <text x="40" y="1214" class="sub">IBGE · Faces de Logradouros e CNEFE 2022 · Prefeitura de Morrinhos · Planta de 2025 e atos municipais · Traços auxiliares sem valor cadastral</text>
+</svg>

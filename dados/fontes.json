@@ -1,6 +1,846 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua CR-1",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-204",
+      "nota_trecho": "A CR-1 cruza a Rua Dr. Antônio Carneiro junto à quadra 21 e encontra a CR-3 e a CR-4 a leste. A Lei nº 3.125/2015 dá nome ao prédio da unidade de saúde da esquina. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 3.125/2015",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a9f20bfef8792d30094b5f9e2be65eb2.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. Prédio do PSF na quadra 21, esquina com Dr. Antônio Carneiro.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=681"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias 008 a 011 no encontro com Antônio Carneiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "Travessia da Avenida Antônio Alves Rabelo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontros com CR-3 e CR-4."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-1",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-146",
+      "nota_trecho": "A CR-1 cruza a Rua Dr. Antônio Carneiro junto à quadra 21 e encontra a CR-3 e a CR-4 a leste. A Lei nº 3.125/2015 dá nome ao prédio da unidade de saúde da esquina. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 3.125/2015",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a9f20bfef8792d30094b5f9e2be65eb2.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. Prédio do PSF na quadra 21, esquina com Dr. Antônio Carneiro.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=681"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias 008 a 011 no encontro com Antônio Carneiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "Travessia da Avenida Antônio Alves Rabelo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontros com CR-3 e CR-4."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-10",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-174",
+      "nota_trecho": "A CR-10 liga a Avenida Antônio Alves Rabelo à Alameda Jonas Inocêncio de Oliveira. A Lei nº 4.331/2026 identifica a face norte da quadra 47 pelo conjunto de vias. A CR-11 sai em diagonal junto à quadra 48.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 4.331/2026",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ae27a9221082a414ac0319e0a1ec8b10.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º e parágrafo único. A área da quadra 47 fica entre a CR-10, a Alameda Jonas Inocêncio Oliveira e a CR-11, na II Etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3173"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 008/001 da quadra triangular."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 011/003 e 012/003."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "418 m da Avenida Antônio A. Rabelo à alameda."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-11",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-176",
+      "nota_trecho": "A CR-11 sai da CR-10 e segue em diagonal até a Alameda Jonas Inocêncio de Oliveira. Separa a quadra 47 das quadras 45 e 46. A Lei nº 4.331/2026 confirma a II Etapa.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 4.331/2026",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ae27a9221082a414ac0319e0a1ec8b10.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º e parágrafo único. A área da quadra 47 fica entre a CR-10, a Alameda Jonas Inocêncio Oliveira e a CR-11, na II Etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3173"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 008/003 em frente às faces 009/001 e 010/001."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-2",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-206",
+      "nota_trecho": "A CR-2 passa entre as quadras 67 e 63. A CR-5 passa pelo lado oposto da 63. A confluência citada na lei da Praça Manoel de Freitas continua sem localização precisa. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 2.478/2008",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d6e31e0755b12cd80792902b988fba7f.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º situa a Praça Manoel de Freitas na confluência de CR-02 e CR-05. A planta atual mostra vias separadas.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1483"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 001/001 ao norte da quadra municipal 63."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "Travessia da Rua Antônio Carneiro."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-2",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-150",
+      "nota_trecho": "A CR-2 passa entre as quadras 67 e 63. A CR-5 passa pelo lado oposto da 63. A confluência citada na lei da Praça Manoel de Freitas continua sem localização precisa. O boletim de outubro de 2025 trocou a identificação da rua. Em dezembro e nos Correios, 75652-150 corresponde à CR-2 e 75652-151 à CR-3. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 2.478/2008",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d6e31e0755b12cd80792902b988fba7f.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º situa a Praça Manoel de Freitas na confluência de CR-02 e CR-05. A planta atual mostra vias separadas.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1483"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 001/001 ao norte da quadra municipal 63."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "Travessia da Rua Antônio Carneiro."
+        },
+        {
+          "titulo": "Boletim municipal de outubro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/10/NOVOS-CEPS.pdf",
+          "pagina": 1,
+          "nota": "O item 31 associa 75652-150 à CR-3. As listas integrais e os Correios indicam CR-2 para esse CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-3",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-132",
+      "nota_trecho": "A Lei nº 3.598/2021 trata da circulação pública entre a Avenida F e a Rua 29. O memorial de obras identifica a continuação da Rua 29 à CR-1. A lei permanece associada somente ao CEP 75652-182. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 3.598/2021",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/466b5cefaee48efd90e8726797d6705d.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A área afetada vai da Avenida F à Rua 29, no Setor Cristo Redentor. A lei não define CEP.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=68"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "A CR-3 continua da Rua 29 à CR-1. A face 004/004 tem registro no Jardim Santa Fé."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "207 m da Rua 29 à CR-1."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-3",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-182",
+      "nota_trecho": "A Lei nº 3.598/2021 trata da circulação pública entre a Avenida F e a Rua 29. O memorial de obras identifica a continuação da Rua 29 à CR-1. A lei permanece associada somente ao CEP 75652-182. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 3.598/2021",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/466b5cefaee48efd90e8726797d6705d.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A área afetada vai da Avenida F à Rua 29, no Setor Cristo Redentor. A lei não define CEP.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=68"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "A CR-3 continua da Rua 29 à CR-1. A face 004/004 tem registro no Jardim Santa Fé."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "207 m da Rua 29 à CR-1."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-3",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-151",
+      "nota_trecho": "A Lei nº 3.598/2021 trata da circulação pública entre a Avenida F e a Rua 29. O memorial de obras identifica a continuação da Rua 29 à CR-1. A lei permanece associada somente ao CEP 75652-182. O boletim de outubro de 2025 trocou a identificação da rua. Em dezembro e nos Correios, 75652-150 corresponde à CR-2 e 75652-151 à CR-3. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 3.598/2021",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/466b5cefaee48efd90e8726797d6705d.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A área afetada vai da Avenida F à Rua 29, no Setor Cristo Redentor. A lei não define CEP.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=68"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "A CR-3 continua da Rua 29 à CR-1. A face 004/004 tem registro no Jardim Santa Fé."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "207 m da Rua 29 à CR-1."
+        },
+        {
+          "titulo": "Boletim municipal de outubro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/10/NOVOS-CEPS.pdf",
+          "pagina": 1,
+          "nota": "O item 31 associa 75652-150 à CR-3. As listas integrais e os Correios indicam CR-2 para esse CEP."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-4",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-198",
+      "nota_trecho": "A CR-4 liga a Rua 29 à CR-1, paralela à CR-3 nesse trecho. O memorial prevê 182 m de obra. A lista de dezembro inclui o CEP 75652-153 da II Etapa, ausente na lista de janeiro de 2025. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 006/004 e 008/002."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "182 m da Rua 29 à CR-1."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-4",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-153",
+      "nota_trecho": "A CR-4 liga a Rua 29 à CR-1, paralela à CR-3 nesse trecho. O memorial prevê 182 m de obra. A lista de dezembro inclui o CEP 75652-153 da II Etapa, ausente na lista de janeiro de 2025. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 006/004 e 008/002."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "182 m da Rua 29 à CR-1."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-5",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-208",
+      "nota_trecho": "As Leis nº 4.039/2024 e nº 4.116/2025 situam a Vila Vida na quadra 63 da II Etapa, na CR-5, entre Beraldino Jesuíno de Souza e a Alameda Jonas Inocêncio de Oliveira. Os atos não informam o CEP da instituição. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 4.039/2024",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a0a15dba1ad596ffe8d4bf96915bc746.pdf",
+          "pagina": 1,
+          "nota": "Art. 3º, IV. Quadra 63 na II Etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2829"
+        },
+        {
+          "titulo": "Lei nº 4.116/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º, II. A Vila Vida ocupa a quadra 63.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 001/003 ao sul da quadra municipal 63."
+        },
+        {
+          "titulo": "Lei nº 2.478/2008",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d6e31e0755b12cd80792902b988fba7f.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º situa a Praça Manoel de Freitas na confluência de CR-02 e CR-05. A planta atual mostra vias separadas.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1483"
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-5",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-152",
+      "nota_trecho": "As Leis nº 4.039/2024 e nº 4.116/2025 situam a Vila Vida na quadra 63 da II Etapa, na CR-5, entre Beraldino Jesuíno de Souza e a Alameda Jonas Inocêncio de Oliveira. Os atos não informam o CEP da instituição. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 4.039/2024",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a0a15dba1ad596ffe8d4bf96915bc746.pdf",
+          "pagina": 1,
+          "nota": "Art. 3º, IV. Quadra 63 na II Etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2829"
+        },
+        {
+          "titulo": "Lei nº 4.116/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º, II. A Vila Vida ocupa a quadra 63.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 001/003 ao sul da quadra municipal 63."
+        },
+        {
+          "titulo": "Lei nº 2.478/2008",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d6e31e0755b12cd80792902b988fba7f.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º situa a Praça Manoel de Freitas na confluência de CR-02 e CR-05. A planta atual mostra vias separadas.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1483"
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-6",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-210",
+      "nota_trecho": "O memorial distingue duas obras a partir de lados diferentes da via. São 288 m entre a Avenida Antônio Alves Rabelo e a alameda e 200 m entre Beraldino Jesuíno de Souza e a alameda. A extensão das obras não delimita os CEPs. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",
+          "pagina": 1,
+          "nota": "Setor a oeste da Beraldino Jesuíno de Souza."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 003/003 e 004/001."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "Duas linhas de obra na CR-6, com limites diferentes."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-6",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-156",
+      "nota_trecho": "O memorial distingue duas obras a partir de lados diferentes da via. São 288 m entre a Avenida Antônio Alves Rabelo e a alameda e 200 m entre Beraldino Jesuíno de Souza e a alameda. A extensão das obras não delimita os CEPs. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",
+          "pagina": 1,
+          "nota": "Setor a oeste da Beraldino Jesuíno de Souza."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 003/003 e 004/001."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "Duas linhas de obra na CR-6, com limites diferentes."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-7",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-160",
+      "nota_trecho": "A CR-7 cruza a Avenida Antônio Alves Rabelo e a Rua Beraldino Jesuíno de Souza. A planta mostra as quadras 35 e 36 de um lado e 38 e 37 do outro. O memorial descreve 252 m entre a avenida e a alameda.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 009/001 e 010/003 junto à alameda."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 004/003 e 005/001."
+        },
+        {
+          "titulo": "Prefeitura, memorial de microrevestimento das vias urbanas",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "Trecho da Avenida Antônio A. Rabelo à alameda."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-8",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-162",
+      "nota_trecho": "A Lei nº 3.100/2015 registra frentes da quadra 41 na CR-08. A Lei nº 3.782/2022 situa o quiosque do Parque Solar dos Buritis na CR-8. Falta confirmar se o CEP desta rua atende à entrada do parque.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "Lei nº 3.100/2015",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/80cbb98eace5c35635a322f4da35a3d5.pdf",
+          "pagina": 5,
+          "nota": "Art. 1º, III, pp. 4 e 5. A tabela da quadra 41 registra CR-08 e Alameda Jonas Inocêncio de Oliveira.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=656"
+        },
+        {
+          "titulo": "Lei nº 3.797/2022",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ecb16bd3fa00da1603c90886ec3925d2.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A lei volta a citar a CR-08 na quadra 41.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=367"
+        },
+        {
+          "titulo": "Lei nº 3.782/2022",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/43c1783d158bee2568d10f5212b98afc.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º, II. Localiza o quiosque na CR-8, sem informar CEP.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=344"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 025/008, junto à quadra municipal 41."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 005/003 e 006/001 a leste."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Rua CR-9",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-172",
+      "nota_trecho": "A CR-9 liga a Avenida Antônio Alves Rabelo à Alameda Jonas Inocêncio de Oliveira e cruza a Rua Beraldino Jesuíno de Souza. Fica entre as quadras 53, 52 e 51 ao norte e 48, 49 e 50 ao sul.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "As quadras da planta têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras 011 a 014, entre a avenida e Beraldino."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0096 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000096/A3_521380605000096_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 006/003 e 007/001, entre Beraldino e a alameda."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        }
+      ]
+    },
+    {
       "via": "Rua Felicidade Estrela de Godoy",
       "bairro": "Setor Cordeiro II",
       "cep": "75652-740",

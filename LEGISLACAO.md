@@ -8,6 +8,22 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Ruas CR do Cristo Redentor
+
+As [onze ruas CR](HISTORICO-CRISTO-REDENTOR.md) já aparecem no CNEFE de 2010. Os atos de apoio abaixo identificam quadras e equipamentos. As assinaturas estão nos PDFs da Prefeitura. O nome do prédio, a concessão e a destinação do terreno não mudam o nome da via.
+
+| Lei assinada | Data do ato | Dispositivo | Referência territorial | Consulta |
+|---|---|---|---|---|
+| [3.100/2015](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/80cbb98eace5c35635a322f4da35a3d5.pdf#page=5) | 20/03/2015 | Art. 1º, III, pp. 4 e 5 | A tabela da quadra 41 identifica frentes na CR-08 e na Alameda Jonas Inocêncio de Oliveira. | [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=656) · [Cópia](fontes/leis/apoio/lei-3100-2015-prefeitura.pdf#page=5) |
+| [3.125/2015](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a9f20bfef8792d30094b5f9e2be65eb2.pdf#page=1) | 26/05/2015 | Art. 1º | A unidade de saúde fica na esquina da CR-1 com Dr. Antônio Carneiro, quadra 21. | [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=681) · [Cópia](fontes/leis/apoio/lei-3125-2015-prefeitura.pdf#page=1) |
+| [3.782/2022](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/43c1783d158bee2568d10f5212b98afc.pdf#page=1) | 01/07/2022 | Art. 1º, II | O quiosque do Parque Solar dos Buritis tem endereço na CR-8. | [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=344) · [Cópia](fontes/leis/apoio/lei-3782-2022-prefeitura.pdf#page=1) |
+| [3.797/2022](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ecb16bd3fa00da1603c90886ec3925d2.pdf#page=1) | 12/09/2022 | Art. 1º | Ato posterior volta a situar a quadra 41 na CR-08. | [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=367) · [Cópia](fontes/leis/apoio/lei-3797-2022-prefeitura.pdf#page=1) |
+| [4.039/2024](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a0a15dba1ad596ffe8d4bf96915bc746.pdf#page=1) | 26/06/2024 | Art. 3º, IV | A Vila Vida fica na quadra 63 da CR-5, na segunda etapa. | [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2829) · [Cópia](fontes/leis/apoio/lei-4039-2024-prefeitura.pdf#page=1) |
+| [4.116/2025](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf#page=1) | 13/03/2025 | Art. 1º, II | Confirma a instituição entre a Beraldino Jesuíno de Souza e a Alameda Jonas, na CR-5. | [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913) · [Cópia](fontes/leis/apoio/lei-4116-2025-prefeitura.pdf#page=1) |
+| [4.331/2026](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ae27a9221082a414ac0319e0a1ec8b10.pdf#page=1) | 19/05/2026 | Art. 1º e parágrafo único | A quadra 47 da segunda etapa é delimitada por CR-10, Alameda Jonas e CR-11. O ato altera a destinação da área. | [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3173) · [Cópia](fontes/leis/apoio/lei-4331-2026-prefeitura.pdf#page=1) |
+
+A [Lei nº 2.478/2008](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d6e31e0755b12cd80792902b988fba7f.pdf#page=1) denomina a Praça Manoel de Freitas e menciona a confluência de CR-02 e CR-05. A [Lei nº 3.598/2021](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/466b5cefaee48efd90e8726797d6705d.pdf#page=1) afeta à circulação pública o trecho da CR-3 entre a Avenida F e a Rua 29. Os vínculos desses dois atos foram preservados.
+
 ## Residencial Dona Ondina e Avenida Antônio Alves Rabelo
 
 O [relatório de Dona Ondina](HISTORICO-DONA-ONDINA.md) relaciona a quadra 01 à planta municipal e distingue a destinação de uma área da localização efetiva de um projeto. Os três atos assinados da Prefeitura são referências territoriais.
