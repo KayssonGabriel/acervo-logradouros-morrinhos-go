@@ -1,6 +1,55 @@
 {
   "fontes": [
     {
+      "id": "lei-2403-2008-camara",
+      "titulo": "Lei nº 2.403/2008, quadra A-2 do Loteamento Carmen Lucia",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3266/Lei-n-2403-2008",
+      "arquivo": "lei-2403-2008-camara.pdf",
+      "publicacao": "2008-02-28",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "c32459d219e692566b964c50ba858ca96ea08831bde9235302b9b7638f971074",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/3048/lei-2403-2008",
+      "pdf_camara_assinado": true,
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.403-Cine-Hollywood-Permuta-de-imveis.-2.403.pdf"
+    },
+    {
+      "id": "lei-2553-2009-camara",
+      "titulo": "Lei nº 2.553/2009, quadra A-2 do Desmembramento Carmem Lúcia de Freitas no Aeroporto II",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/948/Lei-n-2553-2009",
+      "arquivo": "lei-2553-2009-camara.pdf",
+      "publicacao": "2009-10-22",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "7662c021147803397fab5641c520c1ac50d2d0bca53bfbd5cbe67a138ccb5d78",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/948/lei-2553-2009",
+      "pdf_camara_assinado": true,
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.553-Permuta-de-imveis-IPAM-Prefeitura.pdf",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1417"
+    },
+    {
+      "id": "ibge-0092-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+      "arquivo": "A3_521380605000092_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "405f589b16595b242f5b8ed3cf3d22bd0f45d30fbd8d0cc6f2a47f364172fc36"
+    },
+    {
       "id": "lei-2813-2011-camara",
       "titulo": "Lei nº 2.813/2011, quadra 15 na FC-5, Setor Irinéa de Freitas Chaves",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1405/Lei-n-2813-2011",
@@ -1835,14 +1884,14 @@
     },
     {
       "id": "tomada-precos-10-2021",
-      "titulo": "Tomada de Preços nº 10/2021, meios-fios no Jardim Vera Cruz e no Cristo Redentor",
+      "titulo": "Tomada de Preços nº 10/2021, meios-fios no Jardim Vera Cruz, no Cristo Redentor e no Aeroporto II",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
       "arquivo": "tomada-precos-10-2021.pdf",
       "publicacao": "2021",
       "tipo": "edital municipal",
       "paginas": [
         21,
-        22
+        23
       ],
       "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
       "sha256": "a7073d242c6ff9c4bfea1a6e8b75d08d6db46414445cb5e373f267705b957428"
@@ -2614,6 +2663,86 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "grafia-2010-75652-372",
+      "nome": "Rua Irinea de Freitas Chaves",
+      "localidade": "Setor Aeroporto II",
+      "fonte_id": "ibge-0023-2010",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2010,
+      "nome_correspondente": "Rua Irenéa de Freitas Chaves",
+      "vinculo_postal": {
+        "nome": "Rua Irenéa de Freitas Chaves",
+        "bairro": "Setor Aeroporto II",
+        "cep": "75652-372"
+      },
+      "nota_vinculo": "O mapa do IBGE de 2010 registra Irinea entre a Avenida Coronel Fernando Barbosa e a Avenida F, cruzando FC-1 e FC-3. O anexo I da Lei nº 3.205/2016 descreve o mesmo eixo no Aeroporto II. A grafia postal é Irenéa."
+    },
+    {
+      "id": "grafia-2016-75652-372",
+      "nome": "Rua Irinéia de Freitas Chaves",
+      "localidade": "Setor Aeroporto II",
+      "fonte_id": "lei-3205-2016-prefeitura",
+      "pagina": 3,
+      "pagina_correspondencia": 3,
+      "ano": 2016,
+      "nome_correspondente": "Rua Irenéa de Freitas Chaves",
+      "vinculo_postal": {
+        "nome": "Rua Irenéa de Freitas Chaves",
+        "bairro": "Setor Aeroporto II",
+        "cep": "75652-372"
+      },
+      "nota_vinculo": "No Aeroporto II, o anexo de pavimentação usa Irinéia para a rua entre a Avenida Coronel Fernando Barbosa e a Avenida Firmo Antônio de Freitas. Os cruzamentos com a FC-1 e a FC-5 aparecem no mesmo eixo na planta municipal. A variante não altera o bairro nem a extensão postal."
+    },
+    {
+      "id": "grafia-2022-75652-556",
+      "nome": "Rua Maria Amabine de Morais",
+      "localidade": "Residencial Antônio Correia Bueno",
+      "fonte_id": "ibge-0092-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Rua Maria Amabini de Moraes",
+      "vinculo_postal": {
+        "nome": "Rua Maria Amabini de Moraes",
+        "bairro": "Residencial Antônio Correia Bueno",
+        "cep": "75652-556"
+      },
+      "nota_vinculo": "O mapa identifica Maria Amabine de Morais junto aos encontros com Gilda D Fontes e Geraldino de Freitas. A Prefeitura identifica a mesma transversal na planta do Correia Bueno e a lista postal registra Maria Amabini de Moraes."
+    },
+    {
+      "id": "grafia-2022-75652-570",
+      "nome": "Rua Doutor Guilherme Xavier de Almeida",
+      "localidade": "Residencial Antônio Correia Bueno",
+      "fonte_id": "ibge-0092-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Rua Doutor Guilherme Xavier Almeida",
+      "vinculo_postal": {
+        "nome": "Rua Doutor Guilherme Xavier Almeida",
+        "bairro": "Residencial Antônio Correia Bueno",
+        "cep": "75652-570"
+      },
+      "nota_vinculo": "A rua acompanha a borda das quadras censitárias 005 a 009 e encontra a Rua Geraldino de Freitas no lado oposto ao da Maria Amabine. A lista postal omite a preposição de."
+    },
+    {
+      "id": "grafia-2022-75652-554",
+      "nome": "Rua Cassimiro Luiz Ferreira",
+      "localidade": "Residencial Antônio Correia Bueno",
+      "fonte_id": "ibge-0092-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Rua Casimiro Luiz Ferreira",
+      "vinculo_postal": {
+        "nome": "Rua Casimiro Luiz Ferreira",
+        "bairro": "Residencial Antônio Correia Bueno",
+        "cep": "75652-554"
+      },
+      "nota_vinculo": "O IBGE usa Cassimiro na face 005/003 do setor 0092 e o CNEFE indica o Residencial Correia Bueno. A grafia postal usa apenas um s. Há divergência com a planta municipal sobre o nome dessa face. O vínculo permite a busca pela grafia do IBGE sem atribuir o CEP à Rua Jonas Romano."
+    },
     {
       "id": "grafia-mapa-75652-750",
       "nome": "Rua Sebastião de Godoy",

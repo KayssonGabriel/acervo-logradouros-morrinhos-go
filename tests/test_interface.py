@@ -144,6 +144,40 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_aeroporto_ii_grafias_de_irenea_na_mesma_ficha(self):
+        grafias = ['Rua Irinea de Freitas Chaves', 'Rua Irinéia de Freitas Chaves']
+        ids = set()
+        for nome in grafias + ['Rua Irenéa de Freitas Chaves']:
+            via, = self.ler_json('/api/consulta', q=nome)['resultados']
+            self.assertEqual(via['cep_publicado'], '75652-372')
+            self.assertCountEqual([n['nome'] for n in via['nomes_historicos']], grafias)
+            self.assertFalse(via['historico_nomes'])
+            ids.add(via['trecho_id'])
+        self.assertEqual(len(ids), 1)
+
+    def test_geraldino_e_rodrigo_preservam_os_limites_postais(self):
+        vias = self.ler_json('/api/consulta', q='Rua Geraldino de Freitas')['resultados']
+        notas = {v['cep_publicado']: v['nota_trecho'] for v in vias}
+        self.assertEqual(set(notas), {'75652-564', '75652-362', '75652-352'})
+        self.assertIn('007/001', notas['75652-564'])
+        self.assertIn('003/002', notas['75652-362'])
+        self.assertIn('quadra A-2', notas['75652-352'])
+        via, = self.ler_json('/api/consulta', q='Rua Rodrigo Freitas de Moraes')['resultados']
+        self.assertEqual(via['cep_publicado'], '75652-336')
+        self.assertIn('75652-342', via['nota_trecho'])
+        self.assertFalse(self.ler_json('/api/consulta', q='75652-342')['resultados'])
+
+    def test_correia_bueno_grafias_preservam_jonas_e_casimiro(self):
+        for termo, fim in [('Rua Doutor Guilherme Xavier de Almeida', '570'),
+                           ('Rua Maria Amabine de Morais', '556'),
+                           ('Rua Cassimiro Luiz Ferreira', '554'),
+                           ('Rua Casimiro Luiz Ferreira', '554'),
+                           ('Rua Jonas Romano', '552')]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                self.assertFalse(via['historico_nomes'])
+
     def test_portugal_bv_3_e_hadassa_preservam_quatro_ceps(self):
         for termo in ('Rua BV-03', 'Rua BV-3'):
             vias = self.ler_json('/api/consulta', q=termo)['resultados']

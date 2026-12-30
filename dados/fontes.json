@@ -1,6 +1,800 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Geraldino de Freitas",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-564",
+      "nota_trecho": "No Residencial Antônio Correia Bueno, a rua vai de Doutor Guilherme Xavier Almeida a Maria Amabini de Moraes, entre as quadras municipais 08 e 09. O IBGE registra o nome nas faces 007/001 e 008/003 do setor 0092. A rua homônima do Aeroporto II fica em outra área.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L684",
+          "nota": "Rua Geraldino de Freitas, Residencial Antônio Correia Bueno, CEP 75652-564."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Geraldino de Freitas",
+      "bairro": "Setor Aeroporto II",
+      "cep": "75652-362",
+      "nota_trecho": "O anexo I da Lei nº 3.205/2016 situa a Rua Geraldino de Freitas entre a FC-1 e a Avenida Firmo Antônio de Freitas. O IBGE identifica Geraldino nas faces 043/004, 044/004 e 045/004. Na face oposta a esta última, 003/002, aparece Rodrigo. A divisão postal com o Cordeiro não foi confirmada.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L685",
+          "nota": "Rua Geraldino de Freitas, Setor Aeroporto II, CEP 75652-362."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "A lista de janeiro de 2025 distingue as fichas de Carmem Lúcia e Aeroporto II."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, art. 1º e anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação descreve os limites no Aeroporto II. As medidas do serviço não definem as faixas postais.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Tomada de Preços nº 10/2021, levantamento de meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 23,
+          "nota": "A planilha descreve FC-1, FC-3, FC-5 e Mariquinha de Freitas no Aeroporto II. As metragens são de obra."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        }
+      ]
+    },
+    {
+      "via": "Rua Geraldino de Freitas",
+      "bairro": "Setor Cordeiro",
+      "cep": "75652-352",
+      "nota_trecho": "Em janeiro de 2025 o CEP 75652-352 aparecia no Setor Carmem Lúcia. A Lei nº 2.553/2009 situa a quadra A-2 desse desmembramento no Aeroporto II. A referência não identifica o lado atendido pelo CEP do Cordeiro nem substitui o 75652-362 do Aeroporto II.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L686",
+          "nota": "Rua Geraldino de Freitas, Setor Cordeiro, CEP 75652-352."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "A lista de janeiro de 2025 distingue as fichas de Carmem Lúcia e Aeroporto II."
+        },
+        {
+          "titulo": "Lei nº 2.403/2008, art. 1º, I, b",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3266/Lei-n-2403-2008",
+          "pagina": 1,
+          "nota": "A lei cita a quadra A-2 e o Decreto nº 569/2005 no Loteamento Carmen Lucia.",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/3048/lei-2403-2008"
+        },
+        {
+          "titulo": "Lei nº 2.553/2009, art. 1º, I, b",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/948/Lei-n-2553-2009",
+          "pagina": 1,
+          "nota": "O mesmo conjunto de lotes da quadra A-2 consta como Desmembramento Carmem Lúcia de Freitas, Setor Aeroporto II. O ato não informa as testadas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1417",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/948/lei-2553-2009"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, art. 1º e anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação descreve os limites no Aeroporto II. As medidas do serviço não definem as faixas postais.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        }
+      ]
+    },
+    {
+      "via": "Rua Rodrigo Freitas de Moraes",
+      "bairro": "Setor Cordeiro",
+      "cep": "75652-336",
+      "nota_trecho": "A lista de janeiro de 2025 trazia 75652-336 no Desmembramento Doutor Adedimas e 75652-342 no Setor Carmem Lúcia. A lei de 2016 e o IBGE usam a grafia Morais. O eixo principal passa a leste da Geraldino. A face 003/002 também recebe o nome Rodrigo, em frente à 045/004, identificada como Geraldino. Falta delimitar a entrega e localizar o trecho do antigo 75652-342.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L900",
+          "nota": "Rua Rodrigo Freitas de Moraes, Setor Cordeiro, CEP 75652-336."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 3,
+          "nota": "O 75652-336 já existia no Desmembramento Doutor Adedimas."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "A lista de janeiro de 2025 distingue as fichas de Carmem Lúcia e Aeroporto II."
+        },
+        {
+          "titulo": "Lei nº 2.403/2008, art. 1º, I, b",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3266/Lei-n-2403-2008",
+          "pagina": 1,
+          "nota": "A lei cita a quadra A-2 e o Decreto nº 569/2005 no Loteamento Carmen Lucia.",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/3048/lei-2403-2008"
+        },
+        {
+          "titulo": "Lei nº 2.553/2009, art. 1º, I, b",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/948/Lei-n-2553-2009",
+          "pagina": 1,
+          "nota": "O mesmo conjunto de lotes da quadra A-2 consta como Desmembramento Carmem Lúcia de Freitas, Setor Aeroporto II. O ato não informa as testadas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1417",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/948/lei-2553-2009"
+        },
+        {
+          "titulo": "IBGE, setor 0023 de 2010",
+          "url": "/fontes/mapas/521380605000023.pdf",
+          "pagina": 1,
+          "nota": "O IBGE identifica as ruas Irinea de Freitas Chaves e Rodrigo Freitas de Morais entre a Coronel Fernando Barbosa e a Avenida F."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, art. 1º e anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação descreve os limites no Aeroporto II. As medidas do serviço não definem as faixas postais.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Tomada de Preços nº 10/2021, levantamento de meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 23,
+          "nota": "A planilha descreve FC-1, FC-3, FC-5 e Mariquinha de Freitas no Aeroporto II. As metragens são de obra."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        }
+      ]
+    },
+    {
+      "via": "Rua Irenéa de Freitas Chaves",
+      "bairro": "Setor Aeroporto II",
+      "cep": "75652-372",
+      "nota_trecho": "A lista postal usa Irenéa. No mesmo eixo do Aeroporto II, o IBGE escreveu Irinea em 2010 e a Lei nº 3.205/2016 usou Irinéia. A via cruza a FC-1 e a antiga FC-3 entre as avenidas Coronel Fernando Barbosa e Firmo Antônio de Freitas. As três grafias permitem encontrar esta ficha.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L729",
+          "nota": "Rua Irenéa de Freitas Chaves, Setor Aeroporto II, CEP 75652-372."
+        },
+        {
+          "titulo": "IBGE, setor 0023 de 2010",
+          "url": "/fontes/mapas/521380605000023.pdf",
+          "pagina": 1,
+          "nota": "O IBGE identifica as ruas Irinea de Freitas Chaves e Rodrigo Freitas de Morais entre a Coronel Fernando Barbosa e a Avenida F."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, art. 1º e anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação descreve os limites no Aeroporto II. As medidas do serviço não definem as faixas postais.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        }
+      ]
+    },
+    {
+      "via": "Rua Mariquinha de Freitas",
+      "bairro": "Setor Aeroporto II",
+      "cep": "75652-376",
+      "nota_trecho": "A Tomada de Preços nº 10/2021 descreve a rua da FC-3 até a Avenida Firmo Antônio de Freitas. A face 037/004 do setor 0023P liga a FC-3 à FC-5. A planilha cita Mariquinha como início da obra na FC-5. O CEP não foi estendido às transversais.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L825",
+          "nota": "Rua Mariquinha de Freitas, Setor Aeroporto II, CEP 75652-376."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
+        },
+        {
+          "titulo": "Tomada de Preços nº 10/2021, levantamento de meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 23,
+          "nota": "A planilha descreve FC-1, FC-3, FC-5 e Mariquinha de Freitas no Aeroporto II. As metragens são de obra."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-1",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-550",
+      "nota_trecho": "A BV-1 acompanha o lado leste do residencial e encontra a Rua Jonas Romano junto à quadra censitária 004. O CNEFE usa outras localidades nas faces 001/004 e 004/002. Falta delimitar os CEPs por face entre o residencial, o Cordeiro e o Bela Vista.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L472",
+          "nota": "Rua BV-1, Residencial Antônio Correia Bueno, CEP 75652-550."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Casimiro Luiz Ferreira",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-554",
+      "nota_trecho": "O IBGE escreve Cassimiro Luiz Ferreira em dois pontos. Na face 005/003, junto à Rua Doutor Antônio J Melo, a planta municipal traz Jonas Romano. O IBGE também marca Cassimiro no acesso à BV-1 junto à quadra 004. A diferença de traçado não comprova mudança de nome.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L568",
+          "nota": "Rua Casimiro Luiz Ferreira, Residencial Antônio Correia Bueno, CEP 75652-554."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 003/042 e 003/043 mostram Cassimiro nos dois lados do encontro com Doutor Antônio J Melo."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Doutor Antônio J Melo",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-558",
+      "nota_trecho": "O ramal parte da rua que a Prefeitura identifica como Jonas Romano, entre as quadras 04 e 05. No setor 0124, as faces 003/044 e 003/045 indicam Doutor Antonio J Melo. O IBGE identifica a transversal como Cassimiro Luiz Ferreira.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L607",
+          "nota": "Rua Doutor Antônio J Melo, Residencial Antônio Correia Bueno, CEP 75652-558."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Ramal junto à divisa com o setor 0092."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Doutor Guilherme Xavier Almeida",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-570",
+      "nota_trecho": "O IBGE registra Doutor Guilherme Xavier de Almeida com a preposição de. A via acompanha a lateral das quadras censitárias 005 a 009, de Leila Regina até a transversal que o IBGE identifica como Cassimiro Luiz Ferreira.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L608",
+          "nota": "Rua Doutor Guilherme Xavier Almeida, Residencial Antônio Correia Bueno, CEP 75652-570."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Gilda D Fontes",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-566",
+      "nota_trecho": "A rua liga Doutor Guilherme Xavier Almeida a Maria Amabini de Moraes. Fica entre as quadras municipais 09 e 10 e entre as quadras censitárias 008 e 009, paralela à Geraldino de Freitas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L693",
+          "nota": "Rua Gilda D Fontes, Residencial Antônio Correia Bueno, CEP 75652-566."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Jonas Romano",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-552",
+      "nota_trecho": "A planta imprime Jonas Romano em dois pontos. O IBGE conserva o nome na ligação de Maria Amabini à BV-1, face 004/003. Na transversal ao sul da Maria Eduarda, junto à Rua Doutor Antônio J Melo, o IBGE indica Cassimiro Luiz Ferreira. Os dois CEPs permanecem separados.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L771",
+          "nota": "Rua Jonas Romano, Residencial Antônio Correia Bueno, CEP 75652-552."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "O IBGE registra Jonas Romano na face 003/016 e Cassimiro nas faces 003/042 e 003/043."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Leila Regina",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-568",
+      "nota_trecho": "A Rua Leila Regina passa entre as quadras municipais 10 e 11. No IBGE, as faces 009/001 e 001/008 ligam Doutor Guilherme Xavier Almeida a Maria Amabini de Moraes.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L795",
+          "nota": "Rua Leila Regina, Residencial Antônio Correia Bueno, CEP 75652-568."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Maria Amabini de Moraes",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-556",
+      "nota_trecho": "A Prefeitura e os Correios usam Maria Amabini de Moraes na lista postal. O IBGE escreve Maria Amabine de Morais. O eixo cruza Gilda D Fontes, Geraldino de Freitas, Vitória da Paixão e Maria Eduarda Rodrigues.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L820",
+          "nota": "Rua Maria Amabini de Moraes, Residencial Antônio Correia Bueno, CEP 75652-556."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Maria Eduarda Rodrigues",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-560",
+      "nota_trecho": "A planta abrevia o nome como Maria E. Rodrigues, entre as quadras municipais 06 e 07. O IBGE registra Maria Eduarda Rodrigues entre as quadras censitárias 005 e 006, paralela à Vitória da Paixão.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L821",
+          "nota": "Rua Maria Eduarda Rodrigues, Residencial Antônio Correia Bueno, CEP 75652-560."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
+      "via": "Rua Vitória da Paixão A Barbosa",
+      "bairro": "Residencial Antônio Correia Bueno",
+      "cep": "75652-562",
+      "nota_trecho": "Entre Geraldino de Freitas e Maria Eduarda Rodrigues, a via liga Doutor Guilherme Xavier Almeida a Maria Amabini de Moraes. Fica entre as quadras municipais 07 e 08 e as censitárias 006 e 007.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP da edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L972",
+          "nota": "Rua Vitória da Paixão A Barbosa, Residencial Antônio Correia Bueno, CEP 75652-562."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferência dos nomes impressos e das quadras municipais. A planta não delimita a entrega postal."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os identificadores citados seguem a numeração censitária, distinta da municipal."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Comparação de nomes e localidades por face, sem atribuir às quadras o CEP geral do censo."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        }
+      ]
+    },
+    {
       "via": "Rua BV-03",
       "bairro": "Jardim Hadassa",
       "cep": "75652-770",
@@ -45,7 +839,7 @@
       "via": "Rua Beraldino Vicente de Souza",
       "bairro": "Setor Aeroporto II",
       "cep": "75652-366",
-      "nota_trecho": "A Lei nº 2.793/2011 inclui a FC-03 do Aeroporto II. O levantamento de 2016 descreve a FC-3 da quadra 7 até a Rua Rodrigo Freitas de Morais. Os Correios também mantêm Rua FC-3 com CEP 75652-365 no bairro. Falta a divisão postal entre os dois nomes.",
+      "nota_trecho": "A Lei nº 2.793/2011 inclui a FC-03 do Aeroporto II. O levantamento de 2016 descreve a FC-3 da quadra 7 até a Rua Rodrigo Freitas de Morais. Os Correios também mantêm Rua FC-3 com CEP 75652-365 no bairro. Falta a divisão postal entre os dois nomes. O levantamento de 2021 descreve a FC-3 da Avenida Central até a mesma referência na quadra 7. O documento não divide o CEP por face.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -95,6 +889,18 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "Tomada de Preços nº 10/2021, levantamento de meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 23,
+          "nota": "A planilha descreve FC-1, FC-3, FC-5 e Mariquinha de Freitas no Aeroporto II. As metragens são de obra."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
         }
       ]
     },
@@ -221,7 +1027,7 @@
       "via": "Rua FC-1",
       "bairro": "Setor Aeroporto II",
       "cep": "75652-364",
-      "nota_trecho": "No Aeroporto II, a Lei nº 3.205/2016 prevê 213 metros de pavimentação da FC-1 entre Irinéia de Freitas Chaves e Rodrigo Freitas de Morais. A face 047/001 do setor 0023 vai de Irinéia até Geraldino. A extensão da obra não define os limites do CEP.",
+      "nota_trecho": "No Aeroporto II, a Lei nº 3.205/2016 prevê 213 metros de pavimentação da FC-1 entre Irinéia de Freitas Chaves e Rodrigo Freitas de Morais. A face 047/001 do setor 0023 vai de Irinéia até Geraldino. A extensão da obra não define os limites do CEP. O edital de 2021 descreve a FC-1 da Avenida Central à Rua Rodrigo Freitas de Morais. A metragem de meio-fio não delimita a entrega.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -257,6 +1063,18 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "Tomada de Preços nº 10/2021, levantamento de meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 23,
+          "nota": "A planilha descreve FC-1, FC-3, FC-5 e Mariquinha de Freitas no Aeroporto II. As metragens são de obra."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
         }
       ]
     },
@@ -501,7 +1319,7 @@
       "via": "Rua FC-3",
       "bairro": "Setor Aeroporto II",
       "cep": "75652-365",
-      "nota_trecho": "Entre Geraldino e Rodrigo, o IBGE identifica FC 03 nas faces 044/003 e 045/001 do setor 0023. O levantamento municipal de 2016 inclui esse alinhamento no percurso da FC-5. Falta delimitar os CEPs nesse intervalo. O bairro também tem Rua Beraldino Vicente de Souza, antiga FC-03, com o CEP 75652-366.",
+      "nota_trecho": "Entre Geraldino e Rodrigo, o IBGE identifica FC 03 nas faces 044/003 e 045/001 do setor 0023. O levantamento municipal de 2016 inclui esse alinhamento no percurso da FC-5. Falta delimitar os CEPs nesse intervalo. O bairro também tem Rua Beraldino Vicente de Souza, antiga FC-03, com o CEP 75652-366. O edital de 2021 usa a quadra 7 como referência da FC-3, também citada no levantamento de 2016.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -551,6 +1369,18 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "Tomada de Preços nº 10/2021, levantamento de meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 23,
+          "nota": "A planilha descreve FC-1, FC-3, FC-5 e Mariquinha de Freitas no Aeroporto II. As metragens são de obra."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
         }
       ]
     },
@@ -558,7 +1388,7 @@
       "via": "Rua FC-3",
       "bairro": "Setor Cordeiro",
       "cep": "75652-334",
-      "nota_trecho": "Em janeiro de 2025, o CEP constava no Desmembramento Doutor Adedimas. Em dezembro, consta no Setor Cordeiro. A Lei nº 2.793/2011 não cita esses bairros. Falta comprovar se a antiga FC-3 do Setor Carmem Lúcia, CEP 75652-346, corresponde a este trecho.",
+      "nota_trecho": "Em janeiro de 2025, o CEP constava no Desmembramento Doutor Adedimas. Em dezembro, consta no Setor Cordeiro. A Lei nº 2.793/2011 não cita esses bairros. Falta comprovar se a antiga FC-3 do Setor Carmem Lúcia, CEP 75652-346, corresponde a este trecho. A Lei nº 2.553/2009 situa a quadra A-2 de Carmem Lúcia no Aeroporto II, sem informar se a quadra tem frente para a FC-3.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -606,6 +1436,23 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "Lei nº 2.403/2008, art. 1º, I, b",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3266/Lei-n-2403-2008",
+          "pagina": 1,
+          "nota": "A lei cita a quadra A-2 e o Decreto nº 569/2005 no Loteamento Carmen Lucia.",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/3048/lei-2403-2008"
+        },
+        {
+          "titulo": "Lei nº 2.553/2009, art. 1º, I, b",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/948/Lei-n-2553-2009",
+          "pagina": 1,
+          "nota": "O mesmo conjunto de lotes da quadra A-2 consta como Desmembramento Carmem Lúcia de Freitas, Setor Aeroporto II. O ato não informa as testadas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1417",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/948/lei-2553-2009"
         }
       ]
     },
@@ -713,7 +1560,7 @@
       "via": "Rua FC-5",
       "bairro": "Setor Aeroporto II",
       "cep": "75652-369",
-      "nota_trecho": "O anexo I da Lei nº 3.205/2016 descreve 213 metros entre Irinéia e Rodrigo Freitas de Morais. O IBGE indica FC 5 entre Irinéia e Geraldino nas faces 003/001 e 046/003. Entre Geraldino e Rodrigo, o IBGE identifica FC 03 nas faces 044/003 e 045/001 do setor 0023. O levantamento municipal de 2016 inclui esse alinhamento no percurso da FC-5. Falta delimitar os CEPs nesse intervalo.",
+      "nota_trecho": "O anexo I da Lei nº 3.205/2016 descreve 213 metros entre Irinéia e Rodrigo Freitas de Morais. O IBGE indica FC 5 entre Irinéia e Geraldino nas faces 003/001 e 046/003. Entre Geraldino e Rodrigo, o IBGE identifica FC 03 nas faces 044/003 e 045/001 do setor 0023. O levantamento municipal de 2016 inclui esse alinhamento no percurso da FC-5. Falta delimitar os CEPs nesse intervalo. Em 2021, a Prefeitura volta a mencionar Rodrigo como limite da FC-5, desta vez a partir de Mariquinha. O edital não informa o CEP.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -749,6 +1596,18 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "Tomada de Preços nº 10/2021, levantamento de meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 23,
+          "nota": "A planilha descreve FC-1, FC-3, FC-5 e Mariquinha de Freitas no Aeroporto II. As metragens são de obra."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa 0134 mostra os cruzamentos do Aeroporto II e do Cordeiro. Na base de faces, essa área aparece no setor 0023P."
         }
       ]
     },
