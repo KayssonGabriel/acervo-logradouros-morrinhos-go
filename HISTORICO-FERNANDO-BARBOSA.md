@@ -6,6 +6,8 @@
 
 ![Faces da avenida, da Praça Lions até o acesso à BR-153](pesquisa-cartografica/fernando-barbosa-17-ceps.svg)
 
+**Atualização de Santa Terezinha.** A [conferência das quatro áreas](HISTORICO-SANTA-TEREZINHA.md) localizou a frente da quadra 040 entre a 01A e a 02A, separou duas ruas 7 e identificou as faces da marginal. Falta confirmar os limites postais.
+
 ## O que mudou de nome
 
 - **Antiga Avenida J.** A [Lei nº 121/1973](fontes/leis/lei-121-1973.pdf) deu o nome Coronel Fernando Barbosa ao trecho entre a residência do DERGO e a Vila Bela. A [Lei nº 561/1984](fontes/leis/lei-561-1984.pdf) revogou esse ato e deu à antiga J o nome Genoveva Rezende Carneiro. A antiga Avenida 250 aparece como limite. A pesquisa por Avenida J deve continuar separada dos 17 CEPs.

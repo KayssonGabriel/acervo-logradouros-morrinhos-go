@@ -661,7 +661,7 @@ Retificação ou alteração de redação. Art. 1º, p. 1. [PDF do acervo](fonte
 | --- | --- | --- | --- | --- |
 | Complementado | Rua Eurípedes Mariano Borges | Rua Eurípedes Mariano da Silva | Setor Jardim Santa Terezinha · Rua 04 do Setor Jardim Santa Terezinha | Rua Eurípedes Mariano Borges · Jardim Santa Terezinha I · 75654-596 |
 
-A lista de dezembro de 2025 usa a denominação do ato anterior, Rua Eurípedes Mariano Borges, em Jardim Santa Terezinha I, CEP 75654-596. A grafia postal resultante da retificação está a conferir diretamente nos Correios. A ficha da Câmara informa publicação em 16/04/1998. O exemplar examinado não traz certidão de publicação.
+A lista de dezembro de 2025 usa a denominação do ato anterior, Rua Eurípedes Mariano Borges, em Jardim Santa Terezinha I, CEP 75654-596. A consulta dos Correios arquivada em 25/11/2026 também usa Rua Eurípedes Mariano Borges. A Lei nº 1.594/1998 registra Eurípedes Mariano da Silva. A ficha da Câmara informa publicação em 16/04/1998. O exemplar examinado não traz certidão de publicação.
 
 Documentos do inventário 76.
 

@@ -1,6 +1,995 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Avenida 2",
+      "bairro": "Jardim Santa Terezinha I",
+      "cep": "75654-600",
+      "nota_trecho": "A Avenida 2 encontra a marginal da Coronel Fernando Barbosa e a Rua 4 na quadra censitária 062. A Rua 2 tem traçado próprio no IBGE. Falta separar os lados ou trechos da avenida atendidos pelos CEPs das duas etapas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L26",
+          "nota": "Avenida 2, Jardim Santa Terezinha I, CEP 75654-600."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "Lei nº 1.574/1998, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9bf63f18779c56e967ba4068dd7d0df5.pdf",
+          "pagina": 1,
+          "nota": "Rua 02 passou a Rua Engenheiro Ovídio S. Tannus. O artigo não especifica a etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2185"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida 2",
+      "bairro": "Jardim Santa Terezinha II",
+      "cep": "75654-612",
+      "nota_trecho": "A face 002 da quadra censitária 064 liga a Rua 4 à Antônio Lopes Gomes pela Avenida 2. A planta municipal também usa Avenida 2 junto ao campo de futebol, onde o IBGE identifica Rua 2. O limite postal entre as etapas continua em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L27",
+          "nota": "Avenida 2, Jardim Santa Terezinha II, CEP 75654-612."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "Lei nº 1.574/1998, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/9bf63f18779c56e967ba4068dd7d0df5.pdf",
+          "pagina": 1,
+          "nota": "Rua 02 passou a Rua Engenheiro Ovídio S. Tannus. O artigo não especifica a etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2185"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Antonio L Gomes",
+      "bairro": "Jardim Santa Terezinha II",
+      "cep": "75654-624",
+      "nota_trecho": "O memorial indica a Avenida Antônio L. Gomes entre a Rua 2 e a Rua Delfino Curado. A planta imprime Avenida Antônio L. Gomes. O IBGE identifica Rua Antônio Lopes Gomes nesse alinhamento da II Etapa.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L39",
+          "nota": "Avenida Antonio L Gomes, Jardim Santa Terezinha II, CEP 75654-624."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 21,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 1A",
+      "bairro": "Residencial Santa Terezinha",
+      "cep": "75654-554",
+      "nota_trecho": "A Rua 01A chega à Coronel Fernando Barbosa na face 004 da quadra censitária 040 do setor 0122. A 02A fica no outro extremo da mesma frente de quadra. O IBGE usa Jardim Santa Terezinha e a lista postal usa Residencial Santa Terezinha.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 12,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L239",
+          "nota": "Rua 1A, Residencial Santa Terezinha, CEP 75654-554."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2A",
+      "bairro": "Residencial Santa Terezinha",
+      "cep": "75654-552",
+      "nota_trecho": "A Rua 02A contorna duas faces da quadra censitária 040 do setor 0122. Entre ela e a 01A fica a frente da quadra para a Coronel Fernando Barbosa. O IBGE usa Jardim Santa Terezinha e a lista postal usa Residencial Santa Terezinha.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 12,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L327",
+          "nota": "Rua 2A, Residencial Santa Terezinha, CEP 75654-552."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 3",
+      "bairro": "Jardim Santa Terezinha I",
+      "cep": "75654-598",
+      "nota_trecho": "Em 2010, a Rua 3 ligava a Rua 8 à Rua 1. Em 2022, o IBGE identifica a mesma transversal a leste como Rua 7. A planta municipal confirma o cruzamento e a lista situa a Rua 3 na I Etapa.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L334",
+          "nota": "Rua 3, Jardim Santa Terezinha I, CEP 75654-598."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 5",
+      "bairro": "Jardim Santa Terezinha II",
+      "cep": "75654-622",
+      "nota_trecho": "O memorial municipal situa a Rua 5 entre Delfino Curado e R. N. Ribeiro. O IBGE de 2010 coloca a Rua 5 entre a via sem denominação 03 e a Rua 6. Em 2022, as quadras 068 e 080 conservam as duas esquinas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L376",
+          "nota": "Rua 5, Jardim Santa Terezinha II, CEP 75654-622."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 7",
+      "bairro": "Jardim Santa Terezinha I",
+      "cep": "75654-594",
+      "nota_trecho": "O mapa do IBGE de 2010 identifica a Rua 1 entre a Coronel Fernando Barbosa e a Rua 2, cruzando as ruas 4 e 3. Na planta municipal de 2025 e no IBGE de 2022, esse traçado é a Rua 7. A Rua 3 e a Rua 8 situam o trecho na I Etapa. A correspondência é cartográfica. Não foi localizada lei de renomeação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L404",
+          "nota": "Rua 7, Jardim Santa Terezinha I, CEP 75654-594."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 7",
+      "bairro": "Jardim Santa Terezinha II",
+      "cep": "75654-626",
+      "nota_trecho": "O memorial de 2016 situa esta Rua 7 entre a Rua Delfino Curado e o acesso à Fazenda Magnon. A quadra censitária 066 conserva o encontro com Delfino Curado. É um trecho distinto da Rua 7 que cruza a Rua 3 na I Etapa.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L405",
+          "nota": "Rua 7, Jardim Santa Terezinha II, CEP 75654-626."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 8",
+      "bairro": "Jardim Santa Terezinha I",
+      "cep": "75654-602",
+      "nota_trecho": "A Rua 8 liga a marginal da Coronel Fernando Barbosa à Rua 2 do IBGE, cruzando as ruas 4 e 3. A planta municipal identifica a via junto ao campo de futebol. As listas situam a Rua 8 na I Etapa.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L421",
+          "nota": "Rua 8, Jardim Santa Terezinha I, CEP 75654-602."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Delfino Curado",
+      "bairro": "Jardim Santa Terezinha II",
+      "cep": "75654-620",
+      "nota_trecho": "Entre a Coronel Fernando Barbosa e a Rua 7, a Rua Delfino Curado encontra a Rua 5 e Antônio Lopes Gomes. Em 2010, o IBGE usava a indicação sem denominação 03. O memorial de 2016 já registra Delfino Curado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L598",
+          "nota": "Rua Delfino Curado, Jardim Santa Terezinha II, CEP 75654-620."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Eurípedes Mariano Borges",
+      "bairro": "Jardim Santa Terezinha I",
+      "cep": "75654-596",
+      "nota_trecho": "A lista municipal de janeiro de 2025 registra Rua 4. A de dezembro e a consulta arquivada dos Correios usam Eurípedes Mariano Borges. A Lei nº 1.594/1998 adotou Eurípedes Mariano da Silva. Os limites em relação ao CEP 75654-601 permanecem em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L623",
+          "nota": "Rua Eurípedes Mariano Borges, Jardim Santa Terezinha I, CEP 75654-596."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 6,
+          "nota": "Rua 4 no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Lei nº 1.575/1998, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/750aae95c8fbf1e75ea590167c59ca1d.pdf",
+          "pagina": 1,
+          "nota": "Rua 04 passou a Rua Eurípedes Mariano Borges. O artigo não especifica a etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2186"
+        },
+        {
+          "titulo": "Lei nº 1.594/1998, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/854e82425bcee017582f16cada2447e9.pdf",
+          "pagina": 1,
+          "nota": "Rua Eurípedes Mariano Borges passou a Rua Eurípedes Mariano da Silva. O artigo não especifica a etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2205"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Inácio Correa",
+      "bairro": "Jardim Santa Terezinha II",
+      "cep": "75654-614",
+      "nota_trecho": "O IBGE identifica Inácio Correia entre R. N. Ribeiro e a Avenida 2 nas quadras 064 e 065. A planta e as listas usam Inácio Correa. A via chega à Antônio Lopes Gomes.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L726",
+          "nota": "Rua Inácio Correa, Jardim Santa Terezinha II, CEP 75654-614."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Raimundo N Ribeiro",
+      "bairro": "Jardim Santa Terezinha II",
+      "cep": "75654-618",
+      "nota_trecho": "A Rua 6 de 2010 e a R. N. Ribeiro da planta municipal ocupam a mesma posição entre Delfino Curado e Inácio Correa. A Rua 5 liga Delfino Curado a essa transversal nos mapas e no memorial da Prefeitura de 2016. A correspondência é cartográfica. Não foi localizada lei de renomeação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L892",
+          "nota": "Rua Raimundo N Ribeiro, Jardim Santa Terezinha II, CEP 75654-618."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Sargento Neir Garcia dos Santos",
+      "bairro": "Jardim Santa Terezinha I",
+      "cep": "75654-601",
+      "nota_trecho": "Esta ficha de Sargento Neir na I Etapa aparece na consulta dos Correios. A lista municipal de dezembro de 2025 traz esse nome apenas na II Etapa. Falta identificar seu trecho em relação ao 75654-596. A Lei nº 3.939/2023 não individualiza etapas.",
+      "fontes": [
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L917",
+          "nota": "Rua Sargento Neir Garcia dos Santos, Jardim Santa Terezinha I, CEP 75654-601."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Lei nº 3.939/2023, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/30cab1081748b3e0bd0e72850e030877.pdf",
+          "pagina": 1,
+          "nota": "Rua 4 passou a Rua Sargento Neir Garcia dos Santos. O artigo não especifica a etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2305"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Sargento Neir Garcia dos Santos",
+      "bairro": "Jardim Santa Terezinha II",
+      "cep": "75654-616",
+      "nota_trecho": "Em janeiro de 2025, a Prefeitura registrou Rua 4 neste CEP. Em dezembro, registrou Sargento Neir. O memorial de 2016 situa uma Rua 4 junto à Delfino Curado. O IBGE distingue esse trecho da Rua 4 entre a Avenida 2 e a Rua 7, junto à Rua 8.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L918",
+          "nota": "Rua Sargento Neir Garcia dos Santos, Jardim Santa Terezinha II, CEP 75654-616."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 6,
+          "nota": "Rua 4 no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "Lei nº 3.939/2023, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/30cab1081748b3e0bd0e72850e030877.pdf",
+          "pagina": 1,
+          "nota": "Rua 4 passou a Rua Sargento Neir Garcia dos Santos. O artigo não especifica a etapa.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2305"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Orquídeas",
+      "bairro": "Jardim Santa Terezinha I",
+      "cep": "75654-592",
+      "nota_trecho": "O IBGE desenha a Rua das Orquídeas junto ao Parque das Laranjeiras. Os dois registros dessa rua no setor 0123 têm essa localidade. Falta comprovar onde fica a parte atendida pelo CEP do Jardim Santa Terezinha I.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L989",
+          "nota": "Rua das Orquídeas, Jardim Santa Terezinha I, CEP 75654-592."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Orquídeas",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-568",
+      "nota_trecho": "O CNEFE registra Parque das Laranjeiras em duas faces da Rua das Orquídeas no setor 0123. A via segue junto às ruas das Hortênsias e das Rosas. Falta delimitar a cobertura em relação ao Jardim Santa Terezinha I, CEP 75654-592.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L990",
+          "nota": "Rua das Orquídeas, Parque das Laranjeiras, CEP 75654-568."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua de Acesso",
+      "bairro": "Jardim Santa Terezinha III",
+      "cep": "75654-682",
+      "nota_trecho": "O memorial de 2016 situa o acesso à Fazenda Magnon entre Antônio L. Gomes e a Rua 7. O IBGE situa o acesso à Estância Gota d’Água na Coronel Fernando Barbosa, no limite dos setores 0122 e 0123. Falta identificar qual acesso, se algum, corresponde à III Etapa.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Lista por bairro de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L996",
+          "nota": "Rua de Acesso, Jardim Santa Terezinha III, CEP 75654-682."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 21,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "IBGE, descrição do setor 0122 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/d_521380605000122.pdf",
+          "pagina": 1,
+          "nota": "O limite censitário passa pela estrada de acesso à Estância Gota d’Água."
+        },
+        {
+          "titulo": "IBGE, descrição do setor 0123 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/d_521380605000123.pdf",
+          "pagina": 1,
+          "nota": "O limite censitário passa pela estrada de acesso à Estância Gota d’Água."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Avenida Coronel Fernando Barbosa",
       "bairro": "Jardim Renascer",
       "cep": "75654-280",
@@ -45,13 +1034,13 @@
       "via": "Avenida Coronel Fernando Barbosa",
       "bairro": "Jardim Santa Terezinha I",
       "cep": "75654-590",
-      "nota_trecho": "Os Correios distinguem Jardim Santa Terezinha I dos outros três cadastros de Santa Terezinha. O IBGE reúne 53 registros sob Jardim Santa Terezinha nos setores 0122 e 0123, incluindo a marginal. Falta separar as três etapas, o residencial e os lados da avenida por CEP.",
+      "nota_trecho": "O trecho da marginal entre a Avenida 2 e a Rua 7 passa pela Rua 8. O IBGE registra 16 endereços nessas duas faces. A Rua 8 e a Rua 3 situam a I Etapa, mas falta confirmar se o CEP da avenida abrange a marginal.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 8,
-          "nota": "Avenida, bairro e CEP da edição de dezembro de 2025."
+          "nota": "Lista por bairro de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
@@ -59,10 +1048,10 @@
           "nota": "Avenida Coronel Fernando Barbosa, Jardim Santa Terezinha I, CEP 75654-590."
         },
         {
-          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
-          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
           "pagina": 1,
-          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
@@ -85,6 +1074,12 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
         }
       ]
     },
@@ -92,13 +1087,13 @@
       "via": "Avenida Coronel Fernando Barbosa",
       "bairro": "Jardim Santa Terezinha II",
       "cep": "75654-610",
-      "nota_trecho": "Os Correios distinguem Jardim Santa Terezinha II dos outros três cadastros de Santa Terezinha. O IBGE reúne 53 registros sob Jardim Santa Terezinha nos setores 0122 e 0123, incluindo a marginal. Falta separar as três etapas, o residencial e os lados da avenida por CEP.",
+      "nota_trecho": "No lado das ruas Delfino Curado, Raimundo N Ribeiro e Inácio Correa, o IBGE identifica três faces como Rua 4 junto à avenida. Essas transversais situam a II Etapa. Falta separar a numeração da avenida da numeração da Rua 4.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 8,
-          "nota": "Avenida, bairro e CEP da edição de dezembro de 2025."
+          "nota": "Lista por bairro de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
@@ -106,10 +1101,16 @@
           "nota": "Avenida Coronel Fernando Barbosa, Jardim Santa Terezinha II, CEP 75654-610."
         },
         {
-          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
-          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
           "pagina": 1,
-          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 20,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
@@ -132,6 +1133,12 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
         }
       ]
     },
@@ -139,18 +1146,36 @@
       "via": "Avenida Coronel Fernando Barbosa",
       "bairro": "Jardim Santa Terezinha III",
       "cep": "75654-680",
-      "nota_trecho": "Os Correios distinguem Jardim Santa Terezinha III dos outros três cadastros de Santa Terezinha. O IBGE reúne 53 registros sob Jardim Santa Terezinha nos setores 0122 e 0123, incluindo a marginal. Falta separar as três etapas, o residencial e os lados da avenida por CEP.",
+      "nota_trecho": "A Rua de Acesso é a única outra via postal da III Etapa. O memorial municipal e o IBGE indicam acessos diferentes. Nenhum deles foi identificado como limite postal desta etapa.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 8,
-          "nota": "Avenida, bairro e CEP da edição de dezembro de 2025."
+          "nota": "Lista por bairro de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
           "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L53",
           "nota": "Avenida Coronel Fernando Barbosa, Jardim Santa Terezinha III, CEP 75654-680."
+        },
+        {
+          "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+          "pagina": 21,
+          "nota": "Páginas 20 e 21. Limites das obras nas ruas 4, 5 e 7, na Antônio L. Gomes e no acesso à Fazenda Magnon."
+        },
+        {
+          "titulo": "IBGE, descrição do setor 0122 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/d_521380605000122.pdf",
+          "pagina": 1,
+          "nota": "O limite censitário passa pela estrada de acesso à Estância Gota d’Água."
+        },
+        {
+          "titulo": "IBGE, descrição do setor 0123 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/d_521380605000123.pdf",
+          "pagina": 1,
+          "nota": "O limite censitário passa pela estrada de acesso à Estância Gota d’Água."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
@@ -285,13 +1310,13 @@
       "via": "Avenida Coronel Fernando Barbosa",
       "bairro": "Residencial Santa Terezinha",
       "cep": "75654-550",
-      "nota_trecho": "Os Correios distinguem Residencial Santa Terezinha dos outros três cadastros de Santa Terezinha. O IBGE reúne 53 registros sob Jardim Santa Terezinha nos setores 0122 e 0123, incluindo a marginal. Falta separar as três etapas, o residencial e os lados da avenida por CEP.",
+      "nota_trecho": "No setor 0122, a face 003 da quadra 040 está entre as ruas 02A e 01A. São cinco registros da avenida no CNEFE. As duas ruas aparecem juntas apenas no Residencial Santa Terezinha nas listas municipais. É a localização mais provável do trecho. A cobertura postal da face ainda precisa de confirmação.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 12,
-          "nota": "Avenida, bairro e CEP da edição de dezembro de 2025."
+          "nota": "Lista por bairro de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
@@ -301,12 +1326,6 @@
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
-          "pagina": 1,
-          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
-        },
-        {
-          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
-          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
           "pagina": 1,
           "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
         },
@@ -325,6 +1344,12 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
         }
       ]
     },
@@ -17982,8 +19007,8 @@
       "atribuido": "Rua Eurípedes Mariano da Silva",
       "trecho_ato": "lei-1575-1998",
       "trecho": "Rua 04 do Setor Jardim Santa Terezinha",
-      "nota": "A lista de dezembro de 2025 usa a denominação do ato anterior, Rua Eurípedes Mariano Borges, em Jardim Santa Terezinha I, CEP 75654-596. A grafia postal resultante da retificação está a conferir diretamente nos Correios.",
-      "nota_ato": "A lista de dezembro de 2025 usa a denominação do ato anterior, Rua Eurípedes Mariano Borges, em Jardim Santa Terezinha I, CEP 75654-596. A grafia postal resultante da retificação está a conferir diretamente nos Correios. A ficha da Câmara informa publicação em 16/04/1998. O exemplar examinado não traz certidão de publicação.",
+      "nota": "A lista de dezembro de 2025 usa a denominação do ato anterior, Rua Eurípedes Mariano Borges, em Jardim Santa Terezinha I, CEP 75654-596. A consulta dos Correios arquivada em 25/11/2026 também usa Rua Eurípedes Mariano Borges. A Lei nº 1.594/1998 registra Eurípedes Mariano da Silva.",
+      "nota_ato": "A lista de dezembro de 2025 usa a denominação do ato anterior, Rua Eurípedes Mariano Borges, em Jardim Santa Terezinha I, CEP 75654-596. A consulta dos Correios arquivada em 25/11/2026 também usa Rua Eurípedes Mariano Borges. A Lei nº 1.594/1998 registra Eurípedes Mariano da Silva. A ficha da Câmara informa publicação em 16/04/1998. O exemplar examinado não traz certidão de publicação.",
       "tipo_alteracao": "Retificação ou alteração de redação"
     },
     {

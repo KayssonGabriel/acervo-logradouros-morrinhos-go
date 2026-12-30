@@ -36,7 +36,7 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 17. **Da Avenida F à quadra 63.** A [revisão de onze fichas](HISTORICO-BERALDINO-E-FIRMO.md) liga Avenida F aos cinco bairros da Firmo e localiza a Vila Vida entre CR-2 e CR-5.
 18. **Cristo Redentor e II Etapa.** A [revisão de seis fichas](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) reúne as grafias de Manoel Mendonça e compara as faces da Ermelinda e as passagens.
 19. **São Pedro e Jardim Santa Fé.** A [revisão de oito fichas](HISTORICO-SAO-PEDRO-VIELA.md) distingue as ruas 6 e 8 e localiza a Viela 1.
-20. **São Pedro e Vila Nunes.** A [conferência das duas ruas 1 e da Gumercindo](HISTORICO-SAO-PEDRO-GUMERCINDO.md) documentou as ruas II e III e distinguiu os lados da Rua Nove no IBGE. A [revisão dos 17 CEPs da Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) identificou a face de São Pedro junto à Rua 5 e a quadra da B-1 na Vila Santos Dumont. Prosseguir por Santa Terezinha, confrontando as ruas 01A e 02A, as marginais e os quatro cadastros postais da avenida.
+20. **São Pedro e Vila Nunes.** A [conferência das duas ruas 1 e da Gumercindo](HISTORICO-SAO-PEDRO-GUMERCINDO.md) documentou as ruas II e III e distinguiu os lados da Rua Nove no IBGE. A [revisão dos 17 CEPs da Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) identificou a face de São Pedro junto à Rua 5 e a quadra da B-1 na Vila Santos Dumont. A [revisão de Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) distinguiu as duas ruas 7 e a frente da quadra 040. Prosseguir pelo Parque das Laranjeiras, a partir das ruas das Orquídeas, das Hortênsias e da Avenida dos Girassóis, comparando os dois lados com Santa Terezinha.
 
 ### Como encerrar uma rodada
 

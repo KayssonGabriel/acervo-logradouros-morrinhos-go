@@ -1,6 +1,36 @@
 {
   "fontes": [
     {
+      "id": "ibge-0024-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+      "url": "/fontes/mapas/521380605000024.pdf",
+      "arquivo": "521380605000024.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "8d5223884b42dc2622b76cae2262cf67b931e388de56d5a0124798c3a649ba8a",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000024/A1/521380605000024.pdf"
+    },
+    {
+      "id": "convite-20-2016",
+      "titulo": "Convite nº 20/2016, meio-fio no Jardim Santa Terezinha",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-no-20-16-Edital.pdf",
+      "arquivo": "convite-20-2016.pdf",
+      "publicacao": "2016",
+      "tipo": "edital municipal",
+      "paginas": [
+        20,
+        21
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "8d662c7b951ba75ce9faffdda484b3060b61a5e088701ec73536f2357822dfbe"
+    },
+    {
       "id": "lei-4360-2026-prefeitura",
       "titulo": "Lei nº 4.360/2026, área da Igreja São José Operário na Avenida 250",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/05ad35e75ca8034fdc991bcfb9064d30.pdf",
@@ -3023,6 +3053,38 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "santa-terezinha-2010-75654-594",
+      "nome": "Rua 1",
+      "localidade": "Jardim Santa Terezinha I",
+      "fonte_id": "ibge-0024-2010",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2010,
+      "nome_correspondente": "Rua 7",
+      "vinculo_postal": {
+        "nome": "Rua 7",
+        "bairro": "Jardim Santa Terezinha I",
+        "cep": "75654-594"
+      },
+      "nota_vinculo": "O mapa do IBGE de 2010 identifica a Rua 1 entre a Coronel Fernando Barbosa e a Rua 2, cruzando as ruas 4 e 3. Na planta municipal de 2025 e no IBGE de 2022, esse traçado é a Rua 7. A Rua 3 e a Rua 8 situam o trecho na I Etapa. A correspondência é cartográfica. Não foi localizada lei de renomeação."
+    },
+    {
+      "id": "santa-terezinha-2010-75654-618",
+      "nome": "Rua 6",
+      "localidade": "Jardim Santa Terezinha II",
+      "fonte_id": "ibge-0024-2010",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2010,
+      "nome_correspondente": "Rua Raimundo N Ribeiro",
+      "vinculo_postal": {
+        "nome": "Rua Raimundo N Ribeiro",
+        "bairro": "Jardim Santa Terezinha II",
+        "cep": "75654-618"
+      },
+      "nota_vinculo": "A Rua 6 de 2010 e a R. N. Ribeiro da planta municipal ocupam a mesma posição entre Delfino Curado e Inácio Correa. A Rua 5 liga Delfino Curado a essa transversal nos mapas e no memorial da Prefeitura de 2016. A correspondência é cartográfica. Não foi localizada lei de renomeação."
+    },
     {
       "id": "avenida-f-2022-75652-180",
       "nome": "Avenida F",

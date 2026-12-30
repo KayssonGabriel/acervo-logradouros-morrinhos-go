@@ -2,7 +2,7 @@
 
 **981 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 49 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 377 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 51 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 392 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 27 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 182 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 335 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 176 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 324 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -59,9 +59,9 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Romano | 42 | 1 | 5 | 36 | 0 |
 | Jardim Romano II | 3 | 0 | 1 | 2 | 0 |
 | Jardim Santa Fé | 10 | 0 | 10 | 0 | 0 |
-| Jardim Santa Terezinha I | 7 | 0 | 4 | 3 | 0 |
-| Jardim Santa Terezinha II | 8 | 0 | 3 | 5 | 0 |
-| Jardim Santa Terezinha III | 2 | 0 | 1 | 1 | 0 |
+| Jardim Santa Terezinha I | 7 | 1 | 6 | 0 | 0 |
+| Jardim Santa Terezinha II | 8 | 1 | 7 | 0 | 0 |
+| Jardim Santa Terezinha III | 2 | 0 | 2 | 0 | 0 |
 | Jardim Venezuela | 5 | 1 | 3 | 1 | 0 |
 | Jardim Vera Cruz | 26 | 0 | 10 | 16 | 0 |
 | Loteamento Vinícius Cândido | 7 | 0 | 1 | 6 | 0 |
@@ -79,7 +79,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Residencial Jarina Park | 6 | 0 | 0 | 6 | 0 |
 | Residencial Mirante do Bosque | 9 | 0 | 5 | 4 | 0 |
 | Residencial Portal do Lago | 10 | 0 | 1 | 9 | 0 |
-| Residencial Santa Terezinha | 3 | 0 | 1 | 2 | 0 |
+| Residencial Santa Terezinha | 3 | 0 | 3 | 0 | 0 |
 | Residencial Valéria Reis | 10 | 0 | 0 | 10 | 0 |
 | Residencial dos Buritis | 2 | 0 | 1 | 1 | 0 |
 | Residencial dos Ipês | 13 | 0 | 2 | 11 | 0 |
@@ -797,33 +797,33 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-590 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
-| 75654-592 | Rua das Orquídeas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) |
-| 75654-594 | Rua 7 | Triagem inicial | — | — |
-| 75654-598 | Rua 3 | Triagem inicial | — | — |
-| 75654-600 | Avenida 2 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
-| 75654-601 | Rua Sargento Neir Garcia dos Santos | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
-| 75654-602 | Rua 8 | Triagem inicial | — | — |
+| 75654-590 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-592 | Rua das Orquídeas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-594 | Rua 7 | Nome em fonte | Rua 1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-598 | Rua 3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-600 | Avenida 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) [3](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
+| 75654-601 | Rua Sargento Neir Garcia dos Santos | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
+| 75654-602 | Rua 8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
 
 ### Jardim Santa Terezinha II
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-610 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
-| 75654-612 | Avenida 2 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
-| 75654-614 | Rua Inácio Correa | Triagem inicial | — | — |
-| 75654-618 | Rua Raimundo N Ribeiro | Triagem inicial | — | — |
-| 75654-620 | Rua Delfino Curado | Triagem inicial | — | — |
-| 75654-622 | Rua 5 | Triagem inicial | — | — |
-| 75654-624 | Avenida Antonio L Gomes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
-| 75654-626 | Rua 7 | Triagem inicial | — | — |
+| 75654-610 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-612 | Avenida 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) [3](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
+| 75654-614 | Rua Inácio Correa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-618 | Rua Raimundo N Ribeiro | Nome em fonte | Rua 6 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-620 | Rua Delfino Curado | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-622 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-624 | Avenida Antonio L Gomes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) [3](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
+| 75654-626 | Rua 7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
 
 ### Jardim Santa Terezinha III
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-680 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
-| 75654-682 | Rua de Acesso | Triagem inicial | — | — |
+| 75654-680 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-682 | Rua de Acesso | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
 
 ### Jardim Venezuela
 
@@ -939,7 +939,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-562 | Rua das Violetas | Triagem inicial | — | — |
 | 75654-564 | Rua das Margaridas | Triagem inicial | — | — |
 | 75654-566 | Avenida Doutor Eduval Pereira Maia | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-eduval-pereira-maia) |
-| 75654-568 | Rua das Orquídeas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) |
+| 75654-568 | Rua das Orquídeas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
 | 75654-570 | Avenida dos Girassóis | Triagem inicial | — | — |
 | 75654-572 | Rua das Hortências | Triagem inicial | — | — |
 | 75654-574 | Rua das Rosas | Triagem inicial | — | — |
@@ -1089,9 +1089,9 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-550 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
-| 75654-552 | Rua 2A | Triagem inicial | — | — |
-| 75654-554 | Rua 1A | Triagem inicial | — | — |
+| 75654-550 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-552 | Rua 2A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-554 | Rua 1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
 
 ### Residencial Valéria Reis
 

@@ -144,6 +144,28 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_santa_terezinha_distingue_os_dois_tracados_da_rua_7(self):
+        for numero, etapa, cep in [('1', 'I', '75654-594'), ('6', 'II', '75654-618')]:
+            termo = f'Rua {numero}, Jardim Santa Terezinha {etapa}'
+            via, = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual(via['cep_publicado'], cep)
+            self.assertFalse(via['historico_nomes'])
+            self.assertIn('ibge-0024-2010', [h['fonte_id'] for h in via['nomes_historicos']])
+        oeste, = self.ler_json('/api/consulta', q='75654-626')['resultados']
+        self.assertIn('Delfino Curado', oeste['nota_trecho'])
+        self.assertFalse(oeste['nomes_historicos'])
+
+    def test_santa_terezinha_preserva_etapas_e_ressalvas(self):
+        for fim in (550, 590, 610, 680, 596, 601, 616, 682):
+            via, = self.ler_json('/api/consulta', q=f'75654-{fim}')['resultados']
+            self.assertTrue(via['nota_trecho'] and via['fontes_de_trecho'])
+            if fim == 550:
+                self.assertIn('quadra 040', via['nota_trecho'])
+            if fim == 601:
+                self.assertFalse(via['historico_nomes'])
+            if fim == 682:
+                self.assertIn('Magnon', via['nota_trecho'])
+
     def test_fernando_barbosa_preserva_os_trechos_e_a_antiga_250(self):
         resultados = self.ler_json('/api/consulta', q='Avenida Coronel Fernando Barbosa')['resultados']
         por_cep = {via['cep_publicado']: via for via in resultados}
