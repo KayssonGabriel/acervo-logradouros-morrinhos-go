@@ -1,6 +1,522 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Alameda A",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-294",
+      "nota_trecho": "A Alameda A liga a Avenida Coronel Fernando Barbosa à avenida que a lei chama de Avenida do Trabalhador. Cruza as ruas 1 e 2 e chega ao encontro das ruas 5 e 6. A lei prevê obras em 447 m.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L2",
+          "nota": "Alameda A, Setor Sul dos Pomares, CEP 75654-294."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Angelo Auricchio",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-310",
+      "nota_trecho": "O edital de 2021 e a lista de janeiro de 2025 usam Avenida dos Trabalhadores. A Lei nº 3.906/2023 usa também Avenida do Trabalhador, no singular, junto à Rua 4 e à Alameda A. A lista de dezembro e os Correios registram Avenida Angelo Auricchio. A lei de obras não formaliza a mudança de nome.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L37",
+          "nota": "Avenida Angelo Auricchio, Setor Sul dos Pomares, CEP 75654-310."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Avenida dos Trabalhadores no mesmo bairro e CEP."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Avenida do Trabalhador"
+      ]
+    },
+    {
+      "via": "Rua 1",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-298",
+      "nota_trecho": "A Lei nº 3.906/2023 prevê 307 m entre as perimetrais 1 e 2. A Rua 1 cruza a Alameda A entre as quadras municipais 01 e 03 de um lado e 02 e 04 do outro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L171",
+          "nota": "Rua 1, Setor Sul dos Pomares, CEP 75654-298."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-300",
+      "nota_trecho": "A lei de 2023 prevê 325 m entre as perimetrais 1 e 2. O edital de 2021 também identifica como Rua 2 os 60 m da Perimetral 1 até a RI-9. O IBGE registra esse nome na face 023/003. Falta confirmar se o CEP alcança a RI-9.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L253",
+          "nota": "Rua 2, Setor Sul dos Pomares, CEP 75654-300."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 3",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-304",
+      "nota_trecho": "A lei situa a Rua 3 entre a Alameda A e a Via Perimetral 2, em 133 m, e indica o encontro com a Rua 4. A posição ao norte da quadra municipal 06 é uma hipótese. Falta uma planta que identifique a Rua 3 nesse alinhamento.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L340",
+          "nota": "Rua 3, Setor Sul dos Pomares, CEP 75654-304."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 4",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-306",
+      "nota_trecho": "A lei prevê obras em 136 m da Rua 3 à Avenida do Trabalhador. A planta mostra a Rua 4 junto à quadra 08 e à chegada da Perimetral 2. A posição exata da esquina com a Rua 3 ainda depende de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L361",
+          "nota": "Rua 4, Setor Sul dos Pomares, CEP 75654-306."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 15,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 5",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-302",
+      "nota_trecho": "A Rua 5 sai da Rua 2, passa junto à quadra municipal 05 e chega à Alameda A, no encontro com a Rua 6. A lei prevê 139 m. A face 024/002 do IBGE mede cerca de 140 m.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L382",
+          "nota": "Rua 5, Setor Sul dos Pomares, CEP 75654-302."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 15,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 6",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-308",
+      "nota_trecho": "A lei prevê 133 m da Alameda A à Perimetral 1. O IBGE e a planta indicam Rua 6 também entre a Perimetral 1 e a RI-9. O edital de 2021 chama esses 72 m de RI-5. Falta confirmar o CEP dessa ligação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L393",
+          "nota": "Rua 6, Setor Sul dos Pomares, CEP 75654-308."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 15,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Via Perimetral 2",
+      "bairro": "Setor Sul dos Pomares",
+      "cep": "75654-292",
+      "nota_trecho": "A Perimetral 2 parte da Avenida Coronel Fernando Barbosa, cruza as ruas 1 e 2 e chega ao encontro da Rua 4 com a Avenida do Trabalhador. A lei também a cita como limite das obras da Rua 3. Falta identificar essa esquina no mapa.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L1017",
+          "nota": "Via Perimetral 2, Setor Sul dos Pomares, CEP 75654-292."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 15,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Rua RI-1",
       "bairro": "Residencial dos Ipês",
       "cep": "75654-444",
@@ -423,7 +939,7 @@
       "via": "Rua RI-5",
       "bairro": "Residencial dos Ipês",
       "cep": "75654-422",
-      "nota_trecho": "A RI-5 passa entre as quadras 06 e 09, cruza a RI-2 e segue entre as quadras 07 e 08 até a RI-9. No projeto de 2017, é o início das obras de drenagem na RI-1 e na RI-2.",
+      "nota_trecho": "A RI-5 passa entre as quadras 06 e 09, cruza a RI-2 e segue entre as quadras 07 e 08 até a RI-9. No projeto de 2017, é o início das obras de drenagem na RI-1 e na RI-2. O edital de 2021 chama de RI-5 os 72 m seguintes, até a Perimetral 1. A planta e o IBGE indicam Rua 6 nessa ligação. O CEP dela continua em aberto.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -441,6 +957,12 @@
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
           "pagina": 8,
           "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
         },
         {
           "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
@@ -603,7 +1125,7 @@
       "via": "Rua RI-9",
       "bairro": "Residencial dos Ipês",
       "cep": "75654-426",
-      "nota_trecho": "A RI-9 liga a Avenida dos Trabalhadores à RI-8, passando pelas quadras 02, 04, 07, 08, 11 e 12. É o limite das obras de drenagem da RI-6 e da RI-7 no projeto municipal.",
+      "nota_trecho": "A RI-9 liga a Avenida dos Trabalhadores à RI-8, passando pelas quadras 02, 04, 07, 08, 11 e 12. É o limite das obras de drenagem da RI-6 e da RI-7 no projeto municipal. O edital de 2021 prevê 254 m da RI-8 à RI-5. No extremo junto à RI-8, a Rua 2 segue até a Perimetral 1.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -621,6 +1143,12 @@
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
           "pagina": 9,
           "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
         },
         {
           "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
@@ -656,7 +1184,7 @@
       "via": "Via Perimetral 1",
       "bairro": "Residencial dos Ipês",
       "cep": "75654-420",
-      "nota_trecho": "A planta mostra a Via Perimetral 1 na divisa com o Setor Sul dos Pomares. No setor 0122 do IBGE, a face 026/002 reúne quatro registros dos Ipês. O CEP 75654-296 do bairro vizinho permanece separado.",
+      "nota_trecho": "A planta mostra a Via Perimetral 1 na divisa com o Setor Sul dos Pomares. No setor 0122 do IBGE, a face 026/002 reúne quatro registros dos Ipês. O CEP 75654-296 do bairro vizinho permanece separado. O edital de 2021 reúne os 418 m entre a Avenida dos Trabalhadores e a Rua 2 nas obras dos Ipês. Há também registros do Sul dos Pomares ao longo dessa diagonal.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -674,6 +1202,12 @@
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
           "pagina": 9,
           "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
         },
         {
           "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
@@ -717,7 +1251,7 @@
       "via": "Via Perimetral 1",
       "bairro": "Setor Sul dos Pomares",
       "cep": "75654-296",
-      "nota_trecho": "A Lei nº 3.906/2023 identifica a Via Perimetral 1 nos trechos das ruas 1, 2 e 6 do Setor Sul dos Pomares. O IBGE registra cinco endereços da Perimetral 1 nesse bairro e quatro nos Ipês. A divisão postal por numeração continua em aberto.",
+      "nota_trecho": "O edital de 2021 divide as obras na Rua 2. O IBGE registra Avenida Perimetral 1 no lado da Avenida Coronel Fernando Barbosa e Via Perimetral 1 no trecho diagonal. Há registros do Sul dos Pomares nos dois trechos. Falta delimitar a cobertura deste CEP e do 75654-420 dos Ipês por face.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -737,12 +1271,18 @@
           "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
         },
         {
-          "titulo": "Lei nº 3.906/2023, obras no Setor Sul dos Pomares",
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
           "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
           "pagina": 2,
-          "nota": "O item V indica os trechos das ruas 1, 2 e 6 junto à Via Perimetral 1.",
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
           "pdf_prefeitura_assinado": true,
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
@@ -766,6 +1306,9 @@
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
         }
+      ],
+      "nomes_pesquisa": [
+        "Avenida Perimetral 1"
       ]
     },
     {
@@ -2057,7 +2600,7 @@
       "via": "Rua RI-8",
       "bairro": "Residencial dos Ipês",
       "cep": "75654-436",
-      "nota_trecho": "No projeto dos Ipês, a RI-8 vai da RI-1 à RI-9 e encontra a RI-1A, a RI-2A e a RI-2. O Censo de 2022 registra 25 endereços da RI-8 nos Ipês. Falta a divisão postal por lado ou numeração na divisa com Aldeia.",
+      "nota_trecho": "No projeto dos Ipês, a RI-8 vai da RI-1 à RI-9 e encontra a RI-1A, a RI-2A e a RI-2. O Censo de 2022 registra 25 endereços da RI-8 nos Ipês. Falta a divisão postal por lado ou numeração na divisa com Aldeia. O edital de 2021 prevê 450 m da RI-9 à RI-1.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -2075,6 +2618,12 @@
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
           "pagina": 9,
           "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
         },
         {
           "titulo": "Prefeitura de Morrinhos, projeto de drenagem superficial dos Ipês, prancha 2/4",
@@ -4008,13 +4557,13 @@
       "via": "Avenida Coronel Fernando Barbosa",
       "bairro": "Setor Sul dos Pomares",
       "cep": "75654-290",
-      "nota_trecho": "O IBGE registra Sul dos Pomares entre as duas perimetrais, com a Alameda A no meio. A Lei nº 3.906/2023 confirma o encontro da alameda com a avenida. Falta definir o limite postal por face.",
+      "nota_trecho": "A avenida encontra a Perimetral 1, a Alameda A e a Perimetral 2. O IBGE registra cinco endereços em cada uma das faces 039/002 e 036/002 do setor 0122. O edital de 2021 situa o início das obras da Perimetral 1 nesta avenida.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 19,
-          "nota": "Avenida, bairro e CEP da edição de dezembro de 2025."
+          "nota": "Nome, bairro e CEP em dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
@@ -4022,18 +4571,30 @@
           "nota": "Avenida Coronel Fernando Barbosa, Setor Sul dos Pomares, CEP 75654-290."
         },
         {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 14,
+          "nota": "Mesmo nome, bairro e CEP em janeiro de 2025."
+        },
+        {
+          "titulo": "Lei nº 3.906/2023, art. 1º, parágrafo único, V",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "As alíneas de a a g descrevem obras nas ruas 1 a 6 e na Alameda A. As medidas são do projeto.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Prefeitura de Morrinhos, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 22,
+          "nota": "O memorial de meio-fio separa as obras do Setor Sul dos Pomares e do Residencial dos Ipês."
+        },
+        {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
           "pagina": 1,
           "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
-        },
-        {
-          "titulo": "Lei nº 3.906/2023, Alameda A",
-          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
-          "pagina": 2,
-          "nota": "A Alameda A liga a Avenida do Trabalhador à Coronel Fernando Barbosa.",
-          "pdf_prefeitura_assinado": true,
-          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
         },
         {
           "titulo": "Planta municipal de 2025",

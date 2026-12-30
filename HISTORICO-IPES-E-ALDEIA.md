@@ -84,6 +84,6 @@ A sigla RA identifica outras vias. A planta municipal é a fonte das localizaç�
 | RA-12 | Entre as quadras 02 e 03, até a Avenida Dr. Eduval Pereira Maia. |
 | RA-13 | Junto à quadra 02, paralela à Avenida Coronel Fernando Barbosa. |
 
-## Próxima verificação
+## Ligação com o Setor Sul dos Pomares
 
-Comparar o quadro de obras do Setor Sul dos Pomares com as ruas 1 a 6, a Alameda A e as duas vias perimetrais no mapa do IBGE. Manter os CEPs por bairro até localizar os limites postais.
+A [comparação das obras com o IBGE](HISTORICO-SUL-DOS-POMARES.md) identificou a Rua 2 até a esquina da RI-8 com a RI-9. Na saída da RI-5 em direção à Perimetral 1, o edital e os mapas divergem quanto ao nome. Falta comprovar o CEP da ligação.

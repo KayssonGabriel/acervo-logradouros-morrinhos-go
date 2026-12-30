@@ -144,6 +144,20 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_pomares_preserva_os_ceps_na_divisa_dos_ipes(self):
+        for nome, fim in [('Avenida Perimetral 1', 296), ('Via Perimetral 1', 296),
+                          ('Avenida do Trabalhador', 310), ('Avenida dos Trabalhadores', 310),
+                          ('Rua 2', 300), ('Rua 6', 308)]:
+            with self.subTest(nome=nome):
+                via, = self.ler_json('/api/consulta', q=nome + ', Setor Sul dos Pomares')['resultados']
+                self.assertEqual(via['cep_publicado'], f'75654-{fim}')
+                fontes = via['fontes_de_trecho']
+                self.assertTrue(any('10-21-Edital' in f['url'] and f['pagina'] == 22 for f in fontes))
+                self.assertTrue(any(f.get('pdf_prefeitura_assinado') and f['pagina'] == 2 for f in fontes))
+        ri, = self.ler_json('/api/consulta', q='Rua RI-5')['resultados']
+        self.assertEqual(ri['cep_publicado'], '75654-422')
+        self.assertFalse(self.ler_json('/api/consulta', q='Rua RI-5, Setor Sul dos Pomares')['resultados'])
+
     def test_ipes_distingue_as_quatro_vias_da_quadra_10(self):
         for termo, fim in [('RI-1', 444), ('Rua RI1A', 442), ('R. RI-01 A', 442),
                            ('RI-2', 438), ('Rua RI02A', 440), ('RI-2-A', 440)]:

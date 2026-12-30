@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1070" viewBox="0 0 1200 1070" role="img" aria-labelledby="title desc">
+<title id="title">Setor Sul dos Pomares e Residencial dos Ipês</title>
+<desc id="desc">A Rua 2 vai da RI-9 até a Perimetral 2. A oeste da Alameda A, o trecho entre a RI-9 e a Perimetral 1 aparece como RI-5 no edital e como Rua 6 nos mapas. A posição da Rua 3 é aproximada.</desc>
+<style>
+text{font:20px 'Segoe UI',Arial,sans-serif;fill:#183c43}
+.bold{font-weight:700}.eyebrow{font-size:17px;letter-spacing:2px;font-weight:700;fill:#24665a}
+.h{font-size:36px;font-weight:700}.sub{font-size:18px;fill:#42616a}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.labels text{font-weight:600;font-size:19px;paint-order:stroke;stroke:#f8faf6;stroke-width:6px}
+.num text{text-anchor:middle;font-size:18px;fill:#54776b;font-weight:600}
+</style>
+<rect width="1200" height="1070" fill="#f8faf6"/>
+<text x="50" y="51" class="eyebrow">MORRINHOS • GOIÁS     /     SETOR SUL DOS POMARES</text>
+<text x="50" y="102" class="h">Onde a Rua 2 e a Rua 6 chegam aos Ipês</text>
+<text x="50" y="141" class="sub">Esquema sem escala. Os números dentro das quadras seguem a planta municipal de 2025.</text>
+<rect x="47" y="176" width="719" height="764" rx="17" fill="#edf3ee"/>
+<path d="M75 460 L210 643 L575 236 L509 181 H75Z" style="fill:#e0e9ef"/>
+<path d="M309 903 L192 687 L580 261 L717 479 L690 903Z" style="fill:#d7eadd"/>
+<path d="M499 191 L580 261 L717 479 L749 511 M73 903 H739" stroke="#435970" stroke-width="11"/>
+<path d="M580 261 L192 687 L309 903 M717 479 L690 903 M120 687 L345 437 L538 225 M76 607 L120 687" stroke="#8399ac" stroke-width="6"/>
+<path d="M192 687 H704 M251 796 H697 M498 903 L508 562 L635 420 L580 261 M374 687 L508 562 L390 470 M595 619 L717 479" stroke="#157763" stroke-width="8"/>
+<path d="M120 687 H192" stroke="#1867ae" stroke-width="10"/>
+<path d="M147 270 L345 437" stroke="#8399ac" stroke-width="7"/>
+<path d="M504 619 H708" stroke="#80548a" stroke-width="6" stroke-dasharray="8 9"/>
+<path d="M345 437 L390 470" stroke="#bf541a" stroke-width="9"/>
+<g class="num"><text x="396" y="859">01</text><text x="599" y="859">02</text>
+<text x="368" y="748">03</text><text x="599" y="748">04</text>
+<text x="361" y="604">05</text><text x="599" y="662">06</text>
+<text x="521" y="420">07</text><text x="596" y="541">08</text></g>
+<circle cx="367" cy="453" r="16" fill="#ae4411"/><circle cx="156" cy="687" r="16" fill="#165791"/><circle cx="645" cy="619" r="16" fill="#744479"/>
+<g text-anchor="middle"><text x="367" y="460" style="fill:white">1</text><text x="156" y="694" style="fill:white">2</text><text x="645" y="626" style="fill:white">3</text></g>
+<g class="labels"><text x="220" y="318" transform="rotate(40 220 318)">RI-5</text><text x="398" y="503" transform="rotate(38 398 503)">Rua 6</text>
+<text x="85" y="224" style="fill:#435970">RESIDENCIAL DOS IPÊS</text>
+<text x="221" y="551" transform="rotate(-48 221 551)">RI-9</text>
+<text x="75" y="622" transform="rotate(60 75 622)">RI-8</text>
+<text x="492" y="207" transform="rotate(44 492 207)">Av. dos Trabalhadores</text>
+<text x="347" y="929">Av. Coronel Fernando Barbosa</text>
+<text x="292" y="567" transform="rotate(-48 292 567)">Perimetral 1</text>
+<text x="215" y="714" transform="rotate(62 215 714)">Perimetral 1</text>
+<text x="729" y="830" transform="rotate(-87 729 830)">Perimetral 2</text>
+<text x="486" y="851" transform="rotate(-88 486 851)">Alameda A</text>
+<text x="542" y="512" transform="rotate(-48 542 512)">Alameda A</text>
+<text x="346" y="803">Rua 1</text><text x="546" y="694">Rua 2</text>
+<text x="620" y="576" transform="rotate(-49 620 576)">Rua 4</text>
+<text x="415" y="679" transform="rotate(-43 415 679)">Rua 5</text>
+<text x="526" y="626" style="fill:#744479">Rua 3?</text>
+</g>
+<g transform="translate(794 179)">
+<rect width="364" height="243" rx="16" fill="#ffebd1"/>
+<text x="24" y="40" class="bold" style="fill:#98441b">1   Rua 6 ou RI-5?</text>
+<text x="24" y="79"><tspan x="24">O edital chama os 72 m de</tspan><tspan x="24" dy="28">RI-5. A planta e o IBGE</tspan><tspan x="24" dy="28">indicam Rua 6.</tspan><tspan x="24" dy="38">Falta confirmar o CEP entre</tspan><tspan x="24" dy="28">a RI-9 e a Perimetral 1.</tspan></text>
+<rect y="258" width="364" height="243" rx="16" fill="#dcebf7"/>
+<text x="24" y="298" class="bold" style="fill:#15568a">2   Rua 2 até a RI-9</text>
+<text x="24" y="337"><tspan x="24">O edital identifica 60 m até</tspan><tspan x="24" dy="28">a Perimetral 1. A lei descreve</tspan><tspan x="24" dy="28">mais 325 m até a Perimetral 2.</tspan><tspan x="24" dy="38">Falta saber se o 75654-300</tspan><tspan x="24" dy="28">chega à RI-9.</tspan></text>
+<rect y="516" width="364" height="243" rx="16" fill="#f0e5f3"/>
+<text x="24" y="556" class="bold" style="fill:#744479">3   Rua 3 em pesquisa</text>
+<text x="24" y="595"><tspan x="24">A lei cita a Alameda A, a Rua 4</tspan><tspan x="24" dy="28">e a Perimetral 2. O tracejado</tspan><tspan x="24" dy="28">mostra uma posição possível</tspan><tspan x="24" dy="28">junto à quadra 06. A planta</tspan><tspan x="24" dy="28">não traz o nome nessa linha.</tspan></text></g>
+<text x="51" y="989" class="bold">As extensões das obras não definem onde muda o CEP.</text>
+<text x="51" y="1026" class="sub">Fontes • Tomada de Preços nº 10/2021, p. 22 · Lei nº 3.906/2023, p. 2 · Planta municipal de 2025 · IBGE, setor 0122.</text>
+</svg>

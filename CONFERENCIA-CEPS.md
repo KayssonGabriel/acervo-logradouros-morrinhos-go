@@ -474,6 +474,10 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Setor Sul dos Pomares
+
+As 11 linhas da [lista municipal de dezembro, p. 19](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=19) coincidem com as consultas arquivadas dos Correios por nome, bairro e CEP. A Rua 2 chega à RI-9 no edital. A ligação da RI-5 com a Rua 6 tem nomes divergentes. Os limites postais de ambas e da Perimetral 1 continuam em pesquisa. [Comparação das fontes](HISTORICO-SUL-DOS-POMARES.md) · [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#sul-dos-pomares-perimetrais).
+
 ## Residencial dos Ipês e Residencial Aldeia
 
 A lista de dezembro de 2025 e as consultas arquivadas dos Correios coincidem nas 13 fichas dos Ipês e na RI-8 de Aldeia. A RI-8 tem 75654-436 nos Ipês e 75654-500 em Aldeia. A RA-8 cruza a Avenida Dr. Eduval Pereira Maia. A Via Perimetral 1 tem 75654-420 nos Ipês e 75654-296 no Setor Sul dos Pomares. A pesquisa mantém os CEPs por bairro. [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#ipes-aldeia-ruas-ri-ra) · [Conferência dos trechos e das grafias](HISTORICO-IPES-E-ALDEIA.md).
