@@ -1,6 +1,80 @@
 {
   "fontes": [
     {
+      "id": "lei-3481-2019-prefeitura",
+      "titulo": "Lei nº 3.481/2019, nome do setor Luiz Falone",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+      "arquivo": "lei-3481-2019-prefeitura.pdf",
+      "publicacao": "2019",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "4a9613bddf8bde24cc16dca4cd3e8bfa2d10934955c33c83c4ab79fbbf9c97b6",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+    },
+    {
+      "id": "edital-08-2020-luiz-falone",
+      "titulo": "Tomada de Preços nº 08/2020 de Morrinhos, meios-fios no loteamento Luiz Falone (Zacarias)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+      "arquivo": "08-20-TP-Construcao-de-Meio-fios.pdf",
+      "publicacao": "2020",
+      "tipo": "edital municipal de obra",
+      "paginas": [
+        18,
+        20
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "c92b68cc6a64d657d7e9821df1c8d8a63137aa47c33afa572e5cd13b9f0c159d"
+    },
+    {
+      "id": "ibge-0040-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+      "url": "/fontes/mapas/521380605000040.pdf",
+      "arquivo": "521380605000040.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "354520c1ce5eb7d1fb0349e8334b291ac909850b14b63aca73db244dd2f45b2c",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000040/A3/521380605000040.pdf"
+    },
+    {
+      "id": "ibge-0017-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0017 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf",
+      "arquivo": "A3_521380605000017_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "5a3b5a3fd816f545bdc20d7e933ec5aeebab57da10ebbb7a84c0c35d4297468f"
+    },
+    {
+      "id": "ibge-0109-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+      "arquivo": "A3_521380605000109_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "5bf0aa7f9dc4f528e7fbdb42f1b7c6ae3a88eef7a8cd3703812f9718fea0eb61"
+    },
+    {
       "id": "ibge-0018-2010",
       "titulo": "IBGE, Censo 2010, mapa do setor 0018 de Morrinhos",
       "url": "/fontes/mapas/521380605000018.pdf",
@@ -1548,6 +1622,38 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "grafia-mapa-75650-380",
+      "nome": "Rua Boiadeira",
+      "localidade": "Barra do Cordeiro",
+      "fonte_id": "ibge-0105-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Rua do Boiadeiro",
+      "vinculo_postal": {
+        "nome": "Rua do Boiadeiro",
+        "bairro": "Barra do Cordeiro",
+        "cep": "75650-380"
+      },
+      "nota_vinculo": "O IBGE registra Boiadeira no lado da Rua 8 e do campo de futebol, em frente à Rua do Boiadeiro no JK. A planta municipal usa Boiadeira no mesmo eixo. A variante permite localizar a ficha da Barra do Cordeiro. A divisão postal por face continua em aberto."
+    },
+    {
+      "id": "grafia-mapa-75650-422",
+      "nome": "Rua Boiadeira",
+      "localidade": "JK",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua do Boiadeiro",
+      "vinculo_postal": {
+        "nome": "Rua do Boiadeiro",
+        "bairro": "JK",
+        "cep": "75650-422"
+      },
+      "nota_vinculo": "A planta municipal chama de Boiadeira o eixo entre a Barão do Rio Branco e a Rua 6. O setor 0017 do IBGE identifica a face 009/003 do JK como Rua do Boiadeiro. O CEP da Barra do Cordeiro permanece separado."
+    },
     {
       "id": "grafia-mapa-75650-178",
       "nome": "Rua Camponeza",

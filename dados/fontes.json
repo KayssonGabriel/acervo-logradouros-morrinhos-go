@@ -1,6 +1,567 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua do Boiadeiro",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-380",
+      "nota_trecho": "Entre a Barão do Rio Branco e a Rua 6, a face 009/003 do JK fica em frente às faces 002/001 e 001/001 do setor 0105, junto à Rua 8. O IBGE usa Boiadeira nesse lado. Falta delimitar a cobertura dos CEPs 75650-380 e 75650-422 por face.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0017 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000017/A3_521380605000017_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face da Rua do Boiadeiro no JK."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua José Elias Borges",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-381",
+      "nota_trecho": "A lista de dezembro de 2025 e os Correios trazem 75650-381. As faces de José Elias Borges encontradas nos setores 0023 e 0109 ficam em outro ponto da cidade, junto ao Setor Cordeiro e a São Pedro. Falta localizar a rua na Barra do Cordeiro. O vínculo da Lei nº 2.585/2009 com o CEP 75652-322 permanece separado.",
+      "fontes": [
+        {
+          "titulo": "IBGE, faces de logradouros de 2022 (GO, ZIP)",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Morrinhos, setores 0023 e 0109. A localização da via na Barra do Cordeiro continua em aberto."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua Barão do Rio Branco",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-382",
+      "nota_trecho": "O IBGE identifica a Barão do Rio Branco nas faces 002/006 do setor 0105 e 006/006 do setor 0106, junto à Boiadeira e à Rua 7. O cadastro censitário usa Jardim América. Ainda falta delimitar por lado os CEPs 75650-382 e 75650-306.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua 8",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-384",
+      "nota_trecho": "A Rua 8 sai da Boiadeira, passa pelas ruas 11, 9 e 7 e alcança a 5. A lei de 2023 usa a 8 como marco das obras nas ruas 7 e 9. A planta mostra a via junto ao campo de futebol. O CEP não foi estendido às ruas 8 dos bairros vizinhos.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.906/2023",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º, parágrafo único, I, alíneas “a”, “b” e “c”, pp. 1 e 2. Trechos previstos para pavimentação na Barra do Cordeiro, Jardim América II (Zacarias).",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua 11",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-386",
+      "nota_trecho": "Na planta, a Rua 11 dobra junto à quadra 6. O IBGE identifica Onze desde a Rua 8, passando pela Fiica Marçal, até a 7. Há outra Rua 11 ao sul da 5, junto à 11A, na Vila Nova. A divisão postal segue em aberto.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua Fiica Marçal",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-388",
+      "nota_trecho": "A Fiica Marçal liga a Rua 11 à 5, cruza a 7 e recebe a 6A. O IBGE de 2022 registra a grafia Fiica em cinco faces, com 45 registros em Jardim América e Jardim América II. Os Correios usam Barra do Cordeiro.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua 9",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-390",
+      "nota_trecho": "A Lei nº 3.906/2023 prevê 145 m na Rua 9, da 8 ao limite do loteamento. A planta situa a 9 entre o campo e a Rua 7. As faces 001/011 e 001/012 do IBGE mostram apenas a saída pela 8. Falta delimitar o extremo e o alcance do CEP.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.906/2023",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "Art. 1º, parágrafo único, I, alíneas “a”, “b” e “c”, pp. 1 e 2. Trechos previstos para pavimentação na Barra do Cordeiro, Jardim América II (Zacarias).",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua 10",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-392",
+      "nota_trecho": "A lei de 2023 prevê 208 m da Rua 9 até a 5, passando pela 7. O IBGE identifica Dez entre a 7 e a 5. A planta permite acompanhar a ligação com a 9. As faces de outra Rua 10 ao sul da 5 ficam separadas.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.906/2023",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "Art. 1º, parágrafo único, I, alíneas “a”, “b” e “c”, pp. 1 e 2. Trechos previstos para pavimentação na Barra do Cordeiro, Jardim América II (Zacarias).",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua 7",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-394",
+      "nota_trecho": "A Lei nº 3.906/2023 prevê 62 m entre a Rua 8 e a 10. A face 015/001 do setor 0105 acompanha esse trecho. A 7 também cruza a Fiica Marçal. A obra não delimita todo o CEP.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.906/2023",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º, parágrafo único, I, alíneas “a”, “b” e “c”, pp. 1 e 2. Trechos previstos para pavimentação na Barra do Cordeiro, Jardim América II (Zacarias).",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua 6A",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-396",
+      "nota_trecho": "A Rua 6A faz uma curva entre a Rua 7 e a Fiica Marçal, junto às quadras 4 e 5 da planta. O IBGE identifica três faces no setor 0106, com 18 registros em Jardim América. Os Correios identificam a 6A na Barra do Cordeiro.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua 12",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-398",
+      "nota_trecho": "A planta imprime Rua 12 a leste da quadra 1 e também na Vila Nova, junto à quadra O. O IBGE marca 13 na lateral da quadra censitária 008 e 12 na outra face, junto à 5. Falta identificar a face do CEP 75650-398. Os CEPs 75650-293 e 75650-358 permanecem separados.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
+      "via": "Rua 5",
+      "bairro": "Barra do Cordeiro",
+      "cep": "75650-400",
+      "nota_trecho": "A Rua 5 recebe a Fiica Marçal e a 8. A lei de 2023 usa o encontro com a 5 como limite da obra da Rua 10. A planta mostra outra Rua 5 a oeste da Barão do Rio Branco, no Jardim América. A delimitação do CEP por face continua em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.906/2023",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf",
+          "pagina": 2,
+          "nota": "Art. 1º, parágrafo único, I, alíneas “a”, “b” e “c”, pp. 1 e 2. Trechos previstos para pavimentação na Barra do Cordeiro, Jardim América II (Zacarias).",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266"
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a área entre a Boiadeira, a Barão do Rio Branco e a Vila Nova. Na planta aparece Setor Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Campo de futebol e cruzamentos junto à Rua 7."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras da 6A e limite com a Vila Nova."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0040 de Morrinhos",
+          "url": "/fontes/mapas/521380605000040.pdf",
+          "pagina": 1,
+          "nota": "Traçado junto à Boiadeira e à Barão do Rio Branco antes da lei de 2019."
+        },
+        {
+          "titulo": "Lei nº 3.481/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, de 11 quadras e 161 lotes. A lei não individualiza ruas ou CEPs.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298"
+        },
+        {
+          "titulo": "Edital municipal de meios-fios, TP nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 20,
+          "nota": "A planilha identifica o loteamento Luiz Falone (Zacarias). Os Correios mantêm o bairro Barra do Cordeiro."
+        }
+      ]
+    },
+    {
       "via": "Rua 27",
       "bairro": "São Francisco de Assis",
       "cep": "75650-170",

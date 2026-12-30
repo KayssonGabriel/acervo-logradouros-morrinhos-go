@@ -2,7 +2,7 @@
 
 **984 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 18 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 134 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 20 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 145 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 284 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 508 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 280 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 499 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -30,7 +30,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | São Francisco de Assis | 27 | 8 | 19 | 0 | 0 |
 | Jardim América | 18 | 1 | 17 | 0 | 0 |
 | Aldeia dos Pomares | 1 | 0 | 1 | 0 | 0 |
-| Barra do Cordeiro | 12 | 0 | 3 | 9 | 0 |
+| Barra do Cordeiro | 12 | 1 | 11 | 0 | 0 |
 | Condomínio Recanto das Araras | 7 | 0 | 0 | 7 | 0 |
 | Conjunto Residencial Monte Verde | 23 | 0 | 6 | 17 | 0 |
 | Cristina Park | 16 | 0 | 5 | 11 | 0 |
@@ -40,7 +40,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Distrito de Pequenas Indústrias de Morrinhos | 12 | 0 | 12 | 0 | 0 |
 | Estância da Saudade - Bairro Morro da Saudade | 4 | 0 | 2 | 2 | 0 |
 | Genoveva Alves | 20 | 0 | 9 | 11 | 0 |
-| JK | 4 | 0 | 3 | 1 | 0 |
+| JK | 4 | 1 | 2 | 1 | 0 |
 | Jardim Bela Vista | 13 | 0 | 2 | 11 | 0 |
 | Jardim Bela Vista II | 12 | 0 | 4 | 8 | 0 |
 | Jardim Bela Vista III | 2 | 0 | 1 | 1 | 0 |
@@ -390,18 +390,18 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75650-380 | Rua do Boiadeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-do-boiadeiro) |
-| 75650-381 | Rua José Elias Borges | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-elias-borges-aabb) |
-| 75650-382 | Rua Barão do Rio Branco | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barao-rio-branco) |
-| 75650-384 | Rua 8 | Triagem inicial | — | — |
-| 75650-386 | Rua 11 | Triagem inicial | — | — |
-| 75650-388 | Rua Fiica Marçal | Triagem inicial | — | — |
-| 75650-390 | Rua 9 | Triagem inicial | — | — |
-| 75650-392 | Rua 10 | Triagem inicial | — | — |
-| 75650-394 | Rua 7 | Triagem inicial | — | — |
-| 75650-396 | Rua 6A | Triagem inicial | — | — |
-| 75650-398 | Rua 12 | Triagem inicial | — | — |
-| 75650-400 | Rua 5 | Triagem inicial | — | — |
+| 75650-380 | Rua do Boiadeiro | Nome em fonte | Rua Boiadeira | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-do-boiadeiro) |
+| 75650-381 | Rua José Elias Borges | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jose-elias-borges-aabb) |
+| 75650-382 | Rua Barão do Rio Branco | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barao-rio-branco) [2](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-384 | Rua 8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-386 | Rua 11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-388 | Rua Fiica Marçal | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-390 | Rua 9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-392 | Rua 10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-394 | Rua 7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-396 | Rua 6A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-398 | Rua 12 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
+| 75650-400 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) |
 
 ### Condomínio Recanto das Araras
 
@@ -560,7 +560,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-412 | Rua 1 | Triagem inicial | — | — |
 | 75650-414 | Rua Alagoas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alagoas-centro-jk) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ponte-joao-goncalves) |
 | 75650-418 | Rua 3A | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jk-ruas-3-3a-6) |
-| 75650-422 | Rua do Boiadeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-do-boiadeiro) |
+| 75650-422 | Rua do Boiadeiro | Nome em fonte | Rua Boiadeira | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barra-do-cordeiro-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-do-boiadeiro) |
 
 ### Jardim Bela Vista
 

@@ -376,6 +376,10 @@ A Base de Faces do IBGE de 2022 registra a via como Rua Rodrigo Freitas de Morai
 
 Para retomar a conferência, falta uma fonte que identifique o trecho ou as faces atendidas pelo 75652-342 no Carmem Lúcia. O vínculo com o 75652-336 permanece em aberto.
 
+## Barra do Cordeiro, Luiz Falone e Zacarias
+
+A [lista de dezembro, p. 1](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=1) e a [consulta arquivada dos Correios](fontes/ceps/correios-2026-11-25-cordeiro.csv) usam Barra do Cordeiro nas 12 fichas. As listas de novembro de 2024 e janeiro de 2025 trazem 11. A diferença é a inclusão da Rua José Elias Borges (75650-381). O [relatório](HISTORICO-BARRA-DO-CORDEIRO.md) descreve a consulta por Luiz Falone e Zacarias e as dúvidas sobre as faces postais. A variante Boiadeira permite encontrar a Rua do Boiadeiro na Barra do Cordeiro (75650-380) e no JK (75650-422).
+
 ## São Francisco de Assis e Jardim América
 
 As [24 fichas examinadas](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) preservam o endereço dos Correios. A Rua 23 (75650-197), a Domingos Ricardo de Souza em São Francisco de Assis (75650-205) e a Rua 12 do Jardim América (75650-293) têm registro nas consultas arquivadas dos Correios. A comparação com a [lista municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf) e os mapas mantém a 12 e a 16 do Jardim América separadas das homônimas da Vila Nova I.

@@ -8,6 +8,14 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Barra do Cordeiro e setor Luiz Falone
+
+- [Lei nº 3.481, de 16/10/2019](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf), art. 1º e parágrafo único, p. 1. Dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, com 11 quadras e 161 lotes. O ato menciona o reordenamento postal. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298) · [Cópia assinada](fontes/leis/apoio/lei-3481-2019-prefeitura.pdf).
+- [Tomada de Preços nº 08/2020](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf#page=20). O memorial e a planilha das páginas 18 e 20 relacionam o loteamento Luiz Falone ao nome Zacarias.
+- [Lei nº 3.906, de 15/06/2023](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6b55db66cb7cee7e0d0cb043fa1d08b4.pdf), art. 1º, parágrafo único, I, pp. 1 e 2. Prevê pavimentação de trechos das ruas 7, 9 e 10. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1266) · [Cópia assinada](fontes/leis/apoio/lei-3906-2023-prefeitura.pdf).
+
+O [relatório do bairro](HISTORICO-BARRA-DO-CORDEIRO.md) distingue a alteração do nome do setor das referências às vias. A pesquisa não identificou ato que mudasse o nome de cada rua. Os limites dos CEPs permanecem em análise.
+
 ## Rua 27 e Cemitério Municipal São Francisco de Assis
 
 - [Lei nº 3.149, de 22/10/2015](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b8870397bcbfefefec0fc0e6dd5697c2.pdf), art. 1º, p. 1. Situa o cemitério na Rua 27 em São Francisco de Assis. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=714) · [Cópia assinada](fontes/leis/apoio/lei-3149-2015-prefeitura.pdf).

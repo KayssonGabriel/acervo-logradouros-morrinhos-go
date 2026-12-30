@@ -15,7 +15,7 @@ import unicodedata
 from urllib.parse import urlsplit
 from uuid import NAMESPACE_URL, uuid5
 
-from busca import GRAFIAS_MARCELANIA, chave, expandir, interpretar, pontuador, separar_bairro, variantes_bairro, via_numerada
+from busca import NOMES_DE_BAIRRO, chave, expandir, interpretar, pontuador, separar_bairro, variantes_bairro, via_numerada
 
 
 RAIZ = Path(__file__).resolve().parent
@@ -636,14 +636,14 @@ def consultar(db, termo, bairro, *, limite=None, deslocamento=0, pendencia_cep=N
         raise ValueError('Filtro de pendência de CEP inválido.')
     preparar_consulta_atual(db)
     entrada = interpretar(termo, bairro)
-    if entrada.conflito or (entrada.nome in GRAFIAS_MARCELANIA and entrada.bairro
+    if entrada.conflito or (entrada.nome in NOMES_DE_BAIRRO and entrada.bairro
                            and not set(variantes_bairro(entrada.nome)).intersection(variantes_bairro(entrada.bairro))):
         registros = []
     else:
         if not entrada.nome and not entrada.cep and (termo.strip() or not pendencia_cep):
             raise ValueError('Informe um nome, um CEP ou selecione uma pendência.')
         nome, bairro = entrada.nome, entrada.bairro
-        if nome in GRAFIAS_MARCELANIA:
+        if nome in NOMES_DE_BAIRRO:
             nome, bairro = '', nome
         registros = localizar(db, nome, bairro, entrada.cep, pendencia_cep=pendencia_cep)
         if not registros and nome:

@@ -125,11 +125,22 @@ GRAFIAS_MARCELANIA = {
     for nome in ('marcelania', 'marcelandia')
 }
 
+# A Lei nº 3.481/2019 e a TP nº 08/2020 identificam o setor e o loteamento.
+# A busca conserva o bairro postal e os CEPs de cada via.
+NOMES_DE_BAIRRO = {
+    **dict.fromkeys(GRAFIAS_MARCELANIA, 'povoado de marcelania'),
+    **dict.fromkeys(
+        (prefixo + nome for prefixo in ('', 'setor ', 'loteamento ', 'bairro ')
+         for nome in ('barra do cordeiro', 'luiz falone', 'zacarias')),
+        'barra do cordeiro',
+    ),
+}
+
 
 def variantes_bairro(bairro):
     bairro_chave = chave(bairro)
-    if bairro_chave in GRAFIAS_MARCELANIA:
-        return ['povoado de marcelania']
+    if bairro_chave in NOMES_DE_BAIRRO:
+        return [NOMES_DE_BAIRRO[bairro_chave]]
     if not bairro_chave:
         return []
     prefixo, _, resto = bairro_chave.partition(' ')
@@ -185,8 +196,8 @@ def separar_bairro(nome, bairros):
         if not chave_bairro:
             continue
         opcoes.add(chave_bairro)
-        if chave_bairro in GRAFIAS_MARCELANIA:
-            opcoes.update(GRAFIAS_MARCELANIA)
+        if chave_bairro in NOMES_DE_BAIRRO:
+            opcoes.update(n for n, destino in NOMES_DE_BAIRRO.items() if destino == chave_bairro)
         prefixo, _, restante = chave_bairro.partition(' ')
         if prefixo in PREFIXOS_BAIRRO and restante:
             opcoes.add(restante)

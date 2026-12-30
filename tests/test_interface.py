@@ -120,6 +120,36 @@ class TestInterface(unittest.TestCase):
         self.assertEqual(oeste['historico_nomes'][0]['numero'], '506')
         self.assertNotEqual(oeste['trecho_id'], vila['trecho_id'])
 
+    def test_barra_do_cordeiro_por_nome_do_setor_e_do_loteamento(self):
+        ceps = {'75650-' + str(i) for i in [380, 381, 382, 384, 386, 388, 390, 392, 394, 396, 398, 400]}
+        for nome in ('Barra do Cordeiro', 'Luiz Falone', 'Setor Luiz Falone', 'Loteamento Zacarias'):
+            vias = self.ler_json('/api/consulta', q=nome)['resultados']
+            self.assertEqual(len(vias), 12)
+            self.assertEqual({v['cep_publicado'] for v in vias}, ceps)
+            self.assertEqual({v['bairro'] for v in vias}, {'Barra do Cordeiro'})
+            for v in vias:
+                self.assertTrue(any(f.get('pdf_prefeitura_assinado') and f['ficha_prefeitura'].endswith('=298')
+                                    for f in v['fontes_de_trecho']))
+                self.assertFalse(v['historico_nomes'])
+        for termo, fim in [('Rua 7 Zacarias', '394'), ('Rua 9, Luiz Falone', '390'), ('Rua 10 Setor Luiz Falone', '392')]:
+            via, = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual(via['cep_publicado'], '75650-' + fim)
+            self.assertTrue(any(f.get('ficha_prefeitura', '').endswith('=1266') for f in via['fontes_de_trecho']))
+        for termo, bairro in [('Zacarias', 'Setor Cordeiro'), ('Rua 7, Luiz Falone', 'Jardim América')]:
+            self.assertFalse(self.ler_json('/api/consulta', q=termo, bairro=bairro)['resultados'])
+
+    def test_boiadeira_preserva_os_dois_ceps_e_fontes(self):
+        for nome in ('Rua Boiadeira', 'Rua do Boiadeiro'):
+            vias = self.ler_json('/api/consulta', q=nome)['resultados']
+            self.assertEqual({(v['bairro'], v['cep_publicado']) for v in vias},
+                             {('Barra do Cordeiro', '75650-380'), ('JK', '75650-422')})
+        ficha, = self.ler_json('/api/consulta', q='Rua Boiadeira, Zacarias')['resultados']
+        self.assertEqual(ficha['cep_publicado'], '75650-380')
+        self.assertIn('por face', ficha['nota_trecho'])
+        mapa, = [f['url'] for f in ficha['fontes_de_trecho'] if f['url'].startswith('/fontes/mapas/')]
+        with urlopen(self.url + mapa, timeout=5) as pdf:
+            self.assertEqual(pdf.read(5), b'%PDF-')
+
     def test_domingos_ricardo_na_rua_4_por_bairro(self):
         for bairro, fim, setor in [('Jardim América', '278', '0018'), ('São Francisco de Assis', '205', '0041')]:
             for termo in ['Rua 4', 'Rua Quatro', 'Rua Domingos Ricardo de Souza']:
