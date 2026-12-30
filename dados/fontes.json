@@ -1,6 +1,288 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Sebastião Godoy",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-750",
+      "nota_trecho": "Na planta municipal, a Rua Sebastião Godoy acompanha as quadras 01 e 02 e chega à Rua Coronel Bento Godoy junto à quadra 03. O IBGE escreve Sebastião de Godoy. A face 015/001 aparece em Cristina Park no CNEFE. Falta delimitar este CEP em relação a 75652-738 e 75652-742.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 015/001 e 016/007."
+        }
+      ]
+    },
+    {
+      "via": "Rua RDO 1",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-752",
+      "nota_trecho": "A RDO 1 separa as quadras 01 e 02, entre a Rua Sebastião Godoy e a RDO 6. A Lei nº 3.432/2019 identifica a área pública APM 02 na quadra 01, sem especificar a entrada.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 015/004."
+        },
+        {
+          "titulo": "Lei nº 3.432/2019, área pública da quadra 01 do Residencial Dona Ondina",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c34232f72fa2e04d63c3dcb16b8ff487.pdf",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=253",
+          "pagina": 1,
+          "nota": "O art. 1º identifica a APM 02. O exemplar da Prefeitura não inclui o mapa citado."
+        },
+        {
+          "titulo": "Lei nº 3.463/2019, alteração da Lei nº 3.432/2019",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ca300a120c617df13a3d1561adec61e7.pdf",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=281",
+          "pagina": 1,
+          "nota": "O art. 1º altera a descrição de uma das áreas, sem mudar a denominação da via."
+        }
+      ]
+    },
+    {
+      "via": "Rua RDO 2",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-754",
+      "nota_trecho": "A RDO 2 vai da Rua Sebastião Godoy à RDO 6, entre as quadras municipais 02 e 03. O CNEFE registra Dona Ondina na face 015/002 e Cristina Park na 016/004. A Prefeitura e os Correios registram a via em Dona Ondina, sem divisão por lado.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 015/002 e 016/004."
+        }
+      ]
+    },
+    {
+      "via": "Rua RDO 3",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-756",
+      "nota_trecho": "Entre as quadras 03 e 05, a RDO 3 liga a Rua Coronel Bento Godoy à RDO 6. A quadra 04 fica do outro lado da Rua Coronel Bento Godoy.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 016/002 e 017/004."
+        }
+      ]
+    },
+    {
+      "via": "Rua Coronel Bento Godoy",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-758",
+      "nota_trecho": "A Rua Coronel Bento de Godoy do IBGE passa pelo encontro com a Rua Sebastião Godoy e segue até a Avenida Antônio Alves Rabelo. O trecho acompanha as quadras 03, 05 e 06. A planta traz também Av. 1 junto à quadra 04. Falta confirmar o alcance desse rótulo e o limite com 75652-734.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 016/006, 017/001 e 018/006."
+        }
+      ]
+    },
+    {
+      "via": "Rua RDO 4",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-760",
+      "nota_trecho": "A RDO 4 passa entre as quadras municipais 05 e 06, da Rua Coronel Bento Godoy à RDO 6. As duas faces têm registros do Residencial Dona Ondina no CNEFE.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 017/002 e 018/004."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Antônio Alves Rabelo",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-762",
+      "nota_trecho": "A avenida separa as quadras 06 e 07, entre o encontro com as ruas Coronel Bento Godoy e RDO 7 e a RDO 6. Ao norte, segue em direção ao Cristo Redentor. Os três CEPs da avenida têm fichas próprias.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 018/002 e 019/004."
+        }
+      ]
+    },
+    {
+      "via": "Rua RDO 5",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-764",
+      "nota_trecho": "Entre as quadras 07 e 09, a RDO 5 liga a RDO 7 à RDO 6 junto à área pública APM 3. A quadra 08 fica do outro lado da RDO 7.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 019/002."
+        }
+      ]
+    },
+    {
+      "via": "Rua RDO 7",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-766",
+      "nota_trecho": "A RDO 7 sai da Avenida Antônio Alves Rabelo, acompanha a quadra 08 e encontra a RDO 5 junto às quadras 07 e 09. A face 019/001 confirma o segmento da avenida até a RDO 5.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 019/001."
+        }
+      ]
+    },
+    {
+      "via": "Rua RDO 6",
+      "bairro": "Residencial Dona Ondina",
+      "cep": "75652-768",
+      "nota_trecho": "A RDO 6 acompanha a borda sul das quadras 02, 03, 05, 06 e 07. Liga a RDO 1 à RDO 5 e cruza a Avenida Antônio Alves Rabelo. Nas quadras censitárias 015 e 016 o CNEFE usa Cristina Park, e nas 017 e 019 usa Dona Ondina. Não foi identificado outro CEP para a RDO 6.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 015/005, 016/005, 017/005, 018/005 e 019/005."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Antônio Alves Rabelo",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-186",
+      "nota_trecho": "A Lei nº 1.152/1993 já menciona a avenida no Cristo Redentor para obras de drenagem e pavimentação. O IBGE mostra o eixo da Avenida F à CR-2. Falta determinar onde muda o CEP em direção à segunda etapa.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "Do encontro com a Avenida F à CR-2."
+        },
+        {
+          "titulo": "Lei nº 1.152/1993, obras na Avenida Antônio Alves Rabelo no Cristo Redentor",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ead7652329a60251a27f0f83a073ca20.pdf",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2584",
+          "pagina": 2,
+          "nota": "O art. 2º, III e IV, menciona a avenida no Cristo Redentor. A lei não delimita as etapas."
+        },
+        {
+          "titulo": "Conselho Municipal de Assistência Social, ata nº 253",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2024/04/ATA-253-REUNIAO-20-08-2021.pdf",
+          "pagina": 2,
+          "nota": "A ata de 2021 situa o Projeto Alcance na quadra 41 do Cristo Redentor. O documento não indica o CEP."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Antônio Alves Rabelo",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-154",
+      "nota_trecho": "O memorial municipal e o IBGE situam a avenida nos cruzamentos com CR-6, CR-7 e CR-10. A via segue até Dona Ondina. O uso de Setor Cristo Redentor no CNEFE não distingue os limites postais das duas etapas.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparar as quadras junto à divisa entre Cristina Park 2, Dona Ondina e Cristo Redentor."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos com CR-6, CR-7 e CR-8."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Da CR-8 à CR-10 e aproximação de Dona Ondina."
+        },
+        {
+          "titulo": "Prefeitura, memorial descritivo de microrevestimento",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Memorial-Descritivo-Microrevestimento.pdf",
+          "pagina": 13,
+          "nota": "A tabela usa Av. Antônio A. Rabelo como referência das ruas CR-6, CR-7 e CR-10."
+        }
+      ]
+    },
+    {
       "via": "Rua MV-14",
       "bairro": "Cristina Park",
       "cep": "75652-680",

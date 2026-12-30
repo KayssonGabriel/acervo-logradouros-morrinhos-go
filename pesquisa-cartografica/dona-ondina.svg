@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Residencial Dona Ondina · Morrinhos, GO</title>
+<desc id="desc">Faces do setor 0127 do IBGE. A RDO 2 separa as quadras municipais 02 e 03. A RDO 6 acompanha o limite sul. As faces em laranja têm registros de Cristina Park no CNEFE.</desc>
+<style>text{font:16px Arial,sans-serif;fill:#173d47;text-anchor:middle}.q{font-size:21px;font-weight:bold}.via{font-weight:bold;paint-order:stroke;stroke:#fbfbf8;stroke-width:5px;stroke-linejoin:round}.note{text-anchor:start}.small{font-size:14px;fill:#405664}</style>
+<rect width="1200" height="1000" fill="#fbfbf8"/>
+<text x="42" y="48" class="note" style="font-weight:bold;font-size:31px">Residencial Dona Ondina</text>
+<text x="43" y="79" class="note">Quadras municipais e faces do setor censitário 0127 · Norte para cima</text>
+<text x="1158" y="45" style="text-anchor:end;font-weight:bold">MORRINHOS / GO</text>
+<text x="1158" y="72" class="small" style="text-anchor:end">Planta municipal de 2025 e Censo 2022</text>
+<polygon points="304,324 434,263 394,718 277,700" fill="#e1efea"/>
+<polygon points="454,254 490,236 565,259 538,740 421,724" fill="#e1efea"/>
+<polygon points="587,268 709,306 680,765 558,745" fill="#e1efea"/>
+<polygon points="729,310 844,346 817,788 698,770" fill="#e1efea"/>
+<polygon points="868,387 992,538 968,812 844,792" fill="#e1efea"/>
+<polyline points="-146,191 166,88 495,209 853,322" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="853,322 855,232" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="-133,342 279,153" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="-144,216 -133,342" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="-144,216 169,110 279,153" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="-130,364 302,162" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="302,162 452,220" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="-119,484 452,220" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="-130,364 -119,484" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="304,324 434,263" fill="none" stroke="#b74a15" stroke-width="5"/>
+<polyline points="394,718 434,263" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="304,324 277,700" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="277,700 394,718" fill="none" stroke="#b74a15" stroke-width="5"/>
+<polyline points="565,259 538,740" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="421,724 454,254" fill="none" stroke="#b74a15" stroke-width="5"/>
+<polyline points="538,740 421,724" fill="none" stroke="#b74a15" stroke-width="5"/>
+<polyline points="490,236 565,259" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="454,254 490,236" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="587,268 709,306" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="709,306 680,765" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="558,745 587,268" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="680,765 558,745" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="817,788 844,346" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="729,310 698,770" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="698,770 817,788" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="844,346 729,310" fill="none" stroke="#b74a15" stroke-width="5"/>
+<polyline points="992,538 868,387" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="968,812 992,538" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="868,387 844,792" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="844,792 968,812" fill="none" stroke="#057362" stroke-width="5"/>
+<polyline points="248,346 288,328" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="288,328 259,716" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="259,716 1028,846" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="1030,826 992,817" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="992,817 1012,558" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="1012,558 1084,644" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="1098,630 871,353" fill="none" stroke="#98adba" stroke-width="2"/>
+<polyline points="871,353 875,241" fill="none" stroke="#98adba" stroke-width="2"/>
+<text x="356" y="490" transform="rotate(0 356 490)" class="q">02</text>
+<text x="356" y="515" transform="rotate(0 356 515)" class="small">IBGE 015</text>
+<text x="495" y="506" transform="rotate(0 495 506)" class="q">03</text>
+<text x="495" y="531" transform="rotate(0 495 531)" class="small">IBGE 016</text>
+<text x="632" y="520" transform="rotate(0 632 520)" class="q">05</text>
+<text x="632" y="544" transform="rotate(0 632 544)" class="small">IBGE 017</text>
+<text x="767" y="544" transform="rotate(0 767 544)" class="q">06</text>
+<text x="767" y="569" transform="rotate(0 767 569)" class="small">IBGE 018</text>
+<text x="911" y="619" transform="rotate(0 911 619)" class="q">07</text>
+<text x="911" y="644" transform="rotate(0 911 644)" class="small">IBGE 019</text>
+<text x="284" y="540" transform="rotate(-86 284 540)" class="via">RDO 1</text>
+<text x="418" y="526" transform="rotate(-86 418 526)" class="via">RDO 2</text>
+<text x="565" y="538" transform="rotate(-86 565 538)" class="via">RDO 3</text>
+<text x="704" y="551" transform="rotate(-86 704 551)" class="via">RDO 4</text>
+<text x="983" y="698" transform="rotate(-86 983 698)" class="via">RDO 5</text>
+<text x="621" y="776" transform="rotate(9 621 776)" class="via">RDO 6</text>
+<text x="954" y="457" transform="rotate(50 954 457)" class="via">RDO 7</text>
+<text x="839" y="560" transform="rotate(-86 839 560)" class="via">Av. Antônio Alves Rabelo</text>
+<text x="220" y="351" transform="rotate(-25 220 351)" class="via">Sebastião de Godoy</text>
+<text x="569" y="248" transform="rotate(18 569 248)" class="via">Coronel Bento de Godoy</text>
+<text x="164" y="223" transform="rotate(-25 164 223)" class="via">Joaquim Godoy</text>
+<text x="133" y="470" transform="rotate(0 133 470)" class="q">01 · APM 02</text>
+<text x="133" y="500" transform="rotate(0 133 500)" class="small">Lei nº 3.432/2019</text>
+<text x="720" y="232" transform="rotate(0 720 232)" class="q">04</text>
+<text x="146" y="594" transform="rotate(0 146 594)" class="via">Duas localidades na RDO 2</text>
+<text x="146" y="621" transform="rotate(0 146 621)" class="small">015/002 · Dona Ondina</text>
+<text x="146" y="648" transform="rotate(0 146 648)" class="small">016/004 · Cristina Park</text>
+<text x="1012" y="256" transform="rotate(0 1012 256)" class="small">↑ Cristo Redentor</text>
+<path stroke="#cad9d9" d="M40 890H1160"/>
+<text x="45" y="921" class="note" style="font-weight:bold">Localidade no CNEFE</text>
+<path stroke="#057362" stroke-width="5" d="M250 916H285"/><text x="296" y="921" class="note">Dona Ondina</text>
+<path stroke="#b74a15" stroke-width="5" d="M450 916H485"/><text x="496" y="921" class="note">Cristina Park</text>
+<path stroke="#98adba" stroke-width="3" d="M652 916H687"/><text x="698" y="921" class="note">Demais faces e entorno</text>
+<text x="45" y="954" class="note">As cores mostram as localidades registradas nas faces das quadras 015 a 019 do IBGE. Não indicam limites de CEP.</text>
+<text x="45" y="979" class="note small">Os números em destaque seguem a Prefeitura. A quadra 04 fica ao norte da Rua Coronel Bento Godoy. Esquema de localização sem escala.</text>
+</svg>

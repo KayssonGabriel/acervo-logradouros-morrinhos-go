@@ -135,6 +135,7 @@ GRAFIAS_MARCELANIA = {
 # A Lei nº 3.481/2019 e a TP nº 08/2020 identificam o setor e o loteamento.
 # A busca conserva o bairro postal e os CEPs de cada via.
 NOMES_DE_BAIRRO = {
+    **dict.fromkeys(('dona ondina', 'residencial dona ondina'), 'residencial dona ondina'),
     # O IBGE registra Cristina Parque. A Lei nº 2.995/2013 identifica Cristina Park II.
     **{prefixo + 'cristina ' + grafia + sufixo: 'cristina park 2' if sufixo else 'cristina park'
        for prefixo in ('', 'residencial ', 'setor ', 'setor residencial ')

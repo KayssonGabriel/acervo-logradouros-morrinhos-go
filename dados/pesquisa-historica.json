@@ -1,6 +1,127 @@
 {
   "fontes": [
     {
+      "id": "ibge-0062-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0062 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000062/A3_521380605000062_MSU.pdf",
+      "arquivo": "A3_521380605000062_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "eb7898793f7bc8b49086174c856c0af96e9411e04d28750f8fd2d1730c63ee14"
+    },
+    {
+      "id": "ibge-0097-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+      "arquivo": "A3_521380605000097_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "c53f75a1958fe67e327e62e3db343776a979cb227f9301251268f593b2340ab7"
+    },
+    {
+      "id": "ibge-0111-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+      "arquivo": "A3_521380605000111_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "ec9442762976add3be1011922856130eee3b0cd8a2bb7d827bcdb896bad9d3bc"
+    },
+    {
+      "id": "lei-3432-2019-prefeitura",
+      "titulo": "Lei nº 3.432/2019, área pública da quadra 01 do Residencial Dona Ondina",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c34232f72fa2e04d63c3dcb16b8ff487.pdf",
+      "arquivo": "lei-3432-2019-prefeitura.pdf",
+      "publicacao": "2019",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "114647aec7548a1cff57a49bb48002fbb8d398a2d4298818c37e5a80089b9fb4",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=253",
+      "data_ato": "2019-05-23"
+    },
+    {
+      "id": "lei-3463-2019-prefeitura",
+      "titulo": "Lei nº 3.463/2019, alteração da Lei nº 3.432/2019",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ca300a120c617df13a3d1561adec61e7.pdf",
+      "arquivo": "lei-3463-2019-prefeitura.pdf",
+      "publicacao": "2019",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "2ba18451e48ffb28f436a02ef035c176f81435a97f52baf32d71857b883b1a37",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=281",
+      "data_ato": "2019-09-06"
+    },
+    {
+      "id": "lei-1152-1993-prefeitura",
+      "titulo": "Lei nº 1.152/1993, obras na Avenida Antônio Alves Rabelo no Cristo Redentor",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ead7652329a60251a27f0f83a073ca20.pdf",
+      "arquivo": "lei-1152-1993-prefeitura.pdf",
+      "publicacao": "1993",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "dab14b6f198d771f00793eb8387c7d3dcdb30c9f4c3403b6bc6f88c500e1983e",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2584",
+      "data_ato": "1993-03-18"
+    },
+    {
+      "id": "doe-go-21915-2014",
+      "titulo": "Diário Oficial de Goiás, nº 21.915, de 10/09/2014, licenciamento em Morrinhos",
+      "url": "https://diariooficial.abc.go.gov.br/portal/edicoes/download/1743",
+      "arquivo": "diario-oficial-go-21915.pdf",
+      "publicacao": "2014",
+      "tipo": "diário oficial",
+      "paginas": [
+        21,
+        21
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "bb10ff7eb9e783ec104fc75c26e5795567227fb25df22c220178ef26fa8e0ee1"
+    },
+    {
+      "id": "ata-cmas-253-2021",
+      "titulo": "Conselho Municipal de Assistência Social, ata nº 253 de 20/08/2021",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2024/04/ATA-253-REUNIAO-20-08-2021.pdf",
+      "arquivo": "ATA-253-REUNIAO-20-08-2021.pdf",
+      "publicacao": "2021",
+      "tipo": "ata municipal",
+      "paginas": [
+        2,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "f930aff7d4df26eaa0c2b3744af1755ec7e3cef0e58e11794ab81023e7156210"
+    },
+    {
       "id": "ibge-0095-2022",
       "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
       "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
@@ -1899,6 +2020,38 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "grafia-mapa-75652-750",
+      "nome": "Rua Sebastião de Godoy",
+      "localidade": "Residencial Dona Ondina",
+      "fonte_id": "ibge-0127-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Rua Sebastião Godoy",
+      "vinculo_postal": {
+        "nome": "Rua Sebastião Godoy",
+        "bairro": "Residencial Dona Ondina",
+        "cep": "75652-750"
+      },
+      "nota_vinculo": "Na planta municipal, a Rua Sebastião Godoy acompanha as quadras 01 e 02 e chega à Rua Coronel Bento Godoy junto à quadra 03. O IBGE escreve Sebastião de Godoy. A face 015/001 aparece em Cristina Park no CNEFE. Falta delimitar este CEP em relação a 75652-738 e 75652-742. A variante cartográfica permite pesquisar a via pelo nome com a preposição. O mapa não distribui CEPs por face."
+    },
+    {
+      "id": "grafia-mapa-75652-758",
+      "nome": "Rua Coronel Bento de Godoy",
+      "localidade": "Residencial Dona Ondina",
+      "fonte_id": "ibge-0127-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Rua Coronel Bento Godoy",
+      "vinculo_postal": {
+        "nome": "Rua Coronel Bento Godoy",
+        "bairro": "Residencial Dona Ondina",
+        "cep": "75652-758"
+      },
+      "nota_vinculo": "A Rua Coronel Bento de Godoy do IBGE passa pelo encontro com a Rua Sebastião Godoy e segue até a Avenida Antônio Alves Rabelo. O trecho acompanha as quadras 03, 05 e 06. A planta traz também Av. 1 junto à quadra 04. Falta confirmar o alcance desse rótulo e o limite com 75652-734. A variante cartográfica permite pesquisar a via pelo nome com a preposição. O mapa não distribui CEPs por face."
+    },
     {
       "id": "grafia-mapa-75652-734",
       "nome": "Rua Coronel Bento de Godoy",

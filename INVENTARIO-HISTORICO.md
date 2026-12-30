@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 38 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 185 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 195 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 264 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 457 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 259 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 450 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -74,7 +74,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Residencial Antônio Correia Bueno | 11 | 0 | 2 | 9 | 0 |
 | Residencial Califórnia | 1 | 0 | 1 | 0 | 0 |
 | Residencial Darcy Chaves | 11 | 0 | 1 | 10 | 0 |
-| Residencial Dona Ondina | 10 | 0 | 3 | 7 | 0 |
+| Residencial Dona Ondina | 10 | 2 | 8 | 0 | 0 |
 | Residencial Hercílio Gomes de Melo | 20 | 0 | 1 | 19 | 0 |
 | Residencial Jarina Park | 6 | 0 | 0 | 6 | 0 |
 | Residencial Mirante do Bosque | 9 | 0 | 5 | 4 | 0 |
@@ -1009,16 +1009,16 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-750 | Rua Sebastião Godoy | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) |
-| 75652-752 | Rua RDO 1 | Triagem inicial | — | — |
-| 75652-754 | Rua RDO 2 | Triagem inicial | — | — |
-| 75652-756 | Rua RDO 3 | Triagem inicial | — | — |
-| 75652-758 | Rua Coronel Bento Godoy | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#coronel-bento-godoy) |
-| 75652-760 | Rua RDO 4 | Triagem inicial | — | — |
-| 75652-762 | Avenida Antônio Alves Rabelo | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
-| 75652-764 | Rua RDO 5 | Triagem inicial | — | — |
-| 75652-766 | Rua RDO 7 | Triagem inicial | — | — |
-| 75652-768 | Rua RDO 6 | Triagem inicial | — | — |
+| 75652-750 | Rua Sebastião Godoy | Nome em fonte | Rua Sebastião de Godoy | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-752 | Rua RDO 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-754 | Rua RDO 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-756 | Rua RDO 3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-758 | Rua Coronel Bento Godoy | Nome em fonte | Rua Coronel Bento de Godoy | [1](pesquisa-cartografica/trechos-em-pesquisa.html#coronel-bento-godoy) [2](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-760 | Rua RDO 4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-762 | Avenida Antônio Alves Rabelo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) [2](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-764 | Rua RDO 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-766 | Rua RDO 7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
+| 75652-768 | Rua RDO 6 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#dona-ondina) |
 
 ### Residencial Hercílio Gomes de Melo
 
@@ -1236,7 +1236,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75652-180 | Avenida Firmo Antônio de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pista-luiz-nunes-de-melo) |
 | 75652-184 | Rua Beraldino Jesuíno de Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#beraldino-jesuino) |
-| 75652-186 | Avenida Antônio Alves Rabelo | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
+| 75652-186 | Avenida Antônio Alves Rabelo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
 | 75652-188 | Rua Doutor Antonio Carneiro | Triagem inicial | — | — |
 | 75652-190 | Alameda Jonas Inocêncio de Oliveira | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pista-luiz-nunes-de-melo) |
 | 75652-192 | Rua Doutor Sílvio de Melo | Triagem inicial | — | — |
@@ -1263,7 +1263,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-151 | Rua CR-3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) |
 | 75652-152 | Rua CR-5 | Triagem inicial | — | — |
 | 75652-153 | Rua CR-4 | Triagem inicial | — | — |
-| 75652-154 | Avenida Antônio Alves Rabelo | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
+| 75652-154 | Avenida Antônio Alves Rabelo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#antonio-alves-rabelo-cristo-dona-ondina) |
 | 75652-156 | Rua CR-6 | Triagem inicial | — | — |
 | 75652-158 | Passagem de Pedestre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
 | 75652-160 | Rua CR-7 | Triagem inicial | — | — |

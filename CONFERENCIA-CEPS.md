@@ -376,6 +376,10 @@ A Base de Faces do IBGE de 2022 registra a via como Rua Rodrigo Freitas de Morai
 
 Para retomar a conferência, falta uma fonte que identifique o trecho ou as faces atendidas pelo 75652-342 no Carmem Lúcia. O vínculo com o 75652-336 permanece em aberto.
 
+## Residencial Dona Ondina
+
+Os dez nomes, bairros e CEPs coincidem nas listas de novembro de 2024, janeiro e dezembro de 2025 e nas consultas arquivadas dos Correios. O [relatório por face](HISTORICO-DONA-ONDINA.md) mostra onde o CNEFE usa Cristina Park em cinco faces das quadras 015, 016 e 018 do IBGE. A RDO 2 continua com 75652-754 e a RDO 6 com 75652-768. A divergência censitária não comprova uma segunda cobertura postal. Os três CEPs da Avenida Antônio Alves Rabelo permanecem separados.
+
 ## Cristina Park e Cristina Park 2
 
 A [conferência por quadra](HISTORICO-CRISTINA-PARK.md) comparou 27 fichas postais com o histórico em aberto. A lista da Prefeitura de dezembro de 2025 inclui 26. Para a CP-7A, a [página 3 da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=3) registra 75652-724 em Cristina Park 2. Os [Correios](fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv#L3) também registram 75652-701 em Cristina Park. O [anexo da Lei nº 2.965/2013](fontes/leis/apoio/lei-2965-2013-camara-extrato.pdf#page=3) situa a rua entre 18-B e 18-A. Falta identificar as faces atendidas por cada CEP. A CP-7, entre 12 e 13, continua com 75652-700.

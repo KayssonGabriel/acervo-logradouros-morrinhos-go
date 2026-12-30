@@ -135,7 +135,7 @@ class TestInterface(unittest.TestCase):
 
     def test_variantes_do_mapa_nas_quadras_23_e_24(self):
         for nome, fim in [('Coronel Bento', 734), ('Sebastião', 738)]:
-            via, = self.ler_json('/api/consulta', q=f'Rua {nome} de Godoy')['resultados']
+            via, = self.ler_json('/api/consulta', q=f'Rua {nome} de Godoy, Cristina Park II')['resultados']
             postal, = self.ler_json('/api/consulta', q=f'Rua {nome} Godoy, Cristina Park 2')['resultados']
             self.assertEqual(via['trecho_id'], postal['trecho_id'])
             self.assertEqual(via['cep_publicado'], f'75652-{fim}')
@@ -143,6 +143,30 @@ class TestInterface(unittest.TestCase):
             self.assertFalse(via['historico_nomes'])
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
+
+    def test_dona_ondina_preserva_divisas_e_grafias_do_ibge(self):
+        for bairro in ('Dona Ondina', 'Residencial Dona Ondina'):
+            vias = self.ler_json('/api/consulta', q=bairro)['resultados']
+            self.assertEqual({v['cep_publicado'] for v in vias}, {f'75652-{n}' for n in range(750, 770, 2)})
+        for nome, fim, vizinho in [('Coronel Bento', 758, 734), ('Sebastião', 750, 738)]:
+            vias = self.ler_json('/api/consulta', q=f'Rua {nome} de Godoy')['resultados']
+            self.assertEqual({v['cep_publicado'] for v in vias}, {f'75652-{n}' for n in (fim, vizinho)})
+            via, = self.ler_json('/api/consulta', q=f'Rua {nome} de Godoy, Dona Ondina')['resultados']
+            postal, = self.ler_json('/api/consulta', q=f'75652-{fim}')['resultados']
+            self.assertEqual(via['trecho_id'], postal['trecho_id'])
+            self.assertEqual(via['nome_postal_publicado'], f'Rua {nome} Godoy')
+            self.assertFalse(via['historico_nomes'])
+        vias = self.ler_json('/api/consulta', q='Avenida Antônio Alves Rabelo')['resultados']
+        self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-154', '75652-186', '75652-762'})
+
+    def test_ruas_rdo_sem_transferir_o_bairro_do_censo(self):
+        for numero, fim in enumerate((752, 754, 756, 760, 764, 768, 766), 1):
+            via, = self.ler_json('/api/consulta', q=f'RDO-0{numero} Dona Ondina')['resultados']
+            self.assertEqual(via['cep_publicado'], f'75652-{fim}')
+            self.assertTrue(via['nota_trecho'])
+            self.assertTrue(any('0127' in f['titulo'] for f in via['fontes_de_trecho']))
+        for termo in ('RDO2, Cristina Park', 'RDO6, Cristina Park', 'RDO 7, Dona Ondina, 75652-768'):
+            self.assertFalse(self.ler_json('/api/consulta', q=termo)['resultados'])
 
     def test_ruas_e_vielas_do_monte_verde_na_mesma_ficha(self):
         finais = {3: 392, 4: 400, 5: 402, 6: 406, 7: 410, 8: 412, 9: 418, 10: 422,

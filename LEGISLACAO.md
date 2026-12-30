@@ -8,6 +8,14 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Residencial Dona Ondina e Avenida Antônio Alves Rabelo
+
+O [relatório de Dona Ondina](HISTORICO-DONA-ONDINA.md) relaciona a quadra 01 à planta municipal e distingue a destinação de uma área da localização efetiva de um projeto. Os três atos assinados da Prefeitura são referências territoriais.
+
+- [Lei nº 1.152/1993](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ead7652329a60251a27f0f83a073ca20.pdf) · [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2584) · [PDF arquivado](fontes/leis/apoio/lei-1152-1993-prefeitura.pdf). Art. 2º, III e IV, p. 2. A avenida já aparece com esse nome no Cristo Redentor em 1993.
+- [Lei nº 3.432/2019](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c34232f72fa2e04d63c3dcb16b8ff487.pdf) · [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=253) · [PDF arquivado](fontes/leis/apoio/lei-3432-2019-prefeitura.pdf). Art. 1º, p. 1. APM 02 da quadra 01 em Dona Ondina. A cópia não inclui o mapa citado.
+- [Lei nº 3.463/2019](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ca300a120c617df13a3d1561adec61e7.pdf) · [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=281) · [PDF arquivado](fontes/leis/apoio/lei-3463-2019-prefeitura.pdf). Art. 1º, p. 1. Altera a descrição da área do inciso II do parágrafo único do art. 1º da Lei nº 3.432/2019.
+
 ## Cristina Park e Cristina Park II
 
 Três atos localizam quadras e vias. A [conferência de Cristina Park](HISTORICO-CRISTINA-PARK.md#fontes-municipais) reúne os exemplares assinados da Câmara, os textos da Prefeitura e as cópias de consulta. São referências territoriais, sem alteração de denominação demonstrada.
