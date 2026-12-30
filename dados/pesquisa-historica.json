@@ -1,6 +1,70 @@
 {
   "fontes": [
     {
+      "id": "lei-1421-1996-prefeitura",
+      "titulo": "Lei nº 1.421/1996, área entre a Rua 08, a Rua 01, a Avenida B e a Rua Gumercindo I. de Oliveira (transcrição municipal)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1421-de-10-de-maio-de-1996.pdf",
+      "arquivo": "lei-1421-1996-prefeitura.pdf",
+      "publicacao": "1996",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "44664df3cbbf043be5d3e7d8ededa680e201cba2a70767f9ca03c1184bd70a50",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2381",
+      "pdf_prefeitura_assinado": false
+    },
+    {
+      "id": "lei-1664-1999-prefeitura",
+      "titulo": "Lei nº 1.664/1999, passagens das quadras 42 e 43 da Vila São Pedro (transcrição municipal)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1664-de-20-de-maio-de-1999.pdf",
+      "arquivo": "lei-1664-1999-prefeitura.pdf",
+      "publicacao": "1999",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "ed7872458d319fb0abe00c4b8bcab6a630b0ea25b5cb6cd69a1a792a31eba1ab",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2111",
+      "pdf_prefeitura_assinado": false
+    },
+    {
+      "id": "lei-1978-2003-prefeitura",
+      "titulo": "Lei nº 1.978/2003, nome da escola do Jardim Romano (transcrição municipal)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/1.978-Da-nome-escola-Olga-Hanum.pdf",
+      "arquivo": "lei-1978-2003-prefeitura.pdf",
+      "publicacao": "2003",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "d5cb78de346629e1494500e5b9e49dd9b730c419b0607007a349c5972baee41d",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2043",
+      "pdf_prefeitura_assinado": false
+    },
+    {
+      "id": "ibge-0009-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0009 de Morrinhos",
+      "url": "/fontes/mapas/521380605000009.pdf",
+      "arquivo": "521380605000009.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "87047798279f3c082116a768488c17c659835c2aa1043eda772cc5ea777bb05a",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000009/A3/521380605000009.pdf"
+    },
+    {
       "id": "lei-1667-1999-prefeitura",
       "titulo": "Lei nº 1.667/1999, passagens das duas etapas do Cristo Redentor (transcrição municipal)",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1667-de-20-de-maio-de-1999.pdf",

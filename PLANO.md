@@ -34,7 +34,8 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 15. **Setor Cordeiro, Adedimas e Cristina.** A [revisão de 17 fichas](HISTORICO-CORDEIRO-ADEDIMAS.md) identifica as referências de bairro de janeiro de 2025 e a divergência das ruas 2 e 3 junto à AABB.
 16. **Cordeiro, Cristo Redentor e Bela Vista.** A [comparação da Professor José Cândido e da BV-1](HISTORICO-CORDEIRO-BV-1.md) situa as faces de quadra e registra a grafia BV I.
 17. **Da Avenida F à quadra 63.** A [revisão de onze fichas](HISTORICO-BERALDINO-E-FIRMO.md) liga Avenida F aos cinco bairros da Firmo e localiza a Vila Vida entre CR-2 e CR-5.
-18. **Cristo Redentor e II Etapa.** A [revisão de seis fichas](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) reúne as grafias de Manoel Mendonça e compara as faces da Ermelinda e as passagens. Prosseguir pela Vila São Pedro, com atenção à Viela 1 (75652-284), à Rua 8 (75652-274) e à Rua 7 (75652-286). Conferir as quadras 42 e 43 e a Lei nº 1.664/1999.
+18. **Cristo Redentor e II Etapa.** A [revisão de seis fichas](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) reúne as grafias de Manoel Mendonça e compara as faces da Ermelinda e as passagens.
+19. **São Pedro e Jardim Santa Fé.** A [revisão de oito fichas](HISTORICO-SAO-PEDRO-VIELA.md) distingue as ruas 6 e 8 e localiza a Viela 1. Prosseguir pela Rua Gumercindo Inocêncio de Oliveira (75652-276), comparando a antiga Rua 09 do Jardim Santa Fé com a confrontação da Lei nº 1.421/1996. Verificar também a Rua 1 nas quadras 35 e 32 e o homônimo junto à Rua 5.
 
 ### Como encerrar uma rodada
 

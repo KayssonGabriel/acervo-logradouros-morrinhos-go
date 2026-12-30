@@ -144,6 +144,30 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_sao_pedro_ruas_6_e_8_preservam_a_divergencia_da_planta(self):
+        for numero, bairro, cep in [(6, 'Setor São Pedro', '75652-282'),
+                                    (8, 'Setor São Pedro', '75652-274'),
+                                    (8, 'Jardim Santa Fé', '75652-122')]:
+            with self.subTest(cep=cep):
+                via, = self.ler_json('/api/consulta', q=f'Rua {numero}, {bairro}')['resultados']
+                self.assertEqual(via['cep_publicado'], cep)
+                self.assertFalse(via['historico_nomes'])
+                self.assertIn('Rua 1' if numero == 8 else 'Rua 8', via['nota_trecho'])
+                self.assertTrue(any('1.421/1996' in f['titulo'] for f in via['fontes_de_trecho']))
+
+    def test_viela_1_e_rua_4_em_lados_opostos_da_rua_7(self):
+        for nome, fim in [('Viela 1', '284'), ('Rua 4', '292'), ('Rua 5', '296'),
+                          ('Rua 7', '286'), ('Avenida E', '294')]:
+            with self.subTest(nome=nome):
+                via, = self.ler_json('/api/consulta', q=f'{nome}, Setor São Pedro')['resultados']
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                self.assertIn('Rua 7', via['nota_trecho'])
+                self.assertFalse(via['historico_nomes'])
+                if nome == 'Viela 1':
+                    self.assertIn('1.664/1999', via['nota_trecho'])
+                    self.assertTrue(any(f['url'].endswith('521380605000009.pdf')
+                                        for f in via['fontes_de_trecho']))
+
     def test_manoel_mendonca_preserva_rua_e_morro_na_mesma_ficha(self):
         for termo in ('Rua Manoel Mendonça', 'Morro Manoel Mendonça', '75652-200'):
             with self.subTest(termo=termo):

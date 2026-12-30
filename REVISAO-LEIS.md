@@ -928,6 +928,7 @@ A consulta “Logradouro por Bairro” dos Correios, com UF GO, localidade Morri
 | --- | --- | --- |
 | Rua CR-2, II Etapa | 75652-150 | Coincide com a lista de dezembro. O boletim de outubro atribuiu esse CEP à Rua CR-3. |
 | Rua CR-3, II Etapa | 75652-151 | Coincide com a lista de dezembro. No bairro identificado apenas como Setor Cristo Redentor, a Rua CR-3 tem outro CEP, 75652-182. |
+| Ruas 6 e 8 e Viela 1, Setor São Pedro | 75652-282, 75652-274 e 75652-284 | A Lei nº 1.421/1996 situa a Rua 08 entre a Avenida B e a Rua 01. A Lei nº 1.664/1999 trata das passagens das quadras 42 e 43. Nenhum desses atos muda o nome das vias. [Divergência da planta e fontes](HISTORICO-SAO-PEDRO-VIELA.md). |
 | Rua Manoel Mendonça, Setor Cristo Redentor | 75652-200 | A lista de dezembro traz “Morro Manoel Mendonça”. O CEP e o bairro coincidem. A [tabela fiscal e os censos](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) corroboram Rua. A pesquisa conserva as duas formas na mesma ficha. |
 
 Na cópia de trabalho, 36 observações municipais coincidiram com o endereço completo dos Correios. Duas foram registradas como divergentes: a da Rua CR-3 no boletim de outubro e a de Manoel Mendonça em dezembro. Há 38 conferências para 37 endereços porque o retorno do CEP 75652-150 permitiu verificar duas observações municipais de edições diferentes. [Boletim de outubro de 2025, p. 1](NOVOS-CEPS.pdf#page=1) · [Lista por bairro de dezembro de 2025, p. 16](Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16)

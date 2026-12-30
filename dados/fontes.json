@@ -1,6 +1,401 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 8",
+      "bairro": "Setor São Pedro",
+      "cep": "75652-274",
+      "nota_trecho": "A Lei nº 1.421/1996 situa a Rua 08 entre a antiga Avenida B (hoje Armídio Felipe Santiago) e a Rua 1. O IBGE registra seis endereços de São Pedro nessa face. Depois da Rua 1 há registros do Jardim Santa Fé, com outro CEP. A planta também imprime Rua 8 entre as quadras 42 e 43, onde o IBGE indica Rua 6. Os limites postais por lado continuam em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L424",
+          "nota": "Rua 8, Setor São Pedro, CEP 75652-274."
+        },
+        {
+          "titulo": "Lei nº 1.421/1996, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1421-de-10-de-maio-de-1996.pdf",
+          "pagina": 1,
+          "nota": "A lei cita as duas esquinas da Rua 08, com a Rua 01 e a Avenida B, na Vila São Pedro.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2381"
+        },
+        {
+          "titulo": "Lei nº 1.459/1996, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2068dc22824fe50ca5b1e95b94ad69ef.pdf",
+          "pagina": 1,
+          "nota": "A Avenida B do Setor São Pedro passou a se chamar Avenida Armídio Felipe Santiago.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2419"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0102 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "Na quadra censitária 019, a face 004 acompanha a Rua 8 entre a Avenida B e a Rua 1."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 001 da quadra censitária 017 fica em frente à 019/004. A Rua 8 continua no Jardim Santa Fé."
+        },
+        {
+          "titulo": "Lei nº 1.978/2003, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/1.978-Da-nome-escola-Olga-Hanum.pdf",
+          "pagina": 1,
+          "nota": "A escola com o mesmo nome no Jardim Romano não serve para localizar a área de 1996.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2043"
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0009 de Morrinhos",
+          "url": "/fontes/mapas/521380605000009.pdf",
+          "pagina": 1,
+          "nota": "A Rua 8 cruza a Rua 1 a leste da Avenida B."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entre a Avenida E e a Rua 2 aparece Rua 6."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 6",
+      "bairro": "Setor São Pedro",
+      "cep": "75652-282",
+      "nota_trecho": "Entre a Avenida E e a Rua 2, a Rua 6 cruza a Viela 1 nos mapas do IBGE de 2010 e 2022. A planta municipal de 2025 imprime Rua 8 nesse local, entre as quadras 42 e 43. A Lei nº 1.421/1996 cita a Rua 08 em outro ponto. Falta esclarecer a divergência na planta.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L394",
+          "nota": "Rua 6, Setor São Pedro, CEP 75652-282."
+        },
+        {
+          "titulo": "Lei nº 1.421/1996, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1421-de-10-de-maio-de-1996.pdf",
+          "pagina": 1,
+          "nota": "A lei cita as duas esquinas da Rua 08, com a Rua 01 e a Avenida B, na Vila São Pedro.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2381"
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0009 de Morrinhos",
+          "url": "/fontes/mapas/521380605000009.pdf",
+          "pagina": 1,
+          "nota": "Exibe a Rua 6 entre a Avenida E e a Rua 2."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "Há 33 registros da Rua 6 nas quatro faces do cruzamento com a Viela 1."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Viela 1",
+      "bairro": "Setor São Pedro",
+      "cep": "75652-284",
+      "nota_trecho": "O IBGE mostra a Viela 1 da Avenida D à Rua 7, cruzando a Rua 6. O traçado coincide com as passagens das quadras 43 e 42 na planta. A Lei nº 1.664/1999 desafetou passagens nessas quadras, mas não cita a Viela 1. Falta uma planta do ato para confirmar se abrangia todo o trajeto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 19,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L1027",
+          "nota": "Viela 1, Setor São Pedro, CEP 75652-284."
+        },
+        {
+          "titulo": "Lei nº 1.664/1999, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1664-de-20-de-maio-de-1999.pdf",
+          "pagina": 1,
+          "nota": "Desafeta passagens para pedestres nas quadras 42 e 43, sem nomear a Viela 1 ou indicar um CEP.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2111"
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0009 de Morrinhos",
+          "url": "/fontes/mapas/521380605000009.pdf",
+          "pagina": 1,
+          "nota": "A Viela 1 termina na Rua 7, em frente à Rua 4."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "As quatro faces da Viela 1 somam cinco registros no CNEFE de 2022."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 7",
+      "bairro": "Setor São Pedro",
+      "cep": "75652-286",
+      "nota_trecho": "O IBGE mostra a Rua 7 entre a Rua 5 e a antiga Avenida B (hoje Armídio Felipe Santiago). A Viela 1 chega à Rua 7 em frente à Rua 4. A planta municipal indica Rua 7 ao sul da quadra 42.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L408",
+          "nota": "Rua 7, Setor São Pedro, CEP 75652-286."
+        },
+        {
+          "titulo": "Lei nº 1.459/1996, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2068dc22824fe50ca5b1e95b94ad69ef.pdf",
+          "pagina": 1,
+          "nota": "A Avenida B do Setor São Pedro passou a se chamar Avenida Armídio Felipe Santiago.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2419"
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0009 de Morrinhos",
+          "url": "/fontes/mapas/521380605000009.pdf",
+          "pagina": 1,
+          "nota": "Distingue a Rua 7 da Rua 6, paralela ao norte."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "Nove faces da Rua 7 somam 38 registros em São Pedro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 4",
+      "bairro": "Setor São Pedro",
+      "cep": "75652-292",
+      "nota_trecho": "A Rua 4 liga a Rua 7 à Avenida F, entre as quadras municipais 40 e 39. Do outro lado da Rua 7, o IBGE indica Viela 1. Os dois logradouros têm CEPs distintos.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L362",
+          "nota": "Rua 4, Setor São Pedro, CEP 75652-292."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0009 de Morrinhos",
+          "url": "/fontes/mapas/521380605000009.pdf",
+          "pagina": 1,
+          "nota": "A Rua 4 e a Viela 1 encontram a Rua 7 em lados opostos."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 025/004 e 026/002 têm cinco registros cada."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua 5",
+      "bairro": "Setor São Pedro",
+      "cep": "75652-296",
+      "nota_trecho": "A Rua 5 liga o encontro da Avenida Coronel Fernando Barbosa com a Avenida D à Avenida F. Encontra a Rua 7 e, mais ao sul, a Rua 1. A planta mostra as quadras 44 e 41 ao longo desse eixo.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L383",
+          "nota": "Rua 5, Setor São Pedro, CEP 75652-296."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+          "pagina": 1,
+          "nota": "Na outra margem há 14 registros. A Rua 1 chega à Rua 5 ao sul da Rua Tereza de Freitas Felter."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0009 de Morrinhos",
+          "url": "/fontes/mapas/521380605000009.pdf",
+          "pagina": 1,
+          "nota": "A Rua 5 passa pela extremidade oeste da Rua 7."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "O lado das quadras censitárias 001 e 028 tem 15 registros da Rua 5."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida E",
+      "bairro": "Setor São Pedro",
+      "cep": "75652-294",
+      "nota_trecho": "A Avenida E liga a Avenida D à Avenida F e cruza a Rua 7. Entre as quadras municipais 42 e 43, o IBGE identifica a transversal como Rua 6. A planta municipal imprime Rua 8.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L85",
+          "nota": "Avenida E, Setor São Pedro, CEP 75652-294."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0009 de Morrinhos",
+          "url": "/fontes/mapas/521380605000009.pdf",
+          "pagina": 1,
+          "nota": "Mostra a Avenida E nos cruzamentos com as ruas 6 e 7."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0101 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000101/A3_521380605000101_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cinco faces da Avenida E somam 31 registros de São Pedro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Rua Manoel Mendonça",
       "bairro": "Setor Cristo Redentor",
       "cep": "75652-200",
@@ -7389,7 +7784,7 @@
       "via": "Rua 8",
       "bairro": "Jardim Santa Fé",
       "cep": "75652-122",
-      "nota_trecho": "O mapa de 2010 distingue a Rua 8 da Rua Gumercindo Inocêncio de Oliveira, antiga Rua 09. As faces 8 e 08 de 2022 ligam a Avenida B à Rua 27 e passam pelas ruas 11, 25 e 26. A Rua 8 do Setor São Pedro tem outro CEP, 75652-274.",
+      "nota_trecho": "O mapa de 2010 distingue a Rua 8 da Rua Gumercindo Inocêncio de Oliveira, antiga Rua 09. As faces 8 e 08 de 2022 ligam a Avenida B à Rua 27 e passam pelas ruas 11, 25 e 26. A Rua 8 do Setor São Pedro tem outro CEP, 75652-274. Na Rua 8, entre a Avenida B e a Rua 1, o IBGE registra São Pedro. A quadra seguinte, depois da Rua 1, tem registros do Jardim Santa Fé nos dois lados. O ponto exato da troca de CEP ainda não foi confirmado.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -7431,6 +7826,19 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        },
+        {
+          "titulo": "Lei nº 1.421/1996, art. 1º (transcrição da Prefeitura)",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1421-de-10-de-maio-de-1996.pdf",
+          "pagina": 1,
+          "nota": "A lei cita as duas esquinas da Rua 08, com a Rua 01 e a Avenida B, na Vila São Pedro.",
+          "pdf_prefeitura_assinado": false,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2381"
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
         }
       ]
     },
