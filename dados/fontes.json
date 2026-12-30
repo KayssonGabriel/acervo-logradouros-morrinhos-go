@@ -1,6 +1,634 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Avenida Doutor Eduval Pereira Maia",
+      "bairro": "Jardim Helena",
+      "cep": "75654-698",
+      "nota_trecho": "No Jardim Helena, o CNEFE registra 16 endereços da avenida nas quadras censitárias 007 e 008 do setor 0122. As faces do Parque das Laranjeiras estão no setor 0123. Falta comprovar se algum dos dois CEPs atende a parte desenhada no Residencial Aldeia.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L76",
+          "nota": "Avenida Doutor Eduval Pereira Maia, Jardim Helena, CEP 75654-698."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Doutor Eduval Pereira Maia",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-566",
+      "nota_trecho": "A avenida cruza a Avenida dos Girassóis entre as quadras 01, 02, 04 e 05. O IBGE registra o parque entre Hortências e Rosas. A planta também imprime o nome no Residencial Aldeia. A cobertura postal desse segmento permanece em aberto. O Jardim Helena tem CEP próprio.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L77",
+          "nota": "Avenida Doutor Eduval Pereira Maia, Parque das Laranjeiras, CEP 75654-566."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Avenida dos Girassóis",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-570",
+      "nota_trecho": "No IBGE, a avenida vai da Rua das Orquídeas à Rua das Margaridas e cruza a Avenida Eduval Pereira Maia. A face 094/001 corresponde à frente da quadra municipal 05, entre Orquídeas e Eduval. A Alameda dos Girassóis do Portal do Lago tem outro CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L138",
+          "nota": "Avenida dos Girassóis, Parque das Laranjeiras, CEP 75654-570."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 7,
+          "nota": "O registro também consta na edição de janeiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Queridinha",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-582",
+      "nota_trecho": "A planta municipal identifica Rua da Queridinha entre as quadras 17 e 18, paralela à Rua das Palmas. A lista por bairro e os Correios usam Rua Queridinha. A grafia com “da” é uma variante de busca. Não foi localizada lei de mudança de nome.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L872",
+          "nota": "Rua Queridinha, Parque das Laranjeiras, CEP 75654-582."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "O registro também consta na edição de janeiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-8",
+      "bairro": "Residencial Aldeia",
+      "cep": "75654-500",
+      "nota_trecho": "A planta mostra a RI-8 junto à quadra 14 do Residencial Aldeia, na divisa com os Ipês. Na mesma planta, a RA-8 cruza a Avenida Dr. Eduval Pereira Maia dentro de Aldeia. A RA-8 e a RI-8 devem permanecer distintas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L889",
+          "nota": "Rua RI-8, Residencial Aldeia, CEP 75654-500."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "O registro também consta na edição de janeiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua RI-8",
+      "bairro": "Residencial dos Ipês",
+      "cep": "75654-436",
+      "nota_trecho": "A planta situa a Rua RI-8 na divisa com o Residencial Aldeia. As faces 011/003 e 022/003 do setor 0122 têm registros do Residencial dos Ipês. Falta confirmar a divisão postal entre os CEPs 75654-436 e 75654-500.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L890",
+          "nota": "Rua RI-8, Residencial dos Ipês, CEP 75654-436."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 9,
+          "nota": "O registro também consta na edição de janeiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0122 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Acácias",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-578",
+      "nota_trecho": "A rua liga Orquídeas a Margaridas, entre as ruas das Azaléias e das Begônias. No trecho a oeste da Avenida Eduval Pereira Maia, fica entre as quadras 12 e 16. A leste, entre as quadras 13 e 15.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L979",
+          "nota": "Rua das Acácias, Parque das Laranjeiras, CEP 75654-578."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Azaléias",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-576",
+      "nota_trecho": "Entre Orquídeas e Violetas, a Rua das Azaléias cruza a Avenida Eduval Pereira Maia e a Rua das Margaridas. O CNEFE registra o parque na face 088/001, entre Eduval e Margaridas. A lista postal conserva o acento em Azaléias.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L980",
+          "nota": "Rua das Azaléias, Parque das Laranjeiras, CEP 75654-576."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Begônias",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-580",
+      "nota_trecho": "A rua acompanha a borda sul do loteamento, junto às quadras 17, 16, 15 e 14. No IBGE, a face 051/011 liga a Rua 7 à Rua das Orquídeas. A planta municipal identifica Rua da Queridinha junto à quadra 17.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L982",
+          "nota": "Rua das Begônias, Parque das Laranjeiras, CEP 75654-580."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Hortências",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-572",
+      "nota_trecho": "A Prefeitura e os Correios grafam Hortências, com c. A rua vai da Rua das Orquídeas à Rua das Violetas, cruzando a Avenida Eduval Pereira Maia e a Rua das Margaridas. O CNEFE registra o parque na face 094/003, entre Orquídeas e Eduval.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L984",
+          "nota": "Rua das Hortências, Parque das Laranjeiras, CEP 75654-572."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "O registro também consta na edição de janeiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Margaridas",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-564",
+      "nota_trecho": "A Rua das Margaridas liga a Coronel Fernando Barbosa à Rua das Begônias. Entre as ruas das Hortências e das Rosas, separa as quadras municipais 07 e 08. O IBGE registra Parque das Laranjeiras na face 083/004.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L988",
+          "nota": "Rua das Margaridas, Parque das Laranjeiras, CEP 75654-564."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Palmas",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-584",
+      "nota_trecho": "A planta municipal coloca a Rua das Palmas entre as quadras 18 e 19, ao lado da área verde e paralela à Rua da Queridinha. O mapa de 2022 do IBGE não individualiza essa rua. A abertura e os limites de entrega precisam de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L991",
+          "nota": "Rua das Palmas, Parque das Laranjeiras, CEP 75654-584."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "O registro também consta na edição de janeiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Rosas",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-574",
+      "nota_trecho": "A rua atravessa o parque entre Orquídeas e Violetas, paralela às ruas das Hortências e das Azaléias. A face 084/001, entre Margaridas e Violetas, tem registro do bairro no CNEFE.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L993",
+          "nota": "Rua das Rosas, Parque das Laranjeiras, CEP 75654-574."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua das Violetas",
+      "bairro": "Parque das Laranjeiras",
+      "cep": "75654-562",
+      "nota_trecho": "Na borda leste do parque, a Rua das Violetas passa pelas quadras municipais 08, 09 e 14. O IBGE usa também a referência Estrada para BR-153 no encontro com a Coronel Fernando Barbosa. O CEP não foi estendido à estrada.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 10,
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada de 25/11/2026",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L995",
+          "nota": "Rua das Violetas, Parque das Laranjeiras, CEP 75654-562."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf",
+          "pagina": 1,
+          "nota": "Localização das quadras e vias de referência. A folha não delimita os CEPs."
+        },
+        {
+          "titulo": "IBGE, descrição do setor 0123",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/d_521380605000123.pdf",
+          "pagina": 1,
+          "nota": "Indica o encontro da Avenida Coronel Fernando Barbosa com a Rua das Violetas ou Estrada para BR-153."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Avenida 2",
       "bairro": "Jardim Santa Terezinha I",
       "cep": "75654-600",
@@ -355,24 +983,18 @@
       "via": "Rua 7",
       "bairro": "Jardim Santa Terezinha I",
       "cep": "75654-594",
-      "nota_trecho": "O mapa do IBGE de 2010 identifica a Rua 1 entre a Coronel Fernando Barbosa e a Rua 2, cruzando as ruas 4 e 3. Na planta municipal de 2025 e no IBGE de 2022, esse traçado é a Rua 7. A Rua 3 e a Rua 8 situam o trecho na I Etapa. A correspondência é cartográfica. Não foi localizada lei de renomeação.",
+      "nota_trecho": "O mapa do IBGE de 2010 identifica a Rua 1 entre a Coronel Fernando Barbosa e a Rua 2, cruzando as ruas 4 e 3. Na planta municipal de 2025 e no IBGE de 2022, esse traçado é a Rua 7. A Rua 3 e a Rua 8 situam o trecho na I Etapa. A correspondência é cartográfica. Não foi localizada lei de renomeação. Na face 051/006, os 11 registros do CNEFE ficam ao norte do encontro com a Rua 2. A planta identifica Rua da Queridinha mais ao sul, junto às quadras 17 e 18. O CEP da Rua 7 não foi estendido a essa via.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 8,
-          "nota": "Lista por bairro de dezembro de 2025."
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
           "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L404",
           "nota": "Rua 7, Jardim Santa Terezinha I, CEP 75654-594."
-        },
-        {
-          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
-          "url": "/fontes/mapas/521380605000024.pdf",
-          "pagina": 1,
-          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
@@ -395,6 +1017,12 @@
           "titulo": "IBGE, CNEFE de 2022",
           "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
           "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0024 de Morrinhos",
+          "url": "/fontes/mapas/521380605000024.pdf",
+          "pagina": 1,
+          "nota": "Comparação das vias numeradas pelas esquinas e pelas quadras vizinhas."
         }
       ]
     },
@@ -846,18 +1474,24 @@
       "via": "Rua das Orquídeas",
       "bairro": "Jardim Santa Terezinha I",
       "cep": "75654-592",
-      "nota_trecho": "O IBGE desenha a Rua das Orquídeas junto ao Parque das Laranjeiras. Os dois registros dessa rua no setor 0123 têm essa localidade. Falta comprovar onde fica a parte atendida pelo CEP do Jardim Santa Terezinha I.",
+      "nota_trecho": "As listas distinguem esta ficha da Rua das Orquídeas do Parque das Laranjeiras (75654-568). O IBGE registra o parque em ambos os lados da rua, em alturas diferentes. Não foi possível reservar um dos lados para Santa Terezinha I por exclusão.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 8,
-          "nota": "Lista por bairro de dezembro de 2025."
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
           "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L989",
           "nota": "Rua das Orquídeas, Jardim Santa Terezinha I, CEP 75654-592."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 6,
+          "nota": "O registro também consta na edição de janeiro."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
@@ -887,18 +1521,24 @@
       "via": "Rua das Orquídeas",
       "bairro": "Parque das Laranjeiras",
       "cep": "75654-568",
-      "nota_trecho": "O CNEFE registra Parque das Laranjeiras em duas faces da Rua das Orquídeas no setor 0123. A via segue junto às ruas das Hortênsias e das Rosas. Falta delimitar a cobertura em relação ao Jardim Santa Terezinha I, CEP 75654-592.",
+      "nota_trecho": "A Rua das Orquídeas liga a Avenida dos Girassóis à Rua das Begônias. Na altura das quadras municipais 05 e 06, encontra a Rua das Hortências. O CNEFE registra o parque nas faces 051/010 e 090/004, em lados opostos. Falta delimitar o trecho do CEP 75654-592 de Santa Terezinha I.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 10,
-          "nota": "Lista por bairro de dezembro de 2025."
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",
           "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L990",
           "nota": "Rua das Orquídeas, Parque das Laranjeiras, CEP 75654-568."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "O registro também consta na edição de janeiro."
         },
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0123 de Morrinhos",
@@ -1240,13 +1880,13 @@
       "via": "Avenida Coronel Fernando Barbosa",
       "bairro": "Parque das Laranjeiras",
       "cep": "75654-560",
-      "nota_trecho": "Entre Eduval Pereira Maia e a Rua 7, a face 051/007 do setor 0123 tem um registro de Parque das Laranjeiras no CNEFE. Falta delimitar o CEP junto a Santa Terezinha.",
+      "nota_trecho": "Na planta, a avenida passa pelas quadras 01 e 02 do Parque das Laranjeiras. O IBGE registra o bairro na face 051/007 entre a Rua 7 e a Avenida Eduval Pereira Maia. A divisão postal com Santa Terezinha continua em aberto.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
           "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
           "pagina": 10,
-          "nota": "Avenida, bairro e CEP da edição de dezembro de 2025."
+          "nota": "Nome, bairro e CEP na edição de dezembro de 2025."
         },
         {
           "titulo": "Correios, consulta arquivada de 25/11/2026",

@@ -1,0 +1,69 @@
+# Parque das Laranjeiras em Morrinhos (GO)
+
+[Mapa das quadras](pesquisa-cartografica/parque-das-laranjeiras-quadras.svg) · [Caderno de pesquisa](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) · [Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) · [Pendências](PENDENCIAS-CEP.md)
+
+**A Rua da Queridinha da planta municipal é a Rua Queridinha da lista postal, CEP 75654-582.** As duas grafias localizam a mesma ficha. A planta identifica a via entre as quadras 17 e 18. Não foi localizada lei que indique troca de nome.
+
+Os 13 registros do Parque das Laranjeiras coincidem por logradouro, bairro e CEP nas listas municipais de janeiro e dezembro de 2025 e na consolidação arquivada dos Correios de 25/11/2026. Permanecem dúvidas sobre a divisão entre bairros e a cobertura de faces específicas. Os links dos CEPs apontam para os resultados arquivados.
+
+![Parque das Laranjeiras e detalhe de Queridinha e Palmas](pesquisa-cartografica/parque-das-laranjeiras-quadras.svg)
+
+## A quadra 05 e a divisa com Santa Terezinha
+
+Na [planta da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf), a quadra 05 fica entre a Avenida dos Girassóis e a Rua das Hortências, com a Rua das Orquídeas de um lado e a Avenida Dr. Eduval Pereira Maia do outro. A mesma configuração aparece na quadra censitária 094 do [setor 0123 do IBGE](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/A2_521380605000123_MSU.pdf). Os dois sistemas de numeração são independentes.
+
+| Lado da quadra municipal 05 | Face do IBGE | Registro no CNEFE de 2022 nessa face |
+| --- | --- | --- |
+| Avenida dos Girassóis | 094/001 | Um no Parque das Laranjeiras |
+| Avenida Eduval Pereira Maia | 094/002 | Nenhum |
+| Rua das Hortências | 094/003 | Um no Parque das Laranjeiras |
+| Rua das Orquídeas | 094/004 | Nenhum |
+
+Na Rua das Orquídeas, os dois registros do censo aparecem em outras faces, a 051/010 e a 090/004. Ambos indicam Parque das Laranjeiras. Ficam em lados opostos e em alturas diferentes. Por isso, não há base para atribuir automaticamente um lado inteiro ao Jardim Santa Terezinha I. A [lista por bairro, p. 8](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=8) mantém a ficha própria de Santa Terezinha.
+
+A grafia publicada pela Prefeitura e pelos Correios é **Rua das Hortências**, com “c”. O buscador também sugere essa ficha para “Rua das Hortênsias”. A sugestão aproximada não estabelece um nome anterior.
+
+## Rua 7, Rua da Queridinha e Rua das Palmas
+
+A planta distingue a Rua 7 junto à Rua 3, a Rua da Queridinha entre as quadras 17 e 18 e a Rua das Palmas entre as quadras 18 e 19. Na folha de 2022, o IBGE prolonga a face 051/006 da Rua 7 até a Rua das Begônias. A folha não separa as três quadras municipais.
+
+Para testar a extensão dessa referência, projetamos os 11 registros do CNEFE da face 051/006 sobre a linha do IBGE. Usamos como divisor o encontro com a Rua 2, no fim da face 057/005. Os 11 ficam no trecho ao norte do encontro. Essa concentração não determina a cobertura do CEP ao sul. O 75654-594 continua separado dos CEPs 75654-582 e 75654-584. O detalhe no mapa é esquemático e não atesta a execução das vias.
+
+## Treze fichas do parque
+
+| Logradouro | Localidade | CEP | Localização e alcance da prova |
+| --- | --- | --- | --- |
+| Rua das Orquídeas | Parque das Laranjeiras | [75654-568](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L990) | A Rua das Orquídeas liga a Avenida dos Girassóis à Rua das Begônias. Na altura das quadras municipais 05 e 06, encontra a Rua das Hortências. O CNEFE registra o parque nas faces 051/010 e 090/004, em lados opostos. Falta delimitar o trecho do CEP 75654-592 de Santa Terezinha I. |
+| Avenida dos Girassóis | Parque das Laranjeiras | [75654-570](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L138) | No IBGE, a avenida vai da Rua das Orquídeas à Rua das Margaridas e cruza a Avenida Eduval Pereira Maia. A face 094/001 corresponde à frente da quadra municipal 05, entre Orquídeas e Eduval. A Alameda dos Girassóis do Portal do Lago tem outro CEP. |
+| Rua das Hortências | Parque das Laranjeiras | [75654-572](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L984) | A Prefeitura e os Correios grafam Hortências, com c. A rua vai da Rua das Orquídeas à Rua das Violetas, cruzando a Avenida Eduval Pereira Maia e a Rua das Margaridas. O CNEFE registra o parque na face 094/003, entre Orquídeas e Eduval. |
+| Avenida Doutor Eduval Pereira Maia | Parque das Laranjeiras | [75654-566](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L77) | A avenida cruza a Avenida dos Girassóis entre as quadras 01, 02, 04 e 05. O IBGE registra o parque entre Hortências e Rosas. A planta também imprime o nome no Residencial Aldeia. A cobertura postal desse segmento permanece em aberto. O Jardim Helena tem CEP próprio. |
+| Avenida Coronel Fernando Barbosa | Parque das Laranjeiras | [75654-560](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L55) | Na planta, a avenida passa pelas quadras 01 e 02 do Parque das Laranjeiras. O IBGE registra o bairro na face 051/007 entre a Rua 7 e a Avenida Eduval Pereira Maia. A divisão postal com Santa Terezinha continua em aberto. |
+| Rua das Violetas | Parque das Laranjeiras | [75654-562](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L995) | Na borda leste do parque, a Rua das Violetas passa pelas quadras municipais 08, 09 e 14. O IBGE usa também a referência Estrada para BR-153 no encontro com a Coronel Fernando Barbosa. O CEP não foi estendido à estrada. |
+| Rua das Margaridas | Parque das Laranjeiras | [75654-564](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L988) | A Rua das Margaridas liga a Coronel Fernando Barbosa à Rua das Begônias. Entre as ruas das Hortências e das Rosas, separa as quadras municipais 07 e 08. O IBGE registra Parque das Laranjeiras na face 083/004. |
+| Rua das Rosas | Parque das Laranjeiras | [75654-574](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L993) | A rua atravessa o parque entre Orquídeas e Violetas, paralela às ruas das Hortências e das Azaléias. A face 084/001, entre Margaridas e Violetas, tem registro do bairro no CNEFE. |
+| Rua das Azaléias | Parque das Laranjeiras | [75654-576](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L980) | Entre Orquídeas e Violetas, a Rua das Azaléias cruza a Avenida Eduval Pereira Maia e a Rua das Margaridas. O CNEFE registra o parque na face 088/001, entre Eduval e Margaridas. A lista postal conserva o acento em Azaléias. |
+| Rua das Acácias | Parque das Laranjeiras | [75654-578](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L979) | A rua liga Orquídeas a Margaridas, entre as ruas das Azaléias e das Begônias. No trecho a oeste da Avenida Eduval Pereira Maia, fica entre as quadras 12 e 16. A leste, entre as quadras 13 e 15. |
+| Rua das Begônias | Parque das Laranjeiras | [75654-580](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L982) | A rua acompanha a borda sul do loteamento, junto às quadras 17, 16, 15 e 14. No IBGE, a face 051/011 liga a Rua 7 à Rua das Orquídeas. A planta municipal identifica Rua da Queridinha junto à quadra 17. |
+| Rua Queridinha | Parque das Laranjeiras | [75654-582](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L872) | A planta municipal identifica Rua da Queridinha entre as quadras 17 e 18, paralela à Rua das Palmas. A lista por bairro e os Correios usam Rua Queridinha. A grafia com “da” é uma variante de busca. Não foi localizada lei de mudança de nome. |
+| Rua das Palmas | Parque das Laranjeiras | [75654-584](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L991) | A planta municipal coloca a Rua das Palmas entre as quadras 18 e 19, ao lado da área verde e paralela à Rua da Queridinha. O mapa de 2022 do IBGE não individualiza essa rua. A abertura e os limites de entrega precisam de confirmação. |
+
+## Cinco fichas de comparação
+
+A planta imprime Avenida Dr. Eduval Pereira Maia também no Residencial Aldeia. A [folha 0122](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000122/A2_521380605000122_MSU.pdf) situa a avenida no Jardim Helena e a folha 0123, no Parque das Laranjeiras. A lista postal não apresenta uma terceira linha da avenida em Aldeia. A posição no desenho não comprova continuidade física nem autoriza transferir o CEP de um bairro ao outro.
+
+Na divisa com os Ipês, é preciso distinguir **RA-8**, dentro de Aldeia, de **RI-8**, junto à quadra 14. Os dois CEPs de RI-8 permanecem separados. [Comparação anterior da RI-8](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia).
+
+| Logradouro | Localidade | CEP | Localização e alcance da prova |
+| --- | --- | --- | --- |
+| Rua das Orquídeas | Jardim Santa Terezinha I | [75654-592](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L989) | As listas distinguem esta ficha da Rua das Orquídeas do Parque das Laranjeiras (75654-568). O IBGE registra o parque em ambos os lados da rua, em alturas diferentes. Não foi possível reservar um dos lados para Santa Terezinha I por exclusão. |
+| Rua 7 | Jardim Santa Terezinha I | [75654-594](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L404) | Na face 051/006, os 11 registros do CNEFE ficam ao norte do encontro com a Rua 2. A planta identifica Rua da Queridinha mais ao sul, junto às quadras 17 e 18. O CEP da Rua 7 não foi estendido a essa via. |
+| Avenida Doutor Eduval Pereira Maia | Jardim Helena | [75654-698](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L76) | No Jardim Helena, o CNEFE registra 16 endereços da avenida nas quadras censitárias 007 e 008 do setor 0122. As faces do Parque das Laranjeiras estão no setor 0123. Falta comprovar se algum dos dois CEPs atende a parte desenhada no Residencial Aldeia. |
+| Rua RI-8 | Residencial Aldeia | [75654-500](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L889) | A planta mostra a RI-8 junto à quadra 14 do Residencial Aldeia, na divisa com os Ipês. Na mesma planta, a RA-8 cruza a Avenida Dr. Eduval Pereira Maia dentro de Aldeia. A RA-8 e a RI-8 devem permanecer distintas. |
+| Rua RI-8 | Residencial dos Ipês | [75654-436](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L890) | A planta situa a Rua RI-8 na divisa com o Residencial Aldeia. As faces 011/003 e 022/003 do setor 0122 têm registros do Residencial dos Ipês. Falta confirmar a divisão postal entre os CEPs 75654-436 e 75654-500. |
+
+## Fontes e reprodução
+
+- [Página oficial dos CEPs](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/) e [lista de 09/12/2025, p. 10](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=10). Para comparação, a [lista de janeiro, pp. 7 e 8](https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf#page=7) conserva as mesmas 13 entradas do parque.
+- [Planta de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf), [Base de Faces do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) e [CNEFE de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip). Filtrar o município 5213806 e cruzar setor, quadra e face. O CNEFE reúne nove registros com a localidade Setor Parque das Laranjeiras, distribuídos por oito logradouros. A ausência de endereço em uma face não comprova ausência de entrega.
+- [Descrição oficial do setor 0123](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000123/d_521380605000123.pdf). A referência à estrada para a BR-153 identifica o ponto de partida do perímetro censitário.
+- A pesquisa de denominações nas íntegras municipais disponíveis encontrou menções à Rua das Laranjeiras, entre elas a [Lei nº 2.163/2005](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1649), que identifica o Jardim dos Pomares. Essa ocorrência não sustenta alteração no Parque das Laranjeiras.

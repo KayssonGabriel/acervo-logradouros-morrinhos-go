@@ -474,6 +474,10 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Parque das Laranjeiras
+
+As 13 vias do bairro têm os mesmos nomes e CEPs nas listas de janeiro e dezembro de 2025 e nas consultas dos Correios arquivadas em 25/11/2026. A Rua da Queridinha da planta está identificada como Rua Queridinha na lista. O CEP 75654-592 da Rua das Orquídeas em Santa Terezinha I permanece separado do 75654-568. A localização dos registros censitários não permite dividir a rua por lado. [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) · [Fontes e cruzamentos](HISTORICO-PARQUE-DAS-LARANJEIRAS.md).
+
 ## Santa Terezinha e a marginal
 
 As listas da Prefeitura separam 21 registros. Os Correios também trazem a Rua Sargento Neir Garcia dos Santos na I Etapa (75654-601). Esse registro continua separado do 75654-596, que os Correios identificam como Rua Eurípedes Mariano Borges. O IBGE distingue duas posições da Rua 4 e registra a marginal entre a Avenida 2 e a Rua 7. [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) · [Conferência e fontes](HISTORICO-SANTA-TEREZINHA.md).

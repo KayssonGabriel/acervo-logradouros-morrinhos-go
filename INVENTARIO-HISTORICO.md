@@ -2,7 +2,7 @@
 
 **981 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Santa Terezinha](HISTORICO-SANTA-TEREZINHA.md) · [Parque das Laranjeiras](HISTORICO-PARQUE-DAS-LARANJEIRAS.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 51 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 392 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 52 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 405 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 27 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 176 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 324 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 172 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 314 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -68,7 +68,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Lugar Denominado Aldeia | 1 | 0 | 1 | 0 | 0 |
 | Morro da Saudade | 28 | 0 | 10 | 18 | 0 |
 | Morro da Saudade II | 9 | 0 | 3 | 6 | 0 |
-| Parque das Laranjeiras | 13 | 0 | 3 | 10 | 0 |
+| Parque das Laranjeiras | 13 | 1 | 12 | 0 | 0 |
 | Reserva Atenas | 7 | 0 | 1 | 6 | 0 |
 | Residencial Aldeia | 1 | 0 | 1 | 0 | 0 |
 | Residencial Antônio Correia Bueno | 11 | 3 | 8 | 0 | 0 |
@@ -674,7 +674,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-692 | Rua Roseli Carneiro de Castro | Triagem inicial | — | — |
 | 75654-694 | Rua Loir Carneiro de Castro | Triagem inicial | — | — |
 | 75654-696 | Rua Elmo Carneiro | Triagem inicial | — | — |
-| 75654-698 | Avenida Doutor Eduval Pereira Maia | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-eduval-pereira-maia) |
+| 75654-698 | Avenida Doutor Eduval Pereira Maia | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-eduval-pereira-maia) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
 | 75654-700 | Rua Idelma Carneiro | Triagem inicial | — | — |
 | 75654-702 | Rua Osmira Carneiro | Triagem inicial | — | — |
 | 75654-704 | Rua Vereador Antonio da Lucinda | Triagem inicial | — | — |
@@ -798,8 +798,8 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75654-590 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
-| 75654-592 | Rua das Orquídeas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
-| 75654-594 | Rua 7 | Nome em fonte | Rua 1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-592 | Rua das Orquídeas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) [3](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-594 | Rua 7 | Nome em fonte | Rua 1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
 | 75654-598 | Rua 3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
 | 75654-600 | Avenida 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) [3](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
 | 75654-601 | Rua Sargento Neir Garcia dos Santos | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
@@ -935,19 +935,19 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-560 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
-| 75654-562 | Rua das Violetas | Triagem inicial | — | — |
-| 75654-564 | Rua das Margaridas | Triagem inicial | — | — |
-| 75654-566 | Avenida Doutor Eduval Pereira Maia | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-eduval-pereira-maia) |
-| 75654-568 | Rua das Orquídeas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
-| 75654-570 | Avenida dos Girassóis | Triagem inicial | — | — |
-| 75654-572 | Rua das Hortências | Triagem inicial | — | — |
-| 75654-574 | Rua das Rosas | Triagem inicial | — | — |
-| 75654-576 | Rua das Azaléias | Triagem inicial | — | — |
-| 75654-578 | Rua das Acácias | Triagem inicial | — | — |
-| 75654-580 | Rua das Begônias | Triagem inicial | — | — |
-| 75654-582 | Rua Queridinha | Triagem inicial | — | — |
-| 75654-584 | Rua das Palmas | Triagem inicial | — | — |
+| 75654-560 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-562 | Rua das Violetas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-564 | Rua das Margaridas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-566 | Avenida Doutor Eduval Pereira Maia | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-eduval-pereira-maia) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-568 | Rua das Orquídeas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) [3](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-etapas-e-marginais) |
+| 75654-570 | Avenida dos Girassóis | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-572 | Rua das Hortências | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-574 | Rua das Rosas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-576 | Rua das Azaléias | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-578 | Rua das Acácias | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-580 | Rua das Begônias | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-582 | Rua Queridinha | Nome em fonte | Rua da Queridinha | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
+| 75654-584 | Rua das Palmas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) |
 
 ### Reserva Atenas
 
@@ -965,7 +965,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-500 | Rua RI-8 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) |
+| 75654-500 | Rua RI-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) |
 
 ### Residencial Antônio Correia Bueno
 
@@ -1127,7 +1127,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-430 | Rua RI-4 | Triagem inicial | — | — |
 | 75654-432 | Rua RI-6 | Triagem inicial | — | — |
 | 75654-434 | Rua RI-7 | Triagem inicial | — | — |
-| 75654-436 | Rua RI-8 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) |
+| 75654-436 | Rua RI-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#parque-das-laranjeiras-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-ri8-ipes-aldeia) |
 | 75654-438 | Rua RI-2 | Triagem inicial | — | — |
 | 75654-440 | Rua RI-2A | Triagem inicial | — | — |
 | 75654-442 | Rua RI-1A | Triagem inicial | — | — |

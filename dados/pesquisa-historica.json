@@ -3054,6 +3054,22 @@
   ],
   "ocorrencias_conferidas": [
     {
+      "id": "grafia-2025-75654-582",
+      "nome": "Rua da Queridinha",
+      "localidade": "Parque das Laranjeiras",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua Queridinha",
+      "vinculo_postal": {
+        "nome": "Rua Queridinha",
+        "bairro": "Parque das Laranjeiras",
+        "cep": "75654-582"
+      },
+      "nota_vinculo": "A planta municipal identifica Rua da Queridinha entre as quadras 17 e 18, paralela à Rua das Palmas. A lista por bairro e os Correios usam Rua Queridinha. A grafia com “da” é uma variante de busca. Não foi localizada lei de mudança de nome."
+    },
+    {
       "id": "santa-terezinha-2010-75654-594",
       "nome": "Rua 1",
       "localidade": "Jardim Santa Terezinha I",

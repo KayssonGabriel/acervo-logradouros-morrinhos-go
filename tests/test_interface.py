@@ -144,6 +144,29 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_queridinha_da_planta_e_da_lista_sao_a_mesma_ficha(self):
+        via, = self.ler_json('/api/consulta', q='Rua da Queridinha')['resultados']
+        postal, = self.ler_json('/api/consulta', q='Rua Queridinha')['resultados']
+        self.assertEqual(via['trecho_id'], postal['trecho_id'])
+        self.assertEqual(via['cep_publicado'], '75654-582')
+        self.assertFalse(via['historico_nomes'])
+        self.assertIn('planta-morrinhos-2025', [h['fonte_id'] for h in via['nomes_historicos']])
+        self.assertIn('17 e 18', via['nota_trecho'])
+
+    def test_parque_das_laranjeiras_distingue_as_faces_e_os_bairros(self):
+        for fim in range(560, 585, 2):
+            via, = self.ler_json('/api/consulta', q=f'75654-{fim}')['resultados']
+            self.assertEqual(via['bairro'], 'Parque das Laranjeiras')
+            self.assertTrue(via['nota_trecho'] and via['fontes_de_trecho'])
+        for termo, ceps in [('Rua das Orquídeas', {'75654-568', '75654-592'}),
+                           ('Av. Dr. Eduval Pereira Maia', {'75654-566', '75654-698'}),
+                           ('Rua RI-8', {'75654-436', '75654-500'})]:
+            vias = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual({v['cep_publicado'] for v in vias}, ceps)
+        via, = self.ler_json('/api/consulta', q='Rua das Hortências')['resultados']
+        self.assertEqual(via['cep_publicado'], '75654-572')
+        self.assertIn('094/003', via['nota_trecho'])
+
     def test_santa_terezinha_distingue_os_dois_tracados_da_rua_7(self):
         for numero, etapa, cep in [('1', 'I', '75654-594'), ('6', 'II', '75654-618')]:
             termo = f'Rua {numero}, Jardim Santa Terezinha {etapa}'

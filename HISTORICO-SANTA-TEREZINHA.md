@@ -59,7 +59,11 @@ A [Lei nº 1.574/1998](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos
 | Rua Inácio Correa | Jardim Santa Terezinha II | [75654-614](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L726) | O IBGE identifica Inácio Correia entre R. N. Ribeiro e a Avenida 2 nas quadras 064 e 065. A planta e as listas usam Inácio Correa. A via chega à Antônio Lopes Gomes. |
 | Rua Raimundo N Ribeiro | Jardim Santa Terezinha II | [75654-618](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L892) | A Rua 6 de 2010 e a R. N. Ribeiro da planta municipal ocupam a mesma posição entre Delfino Curado e Inácio Correa. A Rua 5 liga Delfino Curado a essa transversal nos mapas e no memorial da Prefeitura de 2016. A correspondência é cartográfica. Não foi localizada lei de renomeação. |
 | Rua das Orquídeas | Jardim Santa Terezinha I | [75654-592](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L989) | O IBGE desenha a Rua das Orquídeas junto ao Parque das Laranjeiras. Os dois registros dessa rua no setor 0123 têm essa localidade. Falta comprovar onde fica a parte atendida pelo CEP do Jardim Santa Terezinha I. |
-| Rua das Orquídeas | Parque das Laranjeiras | [75654-568](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L990) | O CNEFE registra Parque das Laranjeiras em duas faces da Rua das Orquídeas no setor 0123. A via segue junto às ruas das Hortênsias e das Rosas. Falta delimitar a cobertura em relação ao Jardim Santa Terezinha I, CEP 75654-592. |
+| Rua das Orquídeas | Parque das Laranjeiras | [75654-568](https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L990) | O CNEFE registra Parque das Laranjeiras em duas faces da Rua das Orquídeas no setor 0123. A via segue junto às ruas das Hortências e das Rosas. Falta delimitar a cobertura em relação ao Jardim Santa Terezinha I, CEP 75654-592. |
+
+## Rua 7 e Rua da Queridinha
+
+A [revisão do Parque das Laranjeiras](HISTORICO-PARQUE-DAS-LARANJEIRAS.md) localizou a Rua da Queridinha entre as quadras municipais 17 e 18. Os 11 registros da face 051/006 da Rua 7 se concentram ao norte da Rua 2 do IBGE. A continuidade do traçado não comprova que o 75654-594 atenda a quadra 17.
 
 ## Fontes e alcance da conferência
 
