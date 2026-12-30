@@ -1,6 +1,149 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 202A",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-080",
+      "nota_trecho": "A Rua 202A liga a antiga Rua 22 à Avenida Doutor Gumercindo Otero. A Lei nº 3.228/2017 situa a UBS na esquina com a Rua 21, na quadra 27. A planta municipal marca “Rua 202” junto à quadra 25. A Lei nº 1.329/1995 deu o nome de Jorge Romano Júnior à Rua 202, sem a letra A, em outro trecho.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.228/2017",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8ffa9e00aba209992b4b2c680b2fdcf8.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º localiza o prédio da unidade de saúde na Rua 21 com a Rua 202-A, quadra 27, Setor Aeroporto.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=529",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 2,
+          "nota": "O art. 2º, IV, delimita a obra na Rua 202-A entre a Rua 22 e a Avenida Gumercindo Otero.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0099 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000099/A3_521380605000099_MSU.pdf",
+          "pagina": 1,
+          "nota": "Rua 202 A nas quadras censitárias 009, 011, 013 e 015, face 003."
+        },
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces da Rua 202 A terminam na Rua 22. A Rua 202 aparece a partir da Rua 17."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta repete o rótulo Rua 202 junto às quadras municipais 25 e 23."
+        },
+        {
+          "titulo": "Lei nº 1.329/1995",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ce6708ced0c736a37afd2ab89ceffa42.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º trata da Rua 202, hoje Rua Jorge Romano Júnior, CEP 75654-084.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2449",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua 203",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-092",
+      "nota_trecho": "A Rua 203 vai da Avenida Coronel Fernando Barbosa à Rua 213, passando pelas ruas 212A e 212. A quadra censitária 035 interrompe a ligação direta com a Rua 203A. A menção à Rua 203 na esquina da Rua 17 em 1994 foi substituída por Rua 203-A em 1995 na descrição de um terreno.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 035, contornada pela Rua 214, separa a 203 da 203A. A 203 chega à Rua 213 e a 203A à antiga Rua 215."
+        },
+        {
+          "titulo": "Lei nº 1.292/1994",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1826/Lei-1",
+          "pagina": 1,
+          "nota": "O art. 1º de 1994 menciona a Rua 203 na esquina da Rua 17, quadra 134. A Lei nº 1.324/1995 substituiu essa descrição.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2711",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1830/lei-1292-1994"
+        },
+        {
+          "titulo": "Lei nº 1.324/1995",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1618/Lei-n-1324-95",
+          "pagina": 1,
+          "nota": "A nova redação do art. 1º da Lei nº 1.292/1994 situa o imóvel na Rua 17 com a Rua 203-A. O ato altera a descrição do terreno e não renomeia a rua.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2444",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1589/lei-1324-1995"
+        }
+      ]
+    },
+    {
+      "via": "Rua 203A",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-088",
+      "nota_trecho": "A Rua 203A liga a antiga Rua 215 à Avenida Doutor Gumercindo Otero. Passa pela Rua 17 e encontra as ruas 18A e 22B em pontos diferentes. A Lei nº 1.324/1995 identifica a esquina com a Rua 17. A obra prevista em 1996 abrangia apenas o trecho da Rua 18 até a avenida.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.324/1995",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1618/Lei-n-1324-95",
+          "pagina": 1,
+          "nota": "A nova redação do art. 1º da Lei nº 1.292/1994 situa o imóvel na Rua 17 com a Rua 203-A. O ato altera a descrição do terreno e não renomeia a rua.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2444",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1589/lei-1324-1995"
+        },
+        {
+          "titulo": "Lei nº 1.292/1994",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1826/Lei-1",
+          "pagina": 1,
+          "nota": "O art. 1º de 1994 menciona a Rua 203 na esquina da Rua 17, quadra 134. A Lei nº 1.324/1995 substituiu essa descrição.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2711",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1830/lei-1292-1994"
+        },
+        {
+          "titulo": "Lei nº 1.341/1995",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1",
+          "pagina": 2,
+          "nota": "O art. 2º, III, usa a Rua 203-A como limite de obras nas ruas 22, 19 e 18-A.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461",
+          "pdf_camara_assinado": true,
+          "ficha_camara": "https://leis.morrinhos.go.leg.br/leis/1851/lei-1341-1995"
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 2,
+          "nota": "O art. 2º, IV, delimita a obra da Rua 203-A entre a Rua 18 e a Avenida Gumercindo Otero.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0071 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf",
+          "pagina": 1,
+          "nota": "A quadra censitária 035, contornada pela Rua 214, separa a 203 da 203A. A 203 chega à Rua 213 e a 203A à antiga Rua 215."
+        },
+        {
+          "titulo": "IBGE, setor 0100 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 203 A cruza a Rua 17 e recebe a Rua 22 B."
+        },
+        {
+          "titulo": "IBGE, setor 0099 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000099/A3_521380605000099_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 203 A encontra a Rua 18 A e segue até a Avenida Gumercindo Otero."
+        }
+      ]
+    },
+    {
       "via": "Rua 1",
       "bairro": "Setor Aeroporto",
       "cep": "75654-060",

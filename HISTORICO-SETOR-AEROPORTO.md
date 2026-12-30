@@ -1,4 +1,6 @@
-# Setor Aeroporto · Rua 1, Rua 1A e antiga Rua 22
+# Setor Aeroporto · histórico e limites das vias
+
+[Rua 1 e Rua 1A](#rua-1-viela-1-e-rua-1a) · [Rua 22 e vias vizinhas](#rua-22-a-e-rua-22b) · [Ruas 202A, 203 e 203A](#ruas-202a-203-e-203a)
 
 [Inventário do bairro](INVENTARIO-HISTORICO.md#setor-aeroporto) · [Caderno cartográfico](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) · [Conferência postal](CONFERENCIA-CEPS.md#rua-22-em-cinco-bairros)
 
@@ -56,8 +58,39 @@ A [lista de dezembro, p. 20](https://morrinhos.go.gov.br/wp-content/uploads/2025
 
 **O que falta.** Um registro postal que indique os limites, a face ou a faixa numérica de cada CEP. A continuidade do traçado não prova que o CEP 75654-081 tenha sido substituído pelo 75654-058. O buscador mantém as duas fichas, sem transferir automaticamente o histórico do Oeste para o Aeroporto.
 
+## Ruas 202A, 203 e 203A
+
+**São três vias com fichas postais distintas.** A Rua 203 e a 203A seguem aproximadamente o mesmo alinhamento, mas uma quadra interrompe o caminho. A 202A corre paralela à 203A. As grafias com espaço ou hífen preservam a letra A na busca.
+
+![Faces de quadra das ruas 202A, 203 e 203A e posição da antiga 202](pesquisa-cartografica/aeroporto-ruas-202a-203-e-203a.svg)
+
+| Via | CEP | Extensão observada na malha de 2022 | Registros do CNEFE em 2010 e 2022 |
+|---|---|---|---|
+| Rua 202A | 75654-080 | Antiga Rua 22 até a Avenida Doutor Gumercindo Otero | 15 e 14 |
+| Rua 203 | 75654-092 | Avenida Coronel Fernando Barbosa até a Rua 213 | 4 e 7 |
+| Rua 203A | 75654-088 | Antiga Rua 215 até a Avenida Doutor Gumercindo Otero | 58 e 72 |
+
+As edições de novembro de 2024 e janeiro de 2025 já distinguem esses pares de nome e CEP. A [lista municipal de dezembro de 2025, p. 13](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=13) e as [consultas arquivadas dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L268-L270) coincidem. Os totais do [CNEFE 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) e do [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) são contagens por nome nos setores pesquisados. Os 93 registros de 2022 ainda traziam o CEP geral 75650-000. Os limites no mapa indicam onde o IBGE registrou cada nome. A cobertura de entrega por número ou lado da rua continua sem delimitação.
+
+### Por que a 202A não recebeu o histórico da 202
+
+A [planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) imprime “Rua 202” junto à quadra 25 e também junto à 23. Duas referências permitem distinguir os trajetos.
+
+- A [Lei nº 1.418/1996, art. 2º, IV, p. 2](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=2) situa a 202-A entre a 22 e a Avenida Doutor Gumercindo Otero. A [Lei nº 3.228/2017, art. 1º](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8ffa9e00aba209992b4b2c680b2fdcf8.pdf) localiza a UBS do Setor Noroeste na quadra 27 **do Setor Aeroporto**, na esquina da 21 com a 202-A. O nome da unidade de saúde não determina o bairro postal. No [setor 0099](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000099/A3_521380605000099_MSU.pdf), a 202 A aparece na face 003 das quadras censitárias 009, 011, 013 e 015. No [0100](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf), aparece na face 001 das quadras 010, 012, 014 e 016.
+- O art. 1º da [Lei nº 1.329/1995](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ce6708ced0c736a37afd2ab89ceffa42.pdf) deu à **Rua 202** o nome de Rua Jorge Romano Júnior, [CEP 75654-084](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=14). A malha registra a 202 sem sufixo desde a Rua 17, nas faces 026/001 e 027/003 do setor 0100, em direção à Avenida Coronel Fernando Barbosa pelo setor 0071. Entre a antiga Rua 22 e a 17 faltam faces que sustentem uma ligação direta entre a 202A e a 202.
+
+### A esquina da Rua 17 e a interrupção entre a 203 e a 203A
+
+Em 1994, o [art. 1º da Lei nº 1.292](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1826/Lei-1) descreveu a quadra 134, destinada à Viação Paraúna, na esquina das ruas 17 e 203. Em 1995, a [Lei nº 1.324, art. 1º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1618/Lei-n-1324-95) substituiu o artigo, alterou as medidas e identificou a esquina como **Rua 17 com Rua 203-A**. A planta municipal assinala a garagem da Viação Paraúna nessa posição. A referência à quadra 134 pertence ao ato da época. A revisão da descrição do imóvel não demonstra que a 203 mudou de nome.
+
+- **203.** No [setor 0071](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf), as faces 038/001, 039/005, 040/005, 037/001 e 041/003 acompanham a rua da avenida até a 213, passando pela 212A e pela 212. O contorno da quadra censitária 035 corresponde à Rua 214. A planta municipal identifica Detran e Sucam no interior dessa quadra.
+- **203A.** Na outra ponta da quadra, as faces 023/003 e 024/001 vão da antiga 215 à 210. A rua passa pela 17 e pela 18 nas quadras 027 a 030 do setor 0100. A 22B e a 18A terminam em lados opostos, em cruzamentos distintos. Na direção da avenida, a rua passa pela antiga 22 e pelas ruas 19, 20 e 21. Conferir o lado da 203A nas quadras 001 a 008 do setor 0099 e a face 001 das quadras 009, 011, 013 e 015.
+- **Limites das obras.** A [Lei nº 1.341/1995, art. 2º, III, p. 2](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1#page=2) usa a 203-A como extremo das obras das ruas 22, 19 e 18-A. A [Lei nº 1.418/1996](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=2) abrange a 203-A da 18 à avenida. A esquina da 17 documentada em 1995 já mostra o uso do nome além desse trecho.
+
+Na pesquisa dos atos municipais e dos índices da Prefeitura e da Câmara, não foi localizada lei que atribua outro nome às três ruas. As menções entram como fontes de localização. Uma mudança de nome exigiria ato ou correspondência documental que identificasse a mesma via. [Exemplares e divergência de data](LEGISLACAO.md#setor-aeroporto--ruas-202a-203-e-203a)
+
 ## Como retomar
 
 Cruzar as [faces de logradouros do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) com o CNEFE pelo setor, pela quadra e pela face. Preservar o tipo da via, o bairro e o sufixo. Os números municipais 24 e 68 vêm da planta e das leis, enquanto códigos como 030/004 identificam quadra e face censitárias. A pesquisa utilizou somente dados agregados de logradouros. As [fontes catalogadas](dados/pesquisa-historica.json) registram os exemplares consultados.
 
-Restam 16 fichas na triagem inicial do bairro. Começar pelas ruas 202A, 203 e 203A, comparando a Rua 22 e a Avenida Doutor Gumercindo Otero com os trechos de obras da Lei nº 1.418/1996.
+Restam 13 fichas na triagem inicial do bairro. Começar pelas ruas 204, 204B e 205, verificando os sufixos e os extremos das obras de 1995 e 1996.

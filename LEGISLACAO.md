@@ -8,6 +8,19 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Setor Aeroporto · ruas 202A, 203 e 203A
+
+Os quatro atos complementam o [estudo dos cruzamentos](HISTORICO-SETOR-AEROPORTO.md#ruas-202a-203-e-203a). Os exemplares assinados estão no [acervo de apoio](fontes/leis/apoio/) e no [catálogo de fontes](dados/pesquisa-historica.json). As fichas continuam sem alteração de nome comprovada.
+
+| Ato e exemplar assinado | Prefeitura | O que o ato permite localizar |
+|---|---|---|
+| [1.292 de 20/10/1994 · Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1826/Lei-1) | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2711) | Art. 1º, p. 1. Rua 17 com 203 na descrição original da quadra 134. |
+| [1.324 de 23/02/1995 · Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1618/Lei-n-1324-95) | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2444) | Art. 1º, p. 1. A nova redação da Lei nº 1.292 identifica a Rua 203-A na esquina. |
+| [1.341 de 24/04/1995 · Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1#page=2) | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461) | Art. 2º, III, p. 2. A Rua 203-A delimita obras nas ruas 22, 19 e 18-A. |
+| [3.228 de 24/02/2017 · Prefeitura](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8ffa9e00aba209992b4b2c680b2fdcf8.pdf) | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=529) | Art. 1º, p. 1. Denominação do prédio da UBS na Rua 21 com a 202-A. Certidão de 24/02/2017 e vigência na publicação, art. 2º. |
+
+A Prefeitura oferece transcrições da [Lei nº 1.292](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1292-de-20-de-outubro-de-1994.pdf) e da [Lei nº 1.324](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1324-de-23-de-fevereiro-de-1995.pdf). O exemplar assinado da segunda traz 1995 no cabeçalho e 1994 no fecho. O ano de referência segue o cabeçalho e a transcrição municipal. As datas de publicação das três leis da década de 1990 ficaram em aberto. Para o traçado da 202-A e a extensão da obra na 203-A, consultar também a [Lei nº 1.418/1996, art. 2º, IV](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=2).
+
 ## Setor Aeroporto · cruzamentos das ruas 1A, 22 e 22-A
 
 O [relatório do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) relaciona as quadras 24 e 68 ao percurso da [Lei nº 3.625/2021](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/7c39b8555edafdac34c0ef47ff91844b.pdf). Os atos abaixo servem para localização. O acervo preserva os nomes originais e não os classifica como mudanças de denominação. As três primeiras cópias assinadas foram obtidas na Câmara. As duas últimas são da Prefeitura. Nos cinco atos, a vigência depende da publicação.

@@ -103,6 +103,25 @@ class TestInterface(unittest.TestCase):
                 self.assertFalse({'Rua das Flores', 'Rua do Comércio'} &
                                  {n['nome'] for n in outra['nomes_historicos']})
 
+    def test_aeroporto_preserva_os_sufixos_de_202a_e_203a(self):
+        ids = set()
+        for termo, cep, ponto in [
+            ('Rua 202-A', '75654-080', 'quadra 27'),
+            ('Rua 203', '75654-092', 'Rua 213'),
+            ('Rua 203 A', '75654-088', 'Rua 17'),
+        ]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo, bairro='Setor Aeroporto')['resultados']
+                self.assertEqual(via['cep_publicado'], cep)
+                ids.add(via['trecho_id'])
+                self.assertIn(ponto, via['nota_trecho'])
+                self.assertTrue(via['fontes_de_trecho'])
+                self.assertEqual(via['historico_nomes'], [])
+        self.assertEqual(len(ids), 3)
+        antiga, = self.ler_json('/api/consulta', q='Rua 202', bairro='Setor Aeroporto')['resultados']
+        self.assertEqual(antiga['cep_publicado'], '75654-084')
+        self.assertNotIn(antiga['trecho_id'], ids)
+
     def test_aeroporto_distingue_as_ruas_1_e_22_e_suas_vizinhas(self):
         ids = set()
         for cep, termo, referencia in [

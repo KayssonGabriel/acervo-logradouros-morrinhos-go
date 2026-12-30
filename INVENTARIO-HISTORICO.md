@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 10 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 34 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 37 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 290 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 611 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 608 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -22,7 +22,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---:|---:|---:|---:|
 | Centro | 44 | 11 | 31 | 0 | 2 |
 | Setor Oeste | 12 | 0 | 12 | 0 | 0 |
-| Setor Aeroporto | 35 | 0 | 19 | 16 | 0 |
+| Setor Aeroporto | 35 | 0 | 22 | 13 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
 | Vila Nunes | 10 | 0 | 8 | 2 | 0 |
 | Vila Santos Dumont | 40 | 0 | 9 | 31 | 0 |
@@ -194,13 +194,13 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-076 | Rua 21 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) |
 | 75654-078 | Rua 22B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
 | 75654-079 | Rua 22-A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
-| 75654-080 | Rua 202A | Triagem inicial | — | — |
+| 75654-080 | Rua 202A | Nota territorial | — | — |
 | 75654-081 | Rua 22 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
 | 75654-082 | Rua 18 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-17-18-tres-bairros) |
 | 75654-086 | Rua 212 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
-| 75654-088 | Rua 203A | Triagem inicial | — | — |
+| 75654-088 | Rua 203A | Nota territorial | — | — |
 | 75654-089 | Rua 214A | Triagem inicial | — | — |
-| 75654-092 | Rua 203 | Triagem inicial | — | — |
+| 75654-092 | Rua 203 | Nota territorial | — | — |
 | 75654-094 | Rua 212A | Triagem inicial | — | — |
 | 75654-098 | Rua 204A | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-204a-205b) |
 | 75654-100 | Rua 205B | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-204a-205b) |

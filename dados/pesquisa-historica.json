@@ -1,6 +1,73 @@
 {
   "fontes": [
     {
+      "id": "lei-3228-2017-prefeitura",
+      "titulo": "Lei nº 3.228/2017, UBS na esquina das ruas 21 e 202-A",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/8ffa9e00aba209992b4b2c680b2fdcf8.pdf",
+      "arquivo": "lei-3228-2017-prefeitura.pdf",
+      "publicacao": "2017",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "12e5fd2369eb3cc8c6a7b602dbe7c83db574f446b8a020204a8dce603dd0a881",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=529",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-1292-1994-camara",
+      "titulo": "Lei nº 1.292/1994, Rua 17 e Rua 203 na redação de 1994",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1826/Lei-1",
+      "arquivo": "lei-1292-1994-camara.pdf",
+      "publicacao": "1994",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "69a96126452edc9a1ec5ef7f9db6d2c74eecae0ea7df3cbb48572180a26fe611",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2711",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1830/lei-1292-1994"
+    },
+    {
+      "id": "lei-1324-1995-camara",
+      "titulo": "Lei nº 1.324/1995, Rua 17 e Rua 203-A na redação de 1995",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1618/Lei-n-1324-95",
+      "arquivo": "lei-1324-1995-camara.pdf",
+      "publicacao": "1995",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "e38f91ec1dd230eab52e69cbc7687c32043b0c9dd91d3867d20d68b112fcca78",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2444",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1589/lei-1324-1995"
+    },
+    {
+      "id": "lei-1341-1995-camara",
+      "titulo": "Lei nº 1.341/1995, pavimentação no Setor Aeroporto",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1",
+      "arquivo": "lei-1341-1995-camara.pdf",
+      "publicacao": "1995",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "d184d0d07d2bf0c11b208b772c1c353e77ed0382f12b32b1288948f033e5ecc2",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1851/lei-1341-1995"
+    },
+    {
       "id": "lei-3990-2024-prefeitura",
       "titulo": "Lei nº 3.990/2024, Rua 22-A no Setor Aeroporto",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/710bbdf6eae29107154c2a5bfe7535d8.pdf",
