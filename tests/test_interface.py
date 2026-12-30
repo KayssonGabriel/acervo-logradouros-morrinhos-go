@@ -120,6 +120,30 @@ class TestInterface(unittest.TestCase):
         self.assertEqual(oeste['historico_nomes'][0]['numero'], '506')
         self.assertNotEqual(oeste['trecho_id'], vila['trecho_id'])
 
+    def test_etapas_de_cristina_park_e_sufixos_das_vias(self):
+        for termo, finais in [
+            ('CP07A', {701, 724}), ('Rua CP-7', {700}), ('CP05', {696}),
+            ('Rua CP-7-A Cristina Park II', {724}), ('CP07A, Cristina Parque', {701}),
+            ('CP06A, Setor Residencial Cristina Park II', {722}),
+            ('CP-3A', {438, 682}), ('CP03A Residencial Cristina Park', {682}),
+            ('Rua CP-7A, Cristina Park 2, 75652-701', set()),
+            ('Rua CP-8', {702, 726}), ('Rua CP-11', {708, 732}),
+        ]:
+            with self.subTest(termo=termo):
+                vias = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual({v['cep_publicado'] for v in vias}, {f'75652-{n}' for n in finais})
+
+    def test_variantes_do_mapa_nas_quadras_23_e_24(self):
+        for nome, fim in [('Coronel Bento', 734), ('Sebastião', 738)]:
+            via, = self.ler_json('/api/consulta', q=f'Rua {nome} de Godoy')['resultados']
+            postal, = self.ler_json('/api/consulta', q=f'Rua {nome} Godoy, Cristina Park 2')['resultados']
+            self.assertEqual(via['trecho_id'], postal['trecho_id'])
+            self.assertEqual(via['cep_publicado'], f'75652-{fim}')
+            self.assertEqual(via['nomes_historicos'][0]['fonte_id'], 'ibge-0127-2022')
+            self.assertFalse(via['historico_nomes'])
+        vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
+        self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
+
     def test_ruas_e_vielas_do_monte_verde_na_mesma_ficha(self):
         finais = {3: 392, 4: 400, 5: 402, 6: 406, 7: 410, 8: 412, 9: 418, 10: 422,
                   11: 426, 12: 428, 13: 432, 15: 430, 16: 424, 17: 420, 18: 414, 20: 404}

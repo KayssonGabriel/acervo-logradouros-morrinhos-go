@@ -376,6 +376,12 @@ A Base de Faces do IBGE de 2022 registra a via como Rua Rodrigo Freitas de Morai
 
 Para retomar a conferência, falta uma fonte que identifique o trecho ou as faces atendidas pelo 75652-342 no Carmem Lúcia. O vínculo com o 75652-336 permanece em aberto.
 
+## Cristina Park e Cristina Park 2
+
+A [conferência por quadra](HISTORICO-CRISTINA-PARK.md) comparou 27 fichas postais com o histórico em aberto. A lista da Prefeitura de dezembro de 2025 inclui 26. Para a CP-7A, a [página 3 da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=3) registra 75652-724 em Cristina Park 2. Os [Correios](fontes/ceps/correios-2026-11-30-ruas-luz-e-caridade-e-cp-7a.csv#L3) também registram 75652-701 em Cristina Park. O [anexo da Lei nº 2.965/2013](fontes/leis/apoio/lei-2965-2013-camara-extrato.pdf#page=3) situa a rua entre 18-B e 18-A. Falta identificar as faces atendidas por cada CEP. A CP-7, entre 12 e 13, continua com 75652-700.
+
+O buscador aceita as grafias Coronel Bento de Godoy e Sebastião de Godoy para as quadras documentadas em Cristina Park 2. Os CEPs dos bairros vizinhos permanecem em fichas próprias.
+
 ## Monte Verde e Jardim Portugal
 
 A [comparação das 25 linhas do Monte Verde](HISTORICO-MONTE-VERDE.md) encontrou os mesmos nomes e códigos na lista de dezembro de 2025 e nas consultas arquivadas. As 16 variantes Rua e Viela passam a localizar a mesma ficha em cada caso. MV-18 e MV-21 conservam códigos distintos. A CP-3A e a MV-14 têm fichas próprias em Cristina Park. A Rua Carmindo Coelho Gouveia de Almeida, no Jardim Portugal, passou a ter denominação documentada no CEP 75652-466. Falta localizar o encontro da Rua Eurico Coelho Cruvinel (75652-467) com a FC-5.

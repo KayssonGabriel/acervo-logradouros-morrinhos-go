@@ -1,6 +1,103 @@
 {
   "fontes": [
     {
+      "id": "ibge-0095-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+      "arquivo": "A3_521380605000095_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "45780230bfdc3a38f9251f3a64e43bdd4e18240d1c13d0662d63825c19635c7b"
+    },
+    {
+      "id": "ibge-0126-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+      "arquivo": "A3_521380605000126_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "24d244f4418d354427ba5c2481ba8682515e71c50ed63ca4a3fa4a6f1f715401"
+    },
+    {
+      "id": "ibge-0127-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+      "arquivo": "A3_521380605000127_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "f87fb5abc04421d31fbfb1d210d74839e21037915b5f34a64cffbee97ca9cccc"
+    },
+    {
+      "id": "lei-2681-2010-camara",
+      "titulo": "Lei nº 2.681/2010, quadra 05 junto à CP-4 e à CP-3",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1293/Lei-n-2681-2010",
+      "arquivo": "lei-2681-2010-camara.pdf",
+      "publicacao": "2010",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "5a170489c7553e231635deb28410d7116ca8c68af4f0fb1dea989ccfb0ae666e",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1292/lei-2681-2010",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1321",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.681-Doao-terreno.-Abrigo-Idosos.-Centro-Esprita-Luz-e-Caridade.pdf"
+    },
+    {
+      "id": "lei-2965-2013-camara-extrato",
+      "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+      "arquivo": "lei-2965-2013-camara-extrato.pdf",
+      "publicacao": "2013",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "39a9b899f40cab8815215dda4d7125b4b0b8c62b4811b445def527d748987068",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.965-Cheque-moradia-e-FGTS.-Habitacao-de-interesse-social.pdf",
+      "sha256_original": "97e08463dfd497c260c17cff888a94ce16347434c1f921eef9d5d4a0b0d0a9a7"
+    },
+    {
+      "id": "lei-2995-2013-camara",
+      "titulo": "Lei nº 2.995/2013, área verde na quadra 22 de Cristina Park II",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2755/Lei-n-2995-2013",
+      "arquivo": "lei-2995-2013-camara.pdf",
+      "publicacao": "2013",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "9aaf46fcd1c81a5b6738e2a46390593c39da6eb79c5d85f9750d275091b6c1b3",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2629/lei-2995-2013",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=891",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.995-Relocacao-e-remanejamento-de-areas-verdes.-Cristina-Park.pdf"
+    },
+    {
       "id": "lei-1756-2000-camara",
       "titulo": "Lei nº 1.756/2000, confrontações da quadra 03 no Monte Verde",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/999/Lei-n-1756-2000",
@@ -1802,6 +1899,38 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "grafia-mapa-75652-734",
+      "nome": "Rua Coronel Bento de Godoy",
+      "localidade": "Cristina Park 2",
+      "fonte_id": "ibge-0127-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Rua Coronel Bento Godoy",
+      "vinculo_postal": {
+        "nome": "Rua Coronel Bento Godoy",
+        "bairro": "Cristina Park 2",
+        "cep": "75652-734"
+      },
+      "nota_vinculo": "O mapa do IBGE traz Rua Coronel Bento de Godoy. A planta municipal traz Rua Cel. Bento Godoy entre as quadras 22 e 23, da CP-11 à Rua Joaquim Godoy. A via segue em direção ao Residencial Dona Ondina (75652-758). O limite postal permanece em aberto. A preposição é uma variante cartográfica. Não foi localizada lei de renomeação."
+    },
+    {
+      "id": "grafia-mapa-75652-738",
+      "nome": "Rua Sebastião de Godoy",
+      "localidade": "Cristina Park 2",
+      "fonte_id": "ibge-0127-2022",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2022,
+      "nome_correspondente": "Rua Sebastião Godoy",
+      "vinculo_postal": {
+        "nome": "Rua Sebastião Godoy",
+        "bairro": "Cristina Park 2",
+        "cep": "75652-738"
+      },
+      "nota_vinculo": "O IBGE usa Rua Sebastião de Godoy. A via parte da CP-12, passa pela CP-10 e pela CP-11 e acompanha a quadra 24 até a Rua Coronel Bento Godoy. Faltam os limites com os registros do Residencial Dona Ondina (75652-750) e do Setor Cordeiro II (75652-742). A preposição é uma variante cartográfica. Não foi localizada lei de renomeação."
+    },
     {
       "id": "grafia-mapa-75652-392",
       "nome": "Rua MV-3",

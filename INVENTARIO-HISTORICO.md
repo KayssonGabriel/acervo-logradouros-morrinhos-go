@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 36 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 160 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 38 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 185 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 275 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 473 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 264 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 457 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -33,8 +33,8 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Barra do Cordeiro | 12 | 1 | 11 | 0 | 0 |
 | Condomínio Recanto das Araras | 7 | 0 | 7 | 0 | 0 |
 | Conjunto Residencial Monte Verde | 23 | 16 | 7 | 0 | 0 |
-| Cristina Park | 16 | 0 | 5 | 11 | 0 |
-| Cristina Park 2 | 11 | 0 | 6 | 5 | 0 |
+| Cristina Park | 16 | 0 | 16 | 0 | 0 |
+| Cristina Park 2 | 11 | 2 | 9 | 0 | 0 |
 | Desmembramento Fernando Azzi Teixeira | 4 | 0 | 3 | 1 | 0 |
 | Distrito Agroindustrial de Morrinhos | 8 | 0 | 1 | 7 | 0 |
 | Distrito de Pequenas Indústrias de Morrinhos | 12 | 0 | 12 | 0 | 0 |
@@ -447,38 +447,38 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-680 | Rua MV-14 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mv14) |
-| 75652-682 | Rua CP-3A | Triagem inicial | — | — |
-| 75652-686 | Rua CP-1 | Triagem inicial | — | — |
-| 75652-688 | Rua CP-2 | Triagem inicial | — | — |
-| 75652-690 | Avenida Central | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-central-quatro-bairros) |
-| 75652-692 | Rua CP-3 | Triagem inicial | — | — |
-| 75652-694 | Rua CP-4 | Triagem inicial | — | — |
-| 75652-696 | Rua CP-5 | Triagem inicial | — | — |
-| 75652-698 | Rua CP-6 | Triagem inicial | — | — |
-| 75652-700 | Rua CP-7 | Triagem inicial | — | — |
-| 75652-701 | Rua CP-7A | Triagem inicial | — | — |
-| 75652-702 | Rua CP-8 | Triagem inicial | — | — |
-| 75652-704 | Rua CP-9 | Triagem inicial | — | — |
-| 75652-706 | Rua CP-10 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
-| 75652-708 | Rua CP-11 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
-| 75652-710 | Rua Felicidade Estrela de Godoy | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
+| 75652-680 | Rua MV-14 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mv14) |
+| 75652-682 | Rua CP-3A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-686 | Rua CP-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-688 | Rua CP-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-690 | Avenida Central | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-central-quatro-bairros) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-692 | Rua CP-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-694 | Rua CP-4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-696 | Rua CP-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-698 | Rua CP-6 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-700 | Rua CP-7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-701 | Rua CP-7A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-702 | Rua CP-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-704 | Rua CP-9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-706 | Rua CP-10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
+| 75652-708 | Rua CP-11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
+| 75652-710 | Rua Felicidade Estrela de Godoy | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [3](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
 
 ### Cristina Park 2
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-720 | Rua Felicidade Estrela de Godoy | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
-| 75652-722 | Rua CP-6A | Triagem inicial | — | — |
-| 75652-724 | Rua CP-7A | Triagem inicial | — | — |
-| 75652-726 | Rua CP-8 | Triagem inicial | — | — |
-| 75652-728 | Rua CP-9 | Triagem inicial | — | — |
-| 75652-730 | Rua CP-10 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
-| 75652-732 | Rua CP-11 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
-| 75652-733 | Rua CP-12 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
-| 75652-734 | Rua Coronel Bento Godoy | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#coronel-bento-godoy) |
-| 75652-736 | Rua Joaquim Godoy | Triagem inicial | — | — |
-| 75652-738 | Rua Sebastião Godoy | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) |
+| 75652-720 | Rua Felicidade Estrela de Godoy | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [3](pesquisa-cartografica/trechos-em-pesquisa.html#parque-solar-buritis) |
+| 75652-722 | Rua CP-6A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-724 | Rua CP-7A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-726 | Rua CP-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-728 | Rua CP-9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-730 | Rua CP-10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
+| 75652-732 | Rua CP-11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
+| 75652-733 | Rua CP-12 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-cp10-cp11-cp12) |
+| 75652-734 | Rua Coronel Bento Godoy | Nome em fonte | Rua Coronel Bento de Godoy | [1](pesquisa-cartografica/trechos-em-pesquisa.html#coronel-bento-godoy) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-736 | Rua Joaquim Godoy | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
+| 75652-738 | Rua Sebastião Godoy | Nome em fonte | Rua Sebastião de Godoy | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-ii-zeze-romano) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristina-park-divisas) |
 
 ### Desmembramento Fernando Azzi Teixeira
 

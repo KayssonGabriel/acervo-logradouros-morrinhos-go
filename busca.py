@@ -135,6 +135,10 @@ GRAFIAS_MARCELANIA = {
 # A Lei nº 3.481/2019 e a TP nº 08/2020 identificam o setor e o loteamento.
 # A busca conserva o bairro postal e os CEPs de cada via.
 NOMES_DE_BAIRRO = {
+    # O IBGE registra Cristina Parque. A Lei nº 2.995/2013 identifica Cristina Park II.
+    **{prefixo + 'cristina ' + grafia + sufixo: 'cristina park 2' if sufixo else 'cristina park'
+       for prefixo in ('', 'residencial ', 'setor ', 'setor residencial ')
+       for grafia in ('park', 'parque') for sufixo in ('', ' 2', ' ii')},
     **dict.fromkeys(GRAFIAS_MARCELANIA, 'povoado de marcelania'),
     **dict.fromkeys(
         ('monte verde', 'setor monte verde', 'residencial monte verde',
@@ -203,6 +207,8 @@ def interpretar(termo, bairro):
     if numero and expandir(chave(nome_informado[:numero.start()])) not in TIPOS:
         nome_informado = NUMERO_EXPLICITO.sub('', nome_informado)
     nome = chave(nome_informado)
+    # A letra distingue CP-7A de CP-7, inclusive nas grafias CP07A e CP-7-A.
+    nome = re.sub(r'\bcp\s*0*(\d+)\s*a\b', r'cp \1a', nome)
     digitos = next(iter(ceps), None)
     cep = f'{digitos[:5]}-{digitos[5:]}' if digitos else None
     cep_geral = bool(cep == '75650-000' and nome)

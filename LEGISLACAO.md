@@ -8,6 +8,14 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Cristina Park e Cristina Park II
+
+Três atos localizam quadras e vias. A [conferência de Cristina Park](HISTORICO-CRISTINA-PARK.md#fontes-municipais) reúne os exemplares assinados da Câmara, os textos da Prefeitura e as cópias de consulta. São referências territoriais, sem alteração de denominação demonstrada.
+
+- [Lei nº 2.681/2010, art. 1º](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1321). A área pública da quadra 05 confronta com CP-4 e CP-3.
+- [Lei nº 2.965/2013, art. 3º](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862). O [desenho anexo](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013#page=3) identifica CP-6A e CP-7A nas quadras 18-C, 18-B e 18-A.
+- [Lei nº 2.995/2013, art. 1º, II](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=891). A quadra 22 integra Cristina Park II. O texto cita a aprovação pelo Decreto nº 905/2013.
+
 ## Jardim Portugal e o acesso ao Monte Verde
 
 A [Lei nº 1.467/1996, art. 2º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1525/Lei-n-1467-96) autoriza a abertura de duas vias na área descrita no art. 1º como Cordeiro. A ementa trata de doação. As denominações estão nas alíneas do artigo. A [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2427) fornece uma [transcrição](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1467-de-12-de-dezembro-de-1996.pdf). O [exemplar da Câmara](https://leis.morrinhos.go.leg.br/leis/1527/lei-1467-1996) contém assinaturas. O art. 3º prevê vigência na publicação. A data de publicação aguarda certidão.

@@ -1,6 +1,762 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua MV-14",
+      "bairro": "Cristina Park",
+      "cep": "75652-680",
+      "nota_trecho": "A MV-14 vai da antiga MV-2 à Avenida Central. As quadras 01 a 03 de Cristina Park ficam de frente para a quadra 08 do Monte Verde (75652-436). A planta e o IBGE permitem distinguir os lados. Falta a distribuição postal por número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 001/001 a 003/001 em frente a 023/003."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-3A",
+      "bairro": "Cristina Park",
+      "cep": "75652-682",
+      "nota_trecho": "Da Avenida Central à CP-3, ao longo da quadra 04, no alinhamento da MV-14. O CNEFE registra Cristina Parque nas duas faces. Falta distinguir o alcance deste CEP e do 75652-438 do Monte Verde.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 005/015 e 020/001."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-1",
+      "bairro": "Cristina Park",
+      "cep": "75652-686",
+      "nota_trecho": "Entre as quadras 01 e 02, cruza a CP-4 e segue entre 06 e 07 até a Rua Felicidade Estrela de Godoy. Na outra ponta encontra a MV-14.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 002/004 e 003/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 004/002 e 005/004."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-2",
+      "bairro": "Cristina Park",
+      "cep": "75652-688",
+      "nota_trecho": "Entre a MV-14 e a Rua Felicidade Estrela de Godoy, atravessa a CP-4 entre os pares de quadras 02 e 03 e 07 e 08.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 001/004 e 002/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 005/002 e 006/004."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Central",
+      "bairro": "Cristina Park",
+      "cep": "75652-690",
+      "nota_trecho": "O trecho entre a junção da MV-14 com a CP-3A e a Rua Felicidade Estrela de Godoy atravessa a CP-4. A lei sobre a Avenida Central do Monte Verde não basta para estender a mudança de nome a Cristina Park.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 001/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 006/002 e 007/004."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-3",
+      "bairro": "Cristina Park",
+      "cep": "75652-692",
+      "nota_trecho": "Liga a CP-3A à Rua Felicidade Estrela de Godoy. Cruza a CP-4 junto à área pública da quadra 05 e segue entre as quadras 09 e 10.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 005/014 e 020/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 007/002 e 008/004."
+        },
+        {
+          "titulo": "Lei nº 2.681/2010, quadra 05 junto à CP-4 e à CP-3",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1293/Lei-n-2681-2010",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1292/lei-2681-2010",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1321",
+          "pagina": 1,
+          "nota": "O art. 1º situa a área pública da quadra 05 com frente para a CP-4 e lateral para a CP-3."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-4",
+      "bairro": "Cristina Park",
+      "cep": "75652-694",
+      "nota_trecho": "A transversal sai da Avenida Chiquinho Canedo, cruza a Avenida Central e a CP-3 junto à quadra 05 e segue até a CP-11.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 004/001 a 009/001."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 029/001 e 031/001."
+        },
+        {
+          "titulo": "Lei nº 2.681/2010, quadra 05 junto à CP-4 e à CP-3",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1293/Lei-n-2681-2010",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1292/lei-2681-2010",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1321",
+          "pagina": 1,
+          "nota": "O art. 1º situa a área pública da quadra 05 com frente para a CP-4 e lateral para a CP-3."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-5",
+      "bairro": "Cristina Park",
+      "cep": "75652-696",
+      "nota_trecho": "Entre a CP-4 e a Rua Felicidade Estrela de Godoy, separa as quadras 10 e 11. O CNEFE registra CP 5 neste trecho. Outro rótulo CP 5 aparece no ramal da MV-1, ao norte da CP-3A, onde o CNEFE registra MV 1A. A cobertura deste CEP naquele ramal permanece em aberto.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 008/002 e 009/004."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 005/007 e 005/017 no ramal ao norte da CP-3A."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-6",
+      "bairro": "Cristina Park",
+      "cep": "75652-698",
+      "nota_trecho": "Entre as quadras 11 e 12, da CP-4 à Rua Felicidade Estrela de Godoy. Do outro lado da transversal, a planta identifica a CP-6A (75652-722).",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 009/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 029/004."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-7",
+      "bairro": "Cristina Park",
+      "cep": "75652-700",
+      "nota_trecho": "Entre as quadras 12 e 13, da CP-4 à Rua Felicidade Estrela de Godoy. A planta identifica a CP-7A em separado, entre as quadras 18-B e 18-A.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 029/002 e 031/004."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-7A",
+      "bairro": "Cristina Park",
+      "cep": "75652-701",
+      "nota_trecho": "A CP-7A separa 18-B e 18-A entre a Rua Felicidade Estrela de Godoy e a CP-12. Os Correios distinguem Cristina Park (75652-701) e Cristina Park 2 (75652-724). A lista municipal de dezembro de 2025 só traz o segundo. Falta identificar os lados ou números de cada CEP.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-8",
+      "bairro": "Cristina Park",
+      "cep": "75652-702",
+      "nota_trecho": "O eixo passa entre as quadras 13 e 14, cruza a Rua Felicidade Estrela de Godoy e segue entre 18-A e 19. A planta mostra continuidade. Falta delimitar a cobertura de 75652-702 e 75652-726 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 031/002, 032/004 e 033/004."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-9",
+      "bairro": "Cristina Park",
+      "cep": "75652-704",
+      "nota_trecho": "O eixo passa entre as quadras 14 e 15, cruza a Rua Felicidade Estrela de Godoy e segue entre 19 e 20. A planta mostra continuidade. Falta delimitar a cobertura de 75652-704 e 75652-728 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 032/002, 035/005, 033/002 e 034/005."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-10",
+      "bairro": "Cristina Park",
+      "cep": "75652-706",
+      "nota_trecho": "O eixo passa entre as quadras 15 e 16, cruza a Rua Felicidade Estrela de Godoy e segue entre 20 e 21. A planta mostra continuidade. Falta delimitar a cobertura de 75652-706 e 75652-730 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 035/003, 036/003 e 034/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 037/004."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-11",
+      "bairro": "Cristina Park",
+      "cep": "75652-708",
+      "nota_trecho": "O eixo passa entre as quadras 16 e 17, cruza a Rua Felicidade Estrela de Godoy e segue entre 21 e 22, depois junto a 23 e 24. A planta mostra continuidade. Falta delimitar a cobertura de 75652-708 e 75652-732 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 036/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 037/002, 010/006, 013/003 e 014/004."
+        }
+      ]
+    },
+    {
+      "via": "Rua Felicidade Estrela de Godoy",
+      "bairro": "Cristina Park",
+      "cep": "75652-710",
+      "nota_trecho": "A Rua Felicidade Estrela de Godoy atravessa as vias CP e passa junto às quadras 18-C, 18-B e 18-A. Os registros de Cristina Park (75652-710) e Cristina Park 2 (75652-720) não indicam a divisão por lado ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 008/003 e 009/003."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 029/003 e 033/001."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 037/001."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua Felicidade Estrela de Godoy",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-720",
+      "nota_trecho": "A Rua Felicidade Estrela de Godoy atravessa as vias CP e passa junto às quadras 18-C, 18-B e 18-A. Os registros de Cristina Park (75652-710) e Cristina Park 2 (75652-720) não indicam a divisão por lado ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0126 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000126/A3_521380605000126_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 008/003 e 009/003."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 029/003 e 033/001."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 037/001."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        },
+        {
+          "titulo": "Lei nº 2.995/2013, área verde na quadra 22 de Cristina Park II",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2755/Lei-n-2995-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2629/lei-2995-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=891",
+          "pagina": 1,
+          "nota": "O art. 1º, II, identifica a quadra 22 de Cristina Park II. A planta municipal permite localizar as ruas do entorno."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-6A",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-722",
+      "nota_trecho": "A CP-6A separa 18-C e 18-B entre a Rua Felicidade Estrela de Godoy e a CP-12. A CP-6 fica do outro lado da Rua Felicidade, entre 11 e 12.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-7A",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-724",
+      "nota_trecho": "A CP-7A separa 18-B e 18-A entre a Rua Felicidade Estrela de Godoy e a CP-12. Os Correios distinguem Cristina Park (75652-701) e Cristina Park 2 (75652-724). A lista municipal de dezembro de 2025 só traz o segundo. Falta identificar os lados ou números de cada CEP.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-8",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-726",
+      "nota_trecho": "O eixo passa entre as quadras 13 e 14, cruza a Rua Felicidade Estrela de Godoy e segue entre 18-A e 19. A planta mostra continuidade. Falta delimitar a cobertura de 75652-702 e 75652-726 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 031/002, 032/004 e 033/004."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-9",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-728",
+      "nota_trecho": "O eixo passa entre as quadras 14 e 15, cruza a Rua Felicidade Estrela de Godoy e segue entre 19 e 20. A planta mostra continuidade. Falta delimitar a cobertura de 75652-704 e 75652-728 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 032/002, 035/005, 033/002 e 034/005."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-10",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-730",
+      "nota_trecho": "O eixo passa entre as quadras 15 e 16, cruza a Rua Felicidade Estrela de Godoy e segue entre 20 e 21. A planta mostra continuidade. Falta delimitar a cobertura de 75652-706 e 75652-730 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 035/003, 036/003 e 034/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 037/004."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-11",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-732",
+      "nota_trecho": "O eixo passa entre as quadras 16 e 17, cruza a Rua Felicidade Estrela de Godoy e segue entre 21 e 22, depois junto a 23 e 24. A planta mostra continuidade. Falta delimitar a cobertura de 75652-708 e 75652-732 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 036/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 037/002, 010/006, 013/003 e 014/004."
+        },
+        {
+          "titulo": "Lei nº 2.995/2013, área verde na quadra 22 de Cristina Park II",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2755/Lei-n-2995-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2629/lei-2995-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=891",
+          "pagina": 1,
+          "nota": "O art. 1º, II, identifica a quadra 22 de Cristina Park II. A planta municipal permite localizar as ruas do entorno."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-12",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-733",
+      "nota_trecho": "A diagonal acompanha as quadras 18-C, 18-B, 18-A, 19 e 20, da Rua Felicidade Estrela de Godoy, junto à CP-5, à Rua Sebastião Godoy. A CP-12 do Setor Cordeiro II tem ficha própria (75652-744).",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0095 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000095/A3_521380605000095_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 033/003 e 034/004."
+        },
+        {
+          "titulo": "Lei nº 2.965/2013, quadras 18-A, 18-B e 18-C de Cristina Park (extrato das páginas 1 a 3)",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2730/Lei-n-2965-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2604/lei-2965-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=862",
+          "pagina": 3,
+          "nota": "A planta de outubro de 2007, anexa à lei, distingue as vias junto às quadras 18-A, 18-B e 18-C."
+        }
+      ]
+    },
+    {
+      "via": "Rua Coronel Bento Godoy",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-734",
+      "nota_trecho": "O mapa do IBGE traz Rua Coronel Bento de Godoy. A planta municipal traz Rua Cel. Bento Godoy entre as quadras 22 e 23, da CP-11 à Rua Joaquim Godoy. A via segue em direção ao Residencial Dona Ondina (75652-758). O limite postal permanece em aberto.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 013/004 e 014/002."
+        },
+        {
+          "titulo": "Lei nº 2.995/2013, área verde na quadra 22 de Cristina Park II",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2755/Lei-n-2995-2013",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2629/lei-2995-2013",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=891",
+          "pagina": 1,
+          "nota": "O art. 1º, II, identifica a quadra 22 de Cristina Park II. A planta municipal permite localizar as ruas do entorno."
+        }
+      ]
+    },
+    {
+      "via": "Rua Joaquim Godoy",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-736",
+      "nota_trecho": "Entre as quadras 23 e 24, liga a CP-11 à Rua Coronel Bento Godoy. O IBGE identifica as duas faces como Rua Joaquim Godoy.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 013/002 e 014/001."
+        }
+      ]
+    },
+    {
+      "via": "Rua Sebastião Godoy",
+      "bairro": "Cristina Park 2",
+      "cep": "75652-738",
+      "nota_trecho": "O IBGE usa Rua Sebastião de Godoy. A via parte da CP-12, passa pela CP-10 e pela CP-11 e acompanha a quadra 24 até a Rua Coronel Bento Godoy. Faltam os limites com os registros do Residencial Dona Ondina (75652-750) e do Setor Cordeiro II (75652-742).",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir as quadras de Cristina Park junto à Rua Felicidade Estrela de Godoy. A planta não atribui CEPs."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0127 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000127/A3_521380605000127_MSU.pdf",
+          "pagina": 1,
+          "nota": "Referências do IBGE (quadra/face) — 037/003 e 014/003."
+        }
+      ]
+    },
+    {
       "via": "Rua Carmindo Coelho G de Almeida",
       "bairro": "Jardim Portugal",
       "cep": "75652-466",

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="725" viewBox="0 0 1200 725" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Cristina Park e Cristina Park 2 · Morrinhos, GO</title>
+<desc id="desc">Esquema sem escala das quadras municipais. A CP-7 e a CP-7A ficam em lados opostos da Rua Felicidade. As ruas CP-8 a CP-11 atravessam essa via. A leste ficam as quadras 22, 23 e 24.</desc>
+<style>text{font-family:Arial,sans-serif;font-size:15px;fill:#173d47;text-anchor:middle}.q{fill:#466777;font-weight:bold}.via{font-weight:bold;paint-order:stroke;stroke:#fafbf8;stroke-width:5px;stroke-linejoin:round}.note{text-anchor:start}.alert{fill:#974212;text-anchor:start;font-weight:bold}.small{font-size:14px;text-anchor:start;fill:#455863}</style>
+<rect width="1200" height="725" fill="#fafbf8"/>
+<text x="36" y="42" class="note" style="font-weight:bold;font-size:28px">Cristina Park e Cristina Park 2</text>
+<text x="37" y="70" class="note">Quadras da planta municipal · Esquema sem escala · Norte para cima</text>
+<text x="1160" y="42" class="small" style="text-anchor:end">MORRINHOS / GO</text>
+<path fill="#e1f0ea" d="M64 149H449L512 274H64Z M64 274H988V449H64Z"/>
+<path fill="#ddeafa" d="M449 449H994L1150 550 873 642Z"/>
+<path stroke="#a44919" stroke-width="3" stroke-dasharray="5 5" d="M380 101L435 130"/>
+<text x="450" y="118" class="alert">CP 5 / MV 1A no IBGE · acesso pela MV-1</text>
+<text x="560" y="164" class="note">A quadra 05 fica junto à CP-3 e à CP-4.</text>
+<text x="560" y="190" class="small">A Lei nº 2.681/2010 descreve essa esquina.</text>
+<path fill="none" stroke="#28786c" stroke-width="4" stroke-linejoin="round" d="M64 149H372M64 149V449M64 274H988M64 449H995M141 149V449M218 149V449M295 149V449M372 149V449M449 274V449M526 274V449M603 274V449M680 274V449M757 274V449M834 274V449M911 274V449"/>
+<path fill="none" stroke="#35689b" stroke-width="4" stroke-linejoin="round" d="M449 449L873 642 1150 550 1070 511 911 530M548 449V494M625 449V529M680 449V554M757 449V589M834 449V624M911 449V629M911 579L1105 528"/>
+
+<text x="103" y="218" transform="rotate(0 103 218)" class="q">01</text>
+<text x="180" y="218" transform="rotate(0 180 218)" class="q">02</text>
+<text x="257" y="218" transform="rotate(0 257 218)" class="q">03</text>
+<text x="334" y="218" transform="rotate(0 334 218)" class="q">04</text>
+<text x="411" y="218" transform="rotate(0 411 218)" class="q">05</text>
+<text x="103" y="366" transform="rotate(0 103 366)" class="q">06</text>
+<text x="180" y="366" transform="rotate(0 180 366)" class="q">07</text>
+<text x="257" y="366" transform="rotate(0 257 366)" class="q">08</text>
+<text x="334" y="366" transform="rotate(0 334 366)" class="q">09</text>
+<text x="411" y="366" transform="rotate(0 411 366)" class="q">10</text>
+<text x="488" y="366" transform="rotate(0 488 366)" class="q">11</text>
+<text x="565" y="366" transform="rotate(0 565 366)" class="q">12</text>
+<text x="642" y="366" transform="rotate(0 642 366)" class="q">13</text>
+<text x="719" y="366" transform="rotate(0 719 366)" class="q">14</text>
+<text x="796" y="366" transform="rotate(0 796 366)" class="q">15</text>
+<text x="873" y="366" transform="rotate(0 873 366)" class="q">16</text>
+<text x="950" y="366" transform="rotate(0 950 366)" class="q">17</text>
+<text x="69" y="300" transform="rotate(-90 69 300)" class="via">Av. Chiquinho Canedo</text>
+<text x="146" y="360" transform="rotate(-90 146 360)" class="via">CP-1</text>
+<text x="223" y="360" transform="rotate(-90 223 360)" class="via">CP-2</text>
+<text x="300" y="360" transform="rotate(-90 300 360)" class="via">Av. Central</text>
+<text x="377" y="360" transform="rotate(-90 377 360)" class="via">CP-3</text>
+<text x="454" y="360" transform="rotate(-90 454 360)" class="via">CP-5</text>
+<text x="531" y="360" transform="rotate(-90 531 360)" class="via">CP-6</text>
+<text x="608" y="360" transform="rotate(-90 608 360)" class="via">CP-7</text>
+<text x="685" y="360" transform="rotate(-90 685 360)" class="via">CP-8</text>
+<text x="762" y="360" transform="rotate(-90 762 360)" class="via">CP-9</text>
+<text x="839" y="360" transform="rotate(-90 839 360)" class="via">CP-10</text>
+<text x="916" y="360" transform="rotate(-90 916 360)" class="via">CP-11</text>
+<text x="180" y="154" transform="rotate(0 180 154)" class="via">MV-14</text>
+<text x="335" y="154" transform="rotate(0 335 154)" class="via">CP-3A</text>
+<text x="234" y="279" transform="rotate(0 234 279)" class="via">CP-4</text>
+<text x="706" y="279" transform="rotate(0 706 279)" class="via">CP-4</text>
+<text x="277" y="454" transform="rotate(0 277 454)" class="via">Rua Felicidade Estrela de Godoy</text>
+<text x="831" y="454" transform="rotate(0 831 454)" class="via">Rua Felicidade Estrela de Godoy</text>
+<text x="1050" y="450" transform="rotate(0 1050 450)" class="via">→ CR-8</text>
+<text x="517" y="468" transform="rotate(0 517 468)" class="q">18-C</text>
+<text x="585" y="476" transform="rotate(0 585 476)" class="q">18-B</text>
+<text x="653" y="484" transform="rotate(0 653 484)" class="q">18-A</text>
+<text x="719" y="492" transform="rotate(0 719 492)" class="q">19</text>
+<text x="796" y="500" transform="rotate(0 796 500)" class="q">20</text>
+<text x="873" y="508" transform="rotate(0 873 508)" class="q">21</text>
+<text x="553" y="474" transform="rotate(-90 553 474)" class="via">CP-6A</text>
+<text x="630" y="488" transform="rotate(-90 630 488)" class="via">CP-7A</text>
+<text x="976" y="486" transform="rotate(0 976 486)" class="q">22</text>
+<text x="965" y="549" transform="rotate(0 965 549)" class="q">23</text>
+<text x="973" y="589" transform="rotate(0 973 589)" class="q">24</text>
+<text x="991" y="526" transform="rotate(-7 991 526)" class="via">Cel. Bento Godoy</text>
+<text x="1039" y="551" transform="rotate(-15 1039 551)" class="via">Joaquim Godoy</text>
+<text x="1062" y="585" transform="rotate(-18 1062 585)" class="via">Sebastião Godoy</text>
+<text x="695" y="566" transform="rotate(24.5 695 566)" class="via">CP-12</text>
+<text x="38" y="530" class="alert">CP-7A · duas fichas postais</text>
+<text x="38" y="557" class="note">75652-701 · Cristina Park</text>
+<text x="38" y="581" class="note">75652-724 · Cristina Park 2</text>
+<text x="38" y="607" class="small">A divisão por lado ou por número permanece em aberto.</text>
+<path stroke="#c5d5d8" d="M36 657H1164"/>
+<text x="38" y="682" class="note">Verde e azul distinguem os trechos ao norte e ao sul da Rua Felicidade. As cores não indicam limites de CEP.</text>
+<text x="38" y="706" class="small">Prefeitura de Morrinhos, planta de 2025 · Lei nº 2.965/2013, anexo, p. 3 · IBGE, Censo 2022, setores 0094, 0095, 0126, 0127 e 0134</text>
+</svg>
