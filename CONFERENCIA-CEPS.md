@@ -474,6 +474,12 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Rua 27 e bairros vizinhos
+
+A [Rua 27](fontes/ceps/correios-2026-11-25-consolidado.csv#L318-L321) mantém quatro CEPs. São 75652-114 no Jardim Santa Fé, 75652-074 em José Jesuíno Filho, 75652-006 em Professor Olyntho Cândido e 75650-170 em São Francisco de Assis. Os dois lados do traçado têm nomes de bairros diferentes. Não foi localizada uma tabela postal por quadra ou intervalo de números. A expressão “Rua 27 (Avenida)” da planta recupera a ficha de 75652-006.
+
+As ruas 26 de Santa Fé e São Francisco de Assis têm traçados separados. A JJ-2 liga a 29 à JJ-3. A Rua 11 de Santa Fé já aparecia no mapa de 2010 e está na edição municipal de dezembro de 2025 com 75652-119. [Relatório das fontes e divergências](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino).
+
 ## Rua 29 e variante JJ-1
 
 A [lista da Prefeitura, p. 7](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=7) e os [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L323-L326) coincidem no Jardim Santa Fé (75652-130), Cristo Redentor (75652-196) e José Jesuíno Filho (75652-070). O Setor Cordeiro (75652-325) aparece apenas nos Correios nessa comparação e aguarda localização. O registro do IBGE “29 OU JJ 1” permite a busca por JJ-1 apenas em José Jesuíno Filho. A JJ-10 continua independente.

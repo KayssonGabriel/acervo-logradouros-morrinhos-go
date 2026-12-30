@@ -144,6 +144,39 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_santa_fe_rua_27_tem_quatro_ceps_e_uma_anotacao_na_planta(self):
+        vias = self.ler_json('/api/consulta', q='Rua 27')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in vias],
+                              ['75652-114', '75652-074', '75652-006', '75650-170'])
+        for termo, cep in [('Rua 27, Jardim Santa Fé', '75652-114'),
+                           ('Rua 27, Setor José Jesuíno Filho', '75652-074'),
+                           ('Rua 27 (Avenida)', '75652-006'),
+                           ('Rua 27, São Francisco de Assis', '75650-170')]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(via['cep_publicado'], cep)
+                self.assertTrue(via['nota_trecho'])
+                if cep == '75650-170':
+                    self.assertTrue(any(f.get('pdf_camara_assinado') and f['pagina'] == 2
+                                        for f in via['fontes_de_trecho']))
+        self.assertFalse(self.ler_json('/api/consulta', q='Rua 27 (Avenida) 75652-114')['resultados'])
+
+    def test_santa_fe_limites_e_nomes_sem_vinculo_automatico(self):
+        for termo, fim in [('Rua 26, Jardim Santa Fé', '116'), ('Rua 28, Jardim Santa Fé', '128'),
+                           ('Rua 11, Jardim Santa Fé', '119'), ('Rua 08, Jardim Santa Fé', '122'),
+                           ('JJ-02', '072'), ('Rua JJ 3', '076')]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                self.assertFalse(via['historico_nomes'])
+                if fim == '128':
+                    self.assertIn('Rua 18', via['nota_trecho'])
+                    self.assertTrue(any(f.get('pdf_camara_assinado') and '3.180' in f['titulo']
+                                        for f in via['fontes_de_trecho']))
+                    self.assertTrue(any(f.get('url') == '/fontes/mapas/521380605000008.pdf'
+                                        for f in via['fontes_de_trecho']))
+        self.assertFalse(self.ler_json('/api/consulta', q='Rua 18, Jardim Santa Fé')['resultados'])
+
     def test_rua_29_limita_jj_1_a_jose_jesuino(self):
         vias = self.ler_json('/api/consulta', q='Rua 29')['resultados']
         self.assertCountEqual([v['cep_publicado'] for v in vias],

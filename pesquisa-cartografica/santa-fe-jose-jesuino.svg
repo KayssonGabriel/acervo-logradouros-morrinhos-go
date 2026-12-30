@@ -1,0 +1,388 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="1110" viewBox="0 0 1270 1110" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">Morrinhos · a Rua 27 e os quatro bairros postais</title>
+<desc id="descricao">Faces da Rua 27, das duas ruas 26 em lados diferentes da 27, da Rua 28 e da ligação da JJ-2 com a Rua 29 e a JJ-3. A cor identifica o nome da rua em cada face do IBGE.</desc>
+<defs><clipPath id="mapa"><rect x="28" y="120" width="804" height="930" rx="12"/></clipPath></defs>
+<style>
+text{font:18px Arial,sans-serif;fill:#163543}
+.k{font-weight:bold;letter-spacing:2px;fill:#126855;font-size:15px}
+.t{font-size:32px;font-weight:bold}
+.m text{font-size:16px;stroke:white;stroke-width:5px;paint-order:stroke;stroke-linejoin:round}
+.m .n{font-size:18px;font-weight:bold}.m .s{font-size:15px;fill:#405767}
+.b{font-weight:bold;font-size:21px}
+.a{fill:#16639c}.g{fill:#0b6955}.v{fill:#882965}.c{fill:#a45707}
+</style>
+<rect width="1270" height="1110" fill="#f5f5f0"/>
+<text class="k" x="30" y="31">MORRINHOS · GO   /   JARDIM SANTA FÉ E SETOR JOSÉ JESUÍNO FILHO</text>
+<text class="t" x="29" y="72">Rua 27 · uma via na divisa de quatro bairros</text>
+<text x="30" y="103">A cor identifica a rua em cada face de quadra do IBGE. As linhas não delimitam as faixas de entrega.</text>
+<g clip-path="url(#mapa)">
+<rect x="28" y="120" width="804" height="930" fill="white"/>
+<g fill="none" stroke="#c3d1d4" stroke-width="1.6" stroke-linejoin="round">
+<path d="M602,199 676,168 676,168 677,167 677,167 677,167 678,167 678,167 726,146"/>
+<path d="M726,146 744,240"/>
+<path d="M744,240 644,281"/>
+<path d="M649,289 746,247"/>
+<path d="M746,247 753,284 753,284 754,285 757,307"/>
+<path d="M757,307 754,328 752,338 748,342 682,355"/>
+<path d="M761,275 774,273"/>
+<path d="M774,273 784,299"/>
+<path d="M784,299 764,304"/>
+<path d="M764,304 761,275"/>
+<path d="M787,306 788,306 789,306 790,306 824,358"/>
+<path d="M824,358 808,366"/>
+<path d="M808,366 785,308 786,306 787,306"/>
+<path d="M687,364 751,350 752,350 752,350 753,350 753,350 753,350 754,350 754,349 754,349 759,342 759,342 760,342 760,342 760,341 760,341 762,329 762,329 766,312"/>
+<path d="M766,312 778,310"/>
+<path d="M778,310 800,369"/>
+<path d="M800,369 769,382 710,408"/>
+<path d="M713,416 767,393"/>
+<path d="M767,393 782,500"/>
+<path d="M782,500 758,501"/>
+<path d="M774,392 801,378"/>
+<path d="M801,378 806,419 792,504 790,504"/>
+<path d="M790,504 788,504 774,392"/>
+<path d="M810,375 829,365"/>
+<path d="M829,365 838,423 836,514"/>
+<path d="M836,514 809,504 809,504 808,504 808,504 799,502"/>
+<path d="M799,502 814,420 810,375"/>
+<path d="M797,511 806,512 835,522"/>
+<path d="M835,522 821,668 814,680"/>
+<path d="M814,680 771,686"/>
+<path d="M786,562 797,511"/>
+<path d="M762,510 785,509"/>
+<path d="M785,509 788,512 780,547"/>
+<path d="M566,215 594,203"/>
+<path d="M636,284 564,307"/>
+<path d="M564,316 640,292"/>
+<path d="M702,411 580,462 579,462 579,463 579,463 579,463 579,463 579,463 561,471"/>
+<path d="M586,470 705,418"/>
+<path d="M748,502 668,508 601,494 586,470"/>
+<path d="M561,481 578,474"/>
+<path d="M578,474 594,499 663,516"/>
+<path d="M663,516 651,548 630,599"/>
+<path d="M630,599 590,654"/>
+<path d="M590,654 557,653"/>
+<path d="M673,517 753,511"/>
+<path d="M776,578 660,547"/>
+<path d="M660,547 673,517"/>
+<path d="M657,555 775,587"/>
+<path d="M765,662 707,643"/>
+<path d="M707,643 689,636 651,620 638,602"/>
+<path d="M638,602 642,592 642,592 642,592 642,592 657,555"/>
+<path d="M634,610 646,625 683,643 704,650"/>
+<path d="M704,650 602,654"/>
+<path d="M602,654 634,610"/>
+<path d="M597,660 716,656 764,671"/>
+<path d="M762,687 556,719"/>
+<path d="M556,719 597,660"/>
+<path d="M557,660 586,660"/>
+<path d="M586,660 555,708"/>
+<path d="M555,726 654,710"/>
+<path d="M654,710 656,718 656,718 660,733 660,734 666,748 667,748 673,764 673,764 681,779 681,779 681,779 689,791 689,791 689,791 689,791 698,799 698,800 698,800 699,800 699,800 708,804 717,810 717,810 724,813"/>
+<path d="M724,813 717,822"/>
+<path d="M717,822 555,731"/>
+<path d="M663,709 809,689"/>
+<path d="M809,689 771,752 729,806"/>
+<path d="M729,806 720,802 712,797 712,797 704,793 696,785 689,775 681,760 674,746 669,731 665,716 663,709"/>
+<path d="M843,534 892,555"/>
+<path d="M892,555 833,652"/>
+<path d="M833,652 843,534"/>
+<path d="M936,557 868,689"/>
+<path d="M868,689 876,694"/>
+<path d="M579,754 719,833"/>
+<path d="M719,833 777,757 829,673"/>
+<path d="M829,673 901,555"/>
+<path d="M412,1142 460,1048 530,906 539,881"/>
+<path d="M740,17 743,29 734,71 739,84 755,124"/>
+<path d="M755,124 727,137 670,160"/>
+<path d="M670,160 601,-2"/>
+<path d="M572,-35 656,166"/>
+<path d="M656,166 594,193 546,215"/>
+<path d="M546,215 529,204 435,81"/>
+<path d="M435,81 520,-4"/>
+<path d="M494,205 557,232"/>
+<path d="M556,307 467,267"/>
+<path d="M80,108 272,191"/>
+<path d="M272,191 242,261"/>
+<path d="M242,261 99,200"/>
+<path d="M99,200 80,108"/>
+<path d="M121,45 94,105"/>
+<path d="M94,105 78,98"/>
+<path d="M78,98 62,20"/>
+<path d="M129,48 301,122"/>
+<path d="M301,122 275,183"/>
+<path d="M275,183 101,108"/>
+<path d="M101,108 129,48"/>
+<path d="M313,128 374,153"/>
+<path d="M374,153 347,214"/>
+<path d="M347,214 286,188"/>
+<path d="M286,188 313,128"/>
+<path d="M383,158 486,202"/>
+<path d="M457,263 357,218"/>
+<path d="M357,218 383,158"/>
+<path d="M412,91 484,188 481,192"/>
+<path d="M481,192 387,149"/>
+<path d="M387,149 412,91"/>
+<path d="M342,59 403,86"/>
+<path d="M403,86 378,144"/>
+<path d="M378,144 316,119"/>
+<path d="M316,119 342,59"/>
+<path d="M509,-19 509,-13 426,71"/>
+<path d="M426,71 351,39"/>
+<path d="M464,276 556,317"/>
+<path d="M553,397 433,346"/>
+<path d="M427,360 553,413"/>
+<path d="M550,555 376,479"/>
+<path d="M366,474 270,431"/>
+<path d="M270,431 295,371"/>
+<path d="M280,364 254,423"/>
+<path d="M254,423 197,399"/>
+<path d="M197,399 222,338"/>
+<path d="M247,281 296,304"/>
+<path d="M296,304 296,328 285,355"/>
+<path d="M226,331 247,281"/>
+<path d="M311,310 418,356"/>
+<path d="M299,362 306,342 308,320 311,310"/>
+<path d="M352,226 454,271"/>
+<path d="M424,342 322,297"/>
+<path d="M322,297 352,226"/>
+<path d="M284,196 344,222"/>
+<path d="M344,222 312,293"/>
+<path d="M312,293 254,266"/>
+<path d="M254,266 284,196"/>
+<path d="M513,907 466,892"/>
+<path d="M397,1021 446,1041"/>
+<path d="M466,892 397,1021"/>
+<path d="M338,666 306,651"/>
+<path d="M300,856 338,666"/>
+<path d="M263,854 300,856"/>
+<path d="M306,651 263,854"/>
+<path d="M152,504 179,513"/>
+<path d="M184,515 315,564"/>
+<path d="M-283,996 -116,1112 -92,1119 -62,1113 -39,1104 53,1054 78,1032 91,1009 162,837 174,806 182,772 181,742 176,724 162,702 120,649 107,606 152,504"/>
+<path d="M179,513 138,614"/>
+<path d="M144,614 184,515"/>
+<path d="M253,862 315,564"/>
+<path d="M253,862 396,872"/>
+<path d="M384,923 396,872"/>
+<path d="M390,925 402,873"/>
+<path d="M402,873 402,873 403,873 457,890"/>
+<path d="M384,1026 457,890"/>
+<path d="M442,1049 384,1026"/>
+<path d="M442,1049 397,1136"/>
+<path d="M539,735 506,721"/>
+<path d="M506,721 511,687"/>
+<path d="M511,687 496,680"/>
+<path d="M496,680 497,602 495,599"/>
+<path d="M495,599 467,589"/>
+<path d="M467,589 472,577"/>
+<path d="M468,884 515,899"/>
+<path d="M504,726 468,884"/>
+<path d="M493,735 448,715"/>
+<path d="M493,735 461,881"/>
+<path d="M415,867 461,881"/>
+<path d="M448,715 415,867"/>
+<path d="M440,711 398,693"/>
+<path d="M440,711 406,864"/>
+<path d="M362,861 406,864"/>
+<path d="M398,693 362,861"/>
+<path d="M389,688 347,670"/>
+<path d="M389,688 354,860"/>
+<path d="M308,856 354,860"/>
+<path d="M347,670 308,856"/>
+<path d="M318,590 393,640"/>
+<path d="M393,640 379,675"/>
+<path d="M379,675 307,643"/>
+<path d="M318,590 307,643"/>
+<path d="M401,643 450,643"/>
+<path d="M450,643 451,664"/>
+<path d="M451,664 506,689"/>
+<path d="M506,689 499,728"/>
+<path d="M499,728 386,679"/>
+<path d="M386,679 401,643"/>
+<path d="M464,594 490,602 491,605"/>
+<path d="M491,605 491,677"/>
+<path d="M491,677 456,661"/>
+<path d="M456,661 456,610 464,594"/>
+<path d="M339,569 451,617"/>
+<path d="M451,617 451,634"/>
+<path d="M451,634 448,636 396,636"/>
+<path d="M396,636 321,584"/>
+<path d="M321,584 326,574 331,570 339,569"/>
+<path d="M465,579 451,609 448,611"/>
+<path d="M448,611 341,565"/>
+<path d="M341,565 356,529"/>
+<path d="M155,496 193,407"/>
+<path d="M504,726 539,740"/>
+<path d="M193,407 207,413"/>
+<path d="M207,413 191,450 194,458"/>
+<path d="M352,527 336,563 330,565"/>
+<path d="M210,421 274,451"/>
+<path d="M198,454 196,452 210,421"/>
+<path d="M278,452 543,568"/>
+<path d="M330,565 190,507 182,506 155,496"/>
+<path d="M158,-20 330,55"/>
+<path d="M330,55 305,115"/>
+<path d="M305,115 132,40"/>
+<path d="M-110,196 -3,205"/>
+<path d="M-3,205 -5,259"/>
+<path d="M-5,259 -115,251"/>
+<path d="M-116,261 -5,269"/>
+<path d="M-5,269 -9,330"/>
+<path d="M-9,330 -119,321"/>
+<path d="M-120,330 -9,339"/>
+<path d="M-9,339 -14,394"/>
+<path d="M-14,394 -125,386"/>
+<path d="M-125,394 -15,403"/>
+<path d="M-15,403 -18,456"/>
+<path d="M-18,456 -129,448"/>
+<path d="M-129,457 -19,465"/>
+<path d="M-19,465 -23,526"/>
+<path d="M-23,526 -133,518"/>
+<path d="M-134,527 -23,535"/>
+<path d="M-23,535 -28,590"/>
+<path d="M-28,590 -138,582"/>
+<path d="M6,206 84,211 102,219"/>
+<path d="M102,219 82,269"/>
+<path d="M82,269 4,260"/>
+<path d="M4,260 6,206"/>
+<path d="M111,224 235,276"/>
+<path d="M235,276 214,326"/>
+<path d="M91,273 111,224"/>
+<path d="M211,334 185,394"/>
+<path d="M185,394 129,368 129,368 128,368 128,368 128,368 63,339"/>
+<path d="M63,339 88,281"/>
+<path d="M130,379 182,401"/>
+<path d="M182,401 124,536"/>
+<path d="M124,536 117,536"/>
+<path d="M117,536 130,379"/>
+<path d="M-15,535 43,540 44,540 44,540 111,544 121,545"/>
+<path d="M121,545 97,599"/>
+<path d="M97,599 -19,591"/>
+<path d="M-19,591 -15,535"/>
+<path d="M61,348 122,375"/>
+<path d="M122,375 108,535"/>
+<path d="M108,535 48,531"/>
+<path d="M48,531 61,348"/>
+<path d="M-1,340 52,345"/>
+<path d="M52,345 39,531"/>
+<path d="M39,531 -15,526"/>
+<path d="M-15,526 -1,340"/>
+<path d="M4,270 78,280"/>
+<path d="M78,280 54,336"/>
+<path d="M54,336 0,331"/>
+<path d="M0,331 4,270"/>
+<path d="M644,281 602,199" stroke="#16639c" stroke-width="3.5"/>
+<path d="M682,355 649,289" stroke="#16639c" stroke-width="3.5"/>
+<path d="M710,408 687,364" stroke="#16639c" stroke-width="3.5"/>
+<path d="M758,501 713,416" stroke="#16639c" stroke-width="3.5"/>
+<path d="M771,686 773,669 773,669 773,668 773,668 773,667 784,584 784,584 784,584 784,584 786,562 786,562 786,562 786,562" stroke="#16639c" stroke-width="3.5"/>
+<path d="M780,547 779,544 779,544 770,525 770,525 762,510" stroke="#16639c" stroke-width="3.5"/>
+<path d="M594,203 636,284" stroke="#16639c" stroke-width="3.5"/>
+<path d="M564,307 566,230 566,230 566,230 566,229 566,215" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M640,292 676,361 676,362 676,362 676,362 676,363 677,363 677,363 702,411" stroke="#16639c" stroke-width="3.5"/>
+<path d="M561,471 562,404 562,404 563,403 563,403 562,403 564,316" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M705,418 748,502" stroke="#16639c" stroke-width="3.5"/>
+<path d="M557,653 558,563 561,481" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M753,511 762,529 771,548 777,562 776,578" stroke="#16639c" stroke-width="3.5"/>
+<path d="M775,587 765,662" stroke="#16639c" stroke-width="3.5"/>
+<path d="M764,671 762,687" stroke="#16639c" stroke-width="3.5"/>
+<path d="M555,708 557,660" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M555,731 555,726" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M579,754 553,850 539,881" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M557,232 556,307" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M467,267 494,205" stroke="#16639c" stroke-width="3.5"/>
+<path d="M486,202 457,263" stroke="#16639c" stroke-width="3.5"/>
+<path d="M556,317 553,397" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M433,346 464,276" stroke="#16639c" stroke-width="3.5"/>
+<path d="M553,413 552,468" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M552,468 407,407" stroke="#a45707" stroke-width="3.5"/>
+<path d="M407,407 427,360" stroke="#16639c" stroke-width="3.5"/>
+<path d="M403,416 552,478" stroke="#a45707" stroke-width="3.5"/>
+<path d="M552,478 550,555" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M376,479 403,416" stroke="#16639c" stroke-width="3.5"/>
+<path d="M295,371 394,412" stroke="#a45707" stroke-width="3.5"/>
+<path d="M394,412 366,474" stroke="#16639c" stroke-width="3.5"/>
+<path d="M222,338 280,364" stroke="#a45707" stroke-width="3.5"/>
+<path d="M285,355 226,331" stroke="#a45707" stroke-width="3.5"/>
+<path d="M418,356 397,402" stroke="#16639c" stroke-width="3.5"/>
+<path d="M397,402 299,362" stroke="#a45707" stroke-width="3.5"/>
+<path d="M454,271 424,342" stroke="#16639c" stroke-width="3.5"/>
+<path d="M513,907 446,1041" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M543,568 539,735" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M472,577 264,484" stroke="#882965" stroke-width="3.5"/>
+<path d="M264,484 278,452" stroke="#882965" stroke-width="5"/>
+<path d="M356,529 465,579" stroke="#882965" stroke-width="3.5"/>
+<path d="M539,740 535,830 530,855 515,899" stroke="#0b6955" stroke-width="3.5"/>
+<path d="M194,458 352,527" stroke="#882965" stroke-width="3.5"/>
+<path d="M274,451 260,482" stroke="#882965" stroke-width="5"/>
+<path d="M260,482 198,454" stroke="#882965" stroke-width="3.5"/>
+<path d="M214,326 91,273" stroke="#a45707" stroke-width="3.5"/>
+<path d="M88,281 211,334" stroke="#a45707" stroke-width="3.5"/>
+</g>
+<g class="m">
+<text class="n" x="784" y="155">N ↑</text>
+<text class="n" x="218" y="156">Jardim Santa Fé</text>
+<text x="100" y="137" class="s">Rua 8</text>
+<text x="349" y="201" class="s">25</text>
+<text x="245" y="241" class="s">11</text>
+<text x="437" y="200" class="s">Rua 8</text>
+<text x="306" y="310" class="s">Av. F</text>
+<text transform="translate(421 282) rotate(-67)" class="a n">26</text>
+<text transform="translate(352 449) rotate(-67)" class="a n">26</text>
+<text x="54" y="259" class="s">CR-3</text>
+<text transform="translate(225 305) rotate(23)" class="c n">Rua 28</text>
+<text x="454" y="403" class="c n">28</text>
+<text x="293" y="411" class="s">Qd. 56</text>
+<text transform="translate(172 409) rotate(23)" class="s">Rua 29</text>
+<text x="458" y="498" class="s">Rua 29</text>
+<text transform="translate(538 384) rotate(-89)" class="g n">Rua 27</text>
+<text transform="translate(613 259) rotate(-22)" class="s">Rio de Janeiro</text>
+<text transform="translate(592 438) rotate(-23)" class="s">Porto Alegre</text>
+<text transform="translate(658 309) rotate(62)" class="a n">26</text>
+<text x="735" y="537" class="a n">26</text>
+<text class="n" x="596" y="182">São Francisco de Assis</text>
+<text x="680" y="700" class="s">Rua 33</text>
+<text class="v n" x="291" y="482">JJ-2</text>
+<path d="M284 477L267 464" fill="none" stroke="#882965" stroke-width="1.4"/>
+<text transform="translate(348 507) rotate(24)" class="v n">JJ-3</text>
+<text x="330" y="629" class="n">José Jesuíno Filho</text>
+<text x="456" y="704" class="s">JJ-10</text>
+<text transform="translate(525 683) rotate(-89)" class="g n">Rua 27</text>
+<text class="n" x="242" y="789">Professor Olyntho Cândido</text>
+<text x="336" y="887" class="s">Jair de Freitas</text>
+<text x="437" y="959" class="s">Qd. 2</text>
+<text transform="translate(475 990) rotate(-64)" class="g n">Rua 27</text>
+<text x="569" y="824" class="s">Cemitério São Francisco</text>
+<text x="569" y="844" class="s">de Assis</text>
+<text transform="translate(514 988) rotate(-64)" class="s">GO-476</text>
+</g></g>
+<rect x="851" y="120" width="390" height="930" rx="12" fill="white"/>
+<g transform="translate(876 161)">
+<text class="b g">Rua 27</text>
+<text y="36">Jardim Santa Fé</text><text x="237" y="36" class="g">75652-114</text>
+<text y="68">José Jesuíno Filho</text><text x="237" y="68" class="g">75652-074</text>
+<text y="100">Professor Olyntho Cândido</text><text x="237" y="100" class="g">75652-006</text>
+<text y="132">São Francisco de Assis</text><text x="237" y="132" class="g">75650-170</text>
+<text y="176">O traçado segue para o sul depois</text>
+<text y="202">da Rua 29. O IBGE ainda usa Jardim</text>
+<text y="228">Santa Fé em duas faces do setor 0098.</text>
+<text y="254">Falta confirmar onde o CEP muda.</text>
+<path d="M0 285H338 M0 464H338 M0 653H338" stroke="#cedad7"/>
+<text y="326" class="b a">Duas ruas 26</text>
+<text y="361">Jardim Santa Fé</text><text x="237" y="361" class="a">75652-116</text>
+<text y="393">São Francisco de Assis</text><text x="237" y="393" class="a">75650-194</text>
+<text y="431">Uma a oeste e outra a leste da Rua 27.</text>
+<text y="505" class="b c">Rua 28</text><text x="237" y="505" class="c">75652-128</text>
+<text y="544">A quadra 56 fica entre as ruas 25,</text>
+<text y="570">26, 28 e 29. A Lei nº 3.180/2016</text>
+<text y="596">identifica a face da Rua 28.</text>
+<text y="695" class="b v">JJ-2 e JJ-3</text>
+<text y="733">JJ-2</text><text x="237" y="733" class="v">75652-072</text>
+<text y="765">JJ-3</text><text x="237" y="765" class="v">75652-076</text>
+<text y="807">A JJ-2 liga a Rua 29 à JJ-3. O nome</text>
+<text y="833">JJ-1 aparece na face da Rua 29,</text>
+<text y="859">ao lado da JJ-2.</text>
+</g>
+<text x="30" y="1086" style="font-size:16px">IBGE · Base de Faces e CNEFE 2022    /    Prefeitura de Morrinhos · quadras e bairros da planta de 2025    /    Correios · nomes e CEPs</text>
+</svg>

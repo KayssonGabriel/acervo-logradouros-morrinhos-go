@@ -8,6 +8,17 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Prolongamento da Rua 27 e face da Rua 28 na quadra 56
+
+A Lei nº 1.398, de 19/01/1996, arts. 2º e 5º, p. 2, identifica o prolongamento da Rua 27 junto ao Cemitério São Francisco de Assis. A Lei nº 3.180, de 18/03/2016, art. 1º, I, p. 1, localiza uma área da Rua 28 na quadra 56 do Jardim Santa Fé. São referências territoriais. As fichas da Prefeitura oferecem transcrições e os anexos da Câmara exibem as assinaturas do Executivo.
+
+| Ato e referência | Prefeitura | Câmara e acervo |
+|---|---|---|
+| Lei nº 1.398/1996, prolongamento da Rua 27 e Cemitério São Francisco de Assis | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2357) · [Texto](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1398-de-19-de-janeiro-de-1996.pdf) | [Ficha](https://leis.morrinhos.go.leg.br/leis/1568/lei-1398-1996) · [PDF assinado](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1563/Lei-n-1398-96#page=2) · [Cópia](fontes/leis/apoio/lei-1398-1996-camara.pdf) |
+| Lei nº 3.180/2016, Rua 28 na quadra 56 do Jardim Santa Fé | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=613) · [Texto](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.180-Alienacao-de-faixas-de-dominio-publico.pdf) | [Ficha](https://leis.morrinhos.go.leg.br/leis/87/lei-3180-2016) · [PDF assinado](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/87/Lei-n-3180-2016#page=1) · [Cópia](fontes/leis/apoio/lei-3180-2016-camara.pdf) |
+
+O [art. 2º, V, da Lei nº 1.418/1996](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=3) menciona expressamente Rua 18. A [comparação com o mapa de 2010 e os atos da quadra 56](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md#rua-26-e-quadra-56) mantém a grafia do documento sem associar o nome à Rua 28.
+
 ## Rua 29 e quadra 21 do Cristo Redentor
 
 As fichas municipais consultadas disponibilizam transcrições. Os exemplares assinados pelo Executivo foram localizados na Câmara. A Lei nº 1.775/2000, arts. 1º e 2º, menciona a Rua 29 e a ampliação da Rua 25. As Leis nº 2.947 e 2.981/2013, art. 1º, registram a mesma esquina da escola na Rua Joviano Antônio Fernandes. O anexo da Lei nº 3.011/2013, p. 5, conserva “Rua Dr. Sylvio de Mello”. São referências de localização e grafia.

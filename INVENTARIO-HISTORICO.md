@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 230 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 239 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 247 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 427 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 418 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -58,7 +58,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Renascer | 3 | 0 | 1 | 2 | 0 |
 | Jardim Romano | 42 | 1 | 5 | 36 | 0 |
 | Jardim Romano II | 3 | 0 | 1 | 2 | 0 |
-| Jardim Santa Fé | 10 | 0 | 5 | 5 | 0 |
+| Jardim Santa Fé | 10 | 0 | 10 | 0 | 0 |
 | Jardim Santa Terezinha I | 7 | 0 | 3 | 4 | 0 |
 | Jardim Santa Terezinha II | 8 | 0 | 2 | 6 | 0 |
 | Jardim Santa Terezinha III | 2 | 0 | 0 | 2 | 0 |
@@ -93,10 +93,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Cristo Redentor - II Etapa | 21 | 0 | 21 | 0 | 0 |
 | Setor Felício Chaves | 8 | 0 | 3 | 5 | 0 |
 | Setor Irinéia de Freitas | 8 | 0 | 3 | 5 | 0 |
-| Setor José Jesuíno Filho | 15 | 0 | 4 | 11 | 0 |
+| Setor José Jesuíno Filho | 15 | 0 | 7 | 8 | 0 |
 | Setor Leste Universitário | 5 | 0 | 0 | 5 | 0 |
 | Setor Noroeste | 17 | 2 | 10 | 5 | 0 |
-| Setor Professor Olyntho Cândido | 11 | 0 | 5 | 6 | 0 |
+| Setor Professor Olyntho Cândido | 11 | 0 | 6 | 5 | 0 |
 | Setor Solar do Bosque | 11 | 0 | 2 | 9 | 0 |
 | Setor Sul dos Pomares | 11 | 0 | 2 | 9 | 0 |
 | Setor São Pedro | 19 | 0 | 10 | 9 | 0 |
@@ -329,7 +329,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75650-170 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
+| 75650-170 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 | 75650-172 | Rua Doutor Pedro Nunes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
 | 75650-174 | Rua Rio de Janeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-rio-de-janeiro) |
 | 75650-176 | Rua Porto Alegre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#porto-alegre) |
@@ -341,7 +341,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-188 | Rua 34 | Nota territorial | — | — |
 | 75650-190 | Rua 21 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) |
 | 75650-192 | Rua Horizonte | Nome em fonte | Rua Belo Horizonte | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
-| 75650-194 | Rua 26 | Nota territorial | — | — |
+| 75650-194 | Rua 26 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75650-196 | Rua 24 | Nome em fonte | Rua 24 de Outubro | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 | 75650-197 | Rua 23 | Nome em fonte | Rua 24A | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 | 75650-198 | Rua 25 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-da-lavanderia) |
@@ -783,12 +783,12 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75652-110 | Rua Doutor Pedro Nunes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
-| 75652-114 | Rua 27 | Triagem inicial | — | — |
-| 75652-116 | Rua 26 | Triagem inicial | — | — |
-| 75652-119 | Rua 11 | Triagem inicial | — | — |
+| 75652-114 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
+| 75652-116 | Rua 26 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
+| 75652-119 | Rua 11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-120 | Rua Professor Felício Chaves | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#setor-oeste-rua-11-felicio) |
-| 75652-122 | Rua 8 | Triagem inicial | — | — |
-| 75652-128 | Rua 28 | Triagem inicial | — | — |
+| 75652-122 | Rua 8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
+| 75652-128 | Rua 28 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-130 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-132 | Rua CR-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cr3-cristo-redentor-santa-fe) |
 | 75652-134 | Alameda Jonas Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) |
@@ -1308,9 +1308,9 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75652-070 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-071 | Alameda Jonas Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) |
-| 75652-072 | Rua JJ 02 | Triagem inicial | — | — |
-| 75652-074 | Rua 27 | Triagem inicial | — | — |
-| 75652-076 | Rua JJ 03 | Triagem inicial | — | — |
+| 75652-072 | Rua JJ 02 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
+| 75652-074 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
+| 75652-076 | Rua JJ 03 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-078 | Rua JJ 04 | Triagem inicial | — | — |
 | 75652-080 | Rua JJ 05 | Triagem inicial | — | — |
 | 75652-082 | Rua JJ 07 | Triagem inicial | — | — |
@@ -1361,7 +1361,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-000 | Rua Osvaldo R de Souza | Triagem inicial | — | — |
 | 75652-002 | Rua Maria Ferreira de Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-maria-ferreira-souza) |
 | 75652-004 | Rua Antônio Rosa Ribeiro Falcão | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-antonio-rosa-falcao) |
-| 75652-006 | Rua 27 | Triagem inicial | — | — |
+| 75652-006 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-007 | Rua Ermelinda Gonzaga de Aquino | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) |
 | 75652-008 | Rua Prefeito Manoel de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
 | 75652-010 | Rua Itamar Bernardino de Souza | Triagem inicial | — | — |

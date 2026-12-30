@@ -1,6 +1,456 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 11",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-119",
+      "nota_trecho": "No Jardim Santa Fé, a Rua 11 cruza as ruas 8 e 28 e chega à Rua 29. O IBGE usa 11 e a planta municipal imprime Alameda Jonas em parte do percurso. A Lei nº 120/1973 trata da Rua 11 do Setor Oeste. Falta delimitar a transição dos nomes em Santa Fé.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 7,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 2,
+          "nota": "Art. 2º, V, pp. 2 e 3. A Rua 29 é descrita entre 11 e 26. A página 3 menciona a Rua 18 entre 11 e 26 e a Rua 26 da Avenida F até a Rua 29.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
+        },
+        {
+          "titulo": "Lei nº 120/1973",
+          "url": "/fontes/leis/lei-120-1973.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A mudança para Prefeito Felício Chaves se limita ao Setor Oeste."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 11 cruza a Rua 8."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0079 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000079/A3_521380605000079_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces da Rua 11 junto às ruas 28 e 29."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 004/002 e 005/002 identificadas como Rua 11."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "As ruas 8, 11, 25, 26, 27, 28 e 29 aparecem com esses números no Jardim Santa Fé."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua 26",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-116",
+      "nota_trecho": "A Lei nº 1.418/1996 situa a Rua 26 entre a Avenida F e a Rua 29. As faces do IBGE continuam até a Rua 8 no outro sentido. Na quadra 56, a Rua 26 encontra a Rua 28. A Rua 26 de São Francisco de Assis tem outro traçado, a leste da Rua 27.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 7,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 2,
+          "nota": "Art. 2º, V, pp. 2 e 3. A Rua 29 é descrita entre 11 e 26. A página 3 menciona a Rua 18 entre 11 e 26 e a Rua 26 da Avenida F até a Rua 29.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "Rua 26 junto à quadra 006 e Rua 27 na face 006/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0079 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000079/A3_521380605000079_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entre as ruas 28 e 29, as faces 009/004 e 010/002 acompanham a Rua 26."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "As ruas 8, 11, 25, 26, 27, 28 e 29 aparecem com esses números no Jardim Santa Fé."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua 27",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-114",
+      "nota_trecho": "A Rua 27 acompanha a divisa com São Francisco de Assis e passa pelas ruas 28 e 29. O traçado segue junto ao Setor José Jesuíno Filho. O IBGE ainda registra Jardim Santa Fé em duas faces ao sul da Rua 29. Falta confirmar o ponto de mudança do CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 7,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "Rua 26 junto à quadra 006 e Rua 27 na face 006/002."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0079 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000079/A3_521380605000079_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 27 passa pelas quadras censitárias 007, 008 e 009."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0007 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "São Francisco de Assis na margem oposta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 27 acompanha a borda leste das quadras censitárias 002 e 031."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades censitárias ajudam a comparar as faces. O CEP geral da época não identifica as faixas postais atuais."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "As ruas 8, 11, 25, 26, 27, 28 e 29 aparecem com esses números no Jardim Santa Fé."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua 27",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-074",
+      "nota_trecho": "O traçado da Rua 27 segue da Rua 29 pela borda do Setor José Jesuíno Filho, perto da JJ-11. O CNEFE de 2022 registra Jardim Santa Fé nas faces 002/002 e 031/002 do setor 0098. A ficha postal mantém José Jesuíno Filho. Falta delimitar o CEP por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 27 acompanha a borda leste das quadras censitárias 002 e 031."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0007 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces do outro lado da Rua 27 em São Francisco de Assis."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades censitárias ajudam a comparar as faces. O CEP geral da época não identifica as faixas postais atuais."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua 27",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-006",
+      "nota_trecho": "A planta usa “Rua 27 (Avenida)” junto à quadra 2 do Setor Professor Olyntho Cândido. O IBGE registra Rua 27 na face 019/002 do setor 0097, a partir da Rua Jair de Freitas. O lado oposto aparece como GO-476. A anotação da planta não comprova mudança do tipo da via.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadra 019 em Olyntho Cândido."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0041 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 004/030 identificada como GO-476."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades censitárias ajudam a comparar as faces. O CEP geral da época não identifica as faixas postais atuais."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Rua 27 (Avenida)"
+      ]
+    },
+    {
+      "via": "Rua 28",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-128",
+      "nota_trecho": "A Lei nº 3.180/2016 situa a Rua 28 na quadra 56, entre as ruas 25 e 26 na planta. O IBGE traça a via da CR-3 à Rua 27. A Lei nº 1.418/1996 cita Rua 18 entre 11 e 26. A possível divergência de numeração ainda não permite tratar Rua 18 como nome anterior.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 7,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "Lei nº 3.180/2016",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/87/Lei-n-3180-2016",
+          "pagina": 1,
+          "nota": "Art. 1º, I. Identifica a Rua 28 na quadra 56 do Jardim Santa Fé.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=613",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/87/lei-3180-2016"
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 2,
+          "nota": "Art. 2º, V, pp. 2 e 3. A Rua 29 é descrita entre 11 e 26. A página 3 menciona a Rua 18 entre 11 e 26 e a Rua 26 da Avenida F até a Rua 29.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
+        },
+        {
+          "titulo": "Lei nº 3.696/2021",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/3ce0a406d0807392490c1d205aa96183.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º e parágrafo único. Confirma a Rua 25 junto à mesma quadra 56.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=743"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0079 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000079/A3_521380605000079_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 28 cruza as ruas 25 e 26 e chega à Rua 27."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entre a CR-3 e a Rua 11."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "As ruas 8, 11, 25, 26, 27, 28 e 29 aparecem com esses números no Jardim Santa Fé."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua 8",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-122",
+      "nota_trecho": "O mapa de 2010 distingue a Rua 8 da Rua Gumercindo Inocêncio de Oliveira, antiga Rua 09. As faces 8 e 08 de 2022 ligam a Avenida B à Rua 27 e passam pelas ruas 11, 25 e 26. A Rua 8 do Setor São Pedro tem outro CEP, 75652-274.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 8,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "Lei nº 521/1984",
+          "url": "/fontes/leis/lei-521-1984.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A antiga Rua 09 recebeu o nome de Gumercindo Inocêncio de Oliveira."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0078 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000078/A3_521380605000078_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces identificadas como 8 e 08."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0102 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000102/A3_521380605000102_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 018/004 e 019/004 perto da Avenida B."
+        },
+        {
+          "titulo": "IBGE, mapa do setor 0008 de 2010",
+          "url": "/fontes/mapas/521380605000008.pdf",
+          "pagina": 1,
+          "nota": "As ruas 8, 11, 25, 26, 27, 28 e 29 aparecem com esses números no Jardim Santa Fé."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 02",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-072",
+      "nota_trecho": "A JJ-2 liga a Rua 29 à JJ-3, ao lado da quadra municipal 01. O IBGE identifica as duas faces no setor 0098. Nesse encontro, “29 OU JJ 1” identifica a transversal. A JJ-2 tem ficha própria.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 033/002 e 002/010 da JJ-2."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades censitárias ajudam a comparar as faces. O CEP geral da época não identifica as faixas postais atuais."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 03",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-076",
+      "nota_trecho": "A JJ-3 encontra a JJ-2 e a JJ-4 e chega à JJ-7 nas faces do IBGE. A Rua 29 fica paralela à JJ-3 nesse trecho. O IBGE distingue as duas nas faces opostas da quadra censitária 033.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais e posição das ruas. A divisão postal por lado não está indicada."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 033/003, 032/003, 029/001 e 002/009 da JJ-3."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades censitárias ajudam a comparar as faces. O CEP geral da época não identifica as faixas postais atuais."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os números das quadras censitárias são independentes dos da planta municipal."
+        }
+      ]
+    },
+    {
       "via": "Rua 29",
       "bairro": "Jardim Santa Fé",
       "cep": "75652-130",
@@ -4180,7 +4630,7 @@
       "via": "Rua 27",
       "bairro": "São Francisco de Assis",
       "cep": "75650-170",
-      "nota_trecho": "As leis de 2015 e 2021 situam o Cemitério Municipal São Francisco de Assis na Rua 27. O IBGE acompanha a rua desde a Doutor Pedro Nunes, passando pela Rio de Janeiro, Porto Alegre e São Pedro, até a 33 e a lateral do cemitério. O CEP identifica a rua.",
+      "nota_trecho": "As leis de 2015 e 2021 situam o Cemitério Municipal São Francisco de Assis na Rua 27. O IBGE acompanha a rua desde a Doutor Pedro Nunes, passando pela Rio de Janeiro, Porto Alegre e São Pedro, até a 33 e a lateral do cemitério. O CEP identifica a rua. A Lei nº 1.398/1996 já citava o prolongamento da Rua 27 junto ao cemitério. Na margem oposta há outros CEPs, sem limite postal confirmado.",
       "fontes": [
         {
           "titulo": "Lei nº 3.645/2021, art. 1º",
@@ -4209,6 +4659,15 @@
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
           "pagina": 1,
           "nota": "Faces ao sul da malha urbana dos dois bairros."
+        },
+        {
+          "titulo": "Lei nº 1.398/1996",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1563/Lei-n-1398-96",
+          "pagina": 2,
+          "nota": "Arts. 2º e 5º. O memorial menciona o prolongamento da Rua 27 e o Cemitério São Francisco de Assis.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2357",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1568/lei-1398-1996"
         }
       ]
     },

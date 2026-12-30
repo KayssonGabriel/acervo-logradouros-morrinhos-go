@@ -1,6 +1,58 @@
 {
   "fontes": [
     {
+      "id": "lei-1398-1996-camara",
+      "titulo": "Lei nº 1.398/1996, prolongamento da Rua 27 e Cemitério São Francisco de Assis",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1563/Lei-n-1398-96",
+      "arquivo": "lei-1398-1996-camara.pdf",
+      "publicacao": "1996-01-19",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "64eec0ab0481affb571300ad08cdba39bb2e75936413bc6c4f2ac17d3d46620d",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1568/lei-1398-1996",
+      "pdf_camara_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2357",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1398-de-19-de-janeiro-de-1996.pdf"
+    },
+    {
+      "id": "lei-3180-2016-camara",
+      "titulo": "Lei nº 3.180/2016, Rua 28 na quadra 56 do Jardim Santa Fé",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/87/Lei-n-3180-2016",
+      "arquivo": "lei-3180-2016-camara.pdf",
+      "publicacao": "2016-03-18",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "eb3a1ec31e8bb320a16a3e8dcda3eaec6c3169ce7bf935e8c6891d4105b0b890",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/87/lei-3180-2016",
+      "pdf_camara_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=613",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/3.180-Alienacao-de-faixas-de-dominio-publico.pdf"
+    },
+    {
+      "id": "ibge-0008-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0008 de Morrinhos",
+      "url": "/fontes/mapas/521380605000008.pdf",
+      "arquivo": "521380605000008.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "71cfb5f4bc47e3d31c72a12c5640e1f04497c80f260fd9c2badc3b52fc6f0b1b",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000008/A3/521380605000008.pdf"
+    },
+    {
       "id": "lei-1775-2000-camara",
       "titulo": "Lei nº 1.775/2000, frente da quadra 56 para a Rua 29 no Jardim Santa Fé",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1014/Lei-n-1775-2000",
