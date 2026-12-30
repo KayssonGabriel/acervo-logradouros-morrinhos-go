@@ -1,4 +1,31 @@
 {
+  "678e68ea-ddf2-524d-9ceb-34ef4cb266bb": {
+    "nome": "Praça Carmo Pereira Arantes",
+    "fonte": "lei-2360-2007",
+    "situacao": "local_documentado",
+    "fundamento": "O art. 1º da Lei nº 2.360/2007 identifica as três vias na segunda etapa. No setor 0027 do IBGE, a quadra 006 tem faces na Avenida 102, na Rua 216 e na antiga Avenida C. A quarta face fica na Rua L. Falta a planta que delimite a praça dentro desse entorno ou um endereço de entrega próprio.",
+    "rotulo": "Vias do entorno",
+    "referencias_vias": [
+      {
+        "tipo": "entorno",
+        "via": "Rua 216",
+        "bairro": "Vila Santos Dumont II",
+        "cep": "75654-350"
+      },
+      {
+        "tipo": "entorno",
+        "via": "Avenida Sebastião Dias Coelho",
+        "bairro": "Vila Santos Dumont II",
+        "cep": "75654-332"
+      },
+      {
+        "tipo": "entorno",
+        "via": "Avenida 102",
+        "bairro": "Vila Santos Dumont II",
+        "cep": "75654-336"
+      }
+    ]
+  },
   "97261db3-2d77-51d5-b133-ce8317d8f806": {
     "nome": "Rua Maestro Vicente José Vieira",
     "fonte": "lei-64-1961",

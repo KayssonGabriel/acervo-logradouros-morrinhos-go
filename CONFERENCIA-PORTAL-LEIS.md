@@ -45,6 +45,12 @@ A busca por Morrinhos, pelos homenageados e por termos de denominação incluiu 
 | 1.448/1996 | [22/08/1996](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1996/08/DIARIO_DA_MANHA_1996_08_22.pdf), [23/08/1996](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1996/08/DIARIO_DA_MANHA_1996_08_23.pdf) |
 | 1.574, 1.575 e 1.576/1998 | [19/03/1998](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1998/03/DIARIO_DA_MANHA_1998_03_19.pdf), [20/03/1998](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1998/03/DIARIO_DA_MANHA_1998_03_20.pdf), [22/03/1998](https://hemeroteca.ihgg.org/publicacoes/DIARIO_DA_MANHA/1998/03/DIARIO_DA_MANHA_1998_03_22.pdf) |
 
+## Praça Carmo Pereira Arantes · Lei nº 2.360/2007
+
+A pesquisa pela Rua 216 em 30/12/2026 revelou outro ato com duas versões. A [Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.360-Nome-de-Praa.-Carmo-Pereira-Arantes.pdf) publica o texto de 23/08/2007 com a certidão em branco. O [exemplar assinado da Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3175/Lei-n-2360-2007) documenta a afixação em 30/08/2007, quando entrou em vigor pelo art. 2º. O campo de assinatura da [ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/2974/lei-2360-2020) indica 23/08/2020. Os dois PDFs identificam a mesma lei de 2007. A revisão de novembro abaixo é anterior a esta inclusão.
+
+O [mapa da Rua 216](pesquisa-cartografica/trechos-em-pesquisa.html#praca-carmo-pereira) mostra as vias que o art. 1º cita. A antiga Avenida C aparece na [Lei nº 1.344/1995](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/749962ff51576c16af2092b51df5913a.pdf). O buscador preserva os três CEPs como referências do entorno.
+
 ## Cópias assinadas da Câmara e atos anteriores a 1991
 
 A conferência de 27/11/2026 comparou as transcrições da Prefeitura com os anexos da Câmara e examinou as 40 páginas das 38 leis que estavam sem exemplar assinado publicado pela Prefeitura. As quatro leis abaixo têm cópia assinada disponibilizada pela Câmara. O histórico usa esses anexos como fonte principal e mantém o link municipal para o cotejo. A publicação municipal de uma via assinada continua pendente para os quatro atos.

@@ -1,6 +1,6 @@
 # Setor Aeroporto · histórico e limites das vias
 
-[Rua 1 e Rua 1A](#rua-1-viela-1-e-rua-1a) · [Rua 22 e vias vizinhas](#rua-22-a-e-rua-22b) · [Ruas 202A, 203 e 203A](#ruas-202a-203-e-203a) · [Ruas 204, 204B e 205](#ruas-204-204b-e-205) · [Ruas 206, 207 e 208](#ruas-206-207-e-208)
+[Rua 1 e Rua 1A](#rua-1-viela-1-e-rua-1a) · [Rua 22 e vias vizinhas](#rua-22-a-e-rua-22b) · [Ruas 202A, 203 e 203A](#ruas-202a-203-e-203a) · [Ruas 204, 204B e 205](#ruas-204-204b-e-205) · [Ruas 206, 207 e 208](#ruas-206-207-e-208) · [Ruas 19, 214A e 216](#ruas-19-214a-e-216)
 
 [Inventário do bairro](INVENTARIO-HISTORICO.md#setor-aeroporto) · [Caderno cartográfico](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) · [Conferência postal](CONFERENCIA-CEPS.md#rua-22-em-cinco-bairros)
 
@@ -159,8 +159,48 @@ A [lista municipal de dezembro, p. 14](https://morrinhos.go.gov.br/wp-content/up
 
 A pesquisa nos índices municipais, nas transcrições da Câmara e nas íntegras disponíveis não localizou ato que comprove mudança de nome das nove vias. A menção de 1994 ficou na ficha da 212 como pista, sem gerar nome anterior. [Documentos examinados](LEGISLACAO.md#setor-aeroporto--menção-a-avenida-212)
 
+## Ruas 19, 214A e 216
+
+[Mapa das faces e das divisas](pesquisa-cartografica/aeroporto-ruas-19-214a-e-216.svg) · [Planta da Prefeitura](https://morrinhos.go.gov.br/mapa-da-cidade-de-morrinhos/) · [Listas de CEP](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/) · [Malha do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip)
+
+### Rua 19 · duas obras com parte do percurso em comum
+
+A [Lei nº 1.341/1995, art. 2º, III](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1#page=2), cita a Rua 19 entre a 203-A e a 204-A. A [Lei nº 1.418/1996, art. 2º, IV](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=2), inclui o trecho entre a Avenida Genoveva Rezende Carneiro e a Avenida 100. Na malha de 2022, a Avenida 100 fica entre a 204-A e a 203-A. Assim, os trajetos de obra se sobrepõem da 100 à 203-A. Os atos não alteram a denominação da rua.
+
+Seguindo da Avenida 101-B em direção à Genoveva, aparecem 101-A, 205-B, 204-A, 100, 203-A, 202-A e 1-A. O [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) registra 43 ocorrências nesse eixo, distribuídas pelos setores [0028](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000028/A3_521380605000028_MSU.pdf) (11), 0120 (5), [0099](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000099/A3_521380605000099_MSU.pdf) (17) e [0100](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000100/A3_521380605000100_MSU.pdf) (10). O código geral 75650-000 usado no censo não distingue as faces postais de hoje. A homônima do setor 0010 fica fora da contagem.
+
+A [lista de dezembro, pp. 13 e 14](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=13), e as [consultas arquivadas dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L235-L237) separam Setor Aeroporto **75654-056**, Setor Aeroporto III **75654-150** e Vila Nova III **75650-370**. Falta localizar por quadra ou intervalo a passagem entre os dois primeiros. A antiga Rua 19 do Setor Oeste, hoje Pe. Samuel George, pertence a outro percurso.
+
+### Rua 214A · a lateral do ginásio
+
+As [Leis nº 1.523](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2964/Lei-n-1523-1997) e [nº 1.524](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2965/Lei-n-1524-1997), ambas de 18/09/1997, descrevem a quadra municipal 133 com 12.100,56 m². A Rua 214-A acompanha os **117,15 m do lado direito**. A frente de 118,15 m, a lateral esquerda de 107,55 m e os fundos de 104,70 m confrontam com a Rua 214. A [Lei nº 4.116/2025, art. 1º, VI](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf), identifica o Ginásio de Esportes Nego Romano entre as duas ruas em área com a mesma metragem.
+
+A [malha de 2022, setor 0071](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000071/A3_521380605000071_MSU.pdf), registra todo o contorno da quadra censitária 035 em uma face chamada Rua 214. Não há uma face autônoma 214-A nessa malha de Morrinhos. O formato da quadra, por si só, não comprova que seja a 133. O mapa traz as divisas em esquema separado até que uma planta indique a orientação. O acesso do ginásio segue em aberto.
+
+O [CEP 75654-089](fontes/ceps/correios-2026-11-25-consolidado.csv#L298) corresponde à **Rua 214A**. A [Lei nº 805/1988](fontes/leis/lei-805-1988.pdf) trata da **Rua 214**, hoje Rua João Ferreira de Macedo na lista postal, CEP 75654-069. A lei não menciona a 214-A.
+
+### Rua 216 · da quadra 77 até a região da Avenida 102
+
+A [Lei nº 1.350/1995](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1599/Lei-n-1350-95) descreve a praça 77 entre a antiga 215, a 216 e as avenidas 101-A e 101-B. A [Lei nº 1.510/1997](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2955/Lei-n-1510-1997) repete os **112,30 m** junto à Rua 216 na quadra 77. A [planta municipal de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) mostra a quadra 77 em frente à chegada da 204-B. No [setor 0026](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf), a face 002 da quadra 006 tem os mesmos extremos, 101-A e 101-B.
+
+O [CNEFE de 2010](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip) tem três ocorrências da 216 no setor 0026 e oito no 0027. Em 2022, há quatro no 0026 e oito no [0027](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf). Neste último, os registros se dividem igualmente entre as faces 002 das quadras 007 e 008, em Vila Santos Dumont II. A linha prossegue pela quadra 006 até a Avenida 102. A numeração 006 se repete em setores distintos.
+
+Os [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L300-L301) registram **75654-123 no Aeroporto** e **75654-350 na Vila Santos Dumont II**. A [lista municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=22) indica 75654-216 em Vila Santos Dumont. Essa divergência permanece na observação da segunda ficha. A continuidade da via não informa a face exata de transição.
+
+### Praça Carmo Pereira Arantes
+
+O [art. 1º da Lei nº 2.360/2007](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3175/Lei-n-2360-2007) situa a praça na segunda etapa entre a 216, a Sebastião Dias Coelho e a Avenida 102. A [Lei nº 1.344/1995](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/749962ff51576c16af2092b51df5913a.pdf) identifica a antiga Avenida C. No setor 0027, as faces 001, 002 e 003 da quadra 006 correspondem, nessa ordem, à 102, à 216 e à C. A Rua L fecha a quarta face. Esses dados permitem localizar o entorno sem atribuir toda a quadra à praça.
+
+| Via do entorno em Vila Santos Dumont II | CEP da via |
+| --- | --- |
+| Rua 216 | [75654-350](fontes/ceps/correios-2026-11-25-consolidado.csv#L301) |
+| Avenida Sebastião Dias Coelho | [75654-332](fontes/ceps/correios-2026-11-25-consolidado.csv#L128) |
+| Avenida 102 | [75654-336](fontes/ceps/correios-2026-11-25-consolidado.csv#L25) |
+
+A ficha da praça continua sem CEP individual. Falta uma planta do espaço público e uma fonte postal ou institucional que indique a entrada de entrega. A [conferência dos exemplares](CONFERENCIA-PORTAL-LEIS.md#praça-carmo-pereira-arantes--lei-nº-23602007) explica a data do ato.
+
 ## Como retomar
 
 Cruzar as [faces de logradouros do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) com o CNEFE pelo setor, pela quadra e pela face. Preservar o tipo da via, o bairro e o sufixo. Os números municipais 24 e 68 vêm da planta e das leis, enquanto códigos como 030/004 identificam quadra e face censitárias. A pesquisa utilizou somente dados agregados de logradouros. As [fontes catalogadas](dados/pesquisa-historica.json) registram os exemplares consultados.
 
-Restam três fichas na triagem inicial do bairro. Conferir a Rua 19 na divisa com o Aeroporto III, a 216 junto à Vila Santos Dumont II e a localização da 214A sem confundi-la com a antiga 214.
+As 35 fichas do Setor Aeroporto no inventário histórico passaram pela triagem inicial. Ainda faltam provas dos limites postais da 19 e da 216 e da posição da 214A na planta.

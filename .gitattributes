@@ -1,4 +1,5 @@
 # As fontes importadas precisam conservar os bytes registrados no SQLite.
+*.pdf binary
 fontes/ceps/correios-2026-11-25-consolidado.csv text eol=crlf
 fontes/ceps/correios-2026-11-25-vila-santos-dumont.csv text eol=crlf
 fontes/ceps/correios-2026-11-30-anel-viario-e-ruas.csv text eol=lf

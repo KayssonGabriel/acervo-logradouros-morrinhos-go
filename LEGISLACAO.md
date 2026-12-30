@@ -8,6 +8,22 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Praça Carmo Pereira Arantes e referências das ruas 19, 214-A e 216
+
+A [Lei nº 2.360, de 23/08/2007](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3175/Lei-n-2360-2007), art. 1º, denomina a Praça Carmo Pereira Arantes no “Setor Santos Dummont II”, entre a 216, a Sebastião Dias Coelho e a Avenida 102. A certidão registra a publicação em 30/08/2007 e o art. 2º fixa a vigência nessa data. A [ficha da Câmara](https://leis.morrinhos.go.leg.br/leis/2974/lei-2360-2020) contém 2020 no campo de assinatura. A [transcrição da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.360-Nome-de-Praa.-Carmo-Pereira-Arantes.pdf) e o [exemplar assinado](fontes/leis/lei-2360-2007.pdf) concordam quanto ao ano de 2007. A pesquisa preserva a praça separada das três vias.
+
+As referências abaixo localizam ruas sem alterar seus nomes. As páginas e os resumos estão no [relatório do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md#ruas-19-214a-e-216). O [catálogo](dados/pesquisa-historica.json) registra a origem e o hash de cada cópia.
+
+| Lei e exemplar assinado | Ficha da Prefeitura | O que o ato localiza |
+| --- | --- | --- |
+| [1.341/1995, art. 2º, III](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1#page=2) | [Portal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461) | Rua 19 entre a 203-A e a 204-A. |
+| [1.418/1996, art. 2º, IV](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=2) | [Portal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378) | Rua 19 entre a Genoveva e a 100. |
+| [1.523/1997, arts. 1º e 2º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2964/Lei-n-1523-1997) | [Portal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2320) | Lateral de 117,15 m da quadra 133 pela 214-A. |
+| [1.524/1997, art. 1º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2965/Lei-n-1524-1997) | [Portal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2321) | Divisas da área destinada ao ginásio. |
+| [4.116/2025, art. 1º, VI](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf) | [Portal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913) | Ginásio Nego Romano entre a 214 e a 214-A. |
+| [1.350/1995, art. 1º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1599/Lei-n-1350-95) | [Portal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2470) | Rua 216 na praça 77. |
+| [1.510/1997, art. 1º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2955/Lei-n-1510-1997) | [Portal](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2307) | Rua 216 na quadra 77. |
+
 ## Setor Aeroporto · menção a Avenida 212
 
 A [Lei nº 1.243, de 25/02/1994, exemplar assinado da Câmara](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1817/Lei-1#page=2) trata de contratação para obras. O art. 2º, II, alínea a, inclui Avenida 212 entre os locais previstos para pavimentação no bairro. A [transcrição da Prefeitura](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1243-de-25-de-fevereiro-de-1994.pdf) contém a expressão na primeira página. O art. 4º prevê vigência na publicação. A data de afixação não aparece no exemplar consultado.

@@ -1,6 +1,104 @@
 {
   "fontes": [
     {
+      "id": "lei-4116-2025-prefeitura",
+      "titulo": "Lei nº 4.116/2025, Ginásio de Esportes Nego Romano entre as ruas 214 e 214-A",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf",
+      "arquivo": "lei-4116-2025-prefeitura.pdf",
+      "publicacao": "2025",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "404199b8581e341c7a28e0abf9e2a16547649f47975d1a960974ead7edd5aa5f",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-1523-1997-camara",
+      "titulo": "Lei nº 1.523/1997, quadra 133 do Setor Aeroporto",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2964/Lei-n-1523-1997",
+      "arquivo": "lei-1523-1997-camara.pdf",
+      "publicacao": "1997",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "99dcc3716eb674dfaa3edf372a25ca0d64603c47cd848f6af14c8d2f88943235",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2320",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2779/lei-1523-1997"
+    },
+    {
+      "id": "lei-1524-1997-camara",
+      "titulo": "Lei nº 1.524/1997, área para construção do ginásio na quadra 133",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2965/Lei-n-1524-1997",
+      "arquivo": "lei-1524-1997-camara.pdf",
+      "publicacao": "1997",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "2d04b85a302bf475c1281082a8da895c11702407ee4e0e0d2b7ba3e1ffeecd68",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2321",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2780/lei-1524-1997"
+    },
+    {
+      "id": "lei-1350-1995-camara",
+      "titulo": "Lei nº 1.350/1995, praça 77 no Setor Aeroporto",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1599/Lei-n-1350-95",
+      "arquivo": "lei-1350-1995-camara.pdf",
+      "publicacao": "1995",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "cba064843d913320439e4aaa03f99eb3bd00db106b34f984936befe704b86dd9",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2470",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1611/lei-1350-1995"
+    },
+    {
+      "id": "lei-1510-1997-camara",
+      "titulo": "Lei nº 1.510/1997, quadra 77 no Setor Aeroporto",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2955/Lei-n-1510-1997",
+      "arquivo": "lei-1510-1997-camara.pdf",
+      "publicacao": "1997",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "411b09583257875aaf1298e1aa19636c8f99b41470e42c6087a63b6c3669e578",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2307",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2770/lei-1510-1997"
+    },
+    {
+      "id": "ibge-0027-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0027 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+      "arquivo": "A3_521380605000027_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "8715aa8dc71d6ce74a65e36616cd2ab82326583a4baddae709093800196be114"
+    },
+    {
       "id": "lei-1243-1994-camara",
       "titulo": "Lei nº 1.243/1994, pavimentação no Setor Aeroporto",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1817/Lei-1",

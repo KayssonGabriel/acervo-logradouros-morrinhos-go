@@ -1,0 +1,664 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1250" viewBox="0 0 1540 1250" role="img" aria-labelledby="title desc">
+<title id="title">Ruas 19 e 216 e entorno da Praça Carmo Pereira Arantes</title>
+<desc id="desc">Faces do IBGE e divisas da quadra municipal 133 em esquema separado. A Rua 214-A não foi individualizada na malha.</desc>
+<style>text{font-family:Arial,sans-serif}.halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}</style>
+<rect width="1540" height="1250" fill="#f4f8fa"/>
+<clipPath id="area"><rect x="20" y="96" width="996" height="965" rx="14"/></clipPath>
+<g clip-path="url(#area)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="20" y="96" width="996" height="965" fill="white"/>
+<polyline points="-10,992 -79,963" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-107,1063 -49,1088" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-118,1108 -65,1128" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-13,1000 -27,1035" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-16,750 -12,739 4,714 5,713" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-19,759 70,796" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-27,1035 -92,1008" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-28,1060 -21,1044 -21,1044 -21,1044 -21,1043 -20,1043 -20,1043 -20,1042 -20,1042 -20,1042 -20,1041 -20,1041 -4,1001 -4,1001 -4,1001 -3,1001 -3,1000 -3,1000 -3,1000 -3,999 -3,999 -3,999 -3,998 -3,998 -3,998 14,957" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-31,1043 -38,1061 -45,1079" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-31,1068 7,1085" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-33,804 -29,790 -22,768 -19,759" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-38,819 47,852" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-45,1079 -104,1055" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-49,1088 -62,1120" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-49,859 -48,856 -48,856 -40,828 -38,819" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-51,868 27,900" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-62,1120 -116,1099" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-65,1128 -81,1168" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-65,911 -61,899 -57,886 -57,885 -51,868" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-68,924 6,954" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-7,1144 7,1108" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-73,1172 -55,1128 -55,1128 -55,1128 -55,1127 -55,1127 -54,1127 -54,1126 -39,1087 -31,1068" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-79,963 -76,949 -68,924" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-82,972 -13,1000" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-92,1008 -84,980 -82,972" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="-94,1017 -31,1043" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="10,1076 -28,1060" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="10,1100 16,1085 16,1085 17,1085 17,1085 17,1084 17,1084 17,1083 17,1083 17,1083 17,1082 25,1064" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="10,706 21,692 39,673 40,672" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="10,942 -65,911" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1001,14 972,60" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1006,3 915,23" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="101,1124 141,1140" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="101,873 180,904" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1013,11 1062,0" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1016,1195 907,1085" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="102,742 118,701 118,701 118,701 119,700 119,700 136,658" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1024,-24 1006,3" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="103,1097 88,1133" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1037,743 1038,831" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1038,831 995,836" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1044,1096 994,1045" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1046,743 1081,743" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1047,829 1046,743" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="105,1115 147,1010" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1050,1102 1127,1059" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1053,925 1105,844" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="106,1088 28,1056" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1069,701 1069,735" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1069,735 995,735" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="107,859 125,815" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1070,570 996,571" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1070,614 996,615" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1070,623 1070,652" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1070,652 996,654" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1070,661 1070,693" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1070,693 996,692" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1070,977 1052,943 1053,925" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1071,487 996,486" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1071,496 1071,525" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1071,525 996,527" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1071,535 1070,570" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1071,578 1070,614" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1072,313 997,312" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1072,359 997,360" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1072,368 1072,403" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1072,403 997,403" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1072,412 1072,445" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1072,445 997,444" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1072,454 1071,487" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1073,323 1072,359" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1074,147 1073,224 1073,224 1073,224 1072,313" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1077,125 979,64" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1077,701 1079,623" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1078,735 1079,709" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1079,570 1080,534" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1079,613 1080,578" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1079,623 1113,622" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1079,709 1118,711 1134,710" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="108,701 93,739" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1080,502 1114,496" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1080,525 1080,502" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1080,534 1131,533" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1080,578 1135,578" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1081,743 1083,824" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1082,234 1083,152" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1082,245 1115,246 1184,282 1184,315" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1082,314 1082,245" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1082,323 1222,325" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1082,489 1081,451 1081,451 1081,450 1081,450 1081,449 1081,449 1081,449 1081,409 1081,408 1081,408 1081,408 1081,407 1081,407 1081,407 1081,406 1081,365 1081,365 1081,365 1081,364 1081,364 1081,363 1081,363 1081,363 1082,323" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1083,129 1135,46" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1083,152 1255,260" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1083,824 1047,829" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1088,743 1114,743" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1091,823 1088,743" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1094,830 1019,950 1015,953 1012,954 1008,955 1005,954 1001,952 999,951 996,948 994,943" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1096,1150 1050,1102" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1113,703 1077,701" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1113,735 1078,735" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1120,486 1082,489" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1127,41 1077,125" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1129,1047 1044,1096" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1129,524 1080,525" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1133,570 1079,570" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1139,613 1079,613" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1161,177 1083,129" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1175,918 1070,977" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="118,597 34,664 -3,704 -16,725 -28,753 -139,1152" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1184,315 1082,314" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="1194,315 1193,277 1113,235 1082,234" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="121,1052 106,1088" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="124,1043 46,1010" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="125,815 203,845" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="128,806 143,768" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="135,765 118,807 118,807 118,807 118,808 118,808 98,857" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="136,658 172,672" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="138,757 102,742" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="139,1006 124,1043" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="139,650 153,616" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="14,957 51,972" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="143,768 222,800" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="143,994 65,964" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="145,1130 105,1115" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="147,1010 187,1025" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="147,760 162,722" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="152,997 187,909" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="160,953 143,994" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="162,722 241,752" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="163,945 86,912" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="165,1139 208,1032" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="165,713 181,676" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="172,672 155,714 138,757" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="175,664 139,650" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="180,904 163,945" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="181,676 259,706" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="184,667 199,628" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="186,889 107,859" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="187,1025 145,1130" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="187,909 197,919 198,924 199,931 201,936 203,941 206,945 210,951 212,962" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="19,945 36,902 37,901 37,901 37,901 37,901 38,900 38,900 38,899 38,899 38,899 38,898 38,898 38,898 55,855" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="191,626 175,664" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="192,1013 152,997" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="193,893 213,845 213,845 213,845 214,844 214,844 214,843 214,843 214,843 214,843 231,800 231,800 232,799 232,799 232,799 232,798 232,798 248,758" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="203,845 186,889" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="207,836 128,806" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="208,1032 264,1055" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="211,1024 236,962 242,962 249,961 256,958 263,954 269,949 274,942 278,935" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="212,962 192,1013" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="222,800 207,836" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="225,518 321,550" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="225,791 147,760" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="233,876 227,879 221,882 215,885 210,889 206,893 202,898 193,893" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="237,515 264,489 280,476" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="241,752 225,791" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="243,873 275,780" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="244,744 165,713" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="248,758 268,774" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="25,1064 103,1097" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="250,876 243,873" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="252,750 269,706 269,706 269,705 269,705 269,705 290,653" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="259,706 244,744" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="262,698 184,667" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="264,1055 289,1179" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="268,774 233,876" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="27,900 10,942" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="271,765 252,750" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="271,886 326,824" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="273,1052 340,1003" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="275,780 307,809" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="276,892 273,889 273,888 273,888 273,888 272,888 271,886" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="278,935 333,996" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="28,1056 43,1018" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="280,476 338,495" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="281,651 262,698" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="282,925 279,903" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="289,468 311,449 311,448 311,448 312,448 312,448 325,426 325,426 325,425 325,425 333,398 337,384" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="298,1178 273,1052" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="301,647 271,765" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="303,633 329,555" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="307,809 250,876" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="31,892 -49,859" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="321,550 293,632 293,632 293,633 293,633 289,643" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="324,542 237,515" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="326,824 413,826" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="327,972 282,925" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="329,555 399,616" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="332,546 335,536 335,536 339,522" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="333,815 408,732" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="333,996 266,1046 211,1024" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="337,384 368,394" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="338,495 333,514 327,533 324,542" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="339,522 479,525" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="340,1003 411,1084" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="340,376 347,351 350,345" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="341,487 288,469 289,468 289,468" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="343,514 348,494 348,494 348,494 348,494 348,493 356,466" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="348,997 369,980 501,984" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="350,345 380,354" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="352,336 358,315 363,300" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="355,679 406,622" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="356,466 445,466" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="359,457 373,410" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="363,300 392,311" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="366,291 369,280 379,246 389,215 389,215 394,198" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="368,394 366,403 365,403 365,403 365,404 365,404 365,404 365,405 349,460 349,460 348,460 348,461 341,487" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="369,1131 416,1092" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="371,386 340,376" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="373,410 445,412" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="376,401 378,394 378,393 378,393 378,393 378,392 378,392 389,355" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="380,354 371,386" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="383,345 352,336" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="389,355 446,357" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="392,311 383,345" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="392,346 401,312" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="395,-3 408,96 401,138 395,165 316,422 304,442 225,518" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="395,301 366,291" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="397,190 402,174" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="399,616 349,673" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="40,672 108,701" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="401,312 446,313" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="402,174 431,182" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="405,165 410,140 410,140 416,99" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="405,3 452,21" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="405,303 434,205" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="405,610 332,546" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="406,1063 348,997" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="406,622 444,655" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="408,732 504,734" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="411,1084 361,1126 361,1126 360,1126 360,1127 360,1127 298,1178" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="412,615 491,526" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="413,826 413,894" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="413,904 413,972" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="413,972 327,972" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="415,723 465,668 479,652" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="416,1092 476,1159" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="416,89 412,60 406,19 405,3" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="416,99 427,103 427,103 427,103 452,111" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="422,826 503,828" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="422,894 422,826" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="422,973 422,903" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="424,1086 424,1074 575,1073" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="425,204 395,301" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="426,93 416,89" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="43,1018 121,1052" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="431,182 427,196" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="434,174 405,165" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="435,96 460,24" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="436,196 441,182 441,182 441,181 441,181 441,181 441,180 441,180 441,179 441,179 461,113" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="444,655 394,713" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="445,403 376,401" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="445,412 445,457" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="445,457 359,457" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="445,466 445,515" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="445,515 343,514" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="446,313 446,348" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="446,348 392,346" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="446,357 445,403" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="451,649 412,615" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="452,111 434,174" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="452,21 426,93" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="454,409 455,353 455,313" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="454,418 510,419" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="455,103 435,96" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="455,313 512,314" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="455,515 454,462 454,418" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="458,206 459,303" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="459,303 405,303" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="46,1010 60,976" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="460,24 477,30" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="461,113 514,113" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="464,104 477,59" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="465,304 465,206" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="468,1133 424,1086" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="47,852 31,892" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="477,30 470,53 455,103" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="477,59 551,62 552,62 552,62 553,62 553,61 553,61 554,61 554,61 554,61 555,61 555,60 555,60 555,60 556,59 556,59 556,59 556,58 556,58 556,57 556,57 555,32" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="479,21 404,-5" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="479,525 405,610" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="479,652 581,653" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="480,50 485,32" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="485,32 546,32" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="487,24 504,-29" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="487,643 573,543 582,544" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="491,526 556,526" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="494,-30 479,21" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="5,713 90,747" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="500,1061 406,1063" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="500,974 422,973" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="501,984 500,1061" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="503,828 504,895" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="503,905 500,974" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="504,734 504,817" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="504,817 333,815" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="509,1061 510,983" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="51,972 36,1011 18,1057 10,1076" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="510,410 454,409" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="510,419 510,517" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="510,517 455,515" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="510,974 512,905" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="510,983 578,984" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="512,304 465,304" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="512,314 510,410" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="512,827 579,828" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="513,206 512,304" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="513,817 514,734" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="513,896 512,827" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="514,113 513,197" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="514,734 580,736" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="519,419 548,420 548,420 570,420 570,420 581,419" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="519,516 519,419" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="520,410 521,314" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="521,304 522,206" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="521,314 582,315" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="522,197 523,113" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="523,113 585,114" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="53,838 -33,804" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="546,32 547,53 480,50" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="55,855 92,870" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="555,32 586,33" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="556,526 451,649" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="56,960 19,945" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="575,1073 573,1132" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="576,1063 509,1061" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="578,976 510,974" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="578,984 576,1063" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="579,817 513,817" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="579,828 580,896" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="580,513 574,517 519,516" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="580,726 415,723" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="580,736 579,817" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="580,906 578,976" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="581,409 570,410 548,411 520,410" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="581,419 580,513" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="581,644 487,643" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="581,653 580,726" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="582,305 521,304" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="582,315 581,409" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="582,544 581,644" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="584,207 582,305" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="585,104 519,104 464,104" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="585,114 583,198" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="585,24 487,24" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="586,-67 585,24" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="586,33 585,104" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="592,1132 593,1072" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="593,1064 595,985" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="593,1072 680,1073" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="595,726 596,653" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="595,735 682,737" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="595,828 674,829" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="595,976 596,906" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="595,985 680,987" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="596,644 599,539" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="596,653 683,653" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="596,819 595,735" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="596,897 595,828" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="599,539 684,538" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="6,954 -10,992" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="60,1229 101,1124" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="60,843 80,796 80,795 80,795 80,795 80,794 98,750" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="60,976 139,1006" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="600,306 602,207" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="600,410 601,315" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="600,419 685,419" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="600,513 600,419" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="601,315 686,317" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="603,198 604,113" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="604,113 688,113" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="605,104 605,33" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="605,24 605,-76" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="605,33 689,33" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="65,964 82,920" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="673,978 595,976" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="680,1064 593,1064" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="680,1073 680,1133" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="680,987 680,1064" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="681,820 596,819" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="682,728 595,726" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="682,737 681,820" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="683,644 596,644" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="683,653 682,728" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="684,513 600,513" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="684,538 683,644" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="685,410 600,410" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="685,419 684,513" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="686,307 600,306" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="686,317 685,410" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="687,-95 689,25" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="687,207 686,307" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="688,104 605,104" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="688,113 687,198" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="688,1190 689,1138 689,1138 689,1137 689,1074" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="689,1065 689,987" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="689,1074 778,1075" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="689,25 605,24" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="689,33 688,104" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="689,987 778,989" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="690,820 691,737" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="691,728 692,652" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="691,737 780,739" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="692,643 693,537" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="692,652 781,640" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="693,513 694,384" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="693,537 873,537" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="694,384 875,385" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="695,307 696,207" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="695,317 875,320" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="695,374 695,317" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="696,198 697,113" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="697,104 698,33" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="697,113 784,114" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="698,25 697,-89" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="698,33 785,34" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="699,829 779,830" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="7,1085 0,1101 -17,1145 -34,1188" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="7,1108 85,1141" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="70,796 53,838" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="702,1201 899,1090" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="73,787 -16,750" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="778,1066 689,1065" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="778,1075 777,1138" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="778,980 696,978" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="778,989 778,1066" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="779,830 779,887" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="779,906 778,980" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="780,730 691,728" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="780,739 780,821" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="780,821 690,820" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="781,640 780,730" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="782,309 695,307" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="783,208 782,309" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="784,105 697,104" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="784,114 783,199" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="784,25 698,25" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="785,34 784,105" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="786,-33 784,25" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="786,1133 787,1075" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="787,1066 787,989" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="787,1075 868,1076" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="787,980 788,900" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="787,989 869,990" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="788,830 870,831" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="788,891 788,830" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="789,730 790,638" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="789,739 871,740" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="789,821 789,739" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="790,638 872,626" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="791,309 792,208" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="792,199 793,114" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="793,105 794,34" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="794,25 795,-27" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="794,34 895,35" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="795,-27 880,26" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="82,920 160,953" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="86,912 101,873" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="868,1067 787,1066" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="868,1088 863,1091 811,1120 786,1133" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="869,900 869,981" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="869,981 787,980" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="869,990 868,1067" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="870,822 789,821" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="870,831 870,891" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="871,731 789,730" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="871,740 870,822" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="872,617 785,630 692,643" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="872,626 871,731" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="873,209 875,310" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="873,515 693,513" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="873,537 872,617" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="875,310 791,309" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="875,320 875,377" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="875,377 695,374" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="875,385 873,515" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="877,1083 877,1071 878,991" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="878,1 797,-49" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="878,981 878,900" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="878,991 960,993" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="879,822 880,740" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="879,831 967,831" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="879,891 879,831" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="88,1133 10,1100" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="880,26 794,25" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="880,731 881,625" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="880,740 969,742" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="881,616 882,582" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="881,625 886,624 886,624 970,609" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="882,582 971,569" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="883,571 884,320" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="884,320 973,321" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="885,310 884,209" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="885,6 938,-78" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="895,35 974,85" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="899,1090 961,1155" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="90,747 73,787" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="907,1085 984,1049" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="915,23 906,19 906,19 906,19 905,18 905,18 905,18 905,18 885,6" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="92,870 75,913 56,960" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="925,31 1001,14" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="93,739 10,706" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="931,-82 878,1" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="960,993 956,1013 946,1030 925,1050 891,1075 877,1083" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="961,983 878,981" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="965,901 961,983" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="967,831 966,893" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="968,822 879,822" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="969,558 883,571" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="969,733 880,731" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="969,742 968,822" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="969,978 975,976 983,973 994,968 988,958 984,948 986,849 975,848 973,951 971,962 970,970 969,978" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="970,600 885,616 881,616" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="970,609 970,620 970,620 970,658 970,658 970,659 970,659 970,697 970,698 970,698 970,699 970,699 969,733" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="971,569 970,600" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="972,312 885,310" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="972,60 925,31" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="973,210 972,312" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="973,321 969,558" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="974,105 793,105" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="974,114 974,201" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="974,85 974,105" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="979,64 1013,11" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="98,750 135,765" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="98,857 60,843" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="984,1049 1086,1156" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="994,1045 1095,987" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="994,845 1094,830" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="994,943 994,845" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="995,735 996,701" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="995,743 1037,743" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="995,836 995,743" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,486 997,453" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,495 1071,496 1071,496" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,527 996,495" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,536 1071,535" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,571 996,536" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,578 1071,578" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,615 996,578" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,624 1070,623" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,654 996,624" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,663 1070,661" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,692 996,663" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="996,701 1069,701" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="997,312 998,99" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="997,322 1073,323" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="997,360 997,322" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="997,369 1072,368" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="997,403 997,369" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="997,412 1072,412" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="997,444 997,412" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="997,453 1072,454" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="998,99 1074,147" stroke="#c6d5df" stroke-width="1.8" fill="none" />
+<polyline points="112,693 47,666" stroke="#426075" stroke-width="3" fill="none" />
+<polyline points="121,607 144,614" stroke="#2159ac" stroke-width="4" fill="none" />
+<polyline points="144,614 112,693" stroke="#af4812" stroke-width="4" fill="none" />
+<polyline points="153,616 191,626" stroke="#2159ac" stroke-width="4" fill="none" />
+<polyline points="199,628 281,651" stroke="#2159ac" stroke-width="4" fill="none" />
+<polyline points="278,771 308,649" stroke="#426075" stroke-width="3" fill="none" />
+<polyline points="279,903 413,904" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="289,643 289,643 289,643 288,643 288,643 200,619 200,619 199,619 199,619 199,618 198,618 198,618 197,618 197,618 197,618 196,618 152,606 118,597" stroke="#2159ac" stroke-width="4" fill="none" />
+<polyline points="290,653 294,654 297,646 301,647" stroke="#2159ac" stroke-width="4" fill="none" />
+<polyline points="308,649 346,683 388,720" stroke="#2159ac" stroke-width="4" fill="none" />
+<polyline points="314,802 278,771" stroke="#426075" stroke-width="3" fill="none" />
+<polyline points="349,673 303,633" stroke="#2159ac" stroke-width="4" fill="none" />
+<polyline points="388,720 314,802" stroke="#426075" stroke-width="3" fill="none" />
+<polyline points="394,198 425,204" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="394,713 355,679" stroke="#2159ac" stroke-width="4" fill="none" />
+<polyline points="413,894 276,892" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="422,903 503,905" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="427,196 397,190" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="434,205 458,206" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="465,206 513,206" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="47,666 47,665 56,657 75,642 94,628 94,627 109,615 121,607" stroke="#af4812" stroke-width="4" fill="none" />
+<polyline points="504,895 422,894" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="512,905 580,906" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="513,197 436,196" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="522,206 584,207" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="580,896 513,896" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="583,198 522,197" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="596,906 599,906 673,978" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="602,207 687,207" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="674,829 599,897 596,897" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="685,976 608,902 686,830 776,896 685,976" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="687,198 603,198" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="696,207 783,208" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="696,978 779,906" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="779,887 699,829" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="783,199 696,198" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="788,900 869,900" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="792,208 873,209" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="870,891 788,891" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="878,900 965,901" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+<polyline points="884,209 973,210" stroke="#087263" stroke-width="4" fill="none" />
+<polyline points="966,893 879,891" stroke="#745980" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+</g>
+<text x="24" y="42" font-size="32" fill="#17354b" font-weight="700" text-anchor="start" transform="rotate(0 24 42)" class="">Setor Aeroporto e Vila Santos Dumont II</text>
+<text x="24" y="76" font-size="20" fill="#426075" font-weight="400" text-anchor="start" transform="rotate(0 24 76)" class="">As linhas coloridas acompanham as faces de quadra do IBGE. As cores identificam as ruas, sem delimitar CEPs.</text>
+<text x="674" y="186" font-size="23" fill="#087263" font-weight="700" text-anchor="middle" transform="rotate(0 674 186)" class="halo">Rua 19</text>
+<text x="380" y="148" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-75 380 148)" class="halo">101-B</text>
+<text x="446" y="152" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-74 446 152)" class="halo">101-A</text>
+<text x="455" y="250" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-90 455 250)" class="halo">205-B</text>
+<text x="516" y="150" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-90 516 150)" class="halo">204-A</text>
+<text x="593" y="144" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-90 593 144)" class="halo">Av. 100</text>
+<text x="692" y="256" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-90 692 256)" class="halo">203-A</text>
+<text x="788" y="150" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-90 788 150)" class="halo">202-A</text>
+<text x="879" y="252" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-90 879 252)" class="halo">1-A</text>
+<text x="972" y="296" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-90 972 296)" class="halo">Av. Genoveva</text>
+<text x="199" y="600" font-size="21" fill="#2159ac" font-weight="700" text-anchor="middle" transform="rotate(15 199 600)" class="halo">Rua 216</text>
+<text x="87" y="611" font-size="16" fill="#af4812" font-weight="700" text-anchor="middle" transform="rotate(-38 87 611)" class="halo">Av. 102</text>
+<text x="155" y="676" font-size="16" fill="#af4812" font-weight="700" text-anchor="middle" transform="rotate(-69 155 676)" class="halo">Av. C</text>
+<text x="96" y="650" font-size="14" fill="#af4812" font-weight="700" text-anchor="middle" transform="rotate(0 96 650)" class="halo">006</text>
+<text x="213" y="670" font-size="16" fill="#17354b" font-weight="700" text-anchor="middle" transform="rotate(0 213 670)" class="halo">Vila Santos</text>
+<text x="213" y="690" font-size="16" fill="#17354b" font-weight="700" text-anchor="middle" transform="rotate(0 213 690)" class="halo">Dumont II</text>
+<text x="361" y="664" font-size="19" fill="#2159ac" font-weight="700" text-anchor="middle" transform="rotate(42 361 664)" class="halo">216</text>
+<text x="327" y="735" font-size="20" fill="#17354b" font-weight="700" text-anchor="middle" transform="rotate(0 327 735)" class="halo">77</text>
+<text x="273" y="724" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-77 273 724)" class="halo">101-A</text>
+<text x="378" y="772" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-48 378 772)" class="halo">101-B</text>
+<text x="404" y="649" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(-46 404 649)" class="halo">204-B</text>
+<text x="583" y="882" font-size="16" fill="#745980" font-weight="700" text-anchor="middle" transform="rotate(0 583 882)" class="halo">214</text>
+<text x="694" y="905" font-size="16" fill="#745980" font-weight="700" text-anchor="middle" transform="rotate(0 694 905)" class="halo">035</text>
+<text x="872" y="882" font-size="16" fill="#745980" font-weight="700" text-anchor="middle" transform="rotate(0 872 882)" class="halo">214</text>
+<text x="665" y="545" font-size="22" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(0 665 545)" class="halo">SETOR AEROPORTO</text>
+<path d="M93 194l-37 -60 6 29 13 -8 -19 -21" stroke="#17354b" stroke-width="3" fill="#17354b"/>
+<text x="47" y="125" font-size="16" fill="#17354b" font-weight="700" text-anchor="middle" transform="rotate(0 47 125)" class="halo">N</text>
+<rect x="1034" y="96" width="485" height="965" rx="14" fill="white"/>
+<text x="1056" y="139" font-size="23" fill="#087263" font-weight="700" text-anchor="start" transform="rotate(0 1056 139)" class="">Rua 19</text>
+<text x="1056" y="173" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 173)" class="">Do lado da Avenida Genoveva até a 100,</text>
+<text x="1056" y="198" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 198)" class="">a lei de 1996 prevê pavimentação. A de 1995</text>
+<text x="1056" y="223" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 223)" class="">cita o trecho entre a 203-A e a 204-A.</text>
+<text x="1056" y="248" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 248)" class="">A divisa postal com o Aeroporto III segue</text>
+<text x="1056" y="273" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 273)" class="">sem localização por quadra.</text>
+<text x="1056" y="334" font-size="23" fill="#2159ac" font-weight="700" text-anchor="start" transform="rotate(0 1056 334)" class="">Rua 216</text>
+<text x="1056" y="368" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 368)" class="">A quadra municipal 77 fica entre as avenidas</text>
+<text x="1056" y="393" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 393)" class="">101-A e 101-B. Na outra direção, a 216</text>
+<text x="1056" y="418" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 418)" class="">chega à Avenida 102 em Santos Dumont II.</text>
+<text x="1056" y="480" font-size="23" fill="#af4812" font-weight="700" text-anchor="start" transform="rotate(0 1056 480)" class="">Praça Carmo Pereira Arantes</text>
+<text x="1056" y="514" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 514)" class="">A quadra 006 do setor 0027 reúne as três</text>
+<text x="1056" y="539" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 539)" class="">vias da lei de 2007. A antiga Avenida C é a</text>
+<text x="1056" y="564" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 564)" class="">Sebastião Dias Coelho. Falta delimitar a praça.</text>
+<text x="1056" y="627" font-size="23" fill="#745980" font-weight="700" text-anchor="start" transform="rotate(0 1056 627)" class="">Rua 214-A  •  Quadra municipal 133</text>
+<text x="1056" y="661" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 661)" class="">As leis de 1997 descrevem o terreno do</text>
+<text x="1056" y="686" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 686)" class="">ginásio. O desenho abaixo segue as divisas,</text>
+<text x="1056" y="711" font-size="18" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 1056 711)" class="">sem escala ou orientação geográfica.</text>
+<path d="M1164 788H1376V948H1164Z" stroke="#745980" stroke-width="4" fill="#f8f4fa"/><path d="M1376 788V948" stroke="#ac2356" stroke-width="8"/>
+<text x="1270" y="772" font-size="16" fill="#745980" font-weight="700" text-anchor="middle" transform="rotate(0 1270 772)" class="halo">Fundos  •  214</text>
+<text x="1270" y="976" font-size="16" fill="#745980" font-weight="700" text-anchor="middle" transform="rotate(0 1270 976)" class="halo">Frente  •  214</text>
+<text x="1145" y="868" font-size="16" fill="#745980" font-weight="700" text-anchor="middle" transform="rotate(-90 1145 868)" class="halo">Esquerda  •  214</text>
+<text x="1407" y="868" font-size="16" fill="#ac2356" font-weight="700" text-anchor="middle" transform="rotate(-90 1407 868)" class="halo">214-A  •  117,15 m</text>
+<text x="1270" y="856" font-size="20" fill="#17354b" font-weight="700" text-anchor="middle" transform="rotate(0 1270 856)" class="halo">Ginásio</text>
+<text x="1270" y="886" font-size="20" fill="#17354b" font-weight="700" text-anchor="middle" transform="rotate(0 1270 886)" class="halo">Nego Romano</text>
+<text x="1056" y="1032" font-size="18" fill="#426075" font-weight="400" text-anchor="start" transform="rotate(0 1056 1032)" class="">A lateral direita não indica a entrada.</text>
+<text x="25" y="1106" font-size="23" fill="#745980" font-weight="700" text-anchor="start" transform="rotate(0 25 1106)" class="">Rua 214 e Rua 214-A</text>
+<text x="25" y="1141" font-size="20" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 25 1141)" class="">O tracejado mostra a Rua 214 na malha censitária, inclusive ao redor da quadra 035 do setor 0071.</text>
+<text x="25" y="1171" font-size="20" fill="#17354b" font-weight="400" text-anchor="start" transform="rotate(0 25 1171)" class="">Não foi possível identificar qual face representa a 214-A. A numeração das quadras do IBGE difere da municipal.</text>
+<text x="25" y="1222" font-size="17" fill="#426075" font-weight="400" text-anchor="start" transform="rotate(0 25 1222)" class="">Morrinhos (GO)   /   IBGE, faces de 2022   •   Prefeitura, planta de 2025   •   Leis nº 1.523 e 1.524/1997, 2.360/2007 e 4.116/2025</text>
+<path d="M1385 1160v10h90v-10" stroke="#17354b" fill="none" stroke-width="2"/>
+<text x="1430" y="1150" font-size="16" fill="#426075" font-weight="700" text-anchor="middle" transform="rotate(0 1430 1150)" class="halo">100 m aprox.</text>
+</svg>

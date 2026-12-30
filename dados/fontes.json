@@ -1,6 +1,124 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 19",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-056",
+      "nota_trecho": "A Rua 19 aparece em obras do Setor Aeroporto entre a 203-A e a 204-A em 1995 e entre a Avenida Genoveva Rezende Carneiro e a Avenida 100 em 1996. Falta identificar onde começa a cobertura do CEP 75654-150 do Setor Aeroporto III.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.341/1995",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1",
+          "pagina": 2,
+          "nota": "O art. 2º, III, identifica o trecho entre as ruas 203-A e 204-A.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1851/lei-1341-1995"
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 2,
+          "nota": "O art. 2º, IV, cita o trecho entre as avenidas Genoveva Rezende Carneiro e 100.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0028 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000028/A3_521380605000028_MSU.pdf",
+          "pagina": 1,
+          "nota": "Rua 19 junto às avenidas 101-B e 101-A, até a região da Avenida 100."
+        },
+        {
+          "titulo": "IBGE, setor 0099 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000099/A3_521380605000099_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Rua 19 cruza a 203-A e alcança a 202-A. As faces do IBGE não delimitam os CEPs."
+        }
+      ]
+    },
+    {
+      "via": "Rua 214A",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-089",
+      "nota_trecho": "A Rua 214-A confronta o lado direito da quadra 133 por 117,15 m. A Rua 214 aparece nas outras três divisas. A lei de 2025 identifica o Ginásio Nego Romano nessa área. Falta localizar a face da 214-A na planta e confirmar o acesso do ginásio.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.523/1997",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2964/Lei-n-1523-1997",
+          "pagina": 1,
+          "nota": "Os arts. 1º e 2º descrevem a quadra e a destinação para um ginásio.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2320",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2779/lei-1523-1997"
+        },
+        {
+          "titulo": "Lei nº 1.524/1997",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2965/Lei-n-1524-1997",
+          "pagina": 1,
+          "nota": "O art. 1º repete as quatro divisas na autorização de doação ao Estado.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2321",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2780/lei-1524-1997"
+        },
+        {
+          "titulo": "Lei nº 4.116/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ab4ca9d91a17260b1854485839fc393e.pdf",
+          "pagina": 1,
+          "nota": "O art. 1º, VI, identifica o ginásio entre a 214 e a 214-A na área de 12.100,56 m².",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2913",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua 216",
+      "bairro": "Setor Aeroporto",
+      "cep": "75654-123",
+      "nota_trecho": "A Rua 216 acompanha a quadra 77 entre as avenidas 101-A e 101-B no Setor Aeroporto. Na Vila Santos Dumont II, junto à Avenida 102, a Rua 216 tem o CEP 75654-350. A continuidade no mapa não fixa o limite postal.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.350/1995",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1599/Lei-n-1350-95",
+          "pagina": 1,
+          "nota": "O art. 1º indica 112,30 m pela Rua 216 na então praça 77.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2470",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1611/lei-1350-1995"
+        },
+        {
+          "titulo": "Lei nº 1.510/1997",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2955/Lei-n-1510-1997",
+          "pagina": 1,
+          "nota": "O art. 1º confirma a lateral de 112,30 m na quadra 77.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2307",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2770/lei-1510-1997"
+        },
+        {
+          "titulo": "IBGE, setor 0026 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000026/A3_521380605000026_MSU.pdf",
+          "pagina": 1,
+          "nota": "Face 002 da quadra censitária 006 entre as avenidas 101-A e 101-B. A 204-B chega pelo lado oposto."
+        },
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "No outro trecho, a 216 encontra a Avenida 102 e a antiga Avenida C."
+        },
+        {
+          "titulo": "Lei nº 2.360/2007",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3175/Lei-n-2360-2007",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2974/lei-2360-2020",
+          "ficha_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.360-Nome-de-Praa.-Carmo-Pereira-Arantes.pdf",
+          "pdf_camara_assinado": true,
+          "pagina": 1,
+          "nota": "O art. 1º situa a Praça Carmo Pereira Arantes junto à Rua 216 na segunda etapa de Santos Dumont."
+        }
+      ]
+    },
+    {
       "via": "Rua 206",
       "bairro": "Setor Aeroporto",
       "cep": "75654-116",
@@ -5127,6 +5245,25 @@
       "nota_ato": "A Lei nº 3.933/2023 revogou expressamente este ato e descreveu duas praças em etapas distintas.",
       "data_publicacao": "2007-04-25",
       "vigencia_desde": "2007-04-25"
+    },
+    {
+      "id": "lei-2360-2007",
+      "arquivo": "fontes/leis/lei-2360-2007.pdf",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/3175/Lei-n-2360-2007",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2974/lei-2360-2020",
+      "ficha_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.360-Nome-de-Praa.-Carmo-Pereira-Arantes.pdf",
+      "referencia": "2007-08-23",
+      "data_publicacao": "2007-08-30",
+      "vigencia_desde": "2007-08-30",
+      "numero": "2.360",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "Vila Santos Dumont II",
+      "atribuido": "Praça Carmo Pereira Arantes",
+      "tipo_alteracao": "Denominação",
+      "trecho": "Entre a Rua 216, a Avenida Sebastião Dias Coelho e a Avenida 102.",
+      "nota_ato": "O art. 1º registra “Setor Santos Dummont II”. A Lei nº 1.344/1995 identifica a antiga Avenida C como Avenida Sebastião Dias Coelho. A cópia assinada traz a data de 23/08/2007 e a certidão de publicação em 30/08/2007. O ano de 2020 na ficha da Câmara diverge do original."
     },
     {
       "id": "lei-2359-2007",

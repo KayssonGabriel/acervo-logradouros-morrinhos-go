@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 10 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 50 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 53 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 287 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 598 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 289 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 593 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -22,11 +22,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---:|---:|---:|---:|
 | Centro | 44 | 11 | 31 | 0 | 2 |
 | Setor Oeste | 12 | 0 | 12 | 0 | 0 |
-| Setor Aeroporto | 35 | 0 | 32 | 3 | 0 |
+| Setor Aeroporto | 35 | 0 | 35 | 0 | 0 |
 | Vila Bela | 21 | 0 | 3 | 18 | 0 |
 | Vila Nunes | 10 | 0 | 8 | 2 | 0 |
 | Vila Santos Dumont | 40 | 0 | 9 | 31 | 0 |
-| Vila Santos Dumont II | 15 | 0 | 3 | 12 | 0 |
+| Vila Santos Dumont II | 15 | 0 | 4 | 11 | 0 |
 | São Francisco de Assis | 27 | 2 | 14 | 11 | 0 |
 | Jardim América | 18 | 0 | 6 | 12 | 0 |
 | Aldeia dos Pomares | 1 | 0 | 1 | 0 | 0 |
@@ -85,7 +85,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Residencial dos Ipês | 13 | 0 | 2 | 11 | 0 |
 | Sem bairro informado | 1 | 0 | 0 | 0 | 1 |
 | Setor Aeroporto II | 11 | 0 | 6 | 5 | 0 |
-| Setor Aeroporto III | 14 | 0 | 7 | 7 | 0 |
+| Setor Aeroporto III | 14 | 0 | 8 | 6 | 0 |
 | Setor Arca de Noé | 20 | 0 | 4 | 16 | 0 |
 | Setor Cordeiro | 18 | 0 | 10 | 8 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
@@ -186,7 +186,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75654-052 | Avenida Doutor Gumercindo Otero | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#gumercindo-otero) |
 | 75654-054 | Rua 20 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) |
-| 75654-056 | Rua 19 | Triagem inicial | — | — |
+| 75654-056 | Rua 19 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-19-214a-e-216) |
 | 75654-058 | Rua Evangelista Valério Cardoso | Nota territorial | Rua Agenor Vicente da Silva | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22) |
 | 75654-060 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-1-e-22) |
 | 75654-062 | Rua 17 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-17-18-tres-bairros) |
@@ -199,7 +199,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-082 | Rua 18 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-17-18-tres-bairros) |
 | 75654-086 | Rua 212 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-206-207-e-208) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
 | 75654-088 | Rua 203A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-202a-203-e-203a) |
-| 75654-089 | Rua 214A | Triagem inicial | — | — |
+| 75654-089 | Rua 214A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-19-214a-e-216) |
 | 75654-092 | Rua 203 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-202a-203-e-203a) |
 | 75654-094 | Rua 212A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-206-207-e-208) |
 | 75654-098 | Rua 204A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-204-204b-e-205) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-204a-205b) |
@@ -214,7 +214,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-120 | Avenida 101 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-101-jaime-vilela) |
 | 75654-121 | Rua 213 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#genoveva-macom) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
 | 75654-122 | Rua 212B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-206-207-e-208) |
-| 75654-123 | Rua 216 | Triagem inicial | — | — |
+| 75654-123 | Rua 216 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-19-214a-e-216) |
 | 75654-124 | Rua 207 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-206-207-e-208) |
 | 75654-126 | Rua 211 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-206-207-e-208) |
 | 75654-128 | Rua C-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-206-207-e-208) |
@@ -324,7 +324,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-344 | Rua E | Triagem inicial | — | — |
 | 75654-346 | Rua L | Triagem inicial | — | — |
 | 75654-348 | Rua D | Triagem inicial | — | — |
-| 75654-350 | Rua 216 | Triagem inicial | — | — |
+| 75654-350 | Rua 216 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-19-214a-e-216) |
 
 ### São Francisco de Assis
 
@@ -1167,7 +1167,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-146 | Rua 20 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) |
 | 75654-147 | Rua 5 | Triagem inicial | — | — |
 | 75654-148 | Rua 204A | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-204a-205b) |
-| 75654-150 | Rua 19 | Triagem inicial | — | — |
+| 75654-150 | Rua 19 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-19-214a-e-216) |
 | 75654-152 | Rua 205B | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-204a-205b) |
 | 75654-154 | Rua Evangelista Valério Cardoso | Variante postal | Rua Agenor Vicente da Silva | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-22) |
 | 75654-156 | Avenida Soldado PM Adonai do Carmo Oliveira | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-101a-quartel) |
