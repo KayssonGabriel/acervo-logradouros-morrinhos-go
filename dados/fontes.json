@@ -1,6 +1,793 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 5",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-194",
+      "nota_trecho": "A Rua 5 liga a 6 à 212, entre as quadras censitárias 010 e 011. A planta municipal indica as quadras 15 e 16.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 010, 011."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A Rua 5 passa entre as quadras 15 e 16."
+        }
+      ]
+    },
+    {
+      "via": "Rua 6",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-196",
+      "nota_trecho": "A Rua 6 liga a Avenida 101 à Rua 209 e recebe a Rua 5. A Rua 7 segue paralela à 6.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 009, 010, 011."
+        }
+      ]
+    },
+    {
+      "via": "Rua 7",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-198",
+      "nota_trecho": "A Rua 7 liga a Avenida 101 à Rua 209 e recebe a Rua 8. Este trecho fica entre a 6 e a B-1.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 007, 008, 009."
+        }
+      ]
+    },
+    {
+      "via": "Rua 8",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-200",
+      "nota_trecho": "A Rua 8 liga a Rua 7 à B-1 entre as quadras censitárias 007 e 008.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 007, 008."
+        }
+      ]
+    },
+    {
+      "via": "Rua B-1",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-202",
+      "nota_trecho": "O IBGE identifica B 1 no setor 0120 e B1 no 0070. As duas partes chegam à Avenida 101. A Rua B-1A é transversal à B-1.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 014, 015, 016."
+        },
+        {
+          "titulo": "IBGE, setor 0070 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000070/A3_521380605000070_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 006, 007, 008."
+        }
+      ]
+    },
+    {
+      "via": "Rua 4",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-210",
+      "nota_trecho": "A Rua 4 liga a 1 à 213. Recebe as ruas 4A a 4D de um lado e a 212 do outro.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 003, 004, 005, 006, 007, 008, 009."
+        }
+      ]
+    },
+    {
+      "via": "Avenida A",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-214",
+      "nota_trecho": "A Prefeitura lista Avenida A neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Avenida A na segunda etapa com o CEP 75654-322. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-322 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 21,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Rua D",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-218",
+      "nota_trecho": "A Prefeitura lista Rua D neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Rua D na segunda etapa com o CEP 75654-348. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-348 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 22,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Rua E",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-220",
+      "nota_trecho": "A Prefeitura lista Rua E neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Rua E na segunda etapa com o CEP 75654-344. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-344 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 22,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Rua F",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-222",
+      "nota_trecho": "A Prefeitura lista Rua F neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Rua F na segunda etapa com o CEP 75654-340. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-340 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 22,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Rua G",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-224",
+      "nota_trecho": "A Prefeitura lista Rua G neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Rua G na segunda etapa com o CEP 75654-342. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-342 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 22,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Tenente Santana",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-226",
+      "nota_trecho": "As listas municipais usaram Avenida H e depois Avenida Tenente Santana para este CEP, sem especificar a etapa. A lei cita a segunda etapa, onde os Correios também registram 75654-328. Falta delimitar os dois CEPs por face ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 2.980/2013, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a6e41f58368bf175c4b156ee9ac411df.pdf",
+          "pagina": 1,
+          "nota": "A lei da rotatória menciona a Avenida H da Vila Santos Dumont, sem especificar a etapa.",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A antiga Avenida H atravessa o setor até a rotatória."
+        }
+      ]
+    },
+    {
+      "via": "Rua I",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-228",
+      "nota_trecho": "A Prefeitura lista Rua I neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Rua I na segunda etapa com o CEP 75654-326. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-326 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 22,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Rua 4D",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-230",
+      "nota_trecho": "A Rua 4D liga a Rua 3 à Rua 4 entre as quadras censitárias 003 e 005. É a quarta transversal da série 4A a 4D no sentido da Rua 1 para a 213.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 003, 005."
+        }
+      ]
+    },
+    {
+      "via": "Rua 4C",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-232",
+      "nota_trecho": "A Rua 4C liga a Rua 3 à Rua 4 entre as quadras censitárias 005 e 006. É a terceira transversal da série 4A a 4D no sentido da Rua 1 para a 213.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 005, 006."
+        }
+      ]
+    },
+    {
+      "via": "Rua 4B",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-234",
+      "nota_trecho": "A Rua 4B liga a Rua 3 à Rua 4 entre as quadras censitárias 006 e 007. É a segunda transversal da série 4A a 4D no sentido da Rua 1 para a 213.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 006, 007."
+        }
+      ]
+    },
+    {
+      "via": "Rua 4A",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-236",
+      "nota_trecho": "A Rua 4A liga a Rua 3 à Rua 4 entre as quadras censitárias 007 e 009. É a primeira transversal da série 4A a 4D no sentido da Rua 1 para a 213.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 007, 009."
+        }
+      ]
+    },
+    {
+      "via": "Rua 1",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-238",
+      "nota_trecho": "A Rua 1 fica entre as avenidas 102 e 101 e encontra as ruas 2, 3 e 4. A Lei nº 3.389/2018 situa a quadra municipal 22B na primeira etapa.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 008, 009, 010, 011."
+        },
+        {
+          "titulo": "Lei nº 3.389/2018, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/72637bc2a090cbb4331027cc85ae875b.pdf",
+          "pagina": 1,
+          "nota": "A quadra municipal 22B fica na primeira etapa, na região das ruas 1 e 10 e da Avenida 102.",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 010, 011."
+        }
+      ]
+    },
+    {
+      "via": "Rua 3",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-242",
+      "nota_trecho": "A Rua 3 liga a 1 à 213 e recebe as transversais 4A a 4D. O IBGE não identifica como 3A a passagem entre as ruas 2 e 3.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 002, 003, 005, 006, 007, 009, 010."
+        }
+      ]
+    },
+    {
+      "via": "Rua 3A",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-244",
+      "nota_trecho": "O CEP da Rua 3A consta nas fontes postais. O IBGE registra uma passagem sem denominação entre as ruas 2 e 3, nas quadras 002 e 010. Falta comprovar se essa passagem é a 3A.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "As faces 002/003 e 010/001 ficam entre a Rua 2 e a 3 e aparecem sem nome."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A referência à Rua 3 não identifica a 3A."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-248",
+      "nota_trecho": "A Rua 2 liga a 1 à 213 e recebe as transversais 2A a 2D. Do outro lado da 213, o mapa identifica a Avenida C, atual Avenida Sebastião Dias Coelho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 001, 002, 010, 011, 012, 013, 014."
+        },
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Avenida C chega à 213 pelo lado da segunda etapa."
+        }
+      ]
+    },
+    {
+      "via": "Rua L",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-250",
+      "nota_trecho": "A Prefeitura lista Rua L neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Rua L na segunda etapa com o CEP 75654-346. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-346 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 22,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Avenida 102",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-252",
+      "nota_trecho": "A Avenida 102 acompanha as quadras das ruas 2A a 2D até a Rua 213. A Lei nº 3.389/2018 também situa a 102 junto às ruas 1 e 10 na primeira etapa. A divisão postal com o CEP 75654-336 ainda não foi delimitada.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 001, 011, 012, 013, 014."
+        },
+        {
+          "titulo": "Lei nº 3.389/2018, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/72637bc2a090cbb4331027cc85ae875b.pdf",
+          "pagina": 1,
+          "nota": "A quadra municipal 22B fica na primeira etapa, na região das ruas 1 e 10 e da Avenida 102.",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 013, 015, 016."
+        }
+      ]
+    },
+    {
+      "via": "Rua K",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-254",
+      "nota_trecho": "A Prefeitura lista Rua K neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Rua K na segunda etapa com o CEP 75654-338. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-338 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 22,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Rua J",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-256",
+      "nota_trecho": "A Prefeitura lista Rua J neste CEP sem especificar a etapa. Na consulta arquivada, os Correios localizaram Rua J na segunda etapa com o CEP 75654-334. A posição da via na segunda etapa está documentada. Falta comprovar se os dois códigos atendem ao mesmo trecho.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "A via de mesmo nome aparece na segunda etapa, registrada com o CEP 75654-334 nos Correios. O mapa não delimita CEPs."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 22,
+          "nota": "O bairro consta sem indicação de etapa."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2D",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-258",
+      "nota_trecho": "A Rua 2D liga a Avenida 102 à Rua 2 entre as quadras censitárias 001 e 014. É a quarta transversal da série 2A a 2D no sentido da Rua 1 para a 213.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 001, 014."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2C",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-260",
+      "nota_trecho": "A Rua 2C liga a Avenida 102 à Rua 2 entre as quadras censitárias 013 e 014. É a terceira transversal da série 2A a 2D no sentido da Rua 1 para a 213.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 013, 014."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2B",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-262",
+      "nota_trecho": "A Rua 2B liga a Avenida 102 à Rua 2 entre as quadras censitárias 012 e 013. É a segunda transversal da série 2A a 2D no sentido da Rua 1 para a 213.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 012, 013."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2A",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-264",
+      "nota_trecho": "A Rua 2A liga a Avenida 102 à Rua 2 entre as quadras censitárias 011 e 012. É a primeira transversal da série 2A a 2D no sentido da Rua 1 para a 213.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 011, 012."
+        }
+      ]
+    },
+    {
+      "via": "Rua 11",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-266",
+      "nota_trecho": "A Rua 11 liga a 10 à 1 na quadra censitária 010, paralela à Rua 12. A Rua 4 fica do outro lado da Rua 1.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 010."
+        }
+      ]
+    },
+    {
+      "via": "Rua 10",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-268",
+      "nota_trecho": "O IBGE identifica a Rua 10 entre a Avenida 101 e a 102, com uma mudança de direção. A Lei nº 3.389/2018 cita a Rua 10, a Rua 1 e a Avenida 102 na primeira etapa.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 010, 011, 012, 013."
+        },
+        {
+          "titulo": "Lei nº 3.389/2018, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/72637bc2a090cbb4331027cc85ae875b.pdf",
+          "pagina": 1,
+          "nota": "A quadra municipal 22B fica na primeira etapa, na região das ruas 1 e 10 e da Avenida 102.",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua 9",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-270",
+      "nota_trecho": "A Rua 9 sai da Avenida 101 até a via sem denominação nas quadras 012 e 014. A Rua 10 fica a leste e a B-1 a oeste.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 012, 014."
+        }
+      ]
+    },
+    {
+      "via": "Rua 102A",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-272",
+      "nota_trecho": "O CEP da Rua 102A consta nas fontes postais. O mapa registra uma via sem nome junto à Rua 9, mas falta prova de que se trata da 102A. A Avenida 102 tem cadastro próprio.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "As quadras 012, 013 e 014 têm faces sem nome. A Avenida 102 é indicada separadamente."
+        },
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "A Avenida 102 margeia as quadras da série 2A a 2D."
+        }
+      ]
+    },
+    {
+      "via": "Rua B-1A",
+      "bairro": "Vila Santos Dumont",
+      "cep": "75654-274",
+      "nota_trecho": "A B-1A liga a Avenida 102 à Rua B-1 nas quadras censitárias 015 e 016. O IBGE usa a grafia B1 A.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 015, 016."
+        }
+      ]
+    },
+    {
+      "via": "Avenida A",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-322",
+      "nota_trecho": "A Avenida A segue da Rua 213 à 216 e encontra a antiga Avenida H junto à rotatória. A posição do CEP municipal 75654-214 permanece em aberto.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 008, 009, 010, 011, 012, 013, 014, 015."
+        }
+      ]
+    },
+    {
+      "via": "Avenida 101A",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-324",
+      "nota_trecho": "A planta municipal distingue a 101A da Avenida A, perto da rotatória e da Rua 216. A folha de 2010 também indica a 101A. Ainda falta delimitar quais faces desse eixo usam o CEP da segunda etapa.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "O rótulo 101A aparece junto à quadra municipal 77."
+        },
+        {
+          "titulo": "IBGE, setor 0120 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000120/A1_521380605000120_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 001/008 alcança a 216. As demais referências à 101A incluem outros bairros."
+        }
+      ]
+    },
+    {
+      "via": "Rua I",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-326",
+      "nota_trecho": "A Rua I, com a letra i, liga a Avenida A à B entre a Rua 213 e a antiga Avenida H. A Rua 1 da primeira etapa tem outro traçado.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 013, 015."
+        }
+      ]
+    },
+    {
+      "via": "Avenida Tenente Santana",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-328",
+      "nota_trecho": "A antiga Avenida H chega à rotatória da Avenida 101-B e cruza as avenidas A, B e C em direção à 102. O art. 1º da Lei nº 3.851/2023 identifica a segunda etapa. Os Correios também registram o CEP 75654-226 sem indicar a etapa.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 002, 003, 012, 013, 014, 016, 017."
+        },
+        {
+          "titulo": "Lei nº 2.980/2013, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a6e41f58368bf175c4b156ee9ac411df.pdf",
+          "pagina": 1,
+          "nota": "A praça da rotatória fica no encontro da Avenida 101-B com a então Avenida H.",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua J",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-334",
+      "nota_trecho": "A Rua J vai da Avenida 102 à antiga Avenida C, entre a Rua 213 e a antiga Avenida H.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 001, 002."
+        }
+      ]
+    },
+    {
+      "via": "Avenida 102",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-336",
+      "nota_trecho": "Na segunda etapa a Avenida 102 acompanha as quadras entre as ruas 213 e 216. A Rua 213 separa os setores censitários 0025 e 0027. Falta confirmar a divisão postal entre 75654-252 e 75654-336.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 001, 002, 003, 004, 005, 006."
+        },
+        {
+          "titulo": "IBGE, setor 0025 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 001, 011, 012, 013, 014."
+        }
+      ]
+    },
+    {
+      "via": "Rua K",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-338",
+      "nota_trecho": "A Rua K vai da Avenida 102 à antiga Avenida C, entre a antiga Avenida H e a Rua F.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 003, 004."
+        }
+      ]
+    },
+    {
+      "via": "Rua F",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-340",
+      "nota_trecho": "A Rua F vai da Avenida 102 à Avenida A, cruzando a antiga Avenida C e a Avenida B. As ruas G e E ficam em lados opostos da F junto à Avenida A.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 004, 005, 010, 011, 017, 018."
+        }
+      ]
+    },
+    {
+      "via": "Rua G",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-342",
+      "nota_trecho": "A Rua G liga as avenidas B e A entre a Rua F e a antiga Avenida H.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 011, 012."
+        }
+      ]
+    },
+    {
+      "via": "Rua E",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-344",
+      "nota_trecho": "A Rua E liga as avenidas B e A entre as ruas D e F.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 009, 010."
+        }
+      ]
+    },
+    {
+      "via": "Rua L",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-346",
+      "nota_trecho": "A Rua L vai da Avenida 102 à antiga Avenida C entre as ruas F e 216.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 005, 006."
+        }
+      ]
+    },
+    {
+      "via": "Rua D",
+      "bairro": "Vila Santos Dumont II",
+      "cep": "75654-348",
+      "nota_trecho": "A Rua D liga a antiga Avenida C à Avenida A e cruza a Avenida B. A Rua 216 fica de um lado e a Rua E do outro, junto à Avenida A.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0027 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras censitárias com essa identificação no recorte estudado — 007, 008, 009, 018."
+        }
+      ]
+    },
+    {
       "via": "Rua 1",
       "bairro": "Vila Bela",
       "cep": "75654-004",
@@ -5185,8 +5972,32 @@
           "cep": "75654-226"
         }
       ],
-      "nota_ato": "A certidão de afixação no placar municipal documenta a publicação em 2 de março de 2023. As listas postais registram os dois nomes em Vila Santos Dumont. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara. A ficha da Câmara informa 17/02/2023. Prevalece a data de afixação certificada em 02/03/2023.",
+      "nota_ato": "As listas municipais registram Avenida H e depois Tenente Santana no CEP 75654-226, sem especificar a etapa. A lei menciona a segunda etapa. A certidão da Prefeitura registra a publicação em 02/03/2023.",
       "tipo_alteracao": "Alteração de denominação"
+    },
+    {
+      "id": "lei-3851-2023",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1202",
+      "arquivo": "fontes/leis/lei-3851-2023.pdf",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/cc0aadf05baca07ac47ad958738d3a0f.pdf",
+      "pdf_prefeitura_assinado": true,
+      "referencia": "2023-02-17",
+      "numero": "3.851",
+      "artigo": "1º",
+      "pagina": 1,
+      "bairro": "Setor Santos Dumont, 2ª Etapa",
+      "anterior": "Avenida H",
+      "atribuido": "Avenida Tenente Santana",
+      "data_publicacao": "2023-03-02",
+      "vigencia_desde": "2023-03-02",
+      "vinculo_postal": {
+        "nome": "Avenida Tenente Santana",
+        "bairro": "Vila Santos Dumont II",
+        "cep": "75654-328"
+      },
+      "nota_ato": "A lei cita a segunda etapa. O mapa do IBGE de 2022 identifica a Avenida H no setor 0027 e os Correios registram a Avenida Tenente Santana na Vila Santos Dumont II. A certidão da Prefeitura registra a publicação em 02/03/2023.",
+      "tipo_alteracao": "Alteração de denominação",
+      "registro": "lei-3851-2023-segunda-etapa"
     },
     {
       "id": "lei-4386-2026",

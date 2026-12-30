@@ -120,6 +120,30 @@ class TestInterface(unittest.TestCase):
         self.assertEqual(oeste['historico_nomes'][0]['numero'], '506')
         self.assertNotEqual(oeste['trecho_id'], vila['trecho_id'])
 
+    def test_avenida_h_identifica_tenente_santana_sem_unificar_ceps(self):
+        por_nome = self.ler_json('/api/consulta', q='Avenida H')['resultados']
+        self.assertEqual({v['cep_publicado'] for v in por_nome if 'Tenente Santana' in v['nome_postal_publicado']},
+                         {'75654-226', '75654-328'})
+        for bairro, cep in [('Vila Santos Dumont', '75654-226'), ('Vila Santos Dumont II', '75654-328')]:
+            atual, = self.ler_json('/api/consulta', q='Avenida Tenente Santana', bairro=bairro)['resultados']
+            anterior, = self.ler_json('/api/consulta', q='Avenida H', bairro=bairro)['resultados']
+            self.assertEqual(atual['trecho_id'], anterior['trecho_id'])
+            self.assertEqual(atual['cep_publicado'], cep)
+            ato, = atual['historico_nomes']
+            self.assertEqual((ato['numero'], ato['nome_anterior'], ato['data_publicacao']),
+                             ('3.851', 'Avenida H', '2023-03-02'))
+            self.assertIn('2ª Etapa', ato['bairro_no_ato'])
+            self.assertIn('75654-226' if cep.endswith('328') else '75654-328', atual['nota_trecho'])
+
+    def test_santos_dumont_preserva_os_codigos_e_as_passagens_sem_nome(self):
+        for fim, pista in [('244', 'passagem'), ('272', 'via sem nome'), ('324', 'delimitar'),
+                           ('218', '75654-348'), ('348', 'Avenida B'), ('252', '3.389'),
+                           ('336', 'Rua 213')]:
+            via, = self.ler_json('/api/consulta', q='75654-' + fim)['resultados']
+            self.assertIn(pista, via['nota_trecho'])
+            self.assertTrue(via['fontes_de_trecho'])
+            self.assertFalse(via['historico_nomes'])
+
     def test_vilas_preservam_homonimos_e_trechos_a_localizar(self):
         for termo, fim in [('Rua 2', '002'), ('Rua 3', '010'), ('Rua P', '014')]:
             via, = self.ler_json('/api/consulta', q=termo, bairro='Vila Bela')['resultados']

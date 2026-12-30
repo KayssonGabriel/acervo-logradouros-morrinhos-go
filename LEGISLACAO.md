@@ -8,6 +8,14 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Avenida Tenente Santana e referências à primeira etapa da Vila Santos Dumont
+
+O art. 1º da [Lei nº 3.851, de 17/02/2023](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/cc0aadf05baca07ac47ad958738d3a0f.pdf#page=1) identifica a Avenida H no Setor Santos Dumont, 2ª Etapa. O art. 2º fixa a vigência na publicação, certificada em 02/03/2023. A [ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1202) e o exemplar assinado permanecem acessíveis. A [Lei nº 2.980/2013](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a6e41f58368bf175c4b156ee9ac411df.pdf#page=1) situa a antiga H na rotatória da 101-B. A [folha 0027 do IBGE](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf) permite acompanhar a avenida até a 102.
+
+O acervo liga o ato ao CEP 75654-328 da segunda etapa. Mantém também o registro anterior no CEP 75654-226, para o qual as edições municipais mostram os dois nomes. A lei não determina o limite postal. [Documentação das duas fichas](HISTORICO-VILA-SANTOS-DUMONT.md).
+
+O art. 1º, I, da [Lei nº 3.389/2018](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/72637bc2a090cbb4331027cc85ae875b.pdf#page=1) registra a quadra 22B e a região das ruas 1 e 10 e da Avenida 102 na primeira etapa. A lei autoriza uma doação e serve como referência geográfica, sem mudar o nome das vias. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=505) · [Cópia assinada](fontes/leis/apoio/lei-3389-2018-prefeitura.pdf).
+
 ## Rua A da Vila Bela e Rua 2 da Vila Nunes
 
 A [Lei nº 2.853/2011, art. 1º, I](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/4beef942acb7f9c7d99c2dbed63ad3e2.pdf#page=1), de 14/12/2011, identifica a Rua A da Vila Bela junto à Praça Luis Falone, em frente à Praça Lions. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1122).

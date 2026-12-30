@@ -376,6 +376,12 @@ A Base de Faces do IBGE de 2022 registra a via como Rua Rodrigo Freitas de Morai
 
 Para retomar a conferência, falta uma fonte que identifique o trecho ou as faces atendidas pelo 75652-342 no Carmem Lúcia. O vínculo com o 75652-336 permanece em aberto.
 
+## Avenida Tenente Santana e pares de CEPs da Vila Santos Dumont
+
+A [Lei nº 3.851/2023](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/cc0aadf05baca07ac47ad958738d3a0f.pdf#page=1) cita a segunda etapa. A busca por Avenida H e por Tenente Santana permite consultar [75654-328 na segunda etapa](fontes/ceps/correios-2026-11-25-consolidado.csv#L136) e [75654-226 na vila sem etapa indicada](fontes/ceps/correios-2026-11-25-consolidado.csv#L135). A antiga Avenida H aparece também nas listas municipais para o segundo código. Falta uma fonte que delimite as faces atendidas por cada CEP.
+
+Em nove pares da [revisão das duas etapas](HISTORICO-VILA-SANTOS-DUMONT.md), o IBGE situa a via na segunda etapa, mas a Prefeitura informa outro CEP sem indicar a etapa. A comparação abrange a Avenida A e as ruas D, E, F, G, I, J, K e L. A pesquisa não transferiu CEPs de uma ficha para outra. A Avenida 102 tem registros nas duas etapas. A divisão censitária na Rua 213 é uma pista para investigar a cobertura postal.
+
 ## Rua 216 na Vila Santos Dumont
 
 A lista municipal de janeiro de 2025 traz Rua 16, Vila Santos Dumont, CEP 75654-216. O boletim de outubro e a lista de dezembro trazem Rua 216 com o mesmo bairro e CEP. Os cadastros do IBGE de 2010 e 2022 já localizavam a Rua 216 na Vila Santos Dumont II e não registram Rua 16 em nenhuma das etapas. As fontes apontam para a omissão do dígito 2 na lista anterior. [Janeiro, p. 16](https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf#page=16) · [Outubro, item 1](NOVOS-CEPS.pdf#page=1) · [Dezembro, p. 22](Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=22)

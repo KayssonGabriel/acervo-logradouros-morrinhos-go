@@ -828,6 +828,7 @@ Alteração de denominação. Art. 1º, p. 1. [PDF do acervo](fontes/leis/lei-38
 | Registro | Nome anterior | Nome atribuído | Bairro ou trecho no ato | Observação postal do trecho |
 | --- | --- | --- | --- | --- |
 | Novo | Avenida H | Avenida Tenente Santana | Setor Santos Dumont, 2ª Etapa | Avenida Tenente Santana · Vila Santos Dumont · 75654-226 |
+| Revisão por etapa | Avenida H | Avenida Tenente Santana | Setor Santos Dumont, 2ª Etapa | [Avenida Tenente Santana · Vila Santos Dumont II · 75654-328](HISTORICO-VILA-SANTOS-DUMONT.md) |
 
 Vigência documentada em 02/03/2023.
 

@@ -1,8 +1,8 @@
 # Histórico a confirmar por bairro
 
-**985 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
+**984 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 11 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 73 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 117 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 288 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 573 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 285 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 531 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -25,8 +25,8 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Aeroporto | 35 | 0 | 35 | 0 | 0 |
 | Vila Bela | 21 | 1 | 20 | 0 | 0 |
 | Vila Nunes | 10 | 0 | 10 | 0 | 0 |
-| Vila Santos Dumont | 40 | 0 | 9 | 31 | 0 |
-| Vila Santos Dumont II | 15 | 0 | 4 | 11 | 0 |
+| Vila Santos Dumont | 40 | 0 | 40 | 0 | 0 |
+| Vila Santos Dumont II | 14 | 0 | 14 | 0 | 0 |
 | São Francisco de Assis | 27 | 2 | 14 | 11 | 0 |
 | Jardim América | 18 | 0 | 6 | 12 | 0 |
 | Aldeia dos Pomares | 1 | 0 | 1 | 0 | 0 |
@@ -267,43 +267,43 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75654-190 | Rua 209 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
 | 75654-192 | Rua 212 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
-| 75654-194 | Rua 5 | Triagem inicial | — | — |
-| 75654-196 | Rua 6 | Triagem inicial | — | — |
-| 75654-198 | Rua 7 | Triagem inicial | — | — |
-| 75654-200 | Rua 8 | Triagem inicial | — | — |
-| 75654-202 | Rua B-1 | Triagem inicial | — | — |
+| 75654-194 | Rua 5 | Nota territorial | — | — |
+| 75654-196 | Rua 6 | Nota territorial | — | — |
+| 75654-198 | Rua 7 | Nota territorial | — | — |
+| 75654-200 | Rua 8 | Nota territorial | — | — |
+| 75654-202 | Rua B-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-santos-dumont-etapas) |
 | 75654-204 | Avenida Coronel Fernando Barbosa | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-leo-clube) |
 | 75654-208 | Rua 12 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-area-01-b-santos-dumont) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) |
-| 75654-210 | Rua 4 | Triagem inicial | — | — |
+| 75654-210 | Rua 4 | Nota territorial | — | — |
 | 75654-212 | Rua 213 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
-| 75654-214 | Avenida A | Triagem inicial | — | — |
-| 75654-218 | Rua D | Triagem inicial | — | — |
-| 75654-220 | Rua E | Triagem inicial | — | — |
-| 75654-222 | Rua F | Triagem inicial | — | — |
-| 75654-224 | Rua G | Triagem inicial | — | — |
-| 75654-228 | Rua I | Triagem inicial | — | — |
-| 75654-230 | Rua 4D | Triagem inicial | — | — |
-| 75654-232 | Rua 4C | Triagem inicial | — | — |
-| 75654-234 | Rua 4B | Triagem inicial | — | — |
-| 75654-236 | Rua 4A | Triagem inicial | — | — |
-| 75654-238 | Rua 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) |
-| 75654-242 | Rua 3 | Triagem inicial | — | — |
-| 75654-244 | Rua 3A | Triagem inicial | — | — |
+| 75654-214 | Avenida A | Nota territorial | — | — |
+| 75654-218 | Rua D | Nota territorial | — | — |
+| 75654-220 | Rua E | Nota territorial | — | — |
+| 75654-222 | Rua F | Nota territorial | — | — |
+| 75654-224 | Rua G | Nota territorial | — | — |
+| 75654-228 | Rua I | Nota territorial | — | — |
+| 75654-230 | Rua 4D | Nota territorial | — | — |
+| 75654-232 | Rua 4C | Nota territorial | — | — |
+| 75654-234 | Rua 4B | Nota territorial | — | — |
+| 75654-236 | Rua 4A | Nota territorial | — | — |
+| 75654-238 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) |
+| 75654-242 | Rua 3 | Nota territorial | — | — |
+| 75654-244 | Rua 3A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-santos-dumont-etapas) |
 | 75654-246 | Avenida Sebastião Dias Coelho | Variante postal | Avenida Dias Coelho | — |
-| 75654-248 | Rua 2 | Triagem inicial | — | — |
-| 75654-250 | Rua L | Triagem inicial | — | — |
-| 75654-252 | Avenida 102 | Triagem inicial | — | — |
-| 75654-254 | Rua K | Triagem inicial | — | — |
-| 75654-256 | Rua J | Triagem inicial | — | — |
-| 75654-258 | Rua 2D | Triagem inicial | — | — |
-| 75654-260 | Rua 2C | Triagem inicial | — | — |
-| 75654-262 | Rua 2B | Triagem inicial | — | — |
-| 75654-264 | Rua 2A | Triagem inicial | — | — |
-| 75654-266 | Rua 11 | Triagem inicial | — | — |
-| 75654-268 | Rua 10 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-10a-santos-dumont) |
-| 75654-270 | Rua 9 | Triagem inicial | — | — |
-| 75654-272 | Rua 102A | Triagem inicial | — | — |
-| 75654-274 | Rua B-1A | Triagem inicial | — | — |
+| 75654-248 | Rua 2 | Nota territorial | — | — |
+| 75654-250 | Rua L | Nota territorial | — | — |
+| 75654-252 | Avenida 102 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-santos-dumont-etapas) |
+| 75654-254 | Rua K | Nota territorial | — | — |
+| 75654-256 | Rua J | Nota territorial | — | — |
+| 75654-258 | Rua 2D | Nota territorial | — | — |
+| 75654-260 | Rua 2C | Nota territorial | — | — |
+| 75654-262 | Rua 2B | Nota territorial | — | — |
+| 75654-264 | Rua 2A | Nota territorial | — | — |
+| 75654-266 | Rua 11 | Nota territorial | — | — |
+| 75654-268 | Rua 10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-10a-santos-dumont) |
+| 75654-270 | Rua 9 | Nota territorial | — | — |
+| 75654-272 | Rua 102A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-santos-dumont-etapas) |
+| 75654-274 | Rua B-1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-santos-dumont-etapas) |
 | 75654-276 | Avenida Angelo Auricchio | Variante postal | Avenida dos Trabalhadores | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-angelo-auricchio) |
 
 ### Vila Santos Dumont II
@@ -311,19 +311,18 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75654-320 | Rua 213 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
-| 75654-322 | Avenida A | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) |
-| 75654-324 | Avenida 101A | Triagem inicial | — | — |
-| 75654-326 | Rua I | Triagem inicial | — | — |
-| 75654-328 | Avenida Tenente Santana | Triagem inicial | — | — |
+| 75654-322 | Avenida A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) |
+| 75654-324 | Avenida 101A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-santos-dumont-etapas) |
+| 75654-326 | Rua I | Nota territorial | — | — |
 | 75654-330 | Avenida B | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-b-samuel-chamel) |
-| 75654-334 | Rua J | Triagem inicial | — | — |
-| 75654-336 | Avenida 102 | Triagem inicial | — | — |
-| 75654-338 | Rua K | Triagem inicial | — | — |
-| 75654-340 | Rua F | Triagem inicial | — | — |
-| 75654-342 | Rua G | Triagem inicial | — | — |
-| 75654-344 | Rua E | Triagem inicial | — | — |
-| 75654-346 | Rua L | Triagem inicial | — | — |
-| 75654-348 | Rua D | Triagem inicial | — | — |
+| 75654-334 | Rua J | Nota territorial | — | — |
+| 75654-336 | Avenida 102 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-santos-dumont-etapas) |
+| 75654-338 | Rua K | Nota territorial | — | — |
+| 75654-340 | Rua F | Nota territorial | — | — |
+| 75654-342 | Rua G | Nota territorial | — | — |
+| 75654-344 | Rua E | Nota territorial | — | — |
+| 75654-346 | Rua L | Nota territorial | — | — |
+| 75654-348 | Rua D | Nota territorial | — | — |
 | 75654-350 | Rua 216 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#aeroporto-ruas-19-214a-e-216) |
 
 ### São Francisco de Assis

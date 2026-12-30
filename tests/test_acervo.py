@@ -211,7 +211,7 @@ class TestAcervo(unittest.TestCase):
             self.assertEqual(contagem['lista-2024-11'], 970)
             self.assertEqual(contagem['lista-2025-01'], 970)
             self.assertEqual(contagem['lista-2025-01-bairro'], 970)
-            self.assertEqual(db.execute('SELECT count(*) FROM ato_nome').fetchone()[0], 180)
+            self.assertEqual(db.execute('SELECT count(*) FROM ato_nome').fetchone()[0], 181)
 
     def test_vinculos_por_trecho_preservam_as_fontes_e_os_homonimos(self):
         esperados = {
@@ -219,6 +219,7 @@ class TestAcervo(unittest.TestCase):
             'lei-2759-2011': '75654-108', 'lei-1344-1995': '75654-332',
             'lei-84-1966': '75650-016', 'lei-29-1971': '75650-016',
             'lei-2067-2004': '75650-140',
+            'lei-3851-2023': '75654-226', 'lei-3851-2023-segunda-etapa': '75654-328',
         }
         with closing(sqlite3.connect(self.banco)) as db:
             for ato, cep in esperados.items():
@@ -354,7 +355,7 @@ class TestAcervo(unittest.TestCase):
                 with closing(acervo.abrir_banco(local)) as db:
                     db.execute('SELECT id FROM marcador_local')
             with closing(acervo.abrir_banco(acervo.BASE_INICIAL)) as db:
-                self.assertEqual(db.execute('SELECT count(*) FROM ato_nome').fetchone()[0], 180)
+                self.assertEqual(db.execute('SELECT count(*) FROM ato_nome').fetchone()[0], 181)
                 self.assertEqual(db.execute('SELECT count(*) FROM mudanca_local').fetchone()[0], 0)
                 self.assertEqual(db.execute('SELECT count(*) FROM conferencia_correios').fetchone()[0], 0)
                 db.execute('ATTACH DATABASE ? AS reimportado', (str(self.banco),))

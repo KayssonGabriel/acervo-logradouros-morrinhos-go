@@ -6,12 +6,12 @@ O acervo serve para identificar o endereço de uma via citada em documento antig
 
 [Inventário por bairro](INVENTARIO-HISTORICO.md) · [Planilha completa em CSV](INVENTARIO-HISTORICO.csv) · [Caderno do Centro](HISTORICO-CENTRO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
-No início da revisão, a base pública reunia **1.141 fichas e 1.065 CEPs distintos**. Uma via pode atravessar bairros e ter vários códigos. Um código também pode atender a várias vias.
+A base pública reúne **1.142 fichas e 1.065 CEPs distintos**. Uma via pode atravessar bairros e ter vários códigos. Um código também pode atender a várias vias.
 
-| Pergunta | Situação inicial | Como avançar |
+| Pergunta | Situação atual | Como avançar |
 |---|---|---|
-| Qual é a história do nome? | 74 fichas com mudança documentada, 82 com denominação documentada e **985 com histórico a confirmar** | Procurar o ato, situar o trecho e registrar os nomes que as fontes comprovarem. Separar os quatro registros de serviços ou áreas de cobertura. |
-| O CEP atende ao trecho do ato? | Das 156 fichas com ato, **68 ainda não têm CEP individual associado** | Conferir quadra, lado, cruzamento, numeração ou acesso público. Conservar a ressalva nos CEPs de referência. |
+| Qual é a história do nome? | 75 fichas com mudança documentada, 83 com denominação documentada e **984 com histórico a confirmar** | Procurar o ato, situar o trecho e registrar os nomes que as fontes comprovarem. Separar os quatro registros de serviços ou áreas de cobertura. |
+| O CEP atende ao trecho do ato? | Das 158 fichas com ato, **69 ainda não têm CEP individual associado** | Conferir quadra, lado, cruzamento, numeração ou acesso público. Conservar a ressalva nos CEPs de referência. |
 
 As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois nomes identificam a mesma praça e permitir a busca pelos dois. A data e o motivo da denominação podem continuar em aberto.
 
@@ -19,7 +19,7 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 
 1. **Centro.** A [primeira revisão dos 11 nomes de 1896](HISTORICO-CENTRO.md#rua-de-são-paulo-e-largo-da-liberdade) foi concluída. A [Rua Pará](HISTORICO-CENTRO.md#rua-pará-do-centro) encerrou a triagem inicial dos 44 registros do inventário. Retomar os [vínculos históricos em aberto](HISTORICO-CENTRO.md#ordem-de-retomada) quando surgirem novas evidências.
 2. **Setor Oeste, Setor Aeroporto, Vila Bela e Vila Nunes.** Após a [Rua 25](HISTORICO-SETOR-OESTE.md#rua-25) e as [ruas 16 e 16A](HISTORICO-SETOR-OESTE.md#rua-16-e-rua-16a), os mapas permitiram distinguir as [ruas 18A, 20A e 21A](HISTORICO-SETOR-OESTE.md#ruas-18a-20a-e-21a). No [Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md), 25 fichas receberam notas nesta sequência de pesquisa. A análise das [ruas 204, 204B e 205](HISTORICO-SETOR-AEROPORTO.md#ruas-204-204b-e-205) incluiu a 204A porque as fontes divergem entre a 17 e a 18. O estudo das [ruas 206, 207 e 208](HISTORICO-SETOR-AEROPORTO.md#ruas-206-207-e-208) localizou duas posições atribuídas à 212B. As 35 fichas do Setor Aeroporto no inventário histórico passaram pela triagem inicial. Ainda faltam provas dos limites postais da 19 e da 216 e da posição da 214A na planta. A revisão da [Rua 216](HISTORICO-SETOR-AEROPORTO.md#ruas-19-214a-e-216) acrescentou a Praça Carmo Pereira Arantes em Vila Santos Dumont II. O acervo passou a 1.142 fichas, das quais 69 têm ato municipal e ainda não têm CEP individual. A localização da Rua 16A ainda depende de uma fonte que relacione o CEP a uma quadra. A triagem das 18 fichas restantes da Vila Bela e das duas da Vila Nunes situou 17 vias. As [ruas 2, 3 e P da Vila Bela](HISTORICO-VILA-BELA-E-VILA-NUNES.md) ainda precisam de uma referência de quadra. A busca por Rua 21 na Vila Bela usa a folha 0029 do IBGE.
-3. **Vila Santos Dumont, Vila Santos Dumont II, São Francisco de Assis e Jardim América.** Começar pelas 31 fichas que aguardam triagem na Vila Santos Dumont e pelas 11 da segunda etapa. Comparar etapas de loteamento e prolongamentos. Prosseguir pelos demais grupos do inventário, começando pelos que já têm pistas documentais.
+3. **Vila Santos Dumont, Vila Santos Dumont II, São Francisco de Assis e Jardim América.** A [triagem de 42 fichas da Vila Santos Dumont e da segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) identificou 30 vias por face e acrescentou a Lei nº 3.851/2023 à ficha 75654-328. Prosseguir pelas 11 fichas de São Francisco de Assis e pelas 12 do Jardim América que ainda aguardam triagem. Comparar etapas de loteamento e prolongamentos. Prosseguir pelos demais grupos do inventário, começando pelos que já têm pistas documentais.
 
 ### Como encerrar uma rodada
 
