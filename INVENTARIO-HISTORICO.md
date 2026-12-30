@@ -2,7 +2,7 @@
 
 **981 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Beraldino Jesuíno e Firmo Antônio](HISTORICO-BERALDINO-E-FIRMO.md) · [Manoel Mendonça, Ermelinda e passagem](HISTORICO-CRISTO-MANOEL-ERMELINDA.md) · [Viela 1 e ruas do São Pedro](HISTORICO-SAO-PEDRO-VIELA.md) · [Gumercindo e ruas 1 de São Pedro](HISTORICO-SAO-PEDRO-GUMERCINDO.md) · [Coronel Fernando Barbosa](HISTORICO-FERNANDO-BARBOSA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 49 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 363 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 377 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 27 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 184 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 347 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 182 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 335 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -55,21 +55,21 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Moisés Inocêncio | 1 | 0 | 0 | 1 | 0 |
 | Jardim Portugal | 4 | 0 | 4 | 0 | 0 |
 | Jardim Primavera | 1 | 0 | 1 | 0 | 0 |
-| Jardim Renascer | 3 | 0 | 1 | 2 | 0 |
+| Jardim Renascer | 3 | 0 | 2 | 1 | 0 |
 | Jardim Romano | 42 | 1 | 5 | 36 | 0 |
 | Jardim Romano II | 3 | 0 | 1 | 2 | 0 |
 | Jardim Santa Fé | 10 | 0 | 10 | 0 | 0 |
-| Jardim Santa Terezinha I | 7 | 0 | 3 | 4 | 0 |
-| Jardim Santa Terezinha II | 8 | 0 | 2 | 6 | 0 |
-| Jardim Santa Terezinha III | 2 | 0 | 0 | 2 | 0 |
+| Jardim Santa Terezinha I | 7 | 0 | 4 | 3 | 0 |
+| Jardim Santa Terezinha II | 8 | 0 | 3 | 5 | 0 |
+| Jardim Santa Terezinha III | 2 | 0 | 1 | 1 | 0 |
 | Jardim Venezuela | 5 | 1 | 3 | 1 | 0 |
 | Jardim Vera Cruz | 26 | 0 | 10 | 16 | 0 |
 | Loteamento Vinícius Cândido | 7 | 0 | 1 | 6 | 0 |
-| Lugar Denominado Aldeia | 1 | 0 | 0 | 1 | 0 |
+| Lugar Denominado Aldeia | 1 | 0 | 1 | 0 | 0 |
 | Morro da Saudade | 28 | 0 | 10 | 18 | 0 |
 | Morro da Saudade II | 9 | 0 | 3 | 6 | 0 |
-| Parque das Laranjeiras | 13 | 0 | 2 | 11 | 0 |
-| Reserva Atenas | 7 | 0 | 0 | 7 | 0 |
+| Parque das Laranjeiras | 13 | 0 | 3 | 10 | 0 |
+| Reserva Atenas | 7 | 0 | 1 | 6 | 0 |
 | Residencial Aldeia | 1 | 0 | 1 | 0 | 0 |
 | Residencial Antônio Correia Bueno | 11 | 3 | 8 | 0 | 0 |
 | Residencial Califórnia | 1 | 0 | 1 | 0 | 0 |
@@ -79,27 +79,27 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Residencial Jarina Park | 6 | 0 | 0 | 6 | 0 |
 | Residencial Mirante do Bosque | 9 | 0 | 5 | 4 | 0 |
 | Residencial Portal do Lago | 10 | 0 | 1 | 9 | 0 |
-| Residencial Santa Terezinha | 3 | 0 | 0 | 3 | 0 |
+| Residencial Santa Terezinha | 3 | 0 | 1 | 2 | 0 |
 | Residencial Valéria Reis | 10 | 0 | 0 | 10 | 0 |
 | Residencial dos Buritis | 2 | 0 | 1 | 1 | 0 |
 | Residencial dos Ipês | 13 | 0 | 2 | 11 | 0 |
 | Sem bairro informado | 1 | 0 | 0 | 0 | 1 |
-| Setor Aeroporto II | 11 | 2 | 7 | 2 | 0 |
+| Setor Aeroporto II | 11 | 2 | 8 | 1 | 0 |
 | Setor Aeroporto III | 14 | 0 | 8 | 6 | 0 |
 | Setor Arca de Noé | 20 | 0 | 4 | 16 | 0 |
 | Setor Cordeiro | 18 | 2 | 16 | 0 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
 | Setor Cristo Redentor | 15 | 1 | 14 | 0 | 0 |
 | Setor Cristo Redentor - II Etapa | 21 | 0 | 21 | 0 | 0 |
-| Setor Felício Chaves | 8 | 0 | 7 | 1 | 0 |
-| Setor Irinéia de Freitas | 8 | 0 | 4 | 4 | 0 |
+| Setor Felício Chaves | 8 | 0 | 8 | 0 | 0 |
+| Setor Irinéia de Freitas | 8 | 0 | 5 | 3 | 0 |
 | Setor José Jesuíno Filho | 15 | 0 | 15 | 0 | 0 |
 | Setor Leste Universitário | 5 | 0 | 0 | 5 | 0 |
 | Setor Noroeste | 17 | 2 | 10 | 5 | 0 |
 | Setor Professor Olyntho Cândido | 11 | 0 | 11 | 0 | 0 |
 | Setor Solar do Bosque | 11 | 0 | 2 | 9 | 0 |
 | Setor Sul dos Pomares | 11 | 0 | 2 | 9 | 0 |
-| Setor São Pedro | 17 | 1 | 15 | 1 | 0 |
+| Setor São Pedro | 17 | 1 | 16 | 0 | 0 |
 | Sol Nascente | 12 | 0 | 3 | 9 | 0 |
 | Sol Nascente 2ª Etapa | 5 | 0 | 1 | 4 | 0 |
 | Vila Mutirão | 9 | 0 | 5 | 4 | 0 |
@@ -251,7 +251,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75650-001 | Avenida Genoveva Rezende Carneiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#genoveva-macom) [2](pesquisa-cartografica/trechos-em-pesquisa.html#povoado-rancho-alegre) |
-| 75650-002 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
+| 75650-002 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) [2](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
 | 75650-004 | Avenida Engenheiro Flávio Cascão | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-d-flavio-cascao) |
 | 75650-006 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-bela-e-vila-nunes) |
 | 75650-008 | Praça Lions | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-lions) |
@@ -272,7 +272,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-198 | Rua 7 | Nota territorial | — | — |
 | 75654-200 | Rua 8 | Nota territorial | — | — |
 | 75654-202 | Rua B-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#vila-santos-dumont-etapas) |
-| 75654-204 | Avenida Coronel Fernando Barbosa | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-leo-clube) |
+| 75654-204 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-leo-clube) |
 | 75654-208 | Rua 12 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-area-01-b-santos-dumont) [2](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) |
 | 75654-210 | Rua 4 | Nota territorial | — | — |
 | 75654-212 | Rua 213 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#pracas-santos-dumont) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-209-212-213) |
@@ -719,7 +719,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-280 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75654-280 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75654-282 | Avenida Angelo Auricchio | Variante postal | Avenida dos Trabalhadores | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-angelo-auricchio) |
 | 75654-284 | Via Perimetral 2 | Triagem inicial | — | — |
 
@@ -797,7 +797,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-590 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75654-590 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75654-592 | Rua das Orquídeas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-das-orquideas) |
 | 75654-594 | Rua 7 | Triagem inicial | — | — |
 | 75654-598 | Rua 3 | Triagem inicial | — | — |
@@ -809,7 +809,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-610 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75654-610 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75654-612 | Avenida 2 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-hygor) [2](pesquisa-cartografica/trechos-em-pesquisa.html#santa-terezinha-ruas-2-4) |
 | 75654-614 | Rua Inácio Correa | Triagem inicial | — | — |
 | 75654-618 | Rua Raimundo N Ribeiro | Triagem inicial | — | — |
@@ -822,7 +822,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-680 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75654-680 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75654-682 | Rua de Acesso | Triagem inicial | — | — |
 
 ### Jardim Venezuela
@@ -882,7 +882,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-530 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75654-530 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 
 ### Morro da Saudade
 
@@ -935,7 +935,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-560 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75654-560 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75654-562 | Rua das Violetas | Triagem inicial | — | — |
 | 75654-564 | Rua das Margaridas | Triagem inicial | — | — |
 | 75654-566 | Avenida Doutor Eduval Pereira Maia | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-eduval-pereira-maia) |
@@ -959,7 +959,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75654-516 | Rua Santorini | Triagem inicial | — | — |
 | 75654-518 | Rua Tessália | Triagem inicial | — | — |
 | 75654-520 | Rua Argos | Triagem inicial | — | — |
-| 75654-522 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75654-522 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 
 ### Residencial Aldeia
 
@@ -1089,7 +1089,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-550 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75654-550 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75654-552 | Rua 2A | Triagem inicial | — | — |
 | 75654-554 | Rua 1A | Triagem inicial | — | — |
 
@@ -1143,7 +1143,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-360 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75652-360 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75652-362 | Rua Geraldino de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
 | 75652-364 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) [3](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [4](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
 | 75652-365 | Rua FC-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
@@ -1203,7 +1203,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-320 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
+| 75652-320 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75652-324 | Avenida Firmo Antônio de Freitas | Nome em fonte | Avenida F | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [3](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-beraldino-e-firmo) |
 | 75652-325 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-326 | Rua José Daniel da Silva | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
@@ -1280,7 +1280,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-440 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75652-440 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75652-442 | Avenida Central | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-central-quatro-bairros) |
 | 75652-444 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
 | 75652-448 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [3](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
@@ -1293,7 +1293,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-470 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75652-470 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75652-472 | Rua FC-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-474 | Rua Jordelina de Freitas | Triagem inicial | — | — |
 | 75652-476 | Rua Gustavo Emílio Felter | Triagem inicial | — | — |
@@ -1390,7 +1390,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75654-290 | Avenida Coronel Fernando Barbosa | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-fernando-barbosa-250) |
+| 75654-290 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-fernando-barbosa-250) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75654-292 | Via Perimetral 2 | Triagem inicial | — | — |
 | 75654-294 | Alameda A | Triagem inicial | — | — |
 | 75654-296 | Via Perimetral 1 | Triagem inicial | — | — |
@@ -1420,7 +1420,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-296 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-viela-ruas-4-a-8) |
 | 75652-298 | Rua Heleniene Cândido dos Santos | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-ceramica) |
 | 75652-300 | Rua Tereza de Freitas Felter | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-ceramica) |
-| 75652-302 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
+| 75652-302 | Avenida Coronel Fernando Barbosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fernando-barbosa-17-ceps) |
 | 75652-304 | Rua I | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-gumercindo-rua-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-pedro-ruas-lei-1333) |
 | 75652-310 | Rua José Elias Borges | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-elias-borges-aabb) |
 

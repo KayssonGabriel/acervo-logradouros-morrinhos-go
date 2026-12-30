@@ -1,6 +1,38 @@
 {
   "fontes": [
     {
+      "id": "lei-4360-2026-prefeitura",
+      "titulo": "Lei nº 4.360/2026, área da Igreja São José Operário na Avenida 250",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/05ad35e75ca8034fdc991bcfb9064d30.pdf",
+      "arquivo": "lei-4360-2026-prefeitura.pdf",
+      "publicacao": "2026",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "30e18398341189b6336389223668d950faaef2fa1627de34fbe2360d344df8d6",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=3207",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-4119-2025-prefeitura",
+      "titulo": "Lei nº 4.119/2025, Unidade de Saúde Luiz Nunes de Azeredo na Avenida Coronel Fernando Barbosa",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/6539a9923b0a46146c60e420e5b860bb.pdf",
+      "arquivo": "lei-4119-2025-prefeitura.pdf",
+      "publicacao": "2025",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6e26f5d3e62d9b6265520c9ac4b3cb523d00de89a26227b7abf52e33881012fb",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2921",
+      "pdf_prefeitura_assinado": true
+    },
+    {
       "id": "lei-1333-1995-prefeitura",
       "titulo": "Lei nº 1.333/1995, ruas de acesso à Rua 5 e à Avenida F (transcrição municipal)",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1333-de-16-de-maro-de-1995.pdf",

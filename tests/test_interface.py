@@ -144,6 +144,22 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_fernando_barbosa_preserva_os_trechos_e_a_antiga_250(self):
+        resultados = self.ler_json('/api/consulta', q='Avenida Coronel Fernando Barbosa')['resultados']
+        por_cep = {via['cep_publicado']: via for via in resultados}
+        self.assertEqual(set(por_cep), {
+            '75650-002', '75652-302', '75652-320', '75652-360', '75652-440', '75652-470',
+            '75654-072', '75654-204', '75654-280', '75654-290', '75654-522', '75654-530',
+            '75654-550', '75654-560', '75654-590', '75654-610', '75654-680',
+        })
+        self.assertTrue(all(v['nota_trecho'] and v['fontes_de_trecho'] for v in resultados))
+        self.assertIn('Rua 5', por_cep['75652-302']['nota_trecho'])
+        self.assertIn('Avenida 250', por_cep['75654-204']['nota_trecho'])
+        self.assertFalse(por_cep['75654-204']['historico_nomes'])
+        self.assertTrue(por_cep['75654-072']['historico_nomes'])
+        b1, = self.ler_json('/api/consulta', q='75654-202')['resultados']
+        self.assertIn('Igreja São José Operário', b1['nota_trecho'])
+
     def test_paralelas_da_lei_1333_nao_substituem_numeradas_a_leste(self):
         for n, romana, cep, outro in [('2', 'II', '75652-306', '75652-280'),
                                       ('3', 'III', '75652-308', '75652-290')]:
