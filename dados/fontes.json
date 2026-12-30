@@ -1,6 +1,1662 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua BV-1",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-588",
+      "nota_trecho": "A BV-1 acompanha o lado oeste do Bela Vista II. A Prefeitura cita a quadra 16-A com frentes na BV-1 e na BV-7. A planta indica 16 nesse alinhamento. Não foi localizado o limite de entrega entre as etapas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L468",
+          "nota": "Rua BV-1, Jardim Bela Vista II, CEP 75652-588."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Concorrência nº 01/2019, quadro de imóveis no Jardim Bela Vista II",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Concorrencia-no-01-19-Edital.pdf",
+          "pagina": 8,
+          "nota": "O anexo I situa frentes da quadra 16-A do Jardim Bela Vista II nas ruas BV-07 e BV-01. A planta de 2025 indica 16, sem a letra."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-1",
+      "bairro": "Jardim Bela Vista III",
+      "cep": "75652-620",
+      "nota_trecho": "A BV-1 encontra a BV-1A junto às quadras 01 e 02 do Bela Vista III. A BV-1A segue para a área verde e tem CEP próprio, 75652-622. A divisão postal da BV-1 por lado continua em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L469",
+          "nota": "Rua BV-1, Jardim Bela Vista III, CEP 75652-620."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-1",
+      "bairro": "Jardim Bela Vista IV",
+      "cep": "75652-630",
+      "nota_trecho": "A BV-1 recebe a BV-1B e a BV-3B do Bela Vista IV. A BV-2B une as duas junto à área verde, no lado oposto à BV-1. Falta o limite de entrega da BV-1 por lado ou número.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L470",
+          "nota": "Rua BV-1, Jardim Bela Vista IV, CEP 75652-630."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-10",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-664",
+      "nota_trecho": "A BV-10 cruza a BV-3. A oeste, entre as quadras 13 e 12, a planta indica Bela Vista II (75652-600). A leste, entre as quadras 05 e 06, fica o Jardim Bela Vista (75652-664). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 4,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L475",
+          "nota": "Rua BV-10, Jardim Bela Vista, CEP 75652-664."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-10",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-600",
+      "nota_trecho": "A BV-10 cruza a BV-3. A oeste, entre as quadras 13 e 12, a planta indica Bela Vista II (75652-600). A leste, entre as quadras 05 e 06, fica o Jardim Bela Vista (75652-664). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L476",
+          "nota": "Rua BV-10, Jardim Bela Vista II, CEP 75652-600."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-11",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-666",
+      "nota_trecho": "A BV-11 cruza a BV-3. A oeste, entre as quadras 12 e 11, a planta indica Bela Vista II (75652-602). A leste, entre as quadras 06 e 07, fica o Jardim Bela Vista (75652-666). A divisão por número ou lado precisa de confirmação. A escola Padre Gisley aparece em documentos com endereços diferentes. O CEP da entrada não foi confirmado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L477",
+          "nota": "Rua BV-11, Jardim Bela Vista, CEP 75652-666."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "Lei nº 2.963/2013, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2692/Lei-n-2963-2013",
+          "pagina": 1,
+          "nota": "A lei nomeia a escola Padre Gisley e cita BV-03 com BV-11, quadra 17. A numeração não coincide com a planta de 2025.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=860",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2588/lei-2963-2013"
+        },
+        {
+          "titulo": "Chamada Pública nº 01/2015, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL-CHAMADA-PUBLICA-01.pdf",
+          "pagina": 14,
+          "nota": "Repete a esquina da BV-03 com a BV-11, também na p. 20."
+        },
+        {
+          "titulo": "Credenciamento nº 01/2021, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL.pdf",
+          "pagina": 18,
+          "nota": "Repete a esquina da BV-03 com a BV-11."
+        },
+        {
+          "titulo": "Edital nº 01/2026 de seleção de gestor escolar, anexo I",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2026/07/EDITAL-No-01-Processo-Seletivo-Diretores-1.pdf",
+          "pagina": 11,
+          "nota": "Cita BV-11 com BV-13. As duas vias são paralelas na planta e no IBGE."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022, escola Padre Gisley",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "O cadastro situa a escola na BV-11A, setor 0124, quadra 019, face 002, com o CEP geral da época."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-11",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-602",
+      "nota_trecho": "A BV-11 cruza a BV-3. A oeste, entre as quadras 12 e 11, a planta indica Bela Vista II (75652-602). A leste, entre as quadras 06 e 07, fica o Jardim Bela Vista (75652-666). A divisão por número ou lado precisa de confirmação. A escola Padre Gisley aparece em documentos com endereços diferentes. O CEP da entrada não foi confirmado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L478",
+          "nota": "Rua BV-11, Jardim Bela Vista II, CEP 75652-602."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "Lei nº 2.963/2013, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2692/Lei-n-2963-2013",
+          "pagina": 1,
+          "nota": "A lei nomeia a escola Padre Gisley e cita BV-03 com BV-11, quadra 17. A numeração não coincide com a planta de 2025.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=860",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2588/lei-2963-2013"
+        },
+        {
+          "titulo": "Chamada Pública nº 01/2015, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL-CHAMADA-PUBLICA-01.pdf",
+          "pagina": 14,
+          "nota": "Repete a esquina da BV-03 com a BV-11, também na p. 20."
+        },
+        {
+          "titulo": "Credenciamento nº 01/2021, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL.pdf",
+          "pagina": 18,
+          "nota": "Repete a esquina da BV-03 com a BV-11."
+        },
+        {
+          "titulo": "Edital nº 01/2026 de seleção de gestor escolar, anexo I",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2026/07/EDITAL-No-01-Processo-Seletivo-Diretores-1.pdf",
+          "pagina": 11,
+          "nota": "Cita BV-11 com BV-13. As duas vias são paralelas na planta e no IBGE."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022, escola Padre Gisley",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "O cadastro situa a escola na BV-11A, setor 0124, quadra 019, face 002, com o CEP geral da época."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-11A",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-668",
+      "nota_trecho": "A BV-11A liga a BV-11 à BV-12, entre as faces 019/002 e 004/004 do setor 0124. O CNEFE registra a escola Padre Gisley na primeira face. O CEP 75652-668 pertence à rua. A entrada postal da escola continua sem confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L479",
+          "nota": "Rua BV-11A, Jardim Bela Vista, CEP 75652-668."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 2.963/2013, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2692/Lei-n-2963-2013",
+          "pagina": 1,
+          "nota": "A lei nomeia a escola Padre Gisley e cita BV-03 com BV-11, quadra 17. A numeração não coincide com a planta de 2025.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=860",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2588/lei-2963-2013"
+        },
+        {
+          "titulo": "Chamada Pública nº 01/2015, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL-CHAMADA-PUBLICA-01.pdf",
+          "pagina": 14,
+          "nota": "Repete a esquina da BV-03 com a BV-11, também na p. 20."
+        },
+        {
+          "titulo": "Credenciamento nº 01/2021, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL.pdf",
+          "pagina": 18,
+          "nota": "Repete a esquina da BV-03 com a BV-11."
+        },
+        {
+          "titulo": "Edital nº 01/2026 de seleção de gestor escolar, anexo I",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2026/07/EDITAL-No-01-Processo-Seletivo-Diretores-1.pdf",
+          "pagina": 11,
+          "nota": "Cita BV-11 com BV-13. As duas vias são paralelas na planta e no IBGE."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022, escola Padre Gisley",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "O cadastro situa a escola na BV-11A, setor 0124, quadra 019, face 002, com o CEP geral da época."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-12",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-670",
+      "nota_trecho": "A BV-12 vai da BV-3 à antiga MV-2, entre as quadras municipais 07 e 08. A BV-11A chega à BV-12 pelo lado da quadra 07.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L480",
+          "nota": "Rua BV-12, Jardim Bela Vista, CEP 75652-670."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-13",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-672",
+      "nota_trecho": "A BV-13 fica entre as quadras municipais 08 e 09 e liga a BV-3 à antiga MV-2. A BV-12 separa a BV-13 da BV-11. O cruzamento citado no edital escolar de 2026 não aparece na planta nem nas faces de 2022.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L481",
+          "nota": "Rua BV-13, Jardim Bela Vista, CEP 75652-672."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Edital nº 01/2026 de seleção de gestor escolar, anexo I",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2026/07/EDITAL-No-01-Processo-Seletivo-Diretores-1.pdf",
+          "pagina": 11,
+          "nota": "O anexo I cita BV-11 com BV-13 para a escola Padre Gisley. Falta esclarecer a divergência."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-14",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-674",
+      "nota_trecho": "A BV-14 liga a BV-3 à antiga MV-2 entre as quadras 09 e 10. A BV-14A sai da BV-14 para o sul. As duas vias têm CEPs diferentes.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L482",
+          "nota": "Rua BV-14, Jardim Bela Vista, CEP 75652-674."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-14A",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-676",
+      "nota_trecho": "O IBGE mostra a BV-14A saindo da BV-14 para o sul nas faces 003/031 e 003/032 do setor 0124. A planta municipal mostra a quadra 10 sem identificar essa via interna. A BV-14 tem CEP próprio, 75652-674.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L483",
+          "nota": "Rua BV-14A, Jardim Bela Vista, CEP 75652-676."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-1A",
+      "bairro": "Jardim Bela Vista III",
+      "cep": "75652-622",
+      "nota_trecho": "Na etapa III, a BV-1A sai da BV-1 entre as quadras municipais 01 e 02 e segue até a área verde. A Lei nº 3.170/2015 cita a quadra 01 com frente para a BV-1A e lateral junto à área verde. O texto não especifica a etapa nem o CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L484",
+          "nota": "Rua BV-1A, Jardim Bela Vista III, CEP 75652-622."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.170/2015, art. 1º, inciso I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b5beb45a1e2c2c6d3c52cc016dabb87f.pdf",
+          "pagina": 1,
+          "nota": "Relaciona BV-1A, quadra 01 e área verde. O PDF assinado não inclui o anexo citado no art. 4º.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=735"
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-1B",
+      "bairro": "Jardim Bela Vista IV",
+      "cep": "75652-632",
+      "nota_trecho": "A BV-1B liga a BV-1 à BV-2B entre as quadras municipais 01 e 02 do Bela Vista IV. A BV-1A fica na etapa III.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L485",
+          "nota": "Rua BV-1B, Jardim Bela Vista IV, CEP 75652-632."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-2",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-582",
+      "nota_trecho": "A BV-2 atravessa a FC-5 e a BV-4 e chega à BV-5 entre as quadras 18 e 19 da etapa II. O IBGE mantém a numeração para o norte. O limite postal junto ao Setor Felício Chaves precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L486",
+          "nota": "Rua BV-2, Jardim Bela Vista II, CEP 75652-582."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades do censo não distinguem todas as etapas postais. O CEP geral da época não delimita os códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-2B",
+      "bairro": "Jardim Bela Vista IV",
+      "cep": "75652-636",
+      "nota_trecho": "A BV-2B une a BV-1B à BV-3B junto à área verde da etapa IV. O IBGE identifica as faces 003/041 e 005/005 do setor 0124. A BV-2 fica em outro traçado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L487",
+          "nota": "Rua BV-2B, Jardim Bela Vista IV, CEP 75652-636."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-3",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-654",
+      "nota_trecho": "A BV-3 passa a oeste das quadras 01 a 10 e cruza as ruas BV-6 a BV-14. Os limites dos CEPs por face não estão definidos. A escola Padre Gisley aparece em documentos com endereços diferentes. O CEP da entrada não foi confirmado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L488",
+          "nota": "Rua BV-3, Jardim Bela Vista, CEP 75652-654."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 2.963/2013, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2692/Lei-n-2963-2013",
+          "pagina": 1,
+          "nota": "A lei nomeia a escola Padre Gisley e cita BV-03 com BV-11, quadra 17. A numeração não coincide com a planta de 2025.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=860",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2588/lei-2963-2013"
+        },
+        {
+          "titulo": "Chamada Pública nº 01/2015, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL-CHAMADA-PUBLICA-01.pdf",
+          "pagina": 14,
+          "nota": "Repete a esquina da BV-03 com a BV-11, também na p. 20."
+        },
+        {
+          "titulo": "Credenciamento nº 01/2021, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL.pdf",
+          "pagina": 18,
+          "nota": "Repete a esquina da BV-03 com a BV-11."
+        },
+        {
+          "titulo": "Edital nº 01/2026 de seleção de gestor escolar, anexo I",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2026/07/EDITAL-No-01-Processo-Seletivo-Diretores-1.pdf",
+          "pagina": 11,
+          "nota": "Cita BV-11 com BV-13. As duas vias são paralelas na planta e no IBGE."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022, escola Padre Gisley",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "O cadastro situa a escola na BV-11A, setor 0124, quadra 019, face 002, com o CEP geral da época."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-3",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-594",
+      "nota_trecho": "A BV-3 acompanha o lado leste do Bela Vista II, junto às quadras 18 e 21 e às transversais BV-6 a BV-11. Os limites dos CEPs por face não estão definidos. A escola Padre Gisley aparece em documentos com endereços diferentes. O CEP da entrada não foi confirmado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L489",
+          "nota": "Rua BV-3, Jardim Bela Vista II, CEP 75652-594."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 2.963/2013, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2692/Lei-n-2963-2013",
+          "pagina": 1,
+          "nota": "A lei nomeia a escola Padre Gisley e cita BV-03 com BV-11, quadra 17. A numeração não coincide com a planta de 2025.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=860",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2588/lei-2963-2013"
+        },
+        {
+          "titulo": "Chamada Pública nº 01/2015, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL-CHAMADA-PUBLICA-01.pdf",
+          "pagina": 14,
+          "nota": "Repete a esquina da BV-03 com a BV-11, também na p. 20."
+        },
+        {
+          "titulo": "Credenciamento nº 01/2021, endereços das unidades escolares",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL.pdf",
+          "pagina": 18,
+          "nota": "Repete a esquina da BV-03 com a BV-11."
+        },
+        {
+          "titulo": "Edital nº 01/2026 de seleção de gestor escolar, anexo I",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2026/07/EDITAL-No-01-Processo-Seletivo-Diretores-1.pdf",
+          "pagina": 11,
+          "nota": "Cita BV-11 com BV-13. As duas vias são paralelas na planta e no IBGE."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022, escola Padre Gisley",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "O cadastro situa a escola na BV-11A, setor 0124, quadra 019, face 002, com o CEP geral da época."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-3",
+      "bairro": "Jardim Portugal",
+      "cep": "75652-464",
+      "nota_trecho": "O IBGE identifica a BV-3 entre a FC-5 e a BV-5, junto ao acesso à Rua Carmindo Coelho Gouveia de Almeida. O CNEFE registra Jardim Portugal nesse eixo. Os limites dos CEPs por face não estão definidos.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L490",
+          "nota": "Rua BV-3, Jardim Portugal, CEP 75652-464."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 1.467/1996, art. 2º, alínea a",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1525/Lei-n-1467-96",
+          "pagina": 1,
+          "nota": "Denomina a via de acesso à MV-2. A ligação com a BV-3 aparece no IBGE.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2427",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1527/lei-1467-1996"
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades do censo não distinguem todas as etapas postais. O CEP geral da época não delimita os códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-3B",
+      "bairro": "Jardim Bela Vista IV",
+      "cep": "75652-634",
+      "nota_trecho": "A BV-3B liga a BV-1 à BV-2B entre as quadras municipais 02 e 03 da etapa IV. A BV-3 passa a leste da BV-1 e tem outros CEPs.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L491",
+          "nota": "Rua BV-3B, Jardim Bela Vista IV, CEP 75652-634."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-4",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-584",
+      "nota_trecho": "A BV-4 liga a BV-1 à BV-3 e cruza a BV-2. A planta mostra as quadras 20 e 21 de um lado e 19 e 18 do outro. A Rua Carmindo Coelho Gouveia de Almeida fica do outro lado da BV-3, em outro alinhamento.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L492",
+          "nota": "Rua BV-4, Jardim Bela Vista II, CEP 75652-584."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-5",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-650",
+      "nota_trecho": "A BV-5 cruza a BV-3 entre a BV-1 e a antiga MV-2. A planta municipal identifica as quadras 18 e 19 no lado da etapa II e o Jardim Portugal a leste da BV-3. Há três CEPs na rua. Falta confirmar os limites por face ou número.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L493",
+          "nota": "Rua BV-5, Jardim Bela Vista, CEP 75652-650."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades do censo não distinguem todas as etapas postais. O CEP geral da época não delimita os códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-5",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-586",
+      "nota_trecho": "A BV-5 cruza a BV-3 entre a BV-1 e a antiga MV-2. A planta municipal identifica as quadras 18 e 19 no lado da etapa II e o Jardim Portugal a leste da BV-3. Há três CEPs na rua. Falta confirmar os limites por face ou número.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L494",
+          "nota": "Rua BV-5, Jardim Bela Vista II, CEP 75652-586."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades do censo não distinguem todas as etapas postais. O CEP geral da época não delimita os códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-5",
+      "bairro": "Jardim Portugal",
+      "cep": "75652-468",
+      "nota_trecho": "A BV-5 cruza a BV-3 entre a BV-1 e a antiga MV-2. A planta municipal identifica as quadras 18 e 19 no lado da etapa II e o Jardim Portugal a leste da BV-3. Há três CEPs na rua. Falta confirmar os limites por face ou número.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L495",
+          "nota": "Rua BV-5, Jardim Portugal, CEP 75652-468."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "As localidades do censo não distinguem todas as etapas postais. O CEP geral da época não delimita os códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-6",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-656",
+      "nota_trecho": "A BV-6 cruza a BV-3. A oeste, entre as quadras 17 e 16, a planta indica Bela Vista II (75652-590). A leste, entre as quadras 01 e 02, fica o Jardim Bela Vista (75652-656). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L496",
+          "nota": "Rua BV-6, Jardim Bela Vista, CEP 75652-656."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-6",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-590",
+      "nota_trecho": "A BV-6 cruza a BV-3. A oeste, entre as quadras 17 e 16, a planta indica Bela Vista II (75652-590). A leste, entre as quadras 01 e 02, fica o Jardim Bela Vista (75652-656). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L497",
+          "nota": "Rua BV-6, Jardim Bela Vista II, CEP 75652-590."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-7",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-658",
+      "nota_trecho": "A BV-7 cruza a BV-3. A oeste, entre as quadras 16 e 15, a planta indica Bela Vista II (75652-592). A leste, entre as quadras 02 e 03, fica o Jardim Bela Vista (75652-658). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L498",
+          "nota": "Rua BV-7, Jardim Bela Vista, CEP 75652-658."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Concorrência nº 01/2019, quadro de imóveis no Jardim Bela Vista II",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Concorrencia-no-01-19-Edital.pdf",
+          "pagina": 8,
+          "nota": "O anexo I situa frentes da quadra 16-A do Jardim Bela Vista II nas ruas BV-07 e BV-01. A planta de 2025 indica 16, sem a letra."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-7",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-592",
+      "nota_trecho": "A BV-7 cruza a BV-3. A oeste, entre as quadras 16 e 15, a planta indica Bela Vista II (75652-592). A leste, entre as quadras 02 e 03, fica o Jardim Bela Vista (75652-658). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L499",
+          "nota": "Rua BV-7, Jardim Bela Vista II, CEP 75652-592."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Concorrência nº 01/2019, quadro de imóveis no Jardim Bela Vista II",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Concorrencia-no-01-19-Edital.pdf",
+          "pagina": 8,
+          "nota": "O anexo I situa frentes da quadra 16-A do Jardim Bela Vista II nas ruas BV-07 e BV-01. A planta de 2025 indica 16, sem a letra."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-8",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-660",
+      "nota_trecho": "A BV-8 cruza a BV-3. A oeste, entre as quadras 15 e 14, a planta indica Bela Vista II (75652-596). A leste, entre as quadras 03 e 04, fica o Jardim Bela Vista (75652-660). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L500",
+          "nota": "Rua BV-8, Jardim Bela Vista, CEP 75652-660."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-8",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-596",
+      "nota_trecho": "A BV-8 cruza a BV-3. A oeste, entre as quadras 15 e 14, a planta indica Bela Vista II (75652-596). A leste, entre as quadras 03 e 04, fica o Jardim Bela Vista (75652-660). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L501",
+          "nota": "Rua BV-8, Jardim Bela Vista II, CEP 75652-596."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-9",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-662",
+      "nota_trecho": "A BV-9 cruza a BV-3. A oeste, entre as quadras 14 e 13, a planta indica Bela Vista II (75652-598). A leste, entre as quadras 04 e 05, fica o Jardim Bela Vista (75652-662). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L502",
+          "nota": "Rua BV-9, Jardim Bela Vista, CEP 75652-662."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-9",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-598",
+      "nota_trecho": "A BV-9 cruza a BV-3. A oeste, entre as quadras 14 e 13, a planta indica Bela Vista II (75652-598). A leste, entre as quadras 04 e 05, fica o Jardim Bela Vista (75652-662). A divisão por número ou lado precisa de confirmação.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L503",
+          "nota": "Rua BV-9, Jardim Bela Vista II, CEP 75652-598."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-5",
+      "bairro": "Jardim Bela Vista II",
+      "cep": "75652-580",
+      "nota_trecho": "A FC-5 encontra as ruas BV-1, BV-2 e BV-3 junto às quadras 20 e 21 do Jardim Bela Vista II. O CEP da ficha não foi estendido aos prolongamentos de outros bairros.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L641",
+          "nota": "Rua FC-5, Jardim Bela Vista II, CEP 75652-580."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores, pp. 5 e 6",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 6,
+          "nota": "O setor fiscal 012 agrupa Bela Vista I e II. A tabela registra nomes de vias sem separar as duas etapas.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        }
+      ]
+    },
+    {
+      "via": "Rua Geraldo José de Souza",
+      "bairro": "Jardim Bela Vista",
+      "cep": "75652-652",
+      "nota_trecho": "Na margem do Jardim Bela Vista, o IBGE identifica a antiga MV-2 nos encontros com a BV-6 até a BV-14. A Lei nº 3.532/2020 deu nome à via em quatro bairros. O traçado não determina a divisão dos CEPs por face.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 5,
+          "nota": "Nome, bairro e CEP publicados pela Prefeitura."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L689",
+          "nota": "Rua Geraldo José de Souza, Jardim Bela Vista, CEP 75652-652."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras e cruzamentos do Jardim Bela Vista e das etapas II, III e IV. As linhas de entrega postal não aparecem na planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar as faces do censo com as quadras municipais e os cruzamentos da planta."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Lei nº 3.532/2020, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f8252b23659a6645ee337718477ddc73.pdf",
+          "pagina": 1,
+          "nota": "O ato inclui Jardim Bela Vista I e Jardim Portugal no percurso da antiga MV-02.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=161"
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 3,
+          "nota": "A edição de janeiro usa Avenida Geraldo José de Souza no mesmo bairro e CEP."
+        }
+      ]
+    },
+    {
       "via": "Rua Doutor Pedro Nunes",
       "bairro": "Jardim Santa Fé",
       "cep": "75652-110",
@@ -12397,7 +14053,7 @@
         "bairro": "Jardim Portugal",
         "cep": "75652-462"
       },
-      "nota_ato": "O artigo grafa “Sousa”, o título do arquivo e as linhas postais trazem “Souza”. O ato abrange os quatro conjuntos, com CEPs distintos. A variante postal com tipo Avenida permanece separada até a confirmação dos limites na planta. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.",
+      "nota_ato": "O artigo grafa “Sousa”, o título do arquivo e as linhas postais trazem “Souza”. O ato abrange os quatro conjuntos, com CEPs distintos. A lista de janeiro de 2025 usava Avenida e a de dezembro usa Rua. As duas formas levam à mesma ficha neste bairro. A divisão dos CEPs por lado ou numeração continua em aberto. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.",
       "data_publicacao": "2020-02-27",
       "vigencia_desde": "2020-02-27",
       "tipo_alteracao": "Alteração de denominação"
@@ -12422,7 +14078,7 @@
         "bairro": "Jardim Bela Vista",
         "cep": "75652-652"
       },
-      "nota_ato": "O artigo grafa “Sousa”, o título do arquivo e as linhas postais trazem “Souza”. O ato abrange os quatro conjuntos, com CEPs distintos. A variante postal com tipo Avenida permanece separada até a confirmação dos limites na planta. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.",
+      "nota_ato": "O artigo grafa “Sousa”, o título do arquivo e as linhas postais trazem “Souza”. O ato abrange os quatro conjuntos, com CEPs distintos. A lista de janeiro de 2025 usava Avenida e a de dezembro usa Rua. As duas formas levam à mesma ficha neste bairro. A divisão dos CEPs por lado ou numeração continua em aberto. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.",
       "data_publicacao": "2020-02-27",
       "vigencia_desde": "2020-02-27",
       "tipo_alteracao": "Alteração de denominação"

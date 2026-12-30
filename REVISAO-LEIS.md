@@ -784,7 +784,7 @@ Vigência documentada em 27/02/2020.
 
 O artigo grafa “Sousa”, o título do arquivo e as linhas postais trazem “Souza”. O ato abrange os quatro conjuntos, com CEPs distintos. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.
 
-O artigo grafa “Sousa”, o título do arquivo e as linhas postais trazem “Souza”. O ato abrange os quatro conjuntos, com CEPs distintos. A variante postal com tipo Avenida permanece separada até a confirmação dos limites na planta. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.
+O artigo grafa “Sousa”, o título do arquivo e as linhas postais trazem “Souza”. O ato abrange os quatro conjuntos, com CEPs distintos. A lista de janeiro de 2025 usava Avenida e a de dezembro usa Rua. As duas formas levam à mesma ficha neste bairro. A divisão dos CEPs por lado ou numeração continua em aberto. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.
 
 O artigo grafa “Sousa”, o título do arquivo e as linhas postais trazem “Souza”. O ato abrange os quatro conjuntos, com CEPs distintos. A lista anterior registra Avenida MV-2. O tipo da via diverge do art. 1º. Publicação e vigência documentadas pela certidão de afixação no exemplar da Câmara.
 

@@ -1,6 +1,124 @@
 {
   "fontes": [
     {
+      "id": "lei-2963-2013-camara",
+      "titulo": "Lei nº 2.963/2013, escola Padre Gisley no encontro da BV-3 com a BV-11",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2692/Lei-n-2963-2013",
+      "arquivo": "lei-2963-2013-camara.pdf",
+      "publicacao": "2013-06-19",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "458e10527842c28459541960a8e8f360d437ae3d3b97e1bd0a50e7213330a5e9",
+      "camara": "https://leis.morrinhos.go.leg.br/leis/2588/lei-2963-2013",
+      "pdf_camara_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=860",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.963-Da-nome-a-predio-publico-Escola-municipal-de-Educacao-Infantil-Pe.Gisley-Azecedo-Gomes.pdf"
+    },
+    {
+      "id": "lei-3170-2015-prefeitura",
+      "titulo": "Lei nº 3.170/2015, área pública na quadra 01 da Rua BV-1A",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b5beb45a1e2c2c6d3c52cc016dabb87f.pdf",
+      "arquivo": "lei-3170-2015-prefeitura.pdf",
+      "publicacao": "2015-12-11",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        2
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "42670fce5775caa1d35f3c2c3e156d8c445ab4f03413c2ad4a9a827d5ca37438",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=735"
+    },
+    {
+      "id": "chamada-escolar-01-2015",
+      "titulo": "Chamada Pública nº 01/2015, endereços das unidades escolares",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL-CHAMADA-PUBLICA-01.pdf",
+      "arquivo": "chamada-escolar-01-2015.pdf",
+      "publicacao": "2015-01-22",
+      "tipo": "edital municipal",
+      "paginas": [
+        14,
+        20
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6e68c4e43c779dcca29d42aeb800d08a25a8c6e300f87b21cbf9b8c2d1e2e237"
+    },
+    {
+      "id": "concorrencia-01-2019",
+      "titulo": "Concorrência nº 01/2019, quadro de imóveis no Jardim Bela Vista II",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Concorrencia-no-01-19-Edital.pdf",
+      "arquivo": "concorrencia-01-2019.pdf",
+      "publicacao": "2019-05-06",
+      "tipo": "edital municipal",
+      "paginas": [
+        8,
+        8
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "c604911c1efdd36fb5f3221a926f9bb82948ae0526ab3748911fdf4d8bf053be"
+    },
+    {
+      "id": "credenciamento-escolar-01-2021",
+      "titulo": "Credenciamento nº 01/2021, endereços das unidades escolares",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/EDITAL.pdf",
+      "arquivo": "credenciamento-escolar-01-2021.pdf",
+      "publicacao": "2021-05-31",
+      "tipo": "edital municipal",
+      "paginas": [
+        18,
+        18
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "e823605ac26ee1d847060f149bb3092103a6545ae2974b7ab3dd01f3076f728f"
+    },
+    {
+      "id": "selecao-gestor-01-2026",
+      "titulo": "Edital nº 01/2026 de seleção de gestor escolar, anexo I",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2026/07/EDITAL-No-01-Processo-Seletivo-Diretores-1.pdf",
+      "arquivo": "selecao-gestor-01-2026.pdf",
+      "publicacao": "2026-07-07",
+      "tipo": "edital municipal",
+      "paginas": [
+        11,
+        11
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "e71f4fa667f8aa7581ddcf48de2805c5b668494fbc006a19cdc4930ced62944e"
+    },
+    {
+      "id": "ibge-0093-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+      "arquivo": "A3_521380605000093_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "2b4c16aa500eb4e05b79f2c304795619f1d5f614d94d649ec2dffe980cd0a607"
+    },
+    {
+      "id": "ibge-0124-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+      "arquivo": "A3_521380605000124_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "ac80cd39ac1af3edb8e3b2fcd9c93d6872385e754228738672899887df6f69ff"
+    },
+    {
       "id": "lei-3312-2018-prefeitura",
       "titulo": "Lei nº 3.312/2018, prédio da UBS na quadra 01 da Rua Felício Chaves, Setor Oeste",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/cd164b61a44b543433af9167e95e63ce.pdf",

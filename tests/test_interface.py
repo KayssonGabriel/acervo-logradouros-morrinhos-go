@@ -144,6 +144,42 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_bela_vista_transversais_preservam_ceps_das_duas_etapas(self):
+        for n, leste, oeste in [(6, '656', '590'), (7, '658', '592'), (8, '660', '596'),
+                                (9, '662', '598'), (10, '664', '600'), (11, '666', '602')]:
+            with self.subTest(rua=n):
+                vias = self.ler_json('/api/consulta', q=f'Rua BV-{n}')['resultados']
+                self.assertEqual(len(vias), 2)
+                self.assertEqual({v['bairro']: v['cep_publicado'] for v in vias},
+                                 {'Jardim Bela Vista': '75652-' + leste, 'Jardim Bela Vista II': '75652-' + oeste})
+                for v in vias:
+                    self.assertIn('BV-3', v['nota_trecho'])
+                    self.assertFalse(v['historico_nomes'])
+
+    def test_bela_vista_letras_e_fontes_das_quadras(self):
+        for nome, fim in [('BV 1-A', '622'), ('BV-1B', '632'), ('Rua BV-2B', '636'),
+                          ('BV 3B', '634'), ('Rua BV-11A', '668'), ('BV 14-A', '676')]:
+            with self.subTest(nome=nome):
+                via, = self.ler_json('/api/consulta', q=nome)['resultados']
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                self.assertTrue(via['nota_trecho'])
+                fontes = via['fontes_de_trecho']
+                if fim == '622':
+                    self.assertTrue(any(f.get('pdf_prefeitura_assinado') and f['ficha_prefeitura'].endswith('=735')
+                                        for f in fontes))
+                if fim == '668':
+                    self.assertIn('sem confirmação', via['nota_trecho'])
+                    self.assertTrue(any(f.get('pdf_camara_assinado') and f['ficha_prefeitura'].endswith('=860')
+                                        for f in fontes))
+                    self.assertFalse(via['historico_nomes'])
+
+    def test_bela_vista_e_portugal_variante_avenida_ja_vinculada(self):
+        vias = self.ler_json('/api/consulta', q='Avenida Geraldo José de Souza')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in vias], ['75652-462', '75652-652'])
+        for via in vias:
+            self.assertIn('mesma ficha', via['historico_nomes'][0]['nota'])
+            self.assertNotIn('permanece separada', via['historico_nomes'][0]['nota'])
+
     def test_pedro_nunes_tres_bairros_sem_incluir_a_avenida_coronel(self):
         vias = self.ler_json('/api/consulta', q='Rua Doutor Pedro Nunes')['resultados']
         self.assertEqual({v['bairro']: v['cep_publicado'] for v in vias}, {

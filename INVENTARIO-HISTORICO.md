@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 265 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 298 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 234 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 405 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 224 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 382 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -41,10 +41,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Estância da Saudade - Bairro Morro da Saudade | 4 | 0 | 2 | 2 | 0 |
 | Genoveva Alves | 20 | 0 | 9 | 11 | 0 |
 | JK | 4 | 1 | 2 | 1 | 0 |
-| Jardim Bela Vista | 13 | 0 | 2 | 11 | 0 |
-| Jardim Bela Vista II | 12 | 0 | 4 | 8 | 0 |
-| Jardim Bela Vista III | 2 | 0 | 1 | 1 | 0 |
-| Jardim Bela Vista IV | 4 | 0 | 1 | 3 | 0 |
+| Jardim Bela Vista | 13 | 0 | 13 | 0 | 0 |
+| Jardim Bela Vista II | 12 | 0 | 12 | 0 | 0 |
+| Jardim Bela Vista III | 2 | 0 | 2 | 0 | 0 |
+| Jardim Bela Vista IV | 4 | 0 | 4 | 0 | 0 |
 | Jardim Cerrado | 1 | 0 | 0 | 1 | 0 |
 | Jardim Colibri | 21 | 0 | 5 | 16 | 0 |
 | Jardim Goiás | 10 | 0 | 5 | 5 | 0 |
@@ -566,52 +566,52 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-650 | Rua BV-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
-| 75652-654 | Rua BV-3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
-| 75652-656 | Rua BV-6 | Triagem inicial | — | — |
-| 75652-658 | Rua BV-7 | Triagem inicial | — | — |
-| 75652-660 | Rua BV-8 | Triagem inicial | — | — |
-| 75652-662 | Rua BV-9 | Triagem inicial | — | — |
-| 75652-664 | Rua BV-10 | Triagem inicial | — | — |
-| 75652-666 | Rua BV-11 | Triagem inicial | — | — |
-| 75652-668 | Rua BV-11A | Triagem inicial | — | — |
-| 75652-670 | Rua BV-12 | Triagem inicial | — | — |
-| 75652-672 | Rua BV-13 | Triagem inicial | — | — |
-| 75652-674 | Rua BV-14 | Triagem inicial | — | — |
-| 75652-676 | Rua BV-14A | Triagem inicial | — | — |
+| 75652-650 | Rua BV-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
+| 75652-654 | Rua BV-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
+| 75652-656 | Rua BV-6 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-658 | Rua BV-7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-660 | Rua BV-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-662 | Rua BV-9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-664 | Rua BV-10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-666 | Rua BV-11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-668 | Rua BV-11A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-670 | Rua BV-12 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-672 | Rua BV-13 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-674 | Rua BV-14 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-676 | Rua BV-14A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 
 ### Jardim Bela Vista II
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-580 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
-| 75652-582 | Rua BV-2 | Triagem inicial | — | — |
-| 75652-584 | Rua BV-4 | Triagem inicial | — | — |
-| 75652-586 | Rua BV-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
-| 75652-588 | Rua BV-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
-| 75652-590 | Rua BV-6 | Triagem inicial | — | — |
-| 75652-592 | Rua BV-7 | Triagem inicial | — | — |
-| 75652-594 | Rua BV-3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
-| 75652-596 | Rua BV-8 | Triagem inicial | — | — |
-| 75652-598 | Rua BV-9 | Triagem inicial | — | — |
-| 75652-600 | Rua BV-10 | Triagem inicial | — | — |
-| 75652-602 | Rua BV-11 | Triagem inicial | — | — |
+| 75652-580 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-582 | Rua BV-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-584 | Rua BV-4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-586 | Rua BV-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
+| 75652-588 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-590 | Rua BV-6 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-592 | Rua BV-7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-594 | Rua BV-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
+| 75652-596 | Rua BV-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-598 | Rua BV-9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-600 | Rua BV-10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-602 | Rua BV-11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 
 ### Jardim Bela Vista III
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-620 | Rua BV-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
-| 75652-622 | Rua BV-1A | Triagem inicial | — | — |
+| 75652-620 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-622 | Rua BV-1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 
 ### Jardim Bela Vista IV
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-630 | Rua BV-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
-| 75652-632 | Rua BV-1B | Triagem inicial | — | — |
-| 75652-634 | Rua BV-3B | Triagem inicial | — | — |
-| 75652-636 | Rua BV-2B | Triagem inicial | — | — |
+| 75652-630 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-632 | Rua BV-1B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-634 | Rua BV-3B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-636 | Rua BV-2B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 
 ### Jardim Cerrado
 
@@ -705,9 +705,9 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75652-460 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
-| 75652-464 | Rua BV-3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
+| 75652-464 | Rua BV-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
 | 75652-467 | Rua Eurico Coelho Cruvinel | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
-| 75652-468 | Rua BV-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
+| 75652-468 | Rua BV-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
 
 ### Jardim Primavera
 
