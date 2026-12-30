@@ -1,6 +1,58 @@
 {
   "fontes": [
     {
+      "id": "lei-2813-2011-camara",
+      "titulo": "Lei nº 2.813/2011, quadra 15 na FC-5, Setor Irinéa de Freitas Chaves",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1405/Lei-n-2813-2011",
+      "arquivo": "lei-2813-2011-camara.pdf",
+      "publicacao": "2011-09-15",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "61df73db4253b5000717fcabfb9ff60022d7b83ca8f965d12165fd29cbf80a84",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1404/lei-2813-2011",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1078",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.813-autoriza-permuta-de-lote-urbano-vigor-incorporadora.docx.pdf"
+    },
+    {
+      "id": "lei-2817-2011-camara",
+      "titulo": "Lei nº 2.817/2011, área entre as ruas FC-03, FC-04, FC-08 e FC-05",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1408/Lei-n-2817-2011",
+      "arquivo": "lei-2817-2011-camara.pdf",
+      "publicacao": "2011-09-16",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "84a34a7bf9a683bdb4f16301644ea54853f6bb986bb6f74cb4f54c447e8c3b83",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1407/lei-2817-2011",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1082",
+      "transcricao_prefeitura": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/2.817-doao-lote-de-terra-Associaso-cultujral-e-educativa-da-Igreja-Batista-IDE.docx.pdf"
+    },
+    {
+      "id": "lei-3205-2016-prefeitura",
+      "titulo": "Lei nº 3.205/2016, levantamento de pavimentação no Aeroporto II",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+      "arquivo": "lei-3205-2016-prefeitura.pdf",
+      "publicacao": "2016-10-03",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        3
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "1c7eedc4ed39eb6f0c5f1ecd49225bff198c945448572d4653689f4891ac509c",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+    },
+    {
       "id": "lei-2963-2013-camara",
       "titulo": "Lei nº 2.963/2013, escola Padre Gisley no encontro da BV-3 com a BV-11",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2692/Lei-n-2963-2013",

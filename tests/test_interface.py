@@ -144,6 +144,38 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_portugal_bv_3_e_hadassa_preservam_quatro_ceps(self):
+        for termo in ('Rua BV-03', 'Rua BV-3'):
+            vias = self.ler_json('/api/consulta', q=termo)['resultados']
+            notas = {v['cep_publicado']: v['nota_trecho'] for v in vias}
+            self.assertEqual(set(notas), {'75652-770', '75652-464', '75652-654', '75652-594'})
+            self.assertIn('item 28', notas['75652-770'])
+            self.assertIn('017/004', notas['75652-464'])
+        eurico, = self.ler_json('/api/consulta', q='75652-467')['resultados']
+        self.assertIn('Falta localizar', eurico['nota_trecho'])
+        self.assertFalse(eurico['historico_nomes'])
+
+    def test_portugal_fc_3_nao_estende_a_lei_a_todos_os_ceps(self):
+        vias = self.ler_json('/api/consulta', q='Rua FC-3')['resultados']
+        self.assertEqual(len(vias), 5)
+        self.assertCountEqual([v['cep_publicado'] for v in vias if v['historico_nomes']],
+                              ['75652-366', '75652-446', '75652-482'])
+        por_cep = {v['cep_publicado']: v['nota_trecho'] for v in vias}
+        self.assertIn('044/003', por_cep['75652-365'])
+        self.assertIn('Carmem Lúcia', por_cep['75652-334'])
+
+    def test_portugal_fc_5_preserva_as_faces_e_o_prolongamento(self):
+        vias = self.ler_json('/api/consulta', q='Rua FC-5')['resultados']
+        self.assertCountEqual([v['cep_publicado'] for v in vias],
+                              [None, '75652-390', '75652-580', '75652-460', '75652-369',
+                               '75652-348', '75652-448', '75652-486'])
+        por_cep = {v['cep_publicado']: v for v in vias}
+        self.assertIn('017/001', por_cep['75652-460']['nota_trecho'])
+        self.assertIn('213 metros', por_cep['75652-369']['nota_trecho'])
+        self.assertTrue(any(f.get('pdf_prefeitura_assinado') and f.get('pagina') == 3
+                            for f in por_cep['75652-369']['fontes_de_trecho']))
+        self.assertIn('quadra municipal 15', por_cep['75652-486']['nota_trecho'])
+
     def test_bela_vista_transversais_preservam_ceps_das_duas_etapas(self):
         for n, leste, oeste in [(6, '656', '590'), (7, '658', '592'), (8, '660', '596'),
                                 (9, '662', '598'), (10, '664', '600'), (11, '666', '602')]:

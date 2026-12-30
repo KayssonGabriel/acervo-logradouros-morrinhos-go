@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 298 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 315 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 224 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 382 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 215 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 374 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -48,7 +48,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Cerrado | 1 | 0 | 0 | 1 | 0 |
 | Jardim Colibri | 21 | 0 | 5 | 16 | 0 |
 | Jardim Goiás | 10 | 0 | 5 | 5 | 0 |
-| Jardim Hadassa | 1 | 0 | 0 | 1 | 0 |
+| Jardim Hadassa | 1 | 0 | 1 | 0 | 0 |
 | Jardim Helena | 10 | 0 | 3 | 7 | 0 |
 | Jardim Maria Estela | 1 | 0 | 1 | 0 | 0 |
 | Jardim Maria Ferreira de Souza | 2 | 0 | 1 | 1 | 0 |
@@ -84,15 +84,15 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Residencial dos Buritis | 2 | 0 | 1 | 1 | 0 |
 | Residencial dos Ipês | 13 | 0 | 2 | 11 | 0 |
 | Sem bairro informado | 1 | 0 | 0 | 0 | 1 |
-| Setor Aeroporto II | 11 | 0 | 6 | 5 | 0 |
+| Setor Aeroporto II | 11 | 0 | 7 | 4 | 0 |
 | Setor Aeroporto III | 14 | 0 | 8 | 6 | 0 |
 | Setor Arca de Noé | 20 | 0 | 4 | 16 | 0 |
-| Setor Cordeiro | 18 | 0 | 11 | 7 | 0 |
+| Setor Cordeiro | 18 | 0 | 12 | 6 | 0 |
 | Setor Cordeiro II | 3 | 0 | 3 | 0 | 0 |
 | Setor Cristo Redentor | 15 | 0 | 14 | 1 | 0 |
 | Setor Cristo Redentor - II Etapa | 21 | 0 | 21 | 0 | 0 |
-| Setor Felício Chaves | 8 | 0 | 3 | 5 | 0 |
-| Setor Irinéia de Freitas | 8 | 0 | 3 | 5 | 0 |
+| Setor Felício Chaves | 8 | 0 | 7 | 1 | 0 |
+| Setor Irinéia de Freitas | 8 | 0 | 4 | 4 | 0 |
 | Setor José Jesuíno Filho | 15 | 0 | 15 | 0 | 0 |
 | Setor Leste Universitário | 5 | 0 | 0 | 5 | 0 |
 | Setor Noroeste | 17 | 2 | 10 | 5 | 0 |
@@ -419,7 +419,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-390 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [3](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
+| 75652-390 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [3](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [4](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
 | 75652-392 | Viela MV-3 | Nome em fonte | Rua MV-3 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
 | 75652-394 | Rua MV-1 | Nota territorial | Viela MV-1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 | 75652-400 | Viela MV-4 | Nome em fonte | Rua MV-4 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
@@ -584,7 +584,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-580 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-580 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [3](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-582 | Rua BV-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-584 | Rua BV-4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-586 | Rua BV-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
@@ -664,7 +664,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-770 | Rua BV-03 | Triagem inicial | — | — |
+| 75652-770 | Rua BV-03 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 
 ### Jardim Helena
 
@@ -704,10 +704,10 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-460 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
-| 75652-464 | Rua BV-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
-| 75652-467 | Rua Eurico Coelho Cruvinel | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
-| 75652-468 | Rua BV-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
+| 75652-460 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-464 | Rua BV-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [3](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
+| 75652-467 | Rua Eurico Coelho Cruvinel | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-468 | Rua BV-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [3](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
 
 ### Jardim Primavera
 
@@ -1145,10 +1145,10 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75652-360 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
 | 75652-362 | Rua Geraldino de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) |
-| 75652-364 | Rua FC-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
-| 75652-365 | Rua FC-3 | Triagem inicial | — | — |
+| 75652-364 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
+| 75652-365 | Rua FC-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-367 | Rua Dimas Vítor Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-dimas-vitor) |
-| 75652-369 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
+| 75652-369 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-370 | Avenida Firmo Antônio de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-f-firmo-antonio-de-freitas) |
 | 75652-372 | Rua Irenéa de Freitas Chaves | Triagem inicial | — | — |
 | 75652-374 | Rua MV-3 | Triagem inicial | — | — |
@@ -1210,10 +1210,10 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-328 | Rua Davi Troncoso Carrera | Triagem inicial | — | — |
 | 75652-330 | Rua Dimas Vítor Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-dimas-vitor) |
 | 75652-332 | Rua Pedro Braga | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-14-pedro-jose-braga) |
-| 75652-334 | Rua FC-3 | Triagem inicial | — | — |
+| 75652-334 | Rua FC-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-336 | Rua Rodrigo Freitas de Moraes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#carmem-lucia) |
-| 75652-344 | Rua FC-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
-| 75652-348 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
+| 75652-344 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
+| 75652-348 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-352 | Rua Geraldino de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) |
 | 75652-354 | Rua Professor José Cândido | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
 | 75652-380 | Rua MV-1 | Variante postal | Viela MV-1 | — |
@@ -1282,25 +1282,25 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75652-440 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
 | 75652-442 | Avenida Central | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#avenida-central-quatro-bairros) |
-| 75652-444 | Rua FC-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
-| 75652-448 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
-| 75652-450 | Rua FC-8 | Triagem inicial | — | — |
-| 75652-452 | Rua FC-4 | Triagem inicial | — | — |
-| 75652-454 | Rua FC-6 | Triagem inicial | — | — |
-| 75652-456 | Rua FC-2 | Triagem inicial | — | — |
+| 75652-444 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
+| 75652-448 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [3](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
+| 75652-450 | Rua FC-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-452 | Rua FC-4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-454 | Rua FC-6 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-456 | Rua FC-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 
 ### Setor Irinéia de Freitas
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
 | 75652-470 | Avenida Coronel Fernando Barbosa | Triagem inicial | — | — |
-| 75652-472 | Rua FC-2 | Triagem inicial | — | — |
+| 75652-472 | Rua FC-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-474 | Rua Jordelina de Freitas | Triagem inicial | — | — |
 | 75652-476 | Rua Gustavo Emílio Felter | Triagem inicial | — | — |
 | 75652-478 | Rua Josina Barbosa de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
-| 75652-480 | Rua FC-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
+| 75652-480 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
 | 75652-484 | Rua A Salvador Costa | Triagem inicial | — | — |
-| 75652-486 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
+| 75652-486 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 
 ### Setor José Jesuíno Filho
 

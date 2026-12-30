@@ -1,6 +1,1068 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua BV-03",
+      "bairro": "Jardim Hadassa",
+      "cep": "75652-770",
+      "nota_trecho": "O item 28 do boletim de outubro de 2025 traz Rua BV-3 no Jardim Hadassa. Em dezembro a Prefeitura usa BV-03, com o mesmo CEP e bairro. Falta localizar as quadras para verificar a ligação com a BV-3 do Jardim Portugal e do Bela Vista.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L467",
+          "nota": "Rua BV-03, Jardim Hadassa, CEP 75652-770."
+        },
+        {
+          "titulo": "Boletim municipal de outubro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/10/NOVOS-CEPS.pdf",
+          "pagina": 1,
+          "nota": "O item 28 usa BV-3, sem zero à esquerda, com o CEP 75652-770."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua Beraldino Vicente de Souza",
+      "bairro": "Setor Aeroporto II",
+      "cep": "75652-366",
+      "nota_trecho": "A Lei nº 2.793/2011 inclui a FC-03 do Aeroporto II. O levantamento de 2016 descreve a FC-3 da quadra 7 até a Rua Rodrigo Freitas de Morais. Os Correios também mantêm Rua FC-3 com CEP 75652-365 no bairro. Falta a divisão postal entre os dois nomes.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L514",
+          "nota": "Rua Beraldino Vicente de Souza, Setor Aeroporto II, CEP 75652-366."
+        },
+        {
+          "titulo": "Lei nº 2.793/2011, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ff28efaee98d72369b7e627b26ffc653.pdf",
+          "pagina": 1,
+          "nota": "Denomina a FC-03 nos setores Aeroporto II, Irinéia de Freitas e Felício Chaves.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1058"
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação cita FC-1, FC-3 e FC-5 e seus limites no Aeroporto II. A medida da obra não delimita a entrega postal.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Comparar os nomes, bairros e CEPs de janeiro de 2025 com os de dezembro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua Beraldino Vicente de Souza",
+      "bairro": "Setor Felício Chaves",
+      "cep": "75652-446",
+      "nota_trecho": "A antiga FC-03 fica entre a FC-1 e a FC-5 na área da quadra censitária 004 do setor 0024. A Lei nº 2.817/2011 ainda usa FC-03, após a denominação por Beraldino Vicente de Souza. A referência ao número da via não documenta nova mudança de nome.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L515",
+          "nota": "Rua Beraldino Vicente de Souza, Setor Felício Chaves, CEP 75652-446."
+        },
+        {
+          "titulo": "Lei nº 2.793/2011, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ff28efaee98d72369b7e627b26ffc653.pdf",
+          "pagina": 1,
+          "nota": "Denomina a FC-03 nos setores Aeroporto II, Irinéia de Freitas e Felício Chaves.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1058"
+        },
+        {
+          "titulo": "Lei nº 2.817/2011, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1408/Lei-n-2817-2011",
+          "pagina": 1,
+          "nota": "Identifica quatro ruas que cercam a área de equipamento comunitário no Setor Felício Chaves.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1082",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1407/lei-2817-2011"
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 12,
+          "nota": "As ruas numeradas dos setores Felício Chaves e Irinéia de Freitas aparecem na edição de janeiro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua Beraldino Vicente de Souza",
+      "bairro": "Setor Irinéia de Freitas",
+      "cep": "75652-482",
+      "nota_trecho": "O IBGE identifica FC 3 na face 023/003 do setor 0024, entre Jordelina de Freitas e FC-2. O CNEFE registra Irineia Chaves nessa face. A Lei nº 2.793/2011 inclui a antiga FC-03 de Irinéia de Freitas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L516",
+          "nota": "Rua Beraldino Vicente de Souza, Setor Irinéia de Freitas, CEP 75652-482."
+        },
+        {
+          "titulo": "Lei nº 2.793/2011, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ff28efaee98d72369b7e627b26ffc653.pdf",
+          "pagina": 1,
+          "nota": "Denomina a FC-03 nos setores Aeroporto II, Irinéia de Freitas e Felício Chaves.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1058"
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 12,
+          "nota": "As ruas numeradas dos setores Felício Chaves e Irinéia de Freitas aparecem na edição de janeiro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-1",
+      "bairro": "Setor Aeroporto II",
+      "cep": "75652-364",
+      "nota_trecho": "No Aeroporto II, a Lei nº 3.205/2016 prevê 213 metros de pavimentação da FC-1 entre Irinéia de Freitas Chaves e Rodrigo Freitas de Morais. A face 047/001 do setor 0023 vai de Irinéia até Geraldino. A extensão da obra não define os limites do CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L631",
+          "nota": "Rua FC-1, Setor Aeroporto II, CEP 75652-364."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação cita FC-1, FC-3 e FC-5 e seus limites no Aeroporto II. A medida da obra não delimita a entrega postal.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-1",
+      "bairro": "Setor Cordeiro",
+      "cep": "75652-344",
+      "nota_trecho": "A edição de janeiro de 2025 registra Setor Carmem Lúcia para esta rua e CEP. A de dezembro e os Correios indicam Setor Cordeiro. Falta delimitar a transição para o Aeroporto II, onde a FC-1 tem outro CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L632",
+          "nota": "Rua FC-1, Setor Cordeiro, CEP 75652-344."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Comparar os nomes, bairros e CEPs de janeiro de 2025 com os de dezembro."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação cita FC-1, FC-3 e FC-5 e seus limites no Aeroporto II. A medida da obra não delimita a entrega postal.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-1",
+      "bairro": "Setor Felício Chaves",
+      "cep": "75652-444",
+      "nota_trecho": "Entre a FC-2 e a FC-4, o CNEFE situa a FC-1 no Setor Felício Chaves na face 019/001 do setor 0024. Também há registros nas quadras 001 e 021. Os limites por lado permanecem em aberto.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L633",
+          "nota": "Rua FC-1, Setor Felício Chaves, CEP 75652-444."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 12,
+          "nota": "As ruas numeradas dos setores Felício Chaves e Irinéia de Freitas aparecem na edição de janeiro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-1",
+      "bairro": "Setor Irinéia de Freitas",
+      "cep": "75652-480",
+      "nota_trecho": "A face 023/001 do setor 0024 fica entre Jordelina de Freitas e FC-2. O CNEFE indica Irineia Chaves nessa face e Felício Chaves na face oposta, 022/003. A divisa postal por numeração ainda não foi confirmada.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L634",
+          "nota": "Rua FC-1, Setor Irinéia de Freitas, CEP 75652-480."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 12,
+          "nota": "As ruas numeradas dos setores Felício Chaves e Irinéia de Freitas aparecem na edição de janeiro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-2",
+      "bairro": "Setor Felício Chaves",
+      "cep": "75652-456",
+      "nota_trecho": "A FC-2 cruza a FC-1 e a antiga FC-3. O IBGE registra Felício Chaves na face 018/004 do setor 0024, entre a antiga FC-3 e a FC-5. Falta identificar a divisão postal com Irinéia de Freitas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L635",
+          "nota": "Rua FC-2, Setor Felício Chaves, CEP 75652-456."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 12,
+          "nota": "As ruas numeradas dos setores Felício Chaves e Irinéia de Freitas aparecem na edição de janeiro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-2",
+      "bairro": "Setor Irinéia de Freitas",
+      "cep": "75652-472",
+      "nota_trecho": "O cadastro postal identifica Irinéia de Freitas. Na quadra censitária 023 do setor 0024, o CNEFE situa a FC-1 e a antiga FC-3 nesse setor. A FC-2 margeia essa quadra, mas o limite do CEP não foi localizado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L636",
+          "nota": "Rua FC-2, Setor Irinéia de Freitas, CEP 75652-472."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 12,
+          "nota": "As ruas numeradas dos setores Felício Chaves e Irinéia de Freitas aparecem na edição de janeiro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-3",
+      "bairro": "Setor Aeroporto II",
+      "cep": "75652-365",
+      "nota_trecho": "Entre Geraldino e Rodrigo, o IBGE identifica FC 03 nas faces 044/003 e 045/001 do setor 0023. O levantamento municipal de 2016 inclui esse alinhamento no percurso da FC-5. Falta delimitar os CEPs nesse intervalo. O bairro também tem Rua Beraldino Vicente de Souza, antiga FC-03, com o CEP 75652-366.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L637",
+          "nota": "Rua FC-3, Setor Aeroporto II, CEP 75652-365."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação cita FC-1, FC-3 e FC-5 e seus limites no Aeroporto II. A medida da obra não delimita a entrega postal.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Lei nº 2.793/2011, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ff28efaee98d72369b7e627b26ffc653.pdf",
+          "pagina": 1,
+          "nota": "Denomina a FC-03 nos setores Aeroporto II, Irinéia de Freitas e Felício Chaves.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1058"
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Comparar os nomes, bairros e CEPs de janeiro de 2025 com os de dezembro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-3",
+      "bairro": "Setor Cordeiro",
+      "cep": "75652-334",
+      "nota_trecho": "Em janeiro de 2025, o CEP constava no Desmembramento Doutor Adedimas. Em dezembro, consta no Setor Cordeiro. A Lei nº 2.793/2011 não cita esses bairros. Falta comprovar se a antiga FC-3 do Setor Carmem Lúcia, CEP 75652-346, corresponde a este trecho.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L638",
+          "nota": "Rua FC-3, Setor Cordeiro, CEP 75652-334."
+        },
+        {
+          "titulo": "Lei nº 2.793/2011, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/ff28efaee98d72369b7e627b26ffc653.pdf",
+          "pagina": 1,
+          "nota": "Denomina a FC-03 nos setores Aeroporto II, Irinéia de Freitas e Felício Chaves.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1058"
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Comparar os nomes, bairros e CEPs de janeiro de 2025 com os de dezembro."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 2,
+          "nota": "FC-3 no Desmembramento Doutor Adedimas."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-4",
+      "bairro": "Setor Felício Chaves",
+      "cep": "75652-452",
+      "nota_trecho": "A FC-4 acompanha o lado oeste da quadra censitária 004 do setor 0024, entre a antiga FC-3 e a FC-5. A Lei nº 2.817/2011 cita essas vias e a FC-8 na área de equipamento comunitário.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L639",
+          "nota": "Rua FC-4, Setor Felício Chaves, CEP 75652-452."
+        },
+        {
+          "titulo": "Lei nº 2.817/2011, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1408/Lei-n-2817-2011",
+          "pagina": 1,
+          "nota": "Identifica quatro ruas que cercam a área de equipamento comunitário no Setor Felício Chaves.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1082",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1407/lei-2817-2011"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-5",
+      "bairro": "Jardim Portugal",
+      "cep": "75652-460",
+      "nota_trecho": "A face 017/001 do setor 0024 liga a BV-3 à antiga MV-2. O CNEFE registra FC 5 no Jardim Portugal nessa face. Nenhuma das duas esquinas identifica a Rua Eurico Coelho Cruvinel pelo nome.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L642",
+          "nota": "Rua FC-5, Jardim Portugal, CEP 75652-460."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras 011 e 017 no Jardim Portugal e ruas FC no entorno."
+        },
+        {
+          "titulo": "Lei nº 1.467/1996, art. 2º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1525/Lei-n-1467-96",
+          "pagina": 1,
+          "nota": "O acesso à MV-2 recebe o nome de Carmindo Coelho Gouveia de Almeida e o acesso à FC-5, o de Eurico Coelho Cruvinel.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2427",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1527/lei-1467-1996"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-5",
+      "bairro": "Setor Aeroporto II",
+      "cep": "75652-369",
+      "nota_trecho": "O anexo I da Lei nº 3.205/2016 descreve 213 metros entre Irinéia e Rodrigo Freitas de Morais. O IBGE indica FC 5 entre Irinéia e Geraldino nas faces 003/001 e 046/003. Entre Geraldino e Rodrigo, o IBGE identifica FC 03 nas faces 044/003 e 045/001 do setor 0023. O levantamento municipal de 2016 inclui esse alinhamento no percurso da FC-5. Falta delimitar os CEPs nesse intervalo.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 14,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L643",
+          "nota": "Rua FC-5, Setor Aeroporto II, CEP 75652-369."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação cita FC-1, FC-3 e FC-5 e seus limites no Aeroporto II. A medida da obra não delimita a entrega postal.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-5",
+      "bairro": "Setor Cordeiro",
+      "cep": "75652-348",
+      "nota_trecho": "A lista de janeiro de 2025 indica Setor Carmem Lúcia e a de dezembro registra Setor Cordeiro no mesmo CEP. A obra descrita pela Lei nº 3.205/2016 fica no Aeroporto II. Falta localizar a transição entre as duas fichas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L644",
+          "nota": "Rua FC-5, Setor Cordeiro, CEP 75652-348."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 11,
+          "nota": "Comparar os nomes, bairros e CEPs de janeiro de 2025 com os de dezembro."
+        },
+        {
+          "titulo": "Lei nº 3.205/2016, anexo I",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/5acd634cd23e44fd5e981f35a57df8be.pdf",
+          "pagina": 3,
+          "nota": "O levantamento de pavimentação cita FC-1, FC-3 e FC-5 e seus limites no Aeroporto II. A medida da obra não delimita a entrega postal.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=638"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-5",
+      "bairro": "Setor Felício Chaves",
+      "cep": "75652-448",
+      "nota_trecho": "A Lei nº 2.817/2011 identifica a área cercada pelas ruas FC-03, FC-04, FC-08 e FC-05. No setor 0024, a FC-5 passa ao sul da quadra censitária 004, entre a FC-4 e a FC-8. O CNEFE registra Felício Chaves na face 004/003.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L645",
+          "nota": "Rua FC-5, Setor Felício Chaves, CEP 75652-448."
+        },
+        {
+          "titulo": "Lei nº 2.817/2011, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1408/Lei-n-2817-2011",
+          "pagina": 1,
+          "nota": "Identifica quatro ruas que cercam a área de equipamento comunitário no Setor Felício Chaves.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1082",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1407/lei-2817-2011"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-5",
+      "bairro": "Setor Irinéia de Freitas",
+      "cep": "75652-486",
+      "nota_trecho": "A Lei nº 2.813/2011 situa a quadra municipal 15 na FC-5, Setor Irinéa de Freitas Chaves. O CNEFE registra Irineia Chaves nas faces 020/003 e 024/003 do setor 0024, junto à Salvador A. Costa. Falta confirmar até onde o CEP alcança o prolongamento junto à BV-1.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L646",
+          "nota": "Rua FC-5, Setor Irinéia de Freitas, CEP 75652-486."
+        },
+        {
+          "titulo": "Lei nº 2.813/2011, art. 1º, I, a",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1405/Lei-n-2813-2011",
+          "pagina": 1,
+          "nota": "A lei situa a quadra 15 na FC-5, no Setor Irinéa de Freitas Chaves.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1078",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1404/lei-2813-2011"
+        },
+        {
+          "titulo": "Lei nº 4.113/2025",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2e5443046b8d8cb4f8145dd1872d0c2f.pdf",
+          "pagina": 1,
+          "nota": "O ato menciona o prolongamento da FC-05 e da BV-1.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2910",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/3121/lei-4113-2025"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-6",
+      "bairro": "Setor Felício Chaves",
+      "cep": "75652-454",
+      "nota_trecho": "A FC-6 liga a Avenida Coronel Fernando Barbosa à FC-1, entre as quadras censitárias 021 e 001 do setor 0024. O CNEFE indica Felício Chaves na face 001/004.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L647",
+          "nota": "Rua FC-6, Setor Felício Chaves, CEP 75652-454."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 12,
+          "nota": "As ruas numeradas dos setores Felício Chaves e Irinéia de Freitas aparecem na edição de janeiro."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-8",
+      "bairro": "Setor Felício Chaves",
+      "cep": "75652-450",
+      "nota_trecho": "A FC-8 acompanha a margem leste da quadra censitária 004 do setor 0024, entre a antiga FC-3 e a FC-5. O IBGE também registra a via entre a antiga FC-3 e a FC-1.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L648",
+          "nota": "Rua FC-8, Setor Felício Chaves, CEP 75652-450."
+        },
+        {
+          "titulo": "Lei nº 2.817/2011, art. 1º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1408/Lei-n-2817-2011",
+          "pagina": 1,
+          "nota": "Identifica quatro ruas que cercam a área de equipamento comunitário no Setor Felício Chaves.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1082",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1407/lei-2817-2011"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Cruzamentos das ruas FC no setor 0024."
+        }
+      ]
+    },
+    {
+      "via": "Rua Geraldo José de Souza",
+      "bairro": "Jardim Portugal",
+      "cep": "75652-462",
+      "nota_trecho": "O CNEFE identifica a antiga MV-2 no Jardim Portugal nas faces 017/002 e 011/002 do setor 0024, entre a FC-5 e a BV-5. A Rua Carmindo chega à via entre as duas quadras. A lista de janeiro de 2025 usava Avenida no mesmo CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L690",
+          "nota": "Rua Geraldo José de Souza, Jardim Portugal, CEP 75652-462."
+        },
+        {
+          "titulo": "Lei nº 3.532/2020, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f8252b23659a6645ee337718477ddc73.pdf",
+          "pagina": 1,
+          "nota": "A MV-02 recebe o nome de Geraldo José de Sousa (Geraldo Barba) em quatro bairros, incluindo o Jardim Portugal.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=161"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras 011 e 017 no Jardim Portugal e ruas FC no entorno."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "Avenida Geraldo José de Souza no Jardim Portugal."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
+        }
+      ]
+    },
+    {
       "via": "Rua BV-1",
       "bairro": "Jardim Bela Vista II",
       "cep": "75652-588",
@@ -966,7 +2028,7 @@
       "via": "Rua BV-3",
       "bairro": "Jardim Portugal",
       "cep": "75652-464",
-      "nota_trecho": "O IBGE identifica a BV-3 entre a FC-5 e a BV-5, junto ao acesso à Rua Carmindo Coelho Gouveia de Almeida. O CNEFE registra Jardim Portugal nesse eixo. Os limites dos CEPs por face não estão definidos.",
+      "nota_trecho": "A face 017/004 do setor 0024 fica entre a FC-5 e a Rua Carmindo Coelho Gouveia de Almeida. O CNEFE registra BV 3 no Jardim Portugal nessa face. A continuação até o Jardim Hadassa não foi comprovada.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -1170,7 +2232,7 @@
       "via": "Rua BV-5",
       "bairro": "Jardim Portugal",
       "cep": "75652-468",
-      "nota_trecho": "A BV-5 cruza a BV-3 entre a BV-1 e a antiga MV-2. A planta municipal identifica as quadras 18 e 19 no lado da etapa II e o Jardim Portugal a leste da BV-3. Há três CEPs na rua. Falta confirmar os limites por face ou número.",
+      "nota_trecho": "Há três CEPs na BV-5. Na face 011/003 do setor 0024, entre a BV-3 e a antiga MV-2, o CNEFE registra BV 5 no Jardim Portugal. A face oposta não recebe automaticamente o mesmo CEP.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -6417,13 +7479,49 @@
       "via": "Rua Carmindo Coelho G de Almeida",
       "bairro": "Jardim Portugal",
       "cep": "75652-466",
-      "nota_trecho": "O IBGE registra o nome por extenso nas faces 011/001 e 017/003 do setor 0024. A via fica entre a FC-5 e a BV-5 e chega à antiga MV-2 pela lateral da quadra 17 do IBGE.",
+      "nota_trecho": "A Rua Carmindo Coelho Gouveia de Almeida liga a BV-3 à antiga MV-2, entre as quadras censitárias 011 e 017 do setor 0024. O CNEFE registra o nome por extenso nas faces 011/001 e 017/003 do Jardim Portugal.",
       "fontes": [
         {
           "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
           "pagina": 1,
           "nota": "As duas faces ficam entre BV-3 e MV-2."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na edição de dezembro."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L567",
+          "nota": "Rua Carmindo Coelho G de Almeida, Jardim Portugal, CEP 75652-466."
+        },
+        {
+          "titulo": "Lei nº 1.467/1996, art. 2º",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1525/Lei-n-1467-96",
+          "pagina": 1,
+          "nota": "O acesso à MV-2 recebe o nome de Carmindo Coelho Gouveia de Almeida e o acesso à FC-5, o de Eurico Coelho Cruvinel.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2427",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1527/lei-1467-1996"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
         }
       ]
     },
@@ -6431,7 +7529,7 @@
       "via": "Rua Eurico Coelho Cruvinel",
       "bairro": "Jardim Portugal",
       "cep": "75652-467",
-      "nota_trecho": "A Lei nº 1.467/1996 dá o mesmo nome ao acesso à FC-5 de Felício Chaves. Os Correios registram a via no Jardim Portugal. Ainda falta localizar o encontro com a FC-5 para vincular o trecho da lei a este CEP.",
+      "nota_trecho": "A Lei nº 1.467/1996 denomina Rua Eurico Coelho Cruvinel o acesso à FC-5. Os Correios indicam Jardim Portugal. A face 017/001 do setor 0024 fica entre a BV-3 e a antiga MV-2. O IBGE identifica os dois cruzamentos sem indicar o nome Eurico. Falta localizar esse acesso antes de vincular a lei ao CEP.",
       "fontes": [
         {
           "titulo": "Lei nº 1.467/1996",
@@ -6447,6 +7545,27 @@
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
           "pagina": 1,
           "nota": "A FC-5 margeia a quadra censitária 017. A folha não identifica a Rua Eurico pelo nome."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L622",
+          "nota": "Rua Eurico Coelho Cruvinel, Jardim Portugal, CEP 75652-467."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Comparação dos cruzamentos e das quadras com o traçado do IBGE."
+        },
+        {
+          "titulo": "IBGE, faces de quadra de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "A numeração das quadras e faces é censitária. As linhas identificam vias, sem delimitar CEPs."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "A localidade e o nome informados por face ajudam a conferir o trecho. O CEP geral de 2022 não individualiza a entrega."
         }
       ]
     },
