@@ -1,6 +1,172 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua JC-I",
+      "bairro": "Condomínio Recanto das Araras",
+      "cep": "75650-430",
+      "nota_trecho": "A JC-I acompanha o lado do lago, entre as quadras 01 e 06 na parte sul. Passa pelo encontro com a JC-III, recebe a JC-V e segue entre as quadras 02 e 03 até a JC-VI.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre o lago e a Rua 2, ao norte da GO-213. Os números das quadras nesta ficha seguem a planta municipal."
+        },
+        {
+          "titulo": "IBGE, setor 0015 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000015/A3_521380605000015_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência na malha censitária (quadra/face) — 010/001, 011/001 e 012/001. O IBGE usa Um em várias ruas. A identificação da via vem da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua JC-II",
+      "bairro": "Condomínio Recanto das Araras",
+      "cep": "75650-436",
+      "nota_trecho": "A JC-II é a rua curta entre as quadras 03 e 05. Liga a JC-V à JC-VI. A planta não mostra continuação até a entrada do condomínio.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre o lago e a Rua 2, ao norte da GO-213. Os números das quadras nesta ficha seguem a planta municipal."
+        },
+        {
+          "titulo": "IBGE, setor 0015 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000015/A3_521380605000015_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência na malha censitária (quadra/face) — 012/003 e 013/001. O IBGE usa Um em várias ruas. A identificação da via vem da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua JC-III",
+      "bairro": "Condomínio Recanto das Araras",
+      "cep": "75650-438",
+      "nota_trecho": "A JC-III parte da JC-I, separa as quadras 04 e 06 e cruza a JC-V. Continua entre as quadras 05 e 07 até a JC-VI.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre o lago e a Rua 2, ao norte da GO-213. Os números das quadras nesta ficha seguem a planta municipal."
+        },
+        {
+          "titulo": "IBGE, setor 0015 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000015/A3_521380605000015_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência na malha censitária (quadra/face) — 010/002, 011/004, 013/003 e 014/001. O IBGE usa Um em várias ruas. A identificação da via vem da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua JC-IV",
+      "bairro": "Condomínio Recanto das Araras",
+      "cep": "75650-440",
+      "nota_trecho": "A JC-IV acompanha a lateral leste. Passa entre as quadras 06 e 08, recebe a JC-V e segue entre as quadras 07 e 08 até a JC-VI. A Rua 2 do Morro da Saudade fica além da quadra 08.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre o lago e a Rua 2, ao norte da GO-213. Os números das quadras nesta ficha seguem a planta municipal."
+        },
+        {
+          "titulo": "IBGE, setor 0015 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000015/A3_521380605000015_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência na malha censitária (quadra/face) — 010/004 e 014/003. O IBGE usa Um em várias ruas. A identificação da via vem da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua JC-V",
+      "bairro": "Condomínio Recanto das Araras",
+      "cep": "75650-432",
+      "nota_trecho": "A JC-V é a transversal entre a JC-I e a JC-IV. Encontra a JC-II e cruza a JC-III. Na planta, separa as quadras 03, 05 e 07 das quadras 04 e 06.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre o lago e a Rua 2, ao norte da GO-213. Os números das quadras nesta ficha seguem a planta municipal."
+        },
+        {
+          "titulo": "IBGE, setor 0015 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000015/A3_521380605000015_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência na malha censitária (quadra/face) — 011/003, 013/004 e 014/004. O IBGE usa Um em várias ruas. A identificação da via vem da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua JC-VI",
+      "bairro": "Condomínio Recanto das Araras",
+      "cep": "75650-434",
+      "nota_trecho": "A JC-VI acompanha a borda norte das quadras 03, 05 e 07. Liga a JC-I à JC-IV, passando pela JC-II e pela JC-III. A JC-V fica mais ao sul.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre o lago e a Rua 2, ao norte da GO-213. Os números das quadras nesta ficha seguem a planta municipal."
+        },
+        {
+          "titulo": "IBGE, setor 0015 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000015/A3_521380605000015_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência na malha censitária (quadra/face) — 012/002, 013/002 e 014/002. O IBGE usa Um em várias ruas. A identificação da via vem da planta municipal."
+        }
+      ]
+    },
+    {
+      "via": "Rua Adelino Ribeiro da Silva",
+      "bairro": "Condomínio Recanto das Araras",
+      "cep": "75650-442",
+      "nota_trecho": "A ficha postal é do Recanto das Araras. A planta indica Rua JC junto ao acesso pela GO-213. Em 2010, o IBGE registrou Adelino Ribeiro da Silva ou Rua 01 no eixo da rodovia. Falta comprovar a face do CEP 75650-442. A Lei nº 1.357/1995 trata da Rua 01 do Morro da Saudade, onde o acervo mantém o CEP 75650-534. O antigo 75650-500 continua em análise.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Entre o lago e a Rua 2, ao norte da GO-213. Os números das quadras nesta ficha seguem a planta municipal."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0015 de Morrinhos",
+          "url": "/fontes/mapas/521380605000015.pdf",
+          "pagina": 1,
+          "nota": "Comparar a rodovia junto às ruas 2 e das Bananeiras."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0015 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000015/A3_521380605000015_MSU.pdf",
+          "pagina": 1,
+          "nota": "Conferir a ligação do acesso com a rodovia e a margem oposta."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0039 de Morrinhos",
+          "url": "/fontes/mapas/521380605000039.pdf",
+          "pagina": 1,
+          "nota": "Comparar a rodovia junto às ruas 2 e das Bananeiras."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0039 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000039/A3_521380605000039_MSU.pdf",
+          "pagina": 1,
+          "nota": "Conferir a ligação do acesso com a rodovia e a margem oposta."
+        },
+        {
+          "titulo": "Lei nº 1.357/1995, Morro da Saudade",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/f9e7a1fb8eb2c3ae8d15c8ecfed8dc08.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2477",
+          "pdf_prefeitura_assinado": true,
+          "pagina": 1,
+          "nota": "O art. 1º identifica o Morro da Saudade. O ato não menciona o condomínio."
+        }
+      ]
+    },
+    {
       "via": "Rua do Boiadeiro",
       "bairro": "Barra do Cordeiro",
       "cep": "75650-380",

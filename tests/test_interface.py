@@ -120,6 +120,37 @@ class TestInterface(unittest.TestCase):
         self.assertEqual(oeste['historico_nomes'][0]['numero'], '506')
         self.assertNotEqual(oeste['trecho_id'], vila['trecho_id'])
 
+    def test_ruas_jc_por_numero_e_nome_do_condominio(self):
+        bairro = 'Condomínio Recanto das Araras'
+        for nome in (bairro, 'Recanto das Araras', 'Cond. Recanto das Araras'):
+            vias = self.ler_json('/api/consulta', q=nome)['resultados']
+            self.assertEqual({v['cep_publicado'] for v in vias}, {f'75650-{i}' for i in range(430, 443, 2)})
+            self.assertEqual({v['bairro'] for v in vias}, {bairro})
+        pares = [('I', '430'), ('II', '436'), ('III', '438'), ('IV', '440'), ('V', '432'), ('VI', '434')]
+        for numero, (romano, fim) in enumerate(pares, 1):
+            for consulta in (f'Rua JC-{romano}', f'JC{romano}', f'Rua JC {numero}', f'JC{numero} Recanto das Araras',
+                             f'R. JC-0{numero}, Cond. Recanto das Araras'):
+                ficha, = self.ler_json('/api/consulta', q=consulta)['resultados']
+                self.assertEqual(ficha['cep_publicado'], '75650-' + fim)
+                self.assertEqual(ficha['nome_postal_publicado'], 'Rua JC-' + romano)
+                self.assertFalse(ficha['historico_nomes'])
+                self.assertIn('quadras', ficha['nota_trecho'])
+        for termo in ('Rua JC 7', 'Rua JC-VII', 'Rua 1, Recanto das Araras', 'Rua JC2, JK', 'JC1 75650-440'):
+            self.assertFalse(self.ler_json('/api/consulta', q=termo)['resultados'])
+
+    def test_recanto_das_araras_nao_herda_lei_do_morro_da_saudade(self):
+        via, = self.ler_json('/api/consulta', q='Adelino Ribeiro, Recanto das Araras')['resultados']
+        self.assertEqual(via['cep_publicado'], '75650-442')
+        self.assertFalse(via['historico_nomes'])
+        self.assertIn('75650-500', via['nota_trecho'])
+        mapas = [f['url'] for f in via['fontes_de_trecho'] if f['url'].startswith('/fontes/mapas/')]
+        self.assertEqual(len(mapas), 2)
+        for url in mapas:
+            with urlopen(self.url + url, timeout=5) as pdf:
+                self.assertEqual(pdf.read(5), b'%PDF-')
+        morro, = self.ler_json('/api/consulta', q='75650-534')['resultados']
+        self.assertEqual(morro['historico_nomes'][0]['numero'], '1.357')
+
     def test_barra_do_cordeiro_por_nome_do_setor_e_do_loteamento(self):
         ceps = {'75650-' + str(i) for i in [380, 381, 382, 384, 386, 388, 390, 392, 394, 396, 398, 400]}
         for nome in ('Barra do Cordeiro', 'Luiz Falone', 'Setor Luiz Falone', 'Loteamento Zacarias'):

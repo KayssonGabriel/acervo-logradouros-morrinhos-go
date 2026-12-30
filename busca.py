@@ -18,6 +18,7 @@ LOCALIDADE = re.compile(r'\bMorrinhos(?:\s*[,/–—(-]\s*|\s+)'
                         r'(Goiás|Goias|AC|AL|AP|AM|BA|CE|DF|ES|GO|MA|MT|MS|MG|PA|PB|PR|PE|PI|RJ|RN|RS|RO|RR|SC|SP|SE|TO)\b\s*\)?', re.I)
 COMPLEMENTO = re.compile(r'^(?:(?:n|no|numero|qd|q|quadra|lote|lt|bloco|apt|apto|apartamento)\s+[0-9].*|s\s*n|sem numero)$')
 NUMERO_EXPLICITO = re.compile(r'\bn[º°]\s*\d+[a-z]?\b', re.I)
+NUMEROS_JC = ('i', 'ii', 'iii', 'iv', 'v', 'vi')
 
 
 def chave(texto):
@@ -34,6 +35,12 @@ def expandir(nome_chave):
     nome_chave = re.sub(r'\b(\d+)([a-z])\b', r'\1 \2', nome_chave)
     nome_chave = chave(nome_chave)
     palavras = [ABREVIACOES.get(palavra, palavra) for palavra in nome_chave.split()]
+    # No Recanto das Araras, os Correios usam JC-I a JC-VI. A sigla é parte do nome.
+    if 'jc' in nome_chave:
+        jc = re.fullmatch(r'(rua )?jc ?([1-6]|[iv]+)', ' '.join(palavras))
+        if jc and (jc[2].isdigit() or jc[2] in NUMEROS_JC):
+            numero = NUMEROS_JC[int(jc[2]) - 1] if jc[2].isdigit() else jc[2]
+            return f'{jc[1] or ""}jc {numero}'
     if len(palavras) >= 3 and palavras[0] in TIPOS and palavras[1] in ('n', 'no', 'numero') and palavras[2][0].isdigit():
         del palavras[1]
     return ' '.join(palavras)
@@ -129,6 +136,10 @@ GRAFIAS_MARCELANIA = {
 # A busca conserva o bairro postal e os CEPs de cada via.
 NOMES_DE_BAIRRO = {
     **dict.fromkeys(GRAFIAS_MARCELANIA, 'povoado de marcelania'),
+    **dict.fromkeys(
+        ('recanto das araras', 'cond recanto das araras', 'condominio recanto das araras'),
+        'condominio recanto das araras',
+    ),
     **dict.fromkeys(
         (prefixo + nome for prefixo in ('', 'setor ', 'loteamento ', 'bairro ')
          for nome in ('barra do cordeiro', 'luiz falone', 'zacarias')),

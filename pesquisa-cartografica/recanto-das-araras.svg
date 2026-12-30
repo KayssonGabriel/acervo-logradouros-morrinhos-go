@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1400" viewBox="0 0 1650 1400" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Ruas do Condomínio Recanto das Araras em Morrinhos, Goiás</title>
+<desc id="desc">Esquema da planta municipal de 2025. A JC-V liga a JC-I à JC-IV, cruza a JC-III e recebe a JC-II. A JC-VI fecha o conjunto pelo norte. A entrada fica ao sul, junto à GO-213.</desc>
+<defs><clipPath id="recorte"><rect width="948" height="1220" rx="24"/></clipPath></defs>
+<rect width="1650" height="1400" fill="#fffefa"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#173847">
+<text x="46" y="46" font-size="18" font-weight="700" letter-spacing="2" fill="#087163">MORRINHOS / GO   •   PLANTA MUNICIPAL DE 2025</text>
+<text x="44" y="106" font-size="48" font-weight="700">Condomínio Recanto das Araras</text>
+<g transform="translate(42 138)"><g clip-path="url(#recorte)">
+<rect width="948" height="1220" fill="#eff4ef"/>
+<g transform="translate(55 15) scale(0.95)">
+<path d="M-90 60 L90 220 Q98 420 15 770 L-20 930 L5 1150 L-90 1170 Z" fill="#badfe9"/>
+<path d="M-60 1350 L1010 905" stroke="#c6cfce" stroke-width="46"/>
+<path d="M-60 1350 L1010 905" stroke="#ffffff" stroke-width="3" stroke-dasharray="16 10"/>
+<path d="M397 1160 L395 1086 L460 1000 L533 780 L565 746 L613 832 L955 507 M614 832 L772 820 M517 856 L572 1079" fill="none" stroke="#b7c8c6" stroke-width="11" stroke-linejoin="round"/>
+<g fill="#d5e6de" stroke="#8bb3a8" stroke-width="2" stroke-linejoin="round">
+<polygon points="93,1020 183,430 201,310 318,63 385,108 249,337 164,1103 106,1096"/>
+<polygon points="392,144 442,177 261,470 274,344"/>
+<polygon points="253,540 343,590 227,779"/>
+<polygon points="268,515 463,190 545,247 354,564"/>
+<polygon points="220,834 365,598 450,651 362,798 293,1115 190,1118"/>
+<polygon points="377,576 566,261 649,317 462,631"/>
+<polygon points="317,1137 386,805 682,310 734,347 515,699 448,808 367,1068 352,1134"/>
+</g>
+<polyline points="176,1130 262,340 379,121" fill="none" stroke="#007365" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="459,172 257,520" fill="none" stroke="#007365" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="216,815 365,581 561,234" fill="none" stroke="#007365" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="304,1130 374,799 665,299" fill="none" stroke="#007365" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="242,511 475,643" fill="none" stroke="#235e99" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="379,121 665,299" fill="none" stroke="#235e99" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="110,1130 351,1130" fill="none" stroke="#a54c18" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="161" cy="804" r="21" fill="#fffefa" stroke="#82a59e" stroke-width="2"/>
+<text transform="translate(161 811) rotate(0)" text-anchor="middle" font-size="20" font-weight="600" fill="#173847">01</text>
+<circle cx="280" cy="212" r="21" fill="#fffefa" stroke="#82a59e" stroke-width="2"/>
+<text transform="translate(280 219) rotate(0)" text-anchor="middle" font-size="20" font-weight="600" fill="#173847">02</text>
+<circle cx="347" cy="268" r="21" fill="#fffefa" stroke="#82a59e" stroke-width="2"/>
+<text transform="translate(347 275) rotate(0)" text-anchor="middle" font-size="20" font-weight="600" fill="#173847">03</text>
+<circle cx="283" cy="615" r="21" fill="#fffefa" stroke="#82a59e" stroke-width="2"/>
+<text transform="translate(283 622) rotate(0)" text-anchor="middle" font-size="20" font-weight="600" fill="#173847">04</text>
+<circle cx="408" cy="380" r="21" fill="#fffefa" stroke="#82a59e" stroke-width="2"/>
+<text transform="translate(408 387) rotate(0)" text-anchor="middle" font-size="20" font-weight="600" fill="#173847">05</text>
+<circle cx="288" cy="857" r="21" fill="#fffefa" stroke="#82a59e" stroke-width="2"/>
+<text transform="translate(288 864) rotate(0)" text-anchor="middle" font-size="20" font-weight="600" fill="#173847">06</text>
+<circle cx="507" cy="450" r="21" fill="#fffefa" stroke="#82a59e" stroke-width="2"/>
+<text transform="translate(507 457) rotate(0)" text-anchor="middle" font-size="20" font-weight="600" fill="#173847">07</text>
+<circle cx="533" cy="620" r="21" fill="#fffefa" stroke="#82a59e" stroke-width="2"/>
+<text transform="translate(533 627) rotate(0)" text-anchor="middle" font-size="20" font-weight="600" fill="#173847">08</text>
+<text transform="translate(204 924) rotate(-84)" text-anchor="middle" font-size="25" font-weight="700" fill="#007365" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">JC-I</text>
+<text transform="translate(329 230) rotate(-59)" text-anchor="middle" font-size="25" font-weight="700" fill="#007365" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">JC-I</text>
+<text transform="translate(351 368) rotate(-60)" text-anchor="middle" font-size="25" font-weight="700" fill="#007365" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">JC-II</text>
+<text transform="translate(439 450) rotate(-61)" text-anchor="middle" font-size="25" font-weight="700" fill="#007365" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">JC-III</text>
+<text transform="translate(347 955) rotate(-78)" text-anchor="middle" font-size="25" font-weight="700" fill="#007365" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">JC-IV</text>
+<text transform="translate(573 494) rotate(-59)" text-anchor="middle" font-size="25" font-weight="700" fill="#007365" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">JC-IV</text>
+<text transform="translate(311 558) rotate(30)" text-anchor="middle" font-size="25" font-weight="700" fill="#235e99" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">JC-V</text>
+<text transform="translate(514 200) rotate(32)" text-anchor="middle" font-size="25" font-weight="700" fill="#235e99" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">JC-VI</text>
+<text transform="translate(227 1167) rotate(0)" text-anchor="middle" font-size="25" font-weight="700" fill="#a54c18" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">Rua JC</text>
+<text transform="translate(508 1117) rotate(-23)" text-anchor="middle" font-size="25" font-weight="700" fill="#173847" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">GO-213</text>
+<text transform="translate(478 961) rotate(-71)" text-anchor="middle" font-size="25" font-weight="700" fill="#173847" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">Rua 2</text>
+<text transform="translate(783 678) rotate(-44)" text-anchor="middle" font-size="25" font-weight="700" fill="#173847" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">Rua 3-A</text>
+<text transform="translate(49 532) rotate(-78)" text-anchor="middle" font-size="25" font-weight="700" fill="#235e99" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">Lago</text>
+<text transform="translate(748 932) rotate(0)" text-anchor="middle" font-size="25" font-weight="700" fill="#173847" stroke="#fffefa" stroke-width="6" paint-order="stroke" stroke-linejoin="round">Morro da Saudade</text>
+<text x="857" y="91" font-size="25" font-weight="700">N</text><path d="M866 103 l-15 43 15 -9 15 9 Z" fill="#153746"/></g></g></g>
+<text transform="translate(1047 188) rotate(0)" text-anchor="start" font-size="33" font-weight="700" fill="#173847">Seis ruas, seis CEPs</text>
+<text transform="translate(1047 231) rotate(0)" text-anchor="start" font-size="22" font-weight="400" fill="#173847">A numeração das quadras acompanha a planta.</text>
+<path d="M1048 264 H1594" stroke="#cadad3" stroke-width="2"/>
+<text transform="translate(1048 307) rotate(0)" text-anchor="start" font-size="28" font-weight="700" fill="#007365">Rua JC-I</text>
+<text transform="translate(1590 307) rotate(0)" text-anchor="end" font-size="26" font-weight="600" fill="#173847">75650-430</text>
+<text transform="translate(1048 343) rotate(0)" text-anchor="start" font-size="21" font-weight="400" fill="#173847">Lado do lago, da entrada até a JC-VI.</text>
+<path d="M1048 367 H1594" stroke="#cadad3" stroke-width="2"/>
+<text transform="translate(1048 410) rotate(0)" text-anchor="start" font-size="28" font-weight="700" fill="#007365">Rua JC-II</text>
+<text transform="translate(1590 410) rotate(0)" text-anchor="end" font-size="26" font-weight="600" fill="#173847">75650-436</text>
+<text transform="translate(1048 446) rotate(0)" text-anchor="start" font-size="21" font-weight="400" fill="#173847">Entre as quadras 03 e 05.</text>
+<path d="M1048 470 H1594" stroke="#cadad3" stroke-width="2"/>
+<text transform="translate(1048 513) rotate(0)" text-anchor="start" font-size="28" font-weight="700" fill="#007365">Rua JC-III</text>
+<text transform="translate(1590 513) rotate(0)" text-anchor="end" font-size="26" font-weight="600" fill="#173847">75650-438</text>
+<text transform="translate(1048 549) rotate(0)" text-anchor="start" font-size="21" font-weight="400" fill="#173847">Parte da JC-I, cruza a JC-V e chega à JC-VI.</text>
+<path d="M1048 573 H1594" stroke="#cadad3" stroke-width="2"/>
+<text transform="translate(1048 616) rotate(0)" text-anchor="start" font-size="28" font-weight="700" fill="#007365">Rua JC-IV</text>
+<text transform="translate(1590 616) rotate(0)" text-anchor="end" font-size="26" font-weight="600" fill="#173847">75650-440</text>
+<text transform="translate(1048 652) rotate(0)" text-anchor="start" font-size="21" font-weight="400" fill="#173847">Lado leste, junto à quadra 08.</text>
+<path d="M1048 676 H1594" stroke="#cadad3" stroke-width="2"/>
+<text transform="translate(1048 719) rotate(0)" text-anchor="start" font-size="28" font-weight="700" fill="#235e99">Rua JC-V</text>
+<text transform="translate(1590 719) rotate(0)" text-anchor="end" font-size="26" font-weight="600" fill="#173847">75650-432</text>
+<text transform="translate(1048 755) rotate(0)" text-anchor="start" font-size="21" font-weight="400" fill="#173847">Transversal entre a JC-I e a JC-IV.</text>
+<path d="M1048 779 H1594" stroke="#cadad3" stroke-width="2"/>
+<text transform="translate(1048 822) rotate(0)" text-anchor="start" font-size="28" font-weight="700" fill="#235e99">Rua JC-VI</text>
+<text transform="translate(1590 822) rotate(0)" text-anchor="end" font-size="26" font-weight="600" fill="#173847">75650-434</text>
+<text transform="translate(1048 858) rotate(0)" text-anchor="start" font-size="21" font-weight="400" fill="#173847">Borda norte das quadras 03, 05 e 07.</text>
+<rect x="1021" y="912" width="590" height="263" rx="16" fill="#fff0de"/>
+<text transform="translate(1048 962) rotate(0)" text-anchor="start" font-size="29" font-weight="700" fill="#a54c18">Acesso junto à GO-213</text>
+<text transform="translate(1048 1007) rotate(0)" text-anchor="start" font-size="22" font-weight="400" fill="#173847">A planta indica “Rua JC” sem numeral.</text>
+<text transform="translate(1048 1039) rotate(0)" text-anchor="start" font-size="22" font-weight="400" fill="#173847">O CEP 75650-442 pertence à Rua Adelino</text>
+<text transform="translate(1048 1071) rotate(0)" text-anchor="start" font-size="22" font-weight="400" fill="#173847">Ribeiro da Silva no condomínio. Falta</text>
+<text transform="translate(1048 1103) rotate(0)" text-anchor="start" font-size="22" font-weight="400" fill="#173847">confirmar se atende a entrada ou a margem</text>
+<text transform="translate(1048 1135) rotate(0)" text-anchor="start" font-size="22" font-weight="400" fill="#173847">da rodovia.</text>
+<text transform="translate(1047 1220) rotate(0)" text-anchor="start" font-size="20" font-weight="400" fill="#173847">Esquema sem escala. As linhas indicam ruas,</text>
+<text transform="translate(1047 1250) rotate(0)" text-anchor="start" font-size="20" font-weight="400" fill="#173847">sem delimitar a entrega por face de quadra.</text>
+<text transform="translate(1047 1280) rotate(0)" text-anchor="start" font-size="20" font-weight="400" fill="#173847">Fontes públicas • Prefeitura de Morrinhos,</text>
+<text transform="translate(1047 1310) rotate(0)" text-anchor="start" font-size="20" font-weight="400" fill="#173847">planta de 2025 e lista de 09/12/2025, p. 2.</text>
+<text transform="translate(1047 1340) rotate(0)" text-anchor="start" font-size="20" font-weight="400" fill="#173847">IBGE, setores 0015 e 0039.</text>
+</g></svg>

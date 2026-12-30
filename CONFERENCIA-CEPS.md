@@ -376,6 +376,10 @@ A Base de Faces do IBGE de 2022 registra a via como Rua Rodrigo Freitas de Morai
 
 Para retomar a conferência, falta uma fonte que identifique o trecho ou as faces atendidas pelo 75652-342 no Carmem Lúcia. O vínculo com o 75652-336 permanece em aberto.
 
+## Condomínio Recanto das Araras
+
+As sete fichas da [lista municipal de dezembro, p. 2](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=2) coincidem com os resultados dos Correios. O [relatório por quadra](HISTORICO-RECANTO-DAS-ARARAS.md) situa as ruas JC-I a JC-VI e distingue o acesso da Rua Adelino Ribeiro da Silva (75650-442) do trecho do Morro da Saudade (75650-534). Não há prova de substituição do antigo 75650-500 pelo 75650-442.
+
 ## Barra do Cordeiro, Luiz Falone e Zacarias
 
 A [lista de dezembro, p. 1](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=1) e a [consulta arquivada dos Correios](fontes/ceps/correios-2026-11-25-cordeiro.csv) usam Barra do Cordeiro nas 12 fichas. As listas de novembro de 2024 e janeiro de 2025 trazem 11. A diferença é a inclusão da Rua José Elias Borges (75650-381). O [relatório](HISTORICO-BARRA-DO-CORDEIRO.md) descreve a consulta por Luiz Falone e Zacarias e as dúvidas sobre as faces postais. A variante Boiadeira permite encontrar a Rua do Boiadeiro na Barra do Cordeiro (75650-380) e no JK (75650-422).

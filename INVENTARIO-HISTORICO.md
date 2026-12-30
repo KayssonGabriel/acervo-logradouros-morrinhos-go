@@ -2,7 +2,7 @@
 
 **984 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 20 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 145 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 152 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
 | Menção no mapa | 280 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 499 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Triagem inicial | 492 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -31,7 +31,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim América | 18 | 1 | 17 | 0 | 0 |
 | Aldeia dos Pomares | 1 | 0 | 1 | 0 | 0 |
 | Barra do Cordeiro | 12 | 1 | 11 | 0 | 0 |
-| Condomínio Recanto das Araras | 7 | 0 | 0 | 7 | 0 |
+| Condomínio Recanto das Araras | 7 | 0 | 7 | 0 | 0 |
 | Conjunto Residencial Monte Verde | 23 | 0 | 6 | 17 | 0 |
 | Cristina Park | 16 | 0 | 5 | 11 | 0 |
 | Cristina Park 2 | 11 | 0 | 6 | 5 | 0 |
@@ -407,13 +407,13 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75650-430 | Rua JC-I | Triagem inicial | — | — |
-| 75650-432 | Rua JC-V | Triagem inicial | — | — |
-| 75650-434 | Rua JC-VI | Triagem inicial | — | — |
-| 75650-436 | Rua JC-II | Triagem inicial | — | — |
-| 75650-438 | Rua JC-III | Triagem inicial | — | — |
-| 75650-440 | Rua JC-IV | Triagem inicial | — | — |
-| 75650-442 | Rua Adelino Ribeiro da Silva | Triagem inicial | — | — |
+| 75650-430 | Rua JC-I | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#recanto-das-araras) |
+| 75650-432 | Rua JC-V | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#recanto-das-araras) |
+| 75650-434 | Rua JC-VI | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#recanto-das-araras) |
+| 75650-436 | Rua JC-II | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#recanto-das-araras) |
+| 75650-438 | Rua JC-III | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#recanto-das-araras) |
+| 75650-440 | Rua JC-IV | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#recanto-das-araras) |
+| 75650-442 | Rua Adelino Ribeiro da Silva | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#recanto-das-araras) |
 
 ### Conjunto Residencial Monte Verde
 
