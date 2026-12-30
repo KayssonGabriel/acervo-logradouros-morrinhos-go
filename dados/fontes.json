@@ -1,6 +1,814 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua JJ 04",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-078",
+      "nota_trecho": "O IBGE situa a JJ-4 a oeste da quadra municipal 04, da JJ-3 à Rua Maria Ferreira de Souza, passando pela JJ-5. A planta repete “JJ 07” nos dois lados da quadra. A JJ-7 fica a leste e tem outro CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L755",
+          "nota": "Rua JJ 04, Setor José Jesuíno Filho, CEP 75652-078."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 029/004, 032/004 e 028/005."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 05",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-080",
+      "nota_trecho": "A JJ-5 liga a JJ-4 à JJ-7 entre as quadras municipais 04 e 05. As duas faces da ligação têm o mesmo nome no IBGE.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L756",
+          "nota": "Rua JJ 05, Setor José Jesuíno Filho, CEP 75652-080."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 029/003 e 028/001."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 07",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-082",
+      "nota_trecho": "A JJ-7 fica a leste da quadra municipal 04 e segue da JJ-3 até a JJ-9, passando pela JJ-5 e pela JJ-6. A planta repete “JJ 07” a oeste, onde o IBGE identifica a JJ-4.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L758",
+          "nota": "Rua JJ 07, Setor José Jesuíno Filho, CEP 75652-082."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 029/002, 028/002, 026/002 e 027/004."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 08",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-084",
+      "nota_trecho": "A JJ-8 chega à JJ-9. Na outra ponta, o IBGE identifica a ligação com a JJ-7 como via sem denominação. O alcance do CEP nessa ligação não foi comprovado.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L759",
+          "nota": "Rua JJ 08, Setor José Jesuíno Filho, CEP 75652-084."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 027/002 e 002/006."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua Maria Ferreira de Souza",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-086",
+      "nota_trecho": "A Rua Maria Ferreira de Souza muda de direção na JJ-6 e encontra a Rua Antônio Rosa Ribeiro Falcão. Os CEPs 75652-086 (José Jesuíno Filho) e 75652-002 (Professor Olyntho Cândido) pertencem ao mesmo eixo. Falta confirmar a divisão por lado ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L822",
+          "nota": "Rua Maria Ferreira de Souza, Setor José Jesuíno Filho, CEP 75652-086."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 025/001, 028/004, 025/002 e 026/006."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 06",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-088",
+      "nota_trecho": "A JJ-6 liga a Rua Maria Ferreira de Souza à JJ-7. O IBGE identifica as duas faces entre as quadras censitárias 028 e 026.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L757",
+          "nota": "Rua JJ 06, Setor José Jesuíno Filho, CEP 75652-088."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 028/003 e 026/001."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 09",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-090",
+      "nota_trecho": "No mapa do IBGE, a JJ-9 encontra a JJ-7, a JJ-8 e a JJ-10. As faces identificadas não delimitam a distribuição postal além desses encontros.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L760",
+          "nota": "Rua JJ 09, Setor José Jesuíno Filho, CEP 75652-090."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 026/003, 027/003 e 002/005."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 10",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-092",
+      "nota_trecho": "A JJ-10 liga a JJ-9 à Rua Antônio Rosa Ribeiro Falcão. Nesse encontro, a planta municipal indica a JJ-11 em direção à Rua 27.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L761",
+          "nota": "Rua JJ 10, Setor José Jesuíno Filho, CEP 75652-092."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 026/004 e 002/004."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua JJ 11",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-094",
+      "nota_trecho": "A planta municipal identifica a JJ-11 junto à quadra 10, entre a JJ-10 e a Rua 27. Em 2022, o IBGE registrou ali “Sem denominação 4”. O número é um identificador do censo e não indica a JJ-4.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L762",
+          "nota": "Rua JJ 11, Setor José Jesuíno Filho, CEP 75652-094."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 002/003 e 031/001."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua Antônio Rosa Ribeiro Falcão",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-096",
+      "nota_trecho": "A Rua Antônio Rosa Ribeiro Falcão passa pela Rua Maria Ferreira de Souza e chega ao encontro da JJ-10 com a JJ-11. Há dois CEPs no eixo, 75652-096 (José Jesuíno Filho) e 75652-004 (Professor Olyntho Cândido). As fontes não indicam a divisão por lado ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L456",
+          "nota": "Rua Antônio Rosa Ribeiro Falcão, Setor José Jesuíno Filho, CEP 75652-096."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 025/003, 026/005 e 021 a 023/001."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 024/001."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Osvaldo R de Souza",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-000",
+      "nota_trecho": "Os Correios e a planta municipal usam Rua Osvaldo Rodrigues dos Santos. A lista da Prefeitura traz Rua Osvaldo R de Souza para este CEP e bairro. O IBGE registra Rua Osvaldo de Souza no eixo entre a Rua Maria Ferreira de Souza e a Rua Doutor Jair de Freitas. Não foi localizado ato de mudança do sobrenome.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L839",
+          "nota": "Rua Osvaldo Rodrigues dos Santos, Setor Professor Olyntho Cândido, CEP 75652-000."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 025/004."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 024/004 e 029/017."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Rua Osvaldo Rodrigues dos Santos",
+        "Osvaldo Rodrigues dos Santos",
+        "Rua Osvaldo de Souza",
+        "Osvaldo de Souza"
+      ]
+    },
+    {
+      "via": "Rua Maria Ferreira de Souza",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-002",
+      "nota_trecho": "A Rua Maria Ferreira de Souza muda de direção na JJ-6 e encontra a Rua Antônio Rosa Ribeiro Falcão. Os CEPs 75652-086 (José Jesuíno Filho) e 75652-002 (Professor Olyntho Cândido) pertencem ao mesmo eixo. Falta confirmar a divisão por lado ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L823",
+          "nota": "Rua Maria Ferreira de Souza, Setor Professor Olyntho Cândido, CEP 75652-002."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 025/001, 028/004, 025/002 e 026/006."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Antônio Rosa Ribeiro Falcão",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-004",
+      "nota_trecho": "A Rua Antônio Rosa Ribeiro Falcão passa pela Rua Maria Ferreira de Souza e chega ao encontro da JJ-10 com a JJ-11. Há dois CEPs no eixo, 75652-096 (José Jesuíno Filho) e 75652-004 (Professor Olyntho Cândido). As fontes não indicam a divisão por lado ou numeração.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L457",
+          "nota": "Rua Antônio Rosa Ribeiro Falcão, Setor Professor Olyntho Cândido, CEP 75652-004."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 025/003, 026/005 e 021 a 023/001."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 024/001."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Ermelinda Gonzaga de Aquino",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-007",
+      "nota_trecho": "O IBGE registra a Rua Ermelinda Gonzaga de Aquino na aproximação da JJ-4. A referência ao José Jesuíno no censo não delimita a cobertura deste CEP do Setor Professor Olyntho Cândido.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L620",
+          "nota": "Rua Ermelinda Gonzaga de Aquino, Setor Professor Olyntho Cândido, CEP 75652-007."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 035/005."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 029/004."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Conferência da grafia e da localidade, sem delimitação dos CEPs atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Prefeito Manoel de Freitas",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-008",
+      "nota_trecho": "O IBGE registra Manoel de Freitas entre a Rua Antônio Rosa Ribeiro Falcão e a Rua Prefeito Antônio de Castro Rosa, passando pela Rua Doutor Jair de Freitas. A lista postal inclui o título Prefeito.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L865",
+          "nota": "Rua Prefeito Manoel de Freitas, Setor Professor Olyntho Cândido, CEP 75652-008."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 021/002 e 020/004."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 019/004 e 029/022."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua Itamar Bernardino de Souza",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-010",
+      "nota_trecho": "A Rua Itamar Bernardino de Souza liga a Rua Antônio Rosa Ribeiro Falcão à Rua Doutor Jair de Freitas, entre a Rua Ovídio José dos Santos e a Rua Prefeito Manoel de Freitas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L731",
+          "nota": "Rua Itamar Bernardino de Souza, Setor Professor Olyntho Cândido, CEP 75652-010."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 022/002 e 021/004."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua Ovidio José dos Santos",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-012",
+      "nota_trecho": "Entre a Rua José Divino Prudente e a Rua Itamar Bernardino de Souza, a via liga a Rua Antônio Rosa Ribeiro Falcão à Rua Doutor Jair de Freitas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L840",
+          "nota": "Rua Ovidio José dos Santos, Setor Professor Olyntho Cândido, CEP 75652-012."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 023/002 e 022/004."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua José Divino Prudente",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-014",
+      "nota_trecho": "A Rua José Divino Prudente liga a Rua Antônio Rosa Ribeiro Falcão à Rua Doutor Jair de Freitas. O IBGE identifica as faces em dois setores censitários vizinhos.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L778",
+          "nota": "Rua José Divino Prudente, Setor Professor Olyntho Cândido, CEP 75652-014."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 023/004."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 024/002."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua Doutor Jair de Freitas",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-016",
+      "nota_trecho": "O IBGE registra Jair de Freitas entre o eixo da Rua Osvaldo e a Rua 27, com cruzamentos nas ruas José Divino Prudente, Ovídio José dos Santos, Itamar Bernardino de Souza e Prefeito Manoel de Freitas.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L609",
+          "nota": "Rua Doutor Jair de Freitas, Setor Professor Olyntho Cândido, CEP 75652-016."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 021 a 023/003."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 024/003 e 019/001."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
+      "via": "Rua Prefeito Antônio de Castro Rosa",
+      "bairro": "Setor Professor Olyntho Cândido",
+      "cep": "75652-018",
+      "nota_trecho": "Na planta municipal, a Rua Prefeito Antônio de Castro Rosa liga a Rua Prefeito Manoel de Freitas à Rua 27 junto à quadra 02. O IBGE registrou as duas faces como “Sem denominação 3” em 2022. A Rua Antônio Rosa Ribeiro Falcão é outra via.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 18,
+          "nota": "Nome, bairro e CEP na edição municipal."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L862",
+          "nota": "Rua Prefeito Antônio de Castro Rosa, Setor Professor Olyntho Cândido, CEP 75652-018."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Traçado e quadras municipais, sem divisão postal por lado."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Para comparar com a Base de Faces, consultar os pares de quadra e face 019/003 e 029/023."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Identificação dos lados de quadra no censo. A numeração das quadras municipais é independente."
+        }
+      ]
+    },
+    {
       "via": "Rua 11",
       "bairro": "Jardim Santa Fé",
       "cep": "75652-119",

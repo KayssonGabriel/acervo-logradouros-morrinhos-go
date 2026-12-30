@@ -474,6 +474,12 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Ruas JJ e Professor Olyntho Cândido
+
+As [20 fichas revisadas](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md#ruas-jj-4-a-jj-11-e-ligações-com-o-setor-professor-olyntho-cândido) mantêm seus CEPs. O [mapa](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) distingue a JJ-4 da JJ-7 apesar da legenda repetida na quadra 04. Maria Ferreira de Souza e Antônio Rosa Ribeiro Falcão têm dois CEPs cada. Falta identificar a divisão por face ou número.
+
+O **75652-000** pode ser pesquisado por Rua Osvaldo R de Souza (lista municipal), Rua Osvaldo Rodrigues dos Santos ([Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L839) e planta) e Rua Osvaldo de Souza (IBGE). A divergência de sobrenome permanece sem lei localizada.
+
 ## Rua 27 e bairros vizinhos
 
 A [Rua 27](fontes/ceps/correios-2026-11-25-consolidado.csv#L318-L321) mantém quatro CEPs. São 75652-114 no Jardim Santa Fé, 75652-074 em José Jesuíno Filho, 75652-006 em Professor Olyntho Cândido e 75650-170 em São Francisco de Assis. Os dois lados do traçado têm nomes de bairros diferentes. Não foi localizada uma tabela postal por quadra ou intervalo de números. A expressão “Rua 27 (Avenida)” da planta recupera a ficha de 75652-006.

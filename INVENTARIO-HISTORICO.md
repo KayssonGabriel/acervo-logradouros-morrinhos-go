@@ -11,10 +11,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 40 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 239 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 259 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 247 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 418 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 240 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 405 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -93,10 +93,10 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Setor Cristo Redentor - II Etapa | 21 | 0 | 21 | 0 | 0 |
 | Setor Felício Chaves | 8 | 0 | 3 | 5 | 0 |
 | Setor Irinéia de Freitas | 8 | 0 | 3 | 5 | 0 |
-| Setor José Jesuíno Filho | 15 | 0 | 7 | 8 | 0 |
+| Setor José Jesuíno Filho | 15 | 0 | 15 | 0 | 0 |
 | Setor Leste Universitário | 5 | 0 | 0 | 5 | 0 |
 | Setor Noroeste | 17 | 2 | 10 | 5 | 0 |
-| Setor Professor Olyntho Cândido | 11 | 0 | 6 | 5 | 0 |
+| Setor Professor Olyntho Cândido | 11 | 0 | 11 | 0 | 0 |
 | Setor Solar do Bosque | 11 | 0 | 2 | 9 | 0 |
 | Setor Sul dos Pomares | 11 | 0 | 2 | 9 | 0 |
 | Setor São Pedro | 19 | 0 | 10 | 9 | 0 |
@@ -1311,16 +1311,16 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-072 | Rua JJ 02 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-074 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
 | 75652-076 | Rua JJ 03 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
-| 75652-078 | Rua JJ 04 | Triagem inicial | — | — |
-| 75652-080 | Rua JJ 05 | Triagem inicial | — | — |
-| 75652-082 | Rua JJ 07 | Triagem inicial | — | — |
-| 75652-084 | Rua JJ 08 | Triagem inicial | — | — |
-| 75652-086 | Rua Maria Ferreira de Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-maria-ferreira-souza) |
-| 75652-088 | Rua JJ 06 | Triagem inicial | — | — |
-| 75652-090 | Rua JJ 09 | Triagem inicial | — | — |
-| 75652-092 | Rua JJ 10 | Triagem inicial | — | — |
-| 75652-094 | Rua JJ 11 | Triagem inicial | — | — |
-| 75652-096 | Rua Antônio Rosa Ribeiro Falcão | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-antonio-rosa-falcao) |
+| 75652-078 | Rua JJ 04 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-080 | Rua JJ 05 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-082 | Rua JJ 07 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-084 | Rua JJ 08 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-086 | Rua Maria Ferreira de Souza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-maria-ferreira-souza) |
+| 75652-088 | Rua JJ 06 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-090 | Rua JJ 09 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-092 | Rua JJ 10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-094 | Rua JJ 11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-096 | Rua Antônio Rosa Ribeiro Falcão | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-antonio-rosa-falcao) |
 
 ### Setor Leste Universitário
 
@@ -1358,17 +1358,17 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-000 | Rua Osvaldo R de Souza | Triagem inicial | — | — |
-| 75652-002 | Rua Maria Ferreira de Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-maria-ferreira-souza) |
-| 75652-004 | Rua Antônio Rosa Ribeiro Falcão | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-antonio-rosa-falcao) |
+| 75652-000 | Rua Osvaldo R de Souza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-002 | Rua Maria Ferreira de Souza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-maria-ferreira-souza) |
+| 75652-004 | Rua Antônio Rosa Ribeiro Falcão | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-antonio-rosa-falcao) |
 | 75652-006 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#santa-fe-jose-jesuino) |
-| 75652-007 | Rua Ermelinda Gonzaga de Aquino | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) |
-| 75652-008 | Rua Prefeito Manoel de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
-| 75652-010 | Rua Itamar Bernardino de Souza | Triagem inicial | — | — |
-| 75652-012 | Rua Ovidio José dos Santos | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ponte-ovidio-servania) |
-| 75652-014 | Rua José Divino Prudente | Triagem inicial | — | — |
-| 75652-016 | Rua Doutor Jair de Freitas | Triagem inicial | — | — |
-| 75652-018 | Rua Prefeito Antônio de Castro Rosa | Triagem inicial | — | — |
+| 75652-007 | Rua Ermelinda Gonzaga de Aquino | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ermelinda-gonzaga-bairros) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-008 | Rua Prefeito Manoel de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-manoel-cristo) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-manoel-de-freitas) |
+| 75652-010 | Rua Itamar Bernardino de Souza | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-012 | Rua Ovidio José dos Santos | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ponte-ovidio-servania) |
+| 75652-014 | Rua José Divino Prudente | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-016 | Rua Doutor Jair de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
+| 75652-018 | Rua Prefeito Antônio de Castro Rosa | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) |
 
 ### Setor Solar do Bosque
 

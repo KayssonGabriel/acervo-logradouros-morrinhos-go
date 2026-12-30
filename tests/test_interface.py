@@ -144,6 +144,35 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_jose_jesuino_ruas_jj_preservam_ceps_distintos(self):
+        for numero, fim in enumerate(('078', '080', '088', '082', '084', '090', '092', '094'), 4):
+            with self.subTest(numero=numero):
+                via, = self.ler_json('/api/consulta', q=f'Rua JJ-{numero:02}')['resultados']
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                self.assertTrue(via['nota_trecho'])
+                if numero in (4, 7):
+                    self.assertIn('JJ 07', via['nota_trecho'])
+                if numero == 11:
+                    self.assertIn('Sem denominação 4', via['nota_trecho'])
+
+    def test_olyntho_osvaldo_tres_grafias_sem_renomeacao_presumida(self):
+        por_cep, = self.ler_json('/api/consulta', q='75652-000')['resultados']
+        for nome in ('Rua Osvaldo Rodrigues dos Santos', 'Rua Osvaldo R de Souza', 'Rua Osvaldo de Souza'):
+            with self.subTest(nome=nome):
+                via, = self.ler_json('/api/consulta', q=nome)['resultados']
+                self.assertEqual(via['trecho_id'], por_cep['trecho_id'])
+                self.assertIn(nome, via['nota_trecho'])
+                self.assertFalse(via['historico_nomes'])
+
+    def test_jose_jesuino_e_olyntho_preservam_os_dois_ceps_por_eixo(self):
+        for nome, finais in [('Rua Maria Ferreira de Souza', ('002', '086')),
+                             ('Rua Antônio Rosa Ribeiro Falcão', ('004', '096'))]:
+            with self.subTest(nome=nome):
+                vias = self.ler_json('/api/consulta', q=nome)['resultados']
+                self.assertCountEqual([v['cep_publicado'] for v in vias], ['75652-' + f for f in finais])
+                for via in vias:
+                    self.assertIn('lado ou numeração', via['nota_trecho'])
+
     def test_santa_fe_rua_27_tem_quatro_ceps_e_uma_anotacao_na_planta(self):
         vias = self.ler_json('/api/consulta', q='Rua 27')['resultados']
         self.assertCountEqual([v['cep_publicado'] for v in vias],

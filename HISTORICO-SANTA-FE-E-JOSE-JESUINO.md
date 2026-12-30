@@ -1,4 +1,4 @@
-# Jardim Santa Fé e Setor José Jesuíno Filho
+# Jardim Santa Fé, José Jesuíno Filho e Professor Olyntho Cândido
 
 A Rua 27 acompanha a divisa de bairros. As duas ruas 26 ficam em lados distintos dessa via. A Rua 28 encontra a Rua 27 e a JJ-2 liga a Rua 29 à JJ-3. O [mapa das faces](pesquisa-cartografica/santa-fe-jose-jesuino.svg) mostra o traçado identificado pelo IBGE. As cores distinguem as vias. As faixas de entrega por número ou lado permanecem em aberto.
 
@@ -35,6 +35,46 @@ A [lista por bairro de janeiro de 2025, p. 6](https://morrinhos.go.gov.br/wp-con
 ## JJ-2 e JJ-3
 
 A [lista de dezembro, p. 17](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=17) e os [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L753-L754) indicam a **JJ 02, 75652-072**, e a **JJ 03, 75652-076**. No setor 0098, as faces 033/002 e 002/010 acompanham a JJ-2 entre a 29 e a JJ-3. A face 033/001 tem a variante [29 ou JJ-1](HISTORICO-CRISTO-REDENTOR.md#rua-29-e-quadra-21-do-cristo-redentor). A JJ-3 acompanha a face 033/003 e encontra a JJ-4 e a JJ-7. Os nomes e CEPs permanecem separados.
+
+## Ruas JJ-4 a JJ-11 e ligações com o Setor Professor Olyntho Cândido
+
+A [planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) repete “JJ 07” nas duas laterais da quadra 04. As [faces do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) permitem separar as ruas. Na quadra censitária 029 do [setor 0098](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf), a JJ-3 e a JJ-5 delimitam a quadra ao norte e ao sul. A face 004 é a JJ-4 a oeste e a 002 é a JJ-7 a leste. A quadra censitária 028 repete a distinção. A repetição na planta pode ser um erro de legenda. Não há base para cadastrar um nome como variante do outro.
+
+[Mapa das faces e ruas](pesquisa-cartografica/jose-jesuino-ruas-jj.svg) · [Caderno cartográfico](pesquisa-cartografica/trechos-em-pesquisa.html#jose-jesuino-ruas-jj) · [Lista municipal, p. 17](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=17) · [Correios, JJ-4 a JJ-11](fontes/ceps/correios-2026-11-25-consolidado.csv#L755-L762)
+
+| Rua | CEP | Encontros ou referências | Quadra/face do IBGE no setor 0098 |
+|---|---|---|---|
+| JJ-4 | 75652-078 | Da JJ-3 à Rua Maria Ferreira de Souza, passando pela JJ-5 | 029/004, 032/004 e 028/005 |
+| JJ-5 | 75652-080 | Entre JJ-4 e JJ-7 | 029/003 e 028/001 |
+| JJ-6 | 75652-088 | De Maria Ferreira de Souza à JJ-7 | 028/003 e 026/001 |
+| JJ-7 | 75652-082 | Da JJ-3 à JJ-9, passando pela JJ-5 e pela JJ-6 | 029/002, 028/002, 026/002 e 027/004 |
+| JJ-8 | 75652-084 | Chega à JJ-9. A ligação transversal ao norte com a JJ-7 consta como “Sem denominação 5” | 027/002 e 002/006 |
+| JJ-9 | 75652-090 | Encontra JJ-7, JJ-8 e JJ-10 | 026/003, 027/003 e 002/005 |
+| JJ-10 | 75652-092 | Entre JJ-9 e Antônio Rosa Ribeiro Falcão, junto à JJ-11 | 026/004 e 002/004 |
+| JJ-11 | 75652-094 | A planta indica o trecho da JJ-10 à Rua 27 na quadra municipal 10 | 002/003 e 031/001, “Sem denominação 4” |
+
+O [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) registra 77 ocorrências de JJ-4 a JJ-10, com o CEP geral da época. Não localizamos JJ-11 com esse nome no censo. A planta e a lista municipal identificam a rua. “Sem denominação 4” não indica a JJ-4. A comparação não estabelece a data de batismo da JJ-11.
+
+### Duas ruas com dois bairros postais
+
+A [lista municipal, p. 18](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=18) complementa a p. 17. Cada rua mantém duas fichas. Uma face censitária é o lado de uma quadra. A malha não especifica quais números recebem cada CEP.
+
+- [Maria Ferreira de Souza](fontes/ceps/correios-2026-11-25-consolidado.csv#L822-L823) tem os CEPs **75652-086** no José Jesuíno Filho e **75652-002** no Professor Olyntho Cândido. A rua muda de direção na JJ-6 e segue para Antônio Rosa Ribeiro Falcão. No setor 0098, comparar 025/001 com 028/004 e 025/002 com 026/006. O censo reúne dez registros no José Jesuíno e nove no Olinto Cândido.
+- [Antônio Rosa Ribeiro Falcão](fontes/ceps/correios-2026-11-25-consolidado.csv#L456-L457) tem os CEPs **75652-096** e **75652-004**, respectivamente. Liga o eixo da Rua Osvaldo ao encontro da JJ-10 com a JJ-11. Conferir 025/003 e 026/005, a face 001 das quadras 021 a 023 e, no [setor 0097](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf), 024/001. Os 25 registros censitários indicam Olinto Cândido. Isso não exclui o segundo bairro postal.
+
+### Rua Osvaldo e transversais
+
+Para o **75652-000**, os [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L839) e a planta usam **Rua Osvaldo Rodrigues dos Santos**. A lista da Prefeitura registra **Rua Osvaldo R de Souza** em [janeiro](https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf#page=14) e dezembro de 2025. O IBGE registra **Rua Osvaldo de Souza** em 37 ocorrências no setor Olinto Cândido. As faces 025/004 do setor 0098 e 024/004 e 029/017 do 0097 permitem seguir o eixo da Rua Maria Ferreira de Souza à Rua Doutor Jair de Freitas. As três formas localizam uma ficha. A divergência de sobrenome continua documentada. Na pesquisa textual em 991 documentos municipais e nos índices públicos consultados, não localizamos ato que estabeleça a troca de sobrenome ou uma renomeação das ruas JJ.
+
+| Via no Professor Olyntho Cândido | CEP | Referência nas faces do IBGE |
+|---|---|---|
+| Ermelinda Gonzaga de Aquino | 75652-007 | Aproximação da JJ-4 em 0098/035/005 e 0097/029/004. Falta delimitar as faces postais. |
+| José Divino Prudente | 75652-014 | De Antônio Rosa a Jair de Freitas, 0097/024/002 e 0098/023/004. |
+| Ovídio José dos Santos | 75652-012 | Mesmo par de transversais, 0098/023/002 e 0098/022/004. |
+| Itamar Bernardino de Souza | 75652-010 | Mesmo par de transversais, 0098/022/002 e 0098/021/004. |
+| Prefeito Manoel de Freitas | 75652-008 | De Antônio Rosa até Jair de Freitas em 0098/021/002 e 0098/020/004. Segue por 0097/019/004 até Antônio de Castro Rosa. |
+| Doutor Jair de Freitas | 75652-016 | Da Rua Osvaldo à Rua 27, passando por 0097/024/003, pela face 003 das quadras 021 a 023 do 0098 e por 0097/019/001. |
+| Prefeito Antônio de Castro Rosa | 75652-018 | Na planta, entre Manoel de Freitas e Rua 27 junto à quadra municipal 02. Em 0097/019/003 e 0097/029/023 consta “Sem denominação 3”. |
 
 ## Como reproduzir
 
