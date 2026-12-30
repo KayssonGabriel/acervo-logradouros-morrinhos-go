@@ -1,10 +1,387 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Alameda Jonas Inocêncio de Oliveira",
+      "bairro": "Jardim Santa Fé",
+      "cep": "75652-134",
+      "nota_trecho": "Em 1991, a Lei nº 1.013 já citava a alameda desde o Setor Santa Fé até o fim do Cristo Redentor. A planta abrevia o nome perto das quadras 46 e 50. A lista postal identifica o Jardim Santa Fé. A alameda tem quatro CEPs. Falta identificar onde cada um começa e termina.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 7,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Localização da alameda e das quadras do entorno."
+        },
+        {
+          "titulo": "Lei nº 1.013/1991",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991",
+          "pagina": 2,
+          "nota": "Art. 2º, I. Galeria de águas pluviais da alameda, de Santa Fé até o final do Cristo Redentor.",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2728/lei-1013-1991"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entorno da Rua 29 e do Jardim Santa Fé."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Alameda Jonas Inocêncio Oliveira",
+        "Jonas Inocêncio Oliveira"
+      ]
+    },
+    {
+      "via": "Alameda Jonas Inocêncio de Oliveira",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-190",
+      "nota_trecho": "A Lei nº 1.341/1995 cita a alameda entre CR-2 e CR-10. A Lei nº 1.418/1996 registra o encontro com CR-01 e CR-02 na primeira etapa. Os Correios registram o setor sem indicar etapa neste CEP. A alameda tem quatro CEPs. Falta identificar onde cada um começa e termina.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Localização da alameda e das quadras do entorno."
+        },
+        {
+          "titulo": "Lei nº 1.013/1991",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991",
+          "pagina": 2,
+          "nota": "Art. 2º, I. Galeria de águas pluviais da alameda, de Santa Fé até o final do Cristo Redentor.",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2728/lei-1013-1991"
+        },
+        {
+          "titulo": "Lei nº 1.341/1995",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1",
+          "pagina": 2,
+          "nota": "Art. 2º, V, pp. 2 e 3. Obras nas ruas CR-5 a CR-10 entre a avenida e a alameda e na alameda entre CR-2 e CR-10.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1851/lei-1341-1995"
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 3,
+          "nota": "Art. 2º, VI. A primeira etapa inclui obras na CR-01 desde a Rua Dr. Antônio Carneiro e na CR-02 desde a Avenida Antônio A. Rabelo até a alameda.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Trecho próximo à Rua Felicidade e à CR-8."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Alameda Jonas Inocêncio Oliveira",
+        "Jonas Inocêncio Oliveira"
+      ]
+    },
+    {
+      "via": "Alameda Jonas Inocêncio de Oliveira",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-142",
+      "nota_trecho": "As Leis nº 3.798 e 3.799/2022 situam a quadra 41 na Alameda Jonas Inocêncio Oliveira, na II Etapa. O memorial de meios-fios liga as ruas 1, Divino Bidon e Francisco Vinuto Alves à alameda, sem identificar a quadra das três. A alameda tem quatro CEPs. Falta identificar onde cada um começa e termina.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Localização da alameda e das quadras do entorno."
+        },
+        {
+          "titulo": "Lei nº 1.013/1991",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991",
+          "pagina": 2,
+          "nota": "Art. 2º, I. Galeria de águas pluviais da alameda, de Santa Fé até o final do Cristo Redentor.",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2728/lei-1013-1991"
+        },
+        {
+          "titulo": "Lei nº 1.341/1995",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1",
+          "pagina": 2,
+          "nota": "Art. 2º, V, pp. 2 e 3. Obras nas ruas CR-5 a CR-10 entre a avenida e a alameda e na alameda entre CR-2 e CR-10.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2461",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1851/lei-1341-1995"
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 3,
+          "nota": "Art. 2º, VI. A primeira etapa inclui obras na CR-01 desde a Rua Dr. Antônio Carneiro e na CR-02 desde a Avenida Antônio A. Rabelo até a alameda.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "Trecho próximo à Rua Felicidade e à CR-8."
+        },
+        {
+          "titulo": "Lei nº 3.798/2022",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/55c18e57be0bf53a9d12bdca7469d5fa.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A quadra 41 fica na alameda, na segunda etapa. A lei trata de desafetação.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=368"
+        },
+        {
+          "titulo": "Lei nº 3.799/2022",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/afc47c0d39f216b1935651667d2ca089.pdf",
+          "pagina": 1,
+          "nota": "Art. 1º. A quadra 41 fica na alameda, na segunda etapa. A lei trata de desafetação.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=369"
+        }
+      ],
+      "nomes_pesquisa": [
+        "Alameda Jonas Inocêncio Oliveira",
+        "Jonas Inocêncio Oliveira"
+      ]
+    },
+    {
+      "via": "Alameda Jonas Inocêncio de Oliveira",
+      "bairro": "Setor José Jesuíno Filho",
+      "cep": "75652-071",
+      "nota_trecho": "Os Correios registram este CEP para a alameda no Setor José Jesuíno Filho. A lista municipal de dezembro de 2025 só identifica os outros três registros da alameda. A proximidade com o Jardim Santa Fé não define a divisa postal. A alameda tem quatro CEPs. Falta identificar onde cada um começa e termina.",
+      "fontes": [
+        {
+          "titulo": "Correios, consulta por CEP arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L9",
+          "nota": "Registro da alameda no Setor José Jesuíno Filho."
+        },
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Localização da alameda e das quadras do entorno."
+        },
+        {
+          "titulo": "Lei nº 1.013/1991",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991",
+          "pagina": 2,
+          "nota": "Art. 2º, I. Galeria de águas pluviais da alameda, de Santa Fé até o final do Cristo Redentor.",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2728/lei-1013-1991"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+          "pagina": 1,
+          "nota": "Entorno da Rua 29 e do Jardim Santa Fé."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Alameda Jonas Inocêncio Oliveira",
+        "Jonas Inocêncio Oliveira"
+      ]
+    },
+    {
+      "via": "Rua 1",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-164",
+      "nota_trecho": "A Rua 1 liga a Alameda Jonas Inocêncio de Oliveira à Rua 2 no memorial de meios-fios (29 m). A Rua CR-1 da II Etapa tem outro CEP, 75652-146. A medida se refere à obra. O memorial não delimita o CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Prefeitura, memorial de cálculo dos meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/MEMORIAL-DE-CALCULO.pdf",
+          "pagina": 1,
+          "nota": "Setor Cristo Redentor (lotes doados). O cálculo considera os dois lados da rua."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 21,
+          "nota": "O quadro de obras identifica a rua e os dois extremos do trecho."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 21,
+          "nota": "O quadro de obras identifica a rua e os dois extremos do trecho."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Setor 0097. Rua 1 na quadra censitária 030, face 003."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa situa o entorno. Faltam os traçados individuais completos."
+        }
+      ]
+    },
+    {
+      "via": "Rua 2",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-166",
+      "nota_trecho": "A Rua 2 liga a Rua 1 à Rua Francisco Vinuto Alves e encontra a Rua Divino Bidon. O memorial mede 72 m entre as duas primeiras. A CR-2 da II Etapa tem outro CEP, 75652-150. A medida se refere à obra. O memorial não delimita o CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Prefeitura, memorial de cálculo dos meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/MEMORIAL-DE-CALCULO.pdf",
+          "pagina": 1,
+          "nota": "Setor Cristo Redentor (lotes doados). O cálculo considera os dois lados da rua."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 21,
+          "nota": "O quadro de obras identifica a rua e os dois extremos do trecho."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 21,
+          "nota": "O quadro de obras identifica a rua e os dois extremos do trecho."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Setor 0097. Sem registro de Rua 2 no setor. A ligação vem do memorial municipal."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa situa o entorno. Faltam os traçados individuais completos."
+        }
+      ]
+    },
+    {
+      "via": "Rua Divino Bidon",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-168",
+      "nota_trecho": "A Rua Divino Bidon liga a Alameda Jonas Inocêncio de Oliveira à Rua 2 no memorial de meios-fios (55 m). Falta situar a esquina na Rua 2. A medida se refere à obra. O memorial não delimita o CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Prefeitura, memorial de cálculo dos meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/MEMORIAL-DE-CALCULO.pdf",
+          "pagina": 1,
+          "nota": "Setor Cristo Redentor (lotes doados). O cálculo considera os dois lados da rua."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 21,
+          "nota": "O quadro de obras identifica a rua e os dois extremos do trecho."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 21,
+          "nota": "O quadro de obras identifica a rua e os dois extremos do trecho."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Setor 0097. Divino Bidon na quadra censitária 030, face 005."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa situa o entorno. Faltam os traçados individuais completos."
+        }
+      ]
+    },
+    {
+      "via": "Rua Francisco Vinuto Alves",
+      "bairro": "Setor Cristo Redentor - II Etapa",
+      "cep": "75652-170",
+      "nota_trecho": "A Rua Francisco Vinuto Alves liga a Alameda Jonas Inocêncio de Oliveira à Rua 2 no memorial de meios-fios (72 m). O IBGE abrevia o nome para “Francisco V Alves” no setor 0097. A busca aceita as duas grafias. A medida se refere à obra. O memorial não delimita o CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP da ficha."
+        },
+        {
+          "titulo": "Prefeitura, memorial de cálculo dos meios-fios",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/MEMORIAL-DE-CALCULO.pdf",
+          "pagina": 1,
+          "nota": "Setor Cristo Redentor (lotes doados). O cálculo considera os dois lados da rua."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 08/2020",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
+          "pagina": 21,
+          "nota": "O quadro de obras identifica a rua e os dois extremos do trecho."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 10/2021",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
+          "pagina": 21,
+          "nota": "O quadro de obras identifica a rua e os dois extremos do trecho."
+        },
+        {
+          "titulo": "IBGE, CNEFE 2022 de Morrinhos",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Setor 0097. Francisco V Alves na quadra censitária 016, face 006."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0097 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf",
+          "pagina": 1,
+          "nota": "O mapa situa o entorno. Faltam os traçados individuais completos."
+        }
+      ],
+      "nomes_pesquisa": [
+        "Rua Francisco V Alves",
+        "Francisco V Alves"
+      ]
+    },
+    {
       "via": "Rua CR-1",
       "bairro": "Setor Cristo Redentor",
       "cep": "75652-204",
-      "nota_trecho": "A CR-1 cruza a Rua Dr. Antônio Carneiro junto à quadra 21 e encontra a CR-3 e a CR-4 a leste. A Lei nº 3.125/2015 dá nome ao prédio da unidade de saúde da esquina. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "nota_trecho": "A CR-1 cruza a Rua Dr. Antônio Carneiro junto à quadra 21 e encontra a CR-3 e a CR-4 a leste. A Lei nº 3.125/2015 dá nome ao prédio da unidade de saúde da esquina. Falta delimitar a cobertura de cada CEP por face ou numeração. A Lei nº 1.418/1996 cita a ligação com a Alameda Jonas na primeira etapa.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -48,6 +425,14 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 3,
+          "nota": "Art. 2º, VI. A primeira etapa inclui obras na CR-01 desde a Rua Dr. Antônio Carneiro e na CR-02 desde a Avenida Antônio A. Rabelo até a alameda.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
         }
       ]
     },
@@ -196,7 +581,7 @@
       "via": "Rua CR-2",
       "bairro": "Setor Cristo Redentor",
       "cep": "75652-206",
-      "nota_trecho": "A CR-2 passa entre as quadras 67 e 63. A CR-5 passa pelo lado oposto da 63. A confluência citada na lei da Praça Manoel de Freitas continua sem localização precisa. Falta delimitar a cobertura de cada CEP por face ou numeração.",
+      "nota_trecho": "A CR-2 passa entre as quadras 67 e 63. A CR-5 passa pelo lado oposto da 63. A confluência citada na lei da Praça Manoel de Freitas continua sem localização precisa. Falta delimitar a cobertura de cada CEP por face ou numeração. A Lei nº 1.418/1996 cita a ligação com a Alameda Jonas na primeira etapa.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -234,6 +619,14 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022, Goiás",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Morrinhos, código 5213806. Os códigos de face identificam lados de quadra, sem definir o CEP."
+        },
+        {
+          "titulo": "Lei nº 1.418/1996",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
+          "pagina": 3,
+          "nota": "Art. 2º, VI. A primeira etapa inclui obras na CR-01 desde a Rua Dr. Antônio Carneiro e na CR-02 desde a Avenida Antônio A. Rabelo até a alameda.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378"
         }
       ]
     },

@@ -8,6 +8,17 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Quadra 41 da Alameda Jonas no Cristo Redentor
+
+O art. 1º de cada lei de 12/09/2022 identifica a quadra 41 da Alameda Jonas Inocêncio Oliveira, na segunda etapa. São atos de desafetação usados como referência territorial. A grafia sem “de” também é pesquisável. Nenhum dos atos define o CEP ou altera a denominação da alameda.
+
+| Ato | Prefeitura | Exemplar arquivado |
+|---|---|---|
+| 3.798/2022 | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=368) · [PDF assinado, p. 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/55c18e57be0bf53a9d12bdca7469d5fa.pdf#page=1) | [Cópia pública](fontes/leis/apoio/lei-3798-2022-prefeitura.pdf) |
+| 3.799/2022 | [Ficha](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=369) · [PDF assinado, p. 1](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/afc47c0d39f216b1935651667d2ca089.pdf#page=1) | [Cópia pública](fontes/leis/apoio/lei-3799-2022-prefeitura.pdf) |
+
+A [revisão da alameda](HISTORICO-CRISTO-REDENTOR.md#da-alameda-jonas-à-rua-2) também confronta os trechos de obras das Leis nº 1.013/1991, 1.341/1995 e 1.418/1996.
+
 ## Ruas CR do Cristo Redentor
 
 As [onze ruas CR](HISTORICO-CRISTO-REDENTOR.md) já aparecem no CNEFE de 2010. Os atos de apoio abaixo identificam quadras e equipamentos. As assinaturas estão nos PDFs da Prefeitura. O nome do prédio, a concessão e a destinação do terreno não mudam o nome da via.

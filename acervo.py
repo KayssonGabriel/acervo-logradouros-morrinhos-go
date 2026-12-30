@@ -40,8 +40,11 @@ NOTAS_DE_TRECHO = {
     if ref.get('nota_trecho')
 }
 ENDERECOS_POR_BAIRRO_ANTERIOR = {}
+ENDERECOS_POR_VARIANTE = {}
 for endereco, pesquisa in PESQUISAS_DE_TRECHO.items():
     NOTAS_DE_TRECHO[endereco] = ' '.join(filter(None, (NOTAS_DE_TRECHO.get(endereco), pesquisa['nota_trecho'])))
+    for alias in pesquisa.get('nomes_pesquisa', []):
+        ENDERECOS_POR_VARIANTE.setdefault(expandir(chave(alias)), set()).add(endereco)
     if anterior := pesquisa.get('bairro_em_lista_anterior'):
         ENDERECOS_POR_BAIRRO_ANTERIOR.setdefault(chave(anterior), []).append(endereco)
 
@@ -518,6 +521,11 @@ def localizar(db, nome, bairro, cep, *, variantes=False, pendencia_cep=None):
                       {equivalencia_numerica}) {filtro_sufixo}
         '''
     if nome and not variantes:
+        # A variante documentada vale apenas para a combinação de nome, bairro e CEP revisada.
+        for endereco in ENDERECOS_POR_VARIANTE.get(expandir(nome), ()):
+            candidatos += ''' UNION SELECT trecho_id, 4 FROM consulta_atual
+                WHERE (nome_postal_publicado, bairro, cep_publicado) = (?, ?, ?)'''
+            parametros.extend(endereco)
         for tid, revisao in REVISOES.items():
             if any(chave(alias) == nome for alias in revisao.get('nomes_pesquisa', [])):
                 candidatos += ''' UNION SELECT trecho_id, 4 FROM consulta_atual

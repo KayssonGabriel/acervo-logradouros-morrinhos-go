@@ -144,6 +144,30 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_cristo_redentor_lotes_doados_e_variantes_documentadas(self):
+        for termo, fim in [('Rua 01, Cristo Redentor II', 164), ('Rua 2, Cristo Redentor II', 166),
+                           ('Rua Divino Bidon', 168), ('R. Francisco V. Alves', 170),
+                           ('Francisco V Alves Cristo Redentor 2', 170), ('Rua Francisco Vinuto Alves', 170)]:
+            with self.subTest(termo=termo):
+                via, = self.ler_json('/api/consulta', q=termo)['resultados']
+                self.assertEqual(via['cep_publicado'], f'75652-{fim}')
+                self.assertIn('memorial', via['nota_trecho'])
+                self.assertTrue(any(f.get('pagina') == 21 for f in via['fontes_de_trecho']))
+                self.assertFalse(via['historico_nomes'])
+        for termo in ('Rua Francisco V Alves, Centro', 'Francisco V Alves 75652-168'):
+            self.assertFalse(self.ler_json('/api/consulta', q=termo)['resultados'])
+
+    def test_cristo_redentor_alameda_jonas_preserva_quatro_ceps(self):
+        for termo in ('Alameda Jonas Inocêncio de Oliveira', 'Al. Jonas Inocêncio Oliveira'):
+            vias = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertCountEqual([v['cep_publicado'] for v in vias],
+                                  ['75652-071', '75652-134', '75652-142', '75652-190'])
+        via, = self.ler_json('/api/consulta', q='Jonas Inocêncio Oliveira, Cristo Redentor II')['resultados']
+        self.assertEqual(via['cep_publicado'], '75652-142')
+        self.assertIn('quadra 41', via['nota_trecho'])
+        self.assertEqual({f['ficha_prefeitura'].split('=')[-1] for f in via['fontes_de_trecho']
+                          if f.get('pdf_prefeitura_assinado') and '2022' in f['titulo']}, {'368', '369'})
+
     def test_cristo_redentor_separa_as_etapas_e_as_ruas_numeradas(self):
         for termo, fim in [('CR-03, Cristo Redentor II', 151), ('CR2 Cristo Redentor 2', 150),
                            ('CR-3, Jardim Santa Fé', 132), ('CR-3, Setor Cristo Redentor', 182),

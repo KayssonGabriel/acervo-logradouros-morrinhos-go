@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" width="1200" height="710" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">Cristo Redentor · ligações das ruas 1, 2, Divino Bidon e Francisco Vinuto Alves</title>
+<desc id="descricao">A Rua 2 liga a Rua 1 à Francisco Vinuto Alves. As duas e a Rua Divino Bidon encontram a Alameda Jonas. A posição das esquinas é esquemática. Os CEPs são os das fichas postais.</desc>
+<style>
+text {font-family:Arial,sans-serif;fill:#18333d;font-size:19px}
+.t {font-size:37px;font-weight:bold}
+.k {font-weight:bold;font-size:16px;letter-spacing:2px;fill:#146353}
+.b {font-weight:bold;font-size:21px}
+.m {fill:#146353;font-weight:bold}
+.s {font-size:17px;fill:#475c63}
+.c {text-anchor:middle}
+</style>
+<rect width="1200" height="710" fill="#f6f5ef"/>
+<text class="k" x="42" y="46">MORRINHOS · GO  /  CRISTO REDENTOR</text>
+<text class="t" x="40" y="96">Da Alameda Jonas à Rua 2</text>
+<text x="42" y="132">Ligações descritas pela Prefeitura em 2020 e CEPs da II Etapa na lista de dezembro de 2025</text>
+<rect x="40" y="164" width="728" height="392" rx="15" fill="white"/>
+<path d="M140 444V254H641V444M78 444H730M389 444V254" fill="none" stroke="#146353" stroke-width="9" stroke-linecap="round"/>
+<g stroke="#146353" stroke-width="4" fill="white">
+<circle cx="140" cy="254" r="10"/><circle cx="641" cy="254" r="10"/><circle cx="389" cy="254" r="10"/>
+<circle cx="140" cy="444" r="10"/><circle cx="641" cy="444" r="10"/><circle cx="389" cy="444" r="10"/>
+</g>
+<g class="c">
+<text class="b" x="389" y="200">Rua 2</text>
+<text class="m" x="389" y="229">75652-166  ·  72 m</text>
+<rect x="49" y="297" width="709" height="101" fill="white"/>
+<text class="b" x="140" y="324">Rua 1</text>
+<text class="b" x="389" y="324">Rua Divino Bidon</text>
+<text class="b" x="641" y="324">Rua Francisco</text>
+<text class="b" x="641" y="349">Vinuto Alves</text>
+<text class="m" x="140" y="377">75652-164 · 29 m</text>
+<text class="m" x="389" y="377">75652-168 · 55 m</text>
+<text class="m" x="641" y="377">75652-170 · 72 m</text>
+<text class="b" x="404" y="489">Alameda Jonas Inocêncio de Oliveira</text>
+<text class="s" x="404" y="526">Esquema sem escala. A ordem das esquinas é ilustrativa.</text>
+</g>
+<rect x="790" y="164" width="370" height="392" rx="15" fill="#e3ede8"/>
+<text class="k" x="812" y="202">CEPS DA ALAMEDA</text>
+<text x="812" y="243">Jardim Santa Fé</text><text class="m" x="1034" y="243">75652-134</text>
+<text x="812" y="285">Cristo Redentor</text><text class="m" x="1034" y="285">75652-190</text>
+<text x="812" y="327">Cristo Redentor II</text><text class="m" x="1034" y="327">75652-142</text>
+<text x="812" y="369">José Jesuíno Filho</text><text class="m" x="1034" y="369">75652-071</text>
+<path stroke="#9bbcb5" d="M812 398H1137"/>
+<text x="812" y="433">As leis de 2022 situam a quadra 41</text>
+<text x="812" y="461">na II Etapa. Falta localizar a divisão</text>
+<text x="812" y="489">entre os quatro CEPs por face</text>
+<text x="812" y="517">ou por faixa de numeração.</text>
+<text class="b" x="42" y="605">Como ler as medidas</text>
+<text x="42" y="639">O projeto prevê 456 m de meio-fio ao somar os dois lados das quatro ruas. Cada medida acima vale para um lado.</text>
+<text class="s" x="42" y="677">Fontes · Memorial de cálculo, p. 1  /  Lista municipal por bairro, pp. 7, 15 e 16  /  Correios  /  Leis nº 3.798 e 3.799 de 2022</text>
+</svg>

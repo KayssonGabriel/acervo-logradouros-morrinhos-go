@@ -474,6 +474,12 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Alameda Jonas e ruas da II Etapa do Cristo Redentor
+
+A [lista municipal (p. 16)](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16) e os [registros dos Correios](fontes/ceps/correios-2026-11-25-consolidado.csv) concordam para Rua 1 (75652-164), Rua 2 (75652-166), Rua Divino Bidon (75652-168) e Rua Francisco Vinuto Alves (75652-170). Os dois primeiros registros são distintos de CR-1 (75652-146) e CR-2 (75652-150). A forma “Francisco V Alves” do IBGE recupera a ficha de 75652-170.
+
+A [Alameda Jonas Inocêncio de Oliveira](fontes/ceps/correios-2026-11-25-consolidado.csv#L6-L9) tem quatro registros. Três aparecem na lista de dezembro de 2025, no Jardim Santa Fé (75652-134), no Cristo Redentor (75652-190) e na II Etapa (75652-142). O registro do Setor José Jesuíno Filho (75652-071) vem das consultas arquivadas dos Correios. As duas grafias da alameda recuperam os quatro CEPs. Os limites por face seguem em aberto. [Quadro de correspondências](HISTORICO-CRISTO-REDENTOR.md#da-alameda-jonas-à-rua-2) · [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados).
+
 ## Ruas CR-2 e CR-3 no Cristo Redentor
 
 A [revisão das onze ruas CR](HISTORICO-CRISTO-REDENTOR.md) compara as 18 fichas e distingue as faces localizadas dos limites de entrega. O buscador aceita “Cristo Redentor II” e “Cristo Redentor 2ª Etapa”. Na II Etapa, Rua 2 (75652-166) e Rua CR-2 (75652-150) continuam separadas.

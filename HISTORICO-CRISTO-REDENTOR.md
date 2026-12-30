@@ -1,12 +1,41 @@
-# Cristo Redentor · Ruas CR-1 a CR-11
+# Cristo Redentor · Alameda Jonas, ruas da II Etapa e ruas CR-1 a CR-11
 
-**Onze nomes e 18 fichas postais.** A pesquisa confirmou a posição das quadras 41, 47 e 63. As duas etapas têm registros próprios para CR-1 a CR-6. A CR-3 também aparece no Jardim Santa Fé. Nas fontes comparadas, CR-7 a CR-11 têm um CEP cada, na II Etapa.
+**Ruas com prefixo CR · onze nomes e 18 fichas postais.** A pesquisa confirmou a posição das quadras 41, 47 e 63. As duas etapas têm registros próprios para CR-1 a CR-6. A CR-3 também aparece no Jardim Santa Fé. Nas fontes comparadas, CR-7 a CR-11 têm um CEP cada, na II Etapa.
 
 No buscador, “Cristo Redentor II”, “Cristo Redentor 2” e “Cristo Redentor 2ª Etapa” selecionam a segunda etapa. A busca por “CR-3” sem bairro conserva as três fichas. Na II Etapa, “Rua 2” traz 75652-166 e “CR-2” traz 75652-150.
 
 ![Ruas e faces de quadra do Cristo Redentor](pesquisa-cartografica/cristo-redentor-ruas-cr.svg)
 
-## CEPs e grafias encontradas
+## Da Alameda Jonas à Rua 2
+
+O [memorial municipal de 2020, p. 1](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/MEMORIAL-DE-CALCULO.pdf#page=1) descreve quatro ruas no conjunto de lotes doados do Cristo Redentor. A Rua 2 liga a Rua 1 à Francisco Vinuto Alves. A Divino Bidon também chega à Rua 2. As três vias transversais têm a Alameda Jonas como outra extremidade da obra. As tomadas de preços [08/2020](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf#page=21) e [10/2021](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf#page=21) reproduzem o quadro na página 21. A soma dos meios-fios dos dois lados dá 456 m.
+
+| Rua na II Etapa | CEP nos Correios | Limites da obra | Medida por lado | Quadra/face do IBGE em 2022 |
+|---|---|---|---:|---|
+| 1 | [75652-164](fontes/ceps/correios-2026-11-25-consolidado.csv#L168) | Alameda Jonas até Rua 2 | 29 m | 030/003 |
+| 2 | [75652-166](fontes/ceps/correios-2026-11-25-consolidado.csv#L251) | Rua 1 até Francisco Vinuto Alves | 72 m | Sem registro no setor 0097 |
+| Divino Bidon | [75652-168](fontes/ceps/correios-2026-11-25-consolidado.csv#L600) | Alameda Jonas até Rua 2 | 55 m | 030/005 |
+| Francisco Vinuto Alves | [75652-170](fontes/ceps/correios-2026-11-25-consolidado.csv#L657) | Alameda Jonas até Rua 2 | 72 m | 016/006 |
+
+**De onde vêm os CEPs.** A [lista municipal de dezembro de 2025, p. 16](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16) identifica a II Etapa e distingue a Rua 1 da CR-1 (75652-146) e a Rua 2 da CR-2 (75652-150). As quatro linhas da tabela também aparecem nas edições de [novembro de 2024](https://morrinhos.go.gov.br/wp-content/uploads/2024/11/DNE_Lista_de_Logradouros_Ordem_Alfabetica_241113_172319.pdf#page=3) e [janeiro de 2025, p. 12](https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf#page=12). Não foi localizada lei que substitua esses nomes nas fontes examinadas. O memorial de obra não especifica etapa, quadra, CEP ou numeração.
+
+**Como localizar.** O [CNEFE 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) registra no [setor 0097](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000097/A3_521380605000097_MSU.pdf) duas ocorrências da Rua 1, três de Divino Bidon e cinco de “Francisco V Alves”. A busca aceita a abreviação do IBGE. Os registros usam o CEP geral antigo e identificam o setor sem distinguir a etapa. A [Base de Faces](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip) consultada não forneceu as três geometrias correspondentes. O [esquema das ligações](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) preserva os encontros descritos no memorial. Ainda faltam a posição das esquinas e a distribuição das entregas por face.
+
+### Quatro CEPs da Alameda Jonas Inocêncio de Oliveira
+
+| Bairro nos [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L6-L9) | CEP | Lista municipal de dezembro de 2025 |
+|---|---|---|
+| Jardim Santa Fé | 75652-134 | [p. 7](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=7) |
+| Setor Cristo Redentor | 75652-190 | [p. 15](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=15) |
+| Setor Cristo Redentor – II Etapa | 75652-142 | [p. 16](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16) |
+| Setor José Jesuíno Filho | 75652-071 | Não localizado nessa edição |
+
+- Em 1991, a [Lei nº 1.013, art. 2º, I](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991#page=2), já situava a obra de drenagem da alameda entre Santa Fé e o final do Cristo Redentor.
+- A [Lei nº 1.341/1995, art. 2º, V](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1#page=2), cita a alameda entre CR-2 e CR-10 e as ruas CR-5 a CR-10 entre a Avenida Antônio Alves Rabelo e a alameda. A [Lei nº 1.418/1996, art. 2º, VI](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf#page=3), identifica na primeira etapa as ligações da CR-01 desde a Rua Dr. Antônio Carneiro e da CR-02 desde a Avenida Antônio A. Rabelo até a alameda.
+- As Leis nº [3.798](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/55c18e57be0bf53a9d12bdca7469d5fa.pdf) e [3.799](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/afc47c0d39f216b1935651667d2ca089.pdf), de 12/09/2022, situam a quadra 41 na II Etapa. O art. 1º de ambas traz “Alameda Jonas Inocêncio Oliveira”. A busca aceita a forma com ou sem “de”. Os atos tratam de desafetação. Não demonstram que os lotes de 2022 sejam os citados na obra de 2020.
+- A [planta de 2025](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) e o [setor 0098 do IBGE](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf) ajudam a reconhecer o entorno da Rua 29 e do Jardim Santa Fé. A quadra 41 da Prefeitura e as quadras censitárias usam numerações independentes. Falta uma fonte postal que indique a mudança de CEP por lado, quadra ou número ao longo da alameda.
+
+## CEPs e grafias encontradas nas ruas CR
 
 A [Prefeitura](https://morrinhos.go.gov.br/codigo-de-enderecamento-postal-cep/) publica as listas por [bairro, p. 16](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16) e por [logradouro, p. 12](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=12). As 18 combinações coincidem com as [consultas arquivadas dos Correios, linhas 547 a 564](fontes/ceps/correios-2026-11-25-consolidado.csv#L547-L564). A coluna “Setor” reproduz o cadastro sem indicação de etapa. Os números dos censos contam registros por nome em Morrinhos, somando as localidades.
 

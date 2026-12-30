@@ -1,6 +1,66 @@
 {
   "fontes": [
     {
+      "id": "memorial-meio-fio-cristo-2020",
+      "titulo": "Prefeitura de Morrinhos, memorial de cálculo dos meios-fios, Cristo Redentor (lotes doados)",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/MEMORIAL-DE-CALCULO.pdf",
+      "arquivo": "MEMORIAL-DE-CALCULO.pdf",
+      "publicacao": "2020",
+      "tipo": "memorial municipal de obra",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "9edfd42cd0a2cacfa98e40b7ea951bd3bd70cb7eaf620e54367d2604aea2904f"
+    },
+    {
+      "id": "ibge-0098-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0098 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000098/A3_521380605000098_MSU.pdf",
+      "arquivo": "A3_521380605000098_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "89f40dff0cf783f10dcdad69348875264dbf9e5a41b5127ef7377a7aeb04d079"
+    },
+    {
+      "id": "lei-3798-2022-prefeitura",
+      "titulo": "Lei nº 3.798/2022, quadra 41 da Alameda Jonas na II Etapa do Cristo Redentor",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/55c18e57be0bf53a9d12bdca7469d5fa.pdf",
+      "arquivo": "lei-3798-2022-prefeitura.pdf",
+      "publicacao": "2022-09-12",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "50c0461faecb68d7ca9d38dd14f4a1dcaeaae2ec822e1c9d1509257be8d72b30",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=368",
+      "pdf_prefeitura_assinado": true
+    },
+    {
+      "id": "lei-3799-2022-prefeitura",
+      "titulo": "Lei nº 3.799/2022, quadra 41 da Alameda Jonas na II Etapa do Cristo Redentor",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/afc47c0d39f216b1935651667d2ca089.pdf",
+      "arquivo": "lei-3799-2022-prefeitura.pdf",
+      "publicacao": "2022-09-12",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "f20965edc49051eb025d6487e1b0288f811ef75debddb2ffe1bc375154d27d49",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=369",
+      "pdf_prefeitura_assinado": true
+    },
+    {
       "id": "lei-3125-2015-prefeitura",
       "titulo": "Lei nº 3.125/2015, esquina da CR-1 com a Rua Dr. Antônio Carneiro",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a9f20bfef8792d30094b5f9e2be65eb2.pdf",
@@ -1149,7 +1209,7 @@
     },
     {
       "id": "lei-1341-1995-camara",
-      "titulo": "Lei nº 1.341/1995, pavimentação no Setor Aeroporto",
+      "titulo": "Lei nº 1.341/1995, pavimentação no Setor Aeroporto e no Cristo Redentor",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1846/Lei-1",
       "arquivo": "lei-1341-1995-camara.pdf",
       "publicacao": "1995",
@@ -1393,7 +1453,7 @@
     },
     {
       "id": "tomada-precos-08-2020",
-      "titulo": "Tomada de Preços nº 08/2020, meios-fios no Jardim Vera Cruz",
+      "titulo": "Tomada de Preços nº 08/2020, meios-fios no Jardim Vera Cruz e no Cristo Redentor",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/08-20-TP-Construcao-de-Meio-fios.pdf",
       "arquivo": "tomada-precos-08-2020.pdf",
       "publicacao": "2020",
@@ -1407,7 +1467,7 @@
     },
     {
       "id": "tomada-precos-10-2021",
-      "titulo": "Tomada de Preços nº 10/2021, meios-fios no Jardim Vera Cruz",
+      "titulo": "Tomada de Preços nº 10/2021, meios-fios no Jardim Vera Cruz e no Cristo Redentor",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/10-21-Edital-1.pdf",
       "arquivo": "tomada-precos-10-2021.pdf",
       "publicacao": "2021",
@@ -1421,7 +1481,7 @@
     },
     {
       "id": "lei-1418-1996-prefeitura",
-      "titulo": "Lei nº 1.418/1996, art. 2º, I, IV e V, Vila Nossa Senhora do Carmo, Setor Aeroporto e Jardim Santa Fé",
+      "titulo": "Lei nº 1.418/1996, art. 2º, I, IV, V e VI, Vila Nossa Senhora do Carmo, Setor Aeroporto, Jardim Santa Fé e Cristo Redentor",
       "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/c992dbcb8f236a014abf8246acf08bfd.pdf",
       "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2378",
       "pdf_prefeitura_assinado": true,
@@ -1634,7 +1694,7 @@
       "id": "lei-1013-1991",
       "arquivo": "lei-1013-1991.pdf",
       "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2913/Lei-n-1013-1991",
-      "titulo": "Lei nº 1.013/1991 · Pavimentação das ruas 01, 04 e 06 no JK",
+      "titulo": "Lei nº 1.013/1991 · Pavimentação das ruas 01, 04 e 06 no JK e drenagem na Alameda Jonas",
       "publicacao": "1991-06-21",
       "tipo": "lei municipal",
       "paginas": [
