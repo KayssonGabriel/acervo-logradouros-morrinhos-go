@@ -220,6 +220,8 @@ def interpretar(termo, bairro):
     if numero and expandir(chave(nome_informado[:numero.start()])) not in TIPOS:
         nome_informado = NUMERO_EXPLICITO.sub('', nome_informado)
     nome = chave(nome_informado)
+    # O edital nº 13/2018 usa BV I na abertura e BV 01 no memorial da mesma obra.
+    nome = re.sub(r'^((?:r(?:ua)? )?bv )i(?= |$)', r'\g<1>1', nome)
     # A letra distingue CP-7A de CP-7, inclusive nas grafias CP07A e CP-7-A.
     nome = re.sub(r'\bcp\s*0*(\d+)\s*a\b', r'cp \1a', nome)
     digitos = next(iter(ceps), None)

@@ -1,6 +1,68 @@
 {
   "fontes": [
     {
+      "id": "tomada-precos-13-2018",
+      "titulo": "Tomada de Preços nº 13/2018, pavimentação da BV I no Bela Vista",
+      "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+      "arquivo": "tomada-precos-13-2018.pdf",
+      "publicacao": "2018",
+      "tipo": "edital municipal",
+      "paginas": [
+        1,
+        18
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "d2cdc8841c764aa7f623e49b2003299ebccc61e51e515bb1897af7b7e8044cad"
+    },
+    {
+      "id": "ibge-0021-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0021 de Morrinhos",
+      "url": "/fontes/mapas/521380605000021.pdf",
+      "arquivo": "521380605000021.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "618f2ba184d243d11f1d172054a40f1a4d2114a65feaf0fea6fb3e747de01ec3",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000021/A4/521380605000021.pdf"
+    },
+    {
+      "id": "ibge-0022-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0022 de Morrinhos",
+      "url": "/fontes/mapas/521380605000022.pdf",
+      "arquivo": "521380605000022.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "053a6a66cb3f3f47eea608e839d6bb69e8cc5196c780fc7ea34004e327ee0600",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000022/A4/521380605000022.pdf"
+    },
+    {
+      "id": "ibge-0063-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0063 de Morrinhos",
+      "url": "/fontes/mapas/521380605000063.pdf",
+      "arquivo": "521380605000063.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "11d26d90fba4056209fe7378b514db101a3d27d99237fd387bf401beb3a10af1",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000063/A3/521380605000063.pdf"
+    },
+    {
       "id": "convite-34-2015-meios-fios",
       "titulo": "Prefeitura de Morrinhos, Convite nº 34/2015, levantamento de meios-fios em Renato Fernandes e Cristina",
       "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Convite-34-15-Edital.pdf",

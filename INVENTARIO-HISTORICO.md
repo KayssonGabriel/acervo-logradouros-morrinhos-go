@@ -2,7 +2,7 @@
 
 **983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Cristina Park](HISTORICO-CRISTINA-PARK.md) · [Dona Ondina](HISTORICO-DONA-ONDINA.md) · [Cordeiro II](HISTORICO-CORDEIRO-II.md) · [Cristo Redentor e Alameda Jonas](HISTORICO-CRISTO-REDENTOR.md) · [Jardim Santa Fé e José Jesuíno Filho](HISTORICO-SANTA-FE-E-JOSE-JESUINO.md) · [Jardim Bela Vista e etapas II a IV](HISTORICO-JARDIM-BELA-VISTA.md) · [Jardim Portugal, Hadassa e ruas FC](HISTORICO-JARDIM-PORTUGAL.md) · [Geraldino, Rodrigo e Correia Bueno](HISTORICO-GERALDINO-E-RODRIGO.md) · [Cordeiro, Adedimas e Cristina](HISTORICO-CORDEIRO-ADEDIMAS.md) · [Professor José Cândido e BV-1](HISTORICO-CORDEIRO-BV-1.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -11,9 +11,9 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
 | Nome em fonte | 45 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 337 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nota territorial | 344 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 27 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 206 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Menção no mapa | 199 | Ler o recorte e distinguir a via de uma referência do entorno. |
 | Triagem inicial | 357 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
@@ -584,16 +584,16 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-580 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [3](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-580 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [3](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [4](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-582 | Rua BV-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-584 | Rua BV-4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-586 | Rua BV-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
-| 75652-588 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-588 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [3](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-590 | Rua BV-6 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-592 | Rua BV-7 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-594 | Rua BV-3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) [2](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
 | 75652-596 | Rua BV-8 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
-| 75652-598 | Rua BV-9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-598 | Rua BV-9 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-600 | Rua BV-10 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-602 | Rua BV-11 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 
@@ -601,15 +601,15 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-620 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-620 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [3](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-622 | Rua BV-1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 
 ### Jardim Bela Vista IV
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-630 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
-| 75652-632 | Rua BV-1B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-630 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [3](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
+| 75652-632 | Rua BV-1B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-634 | Rua BV-3B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 | 75652-636 | Rua BV-2B | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-bela-vista-bv) |
 
@@ -713,7 +713,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-490 | Rua BV-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
+| 75652-490 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
 
 ### Jardim Renascer
 
@@ -971,7 +971,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-550 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
+| 75652-550 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [3](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
 | 75652-552 | Rua Jonas Romano | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
 | 75652-554 | Rua Casimiro Luiz Ferreira | Nome em fonte | Rua Cassimiro Luiz Ferreira | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
 | 75652-556 | Rua Maria Amabini de Moraes | Nome em fonte | Rua Maria Amabine de Morais | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
@@ -987,7 +987,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-610 | Rua BV-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
+| 75652-610 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
 
 ### Residencial Darcy Chaves
 
@@ -1112,7 +1112,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-640 | Rua BV-1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
+| 75652-640 | Rua BV-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
 | 75652-642 | Rua Eli Ribeiro Dias | Triagem inicial | — | — |
 
 ### Residencial dos Ipês
@@ -1215,12 +1215,12 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-344 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
 | 75652-348 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-352 | Rua Geraldino de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-de-freitas) [2](pesquisa-cartografica/trechos-em-pesquisa.html#geraldino-rodrigo-aeroporto) |
-| 75652-354 | Rua Professor José Cândido | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
+| 75652-354 | Rua Professor José Cândido | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
 | 75652-380 | Rua MV-1 | Nota territorial | Viela MV-1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
 | 75652-382 | Rua 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
 | 75652-384 | Rua 3 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
 | 75652-386 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) |
-| 75652-500 | Rua BV 1 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
+| 75652-500 | Rua BV 1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
 
 ### Setor Cordeiro II
 
@@ -1240,7 +1240,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-188 | Rua Doutor Antonio Carneiro | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-190 | Alameda Jonas Inocêncio de Oliveira | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#alameda-jonas-cep) [2](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-lotes-doados) [3](pesquisa-cartografica/trechos-em-pesquisa.html#pista-luiz-nunes-de-melo) |
 | 75652-192 | Rua Doutor Sílvio de Melo | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
-| 75652-194 | Rua Professor José Cândido | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
+| 75652-194 | Rua Professor José Cândido | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-candido) [3](pesquisa-cartografica/trechos-em-pesquisa.html#rua-professor-jose-candido) |
 | 75652-196 | Rua 29 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cristo-redentor-rua-29) |
 | 75652-198 | Rua CR-4 | Nota territorial | — | — |
 | 75652-200 | Morro Manoel Mendonça | Triagem inicial | — | — |
@@ -1297,10 +1297,10 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75652-472 | Rua FC-2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 | 75652-474 | Rua Jordelina de Freitas | Triagem inicial | — | — |
 | 75652-476 | Rua Gustavo Emílio Felter | Triagem inicial | — | — |
-| 75652-478 | Rua Josina Barbosa de Freitas | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
+| 75652-478 | Rua Josina Barbosa de Freitas | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
 | 75652-480 | Rua FC-1 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-fc1-felicio-irineia) |
 | 75652-484 | Rua A Salvador Costa | Triagem inicial | — | — |
-| 75652-486 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
+| 75652-486 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [3](pesquisa-cartografica/trechos-em-pesquisa.html#portugal-hadassa-fc-5) |
 
 ### Setor José Jesuíno Filho
 

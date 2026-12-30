@@ -474,6 +474,12 @@ Em Sol Nascente, os CNEFEs de 2010 e 2022 registram a Rua 10 nas faces 1 das qua
 
 O recorte D5 da planta de 2025 traz a inscrição «Avenida A» nessa diagonal. As listas e os Correios têm uma ficha de Avenida A com CEP 75650-308 e o CNEFE 2022 situa as ocorrências de Avenida A do Jardim América a leste da Rua 2. A inscrição do mapa fica registrada como divergência cartográfica. A equivalência postal abrange apenas Avenida 2 e Rua 2 no CEP 75650-282. [Planta municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf) · [CNEFE 2022 de Morrinhos](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip) · [Lista de dezembro, p. 4](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=4)
 
+## Professor José Cândido e BV-1 no Cordeiro
+
+Os [Correios](fontes/ceps/correios-2026-11-25-consolidado.csv#L869-L870) registram a Professor José Cândido no Cordeiro (75652-354) e no Cristo Redentor (75652-194). A Prefeitura traz apenas o segundo CEP nas edições de dezembro de 2025 [por bairro](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=16) e [por nome](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf#page=19).
+
+A busca por BV I, grafia do [edital de 2018](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf), recupera as oito fichas postais da BV-1 e a ficha do prolongamento com CEPs de referência. Os 18 registros da face oeste no Cordeiro usam o antigo CEP geral. A cobertura do 75652-500 e a transição para Josina Barbosa de Freitas continuam em aberto. [Fontes e fichas](HISTORICO-CORDEIRO-BV-1.md) · [Mapa](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-professor-jose-candido-bv-1).
+
 ## Cordeiro, Desmembramento Doutor Adedimas e Setor Cristina
 
 A [tabela de correspondência](HISTORICO-CORDEIRO-ADEDIMAS.md) identifica os 12 CEPs que mantiveram a numeração entre janeiro e dezembro de 2025. A busca reconhece o bairro anterior em cada ficha. O [mapa](pesquisa-cartografica/trechos-em-pesquisa.html#cordeiro-adedimas) destaca a inversão das ruas 2 e 3 e o conflito de identificação entre FC 01 e David Troncoso Carrera a leste de Rodrigo. A consulta arquivada do 75652-330 não retornou endereço. A eventual substituição pelo 75652-367 continua em aberto.

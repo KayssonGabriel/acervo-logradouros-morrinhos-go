@@ -144,6 +144,39 @@ class TestInterface(unittest.TestCase):
         vias = self.ler_json('/api/consulta', q='Rua Sebastião Godoy')['resultados']
         self.assertEqual({v['cep_publicado'] for v in vias}, {'75652-738', '75652-742', '75652-750'})
 
+    def test_bv_romano_preserva_os_trechos_da_bv_1(self):
+        def resultados(nome):
+            return self.ler_json('/api/consulta', q=nome)['resultados']
+        ruas = resultados('Rua BV-1')
+        self.assertEqual(len(ruas), 9)
+        for termo in ('Rua BV I', 'R. BV I', 'BV I', 'Rua BV-01'):
+            with self.subTest(termo=termo):
+                self.assertCountEqual([r['trecho_id'] for r in ruas],
+                                      [r['trecho_id'] for r in resultados(termo)])
+        self.assertEqual({r['cep_publicado'] for r in resultados('Rua BV I Setor Cordeiro')},
+                         {'75652-500', None})
+
+    def test_bv_1_preserva_ramais_e_josina(self):
+        for nome, fim in [('Rua BV-1B', '632'), ('Rua BV-1A', '622'),
+                          ('Rua Josina Barbosa de Freitas', '478'), ('75652-500', '500')]:
+            with self.subTest(nome=nome):
+                resultados = self.ler_json('/api/consulta', q=nome)['resultados']
+                if fim == '500':
+                    self.assertCountEqual([v['cep_publicado'] for v in resultados], ['75652-500', None])
+                via, = [v for v in resultados if v['cep_publicado']]
+                self.assertEqual(via['cep_publicado'], '75652-' + fim)
+                if fim in ('478', '500'):
+                    self.assertIn('Josina Barbosa de Freitas', via['nota_trecho'])
+                    self.assertTrue(via['fontes_de_trecho'])
+
+    def test_professor_jose_candido_preserva_as_fontes_por_bairro(self):
+        ruas = self.ler_json('/api/consulta', q='Rua Professor José Cândido')['resultados']
+        notas = {v['cep_publicado']: v['nota_trecho'] for v in ruas}
+        self.assertEqual(set(notas), {'75652-354', '75652-194'})
+        self.assertIn('consulta dos Correios', notas['75652-354'])
+        self.assertIn('São Pedro', notas['75652-194'])
+        self.assertTrue(all(v['fontes_de_trecho'] for v in ruas))
+
     def test_cordeiro_preserva_os_nomes_do_edital_e_da_planta(self):
         for nome, fim in [('Rua David Troncoso Carrera', '328'), ('Rua Davi Troncoso Carrera', '328'),
                           ('Rua da AABB', '322'), ('Rua José Elias Borges, Setor Cordeiro', '322'),

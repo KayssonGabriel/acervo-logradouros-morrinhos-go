@@ -1,6 +1,453 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Professor José Cândido",
+      "bairro": "Setor Cordeiro",
+      "cep": "75652-354",
+      "nota_trecho": "O CEP 75652-354 consta na consulta dos Correios para o Setor Cordeiro. As duas listas de dezembro de 2025 só trazem o 75652-194, no Cristo Redentor. Nos censos de 2010 e 2022, os registros da rua indicam Cristo Redentor ou São Pedro. Falta localizar a parte atendida pelo 75652-354. A praça de mesmo nome é outro logradouro.",
+      "fontes": [
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L869",
+          "nota": "Rua Professor José Cândido, Setor Cordeiro, CEP 75652-354."
+        },
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "A única linha da rua é do Cristo Redentor."
+        },
+        {
+          "titulo": "Lista alfabética municipal de dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025-ordem-alfabetica-dos-logradouros.pdf",
+          "pagina": 19,
+          "nota": "A edição alfabética também registra apenas 75652-194."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado de São Pedro e cruzamento com Antônio Carneiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado do Cristo Redentor em frente ao setor 0109."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "De Antônio Alves Rabelo a Beraldino Jesuíno de Souza."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontro da Professor José Cândido com a CR-3 e a Rua 29."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0021 de Morrinhos",
+          "url": "/fontes/mapas/521380605000021.pdf",
+          "pagina": 1,
+          "nota": "Da Antônio Alves Rabelo até a CR-3, a via conserva o nome Professor José Cândido."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0022 de Morrinhos",
+          "url": "/fontes/mapas/521380605000022.pdf",
+          "pagina": 1,
+          "nota": "A Professor José Cândido já encontrava a Antônio Carneiro em 2010."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2010",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip",
+          "nota": "Contagem de ocorrências por setor e localidade, sem endereços individuais."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 5,
+          "nota": "O setor fiscal 010 inclui a Professor José Cândido no Cristo Redentor. O cadastro fiscal não delimita CEPs.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Professor José Cândido",
+      "bairro": "Setor Cristo Redentor",
+      "cep": "75652-194",
+      "nota_trecho": "Os mapas de 2010 e 2022 identificam a via até a CR-3, onde começa a indicação de Rua 29. Entre Jonas Inocêncio de Oliveira e Antônio Carneiro, o CNEFE de 2022 registra Cristo Redentor no lado sul e São Pedro no lado norte. A lista municipal registra o CEP 75652-194. Falta delimitar a entrega por lado e identificar o trecho do Cordeiro.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 16,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L870",
+          "nota": "Rua Professor José Cândido, Setor Cristo Redentor, CEP 75652-194."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0109 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000109/A3_521380605000109_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado de São Pedro e cruzamento com Antônio Carneiro."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0110 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000110/A3_521380605000110_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado do Cristo Redentor em frente ao setor 0109."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0111 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000111/A3_521380605000111_MSU.pdf",
+          "pagina": 1,
+          "nota": "De Antônio Alves Rabelo a Beraldino Jesuíno de Souza."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0112 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000112/A3_521380605000112_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontro da Professor José Cândido com a CR-3 e a Rua 29."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0021 de Morrinhos",
+          "url": "/fontes/mapas/521380605000021.pdf",
+          "pagina": 1,
+          "nota": "Da Antônio Alves Rabelo até a CR-3, a via conserva o nome Professor José Cândido."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0022 de Morrinhos",
+          "url": "/fontes/mapas/521380605000022.pdf",
+          "pagina": 1,
+          "nota": "A Professor José Cândido já encontrava a Antônio Carneiro em 2010."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2010",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2010/GO/52138060500.zip",
+          "nota": "Contagem de ocorrências por setor e localidade, sem endereços individuais."
+        },
+        {
+          "titulo": "Lei nº 3.011/2013, planta de valores",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/2765/Lei-n-3011-2013",
+          "pagina": 5,
+          "nota": "O setor fiscal 010 inclui a Professor José Cândido no Cristo Redentor. O cadastro fiscal não delimita CEPs.",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV 1",
+      "bairro": "Setor Cordeiro",
+      "cep": "75652-500",
+      "nota_trecho": "O CNEFE de 2022 situa os 18 registros da BV 1 no Cordeiro na face 001/004 do setor 0092, entre a Avenida Coronel Fernando Barbosa e a transversal que o IBGE identifica como Cassimiro Luiz Ferreira. A planta municipal imprime Josina Barbosa de Freitas no trecho até a FC-5. Falta confirmar quais frentes usam 75652-500. A Lei nº 4.113/2025 não identifica o CEP do prolongamento.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 15,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L466",
+          "nota": "Rua BV 1, Setor Cordeiro, CEP 75652-500."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado da BV-1 junto à FC-5."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 001/004 e 004/002 na BV-1."
+        },
+        {
+          "titulo": "Lei nº 4.113/2025, art. 1º, III",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2e5443046b8d8cb4f8145dd1872d0c2f.pdf",
+          "pagina": 1,
+          "nota": "A lei destina uma área ao prolongamento da FC-05 e da BV-1. Não informa o CEP da área.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2910",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/3121/lei-4113-2025"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua Josina Barbosa de Freitas",
+      "bairro": "Setor Irinéia de Freitas",
+      "cep": "75652-478",
+      "nota_trecho": "A planta municipal indica Josina Barbosa de Freitas entre a Avenida Coronel Fernando Barbosa e a FC-5. Nesse alinhamento, o IBGE usa BV 1 na face 026/004 do setor 0024 e na face oposta 001/004 do setor 0092. A lei de 2025 cita Josina como localização da área destinada à FC-05 e à BV-1. Falta comprovar onde termina cada CEP.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 17,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L774",
+          "nota": "Rua Josina Barbosa de Freitas, Setor Irinéia de Freitas, CEP 75652-478."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado da BV-1 junto à FC-5."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 001/004 e 004/002 na BV-1."
+        },
+        {
+          "titulo": "Lei nº 4.113/2025, art. 1º, III",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/2e5443046b8d8cb4f8145dd1872d0c2f.pdf",
+          "pagina": 1,
+          "nota": "A lei destina uma área ao prolongamento da FC-05 e da BV-1. Não informa o CEP da área.",
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2910",
+          "camara": "https://leis.morrinhos.go.leg.br/leis/3121/lei-4113-2025"
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-1",
+      "bairro": "Jardim Primavera",
+      "cep": "75652-490",
+      "nota_trecho": "A BV-1 é a única via publicada para o Jardim Primavera na lista municipal de dezembro de 2025. As 15 faces da BV 1 identificadas no IBGE têm registros em Bela Vista e Cordeiro ou não têm registros de endereço. Falta localizar o trecho do Jardim Primavera.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 6,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L471",
+          "nota": "Rua BV-1, Jardim Primavera, CEP 75652-490."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 5,
+          "nota": "A lista de janeiro de 2025 já trazia este CEP."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontro da BV-1 com a BV-9."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Ligação entre BV-1 e BV-1B."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-1",
+      "bairro": "Residencial Califórnia",
+      "cep": "75652-610",
+      "nota_trecho": "A lista municipal identifica a BV-1 no Residencial Califórnia com este CEP desde pelo menos janeiro de 2025. O CNEFE de 2022 não identifica o residencial nas faces da BV 1. Falta uma planta que situe a frente do residencial nessa via.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L473",
+          "nota": "Rua BV-1, Residencial Califórnia, CEP 75652-610."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "Nome, bairro e CEP na edição de janeiro de 2025."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontro da BV-1 com a BV-9."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Ligação entre BV-1 e BV-1B."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
+      "via": "Rua BV-1",
+      "bairro": "Residencial dos Buritis",
+      "cep": "75652-640",
+      "nota_trecho": "A lista municipal reúne a BV-1 e a Rua Eli Ribeiro Dias no Residencial dos Buritis, com CEPs distintos. Nas faces da BV 1, o CNEFE de 2022 não indica o residencial. Falta uma planta que situe o trecho e mostre se as duas vias se encontram.",
+      "fontes": [
+        {
+          "titulo": "Lista municipal por bairro, dezembro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf",
+          "pagina": 11,
+          "nota": "Nome, bairro e CEP na lista de dezembro de 2025."
+        },
+        {
+          "titulo": "Correios, consulta arquivada",
+          "url": "https://github.com/KayssonGabriel/acervo-logradouros-morrinhos-go/blob/main/fontes/ceps/correios-2026-11-25-consolidado.csv#L474",
+          "nota": "Rua BV-1, Residencial dos Buritis, CEP 75652-640."
+        },
+        {
+          "titulo": "Lista municipal por bairro, janeiro de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/01/DNE_Lista_de_Logradouros_por_bairro.pdf",
+          "pagina": 8,
+          "nota": "A lista de janeiro já identificava as duas ruas no residencial."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontro da BV-1 com a BV-9."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Ligação entre BV-1 e BV-1B."
+        },
+        {
+          "titulo": "Planta municipal de 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Nomes e cruzamentos impressos pela Prefeitura. As quadras municipais têm numeração própria."
+        },
+        {
+          "titulo": "IBGE, Base de Faces de Logradouros de 2022",
+          "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
+          "nota": "Os pares indicam quadra e face censitárias. Uma face corresponde a um lado da rua."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
+        }
+      ]
+    },
+    {
       "via": "Avenida Coronel Fernando Barbosa",
       "bairro": "Setor Cordeiro",
       "cep": "75652-320",
@@ -1106,7 +1553,7 @@
       "via": "Rua BV-1",
       "bairro": "Residencial Antônio Correia Bueno",
       "cep": "75652-550",
-      "nota_trecho": "A BV-1 acompanha o lado leste do residencial e encontra a Rua Jonas Romano junto à quadra censitária 004. O CNEFE usa outras localidades nas faces 001/004 e 004/002. Falta delimitar os CEPs por face entre o residencial, o Cordeiro e o Bela Vista.",
+      "nota_trecho": "A BV-1 acompanha o lado leste do residencial e encontra a Rua Jonas Romano junto à quadra censitária 004. O CNEFE usa outras localidades nas faces 001/004 e 004/002. Falta delimitar os CEPs por face entre o residencial, o Cordeiro e o Bela Vista. Na face 001/004, o CNEFE identifica Cordeiro. Na 004/002, entre Cassimiro e Jonas, identifica Jardim Bela Vista. O limite da cobertura do 75652-550 exige confirmação postal.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -1140,6 +1587,12 @@
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
           "pagina": 1,
           "nota": "Cruzamentos entre as ruas do Residencial Antônio Correia Bueno. As numerações censitária e municipal são distintas."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Lado da BV-1 junto à FC-5."
         }
       ]
     },
@@ -2480,7 +2933,7 @@
       "via": "Rua FC-5",
       "bairro": "Setor Irinéia de Freitas",
       "cep": "75652-486",
-      "nota_trecho": "A Lei nº 2.813/2011 situa a quadra municipal 15 na FC-5, Setor Irinéa de Freitas Chaves. O CNEFE registra Irineia Chaves nas faces 020/003 e 024/003 do setor 0024, junto à Salvador A. Costa. Falta confirmar até onde o CEP alcança o prolongamento junto à BV-1.",
+      "nota_trecho": "A Lei nº 2.813/2011 situa a quadra municipal 15 na FC-5, Setor Irinéa de Freitas Chaves. O CNEFE registra Irineia Chaves nas faces 020/003 e 024/003 do setor 0024, junto à Salvador A. Costa. Falta confirmar até onde o CEP alcança o prolongamento junto à BV-1. No encontro com a FC-5, a planta imprime Josina Barbosa de Freitas e o IBGE usa BV 1. A face 026/004 não tem registro de endereço no CNEFE de 2022.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -2532,6 +2985,12 @@
           "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
           "pagina": 1,
           "nota": "Cruzamentos das ruas FC no setor 0024."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 001/004 e 004/002 na BV-1."
         }
       ]
     },
@@ -2691,7 +3150,7 @@
       "via": "Rua BV-1",
       "bairro": "Jardim Bela Vista II",
       "cep": "75652-588",
-      "nota_trecho": "A BV-1 acompanha o lado oeste do Bela Vista II. A Prefeitura cita a quadra 16-A com frentes na BV-1 e na BV-7. A planta indica 16 nesse alinhamento. Não foi localizado o limite de entrega entre as etapas.",
+      "nota_trecho": "A BV-1 acompanha o lado oeste do Bela Vista II. A Prefeitura cita a quadra 16-A com frentes na BV-1 e na BV-7. A planta indica 16 nesse alinhamento. Não foi localizado o limite de entrega entre as etapas. O edital de 2018 usa BV I e BV 01. A coordenada principal fica junto à BV-9 e à BV-1B, sem delimitar os 392 m da obra.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -2741,6 +3200,30 @@
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
           "pdf_camara_assinado": true,
           "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, objeto",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 1,
+          "nota": "A abertura usa BV I e indica uma coordenada principal para o conjunto de obras."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, memorial",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 18,
+          "nota": "O memorial usa BV 01 para a mesma obra no Bela Vista. Prevê 392 m sem indicar os dois extremos."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0063 de Morrinhos",
+          "url": "/fontes/mapas/521380605000063.pdf",
+          "pagina": 1,
+          "nota": "A BV 1 já encontrava a BV 9 antes do edital de pavimentação."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0124 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000124/A3_521380605000124_MSU.pdf",
+          "pagina": 1,
+          "nota": "Ligação entre BV-1 e BV-1B."
         }
       ]
     },
@@ -2748,7 +3231,7 @@
       "via": "Rua BV-1",
       "bairro": "Jardim Bela Vista III",
       "cep": "75652-620",
-      "nota_trecho": "A BV-1 encontra a BV-1A junto às quadras 01 e 02 do Bela Vista III. A BV-1A segue para a área verde e tem CEP próprio, 75652-622. A divisão postal da BV-1 por lado continua em aberto.",
+      "nota_trecho": "A BV-1 encontra a BV-1A junto às quadras 01 e 02 do Bela Vista III. A BV-1A segue para a área verde e tem CEP próprio, 75652-622. A divisão postal da BV-1 por lado continua em aberto. O edital de 2018 usa BV I e BV 01 sem indicar a etapa. A coordenada principal fica perto da BV-1B, distinta da BV-1A.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -2786,6 +3269,24 @@
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
           "pdf_camara_assinado": true,
           "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, objeto",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 1,
+          "nota": "A abertura usa BV I e indica uma coordenada principal para o conjunto de obras."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, memorial",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 18,
+          "nota": "O memorial usa BV 01 para a mesma obra no Bela Vista. Prevê 392 m sem indicar os dois extremos."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontro da BV-1 com a BV-9."
         }
       ]
     },
@@ -2793,7 +3294,7 @@
       "via": "Rua BV-1",
       "bairro": "Jardim Bela Vista IV",
       "cep": "75652-630",
-      "nota_trecho": "A BV-1 recebe a BV-1B e a BV-3B do Bela Vista IV. A BV-2B une as duas junto à área verde, no lado oposto à BV-1. Falta o limite de entrega da BV-1 por lado ou número.",
+      "nota_trecho": "A BV-1 recebe a BV-1B e a BV-3B do Bela Vista IV. A BV-2B une as duas junto à área verde, no lado oposto à BV-1. Falta o limite de entrega da BV-1 por lado ou número. A coordenada principal do edital de 2018 fica junto à BV-1B e à BV-9. As referências BV I e BV 01 designam a mesma obra, sem indicar em qual etapa começa ou termina.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -2822,6 +3323,24 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, objeto",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 1,
+          "nota": "A abertura usa BV I e indica uma coordenada principal para o conjunto de obras."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, memorial",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 18,
+          "nota": "O memorial usa BV 01 para a mesma obra no Bela Vista. Prevê 392 m sem indicar os dois extremos."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0093 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000093/A3_521380605000093_MSU.pdf",
+          "pagina": 1,
+          "nota": "Encontro da BV-1 com a BV-9."
         }
       ]
     },
@@ -3380,7 +3899,7 @@
       "via": "Rua BV-1B",
       "bairro": "Jardim Bela Vista IV",
       "cep": "75652-632",
-      "nota_trecho": "A BV-1B liga a BV-1 à BV-2B entre as quadras municipais 01 e 02 do Bela Vista IV. A BV-1A fica na etapa III.",
+      "nota_trecho": "A BV-1B liga a BV-1 à BV-2B entre as quadras municipais 01 e 02 do Bela Vista IV. A BV-1A fica na etapa III. A coordenada principal da Tomada de Preços nº 13/2018 fica junto ao encontro da BV-1B com a BV-1. O memorial identifica a obra como BV 01. O sufixo B distingue esta rua.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -3409,6 +3928,18 @@
           "titulo": "IBGE, Base de Faces de Logradouros 2022",
           "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/GO_faces_de_logradouros_2022_shp.zip",
           "nota": "Identificação dos cruzamentos por setor, quadra e face censitária. A planta municipal usa outra numeração de quadras."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, objeto",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 1,
+          "nota": "A abertura usa BV I e indica uma coordenada principal para o conjunto de obras."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, memorial",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 18,
+          "nota": "O memorial usa BV 01 para a mesma obra no Bela Vista. Prevê 392 m sem indicar os dois extremos."
         }
       ]
     },
@@ -4189,7 +4720,7 @@
       "via": "Rua BV-9",
       "bairro": "Jardim Bela Vista II",
       "cep": "75652-598",
-      "nota_trecho": "A BV-9 cruza a BV-3. A oeste, entre as quadras 14 e 13, a planta indica Bela Vista II (75652-598). A leste, entre as quadras 04 e 05, fica o Jardim Bela Vista (75652-662). A divisão por número ou lado precisa de confirmação.",
+      "nota_trecho": "A BV-9 cruza a BV-3. A oeste, entre as quadras 14 e 13, a planta indica Bela Vista II (75652-598). A leste, entre as quadras 04 e 05, fica o Jardim Bela Vista (75652-662). A divisão por número ou lado precisa de confirmação. A coordenada principal do edital de 2018 fica junto à BV-1 no lado oeste da BV-9, perto da BV-1B. O memorial identifica a obra na BV 01.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -4233,6 +4764,24 @@
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
           "pdf_camara_assinado": true,
           "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, objeto",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 1,
+          "nota": "A abertura usa BV I e indica uma coordenada principal para o conjunto de obras."
+        },
+        {
+          "titulo": "Prefeitura, Tomada de Preços nº 13/2018, memorial",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Tomada-de-Precos-no-13-18-Edital.pdf",
+          "pagina": 18,
+          "nota": "O memorial usa BV 01 para a mesma obra no Bela Vista. Prevê 392 m sem indicar os dois extremos."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0063 de Morrinhos",
+          "url": "/fontes/mapas/521380605000063.pdf",
+          "pagina": 1,
+          "nota": "A BV 1 já encontrava a BV 9 antes do edital de pavimentação."
         }
       ]
     },
@@ -4240,7 +4789,7 @@
       "via": "Rua FC-5",
       "bairro": "Jardim Bela Vista II",
       "cep": "75652-580",
-      "nota_trecho": "A FC-5 encontra as ruas BV-1, BV-2 e BV-3 junto às quadras 20 e 21 do Jardim Bela Vista II. O CEP da ficha não foi estendido aos prolongamentos de outros bairros.",
+      "nota_trecho": "A FC-5 encontra as ruas BV-1, BV-2 e BV-3 junto às quadras 20 e 21 do Jardim Bela Vista II. O CEP da ficha não foi estendido aos prolongamentos de outros bairros. As faces 015/004 e 026/004 da BV 1 no encontro com a FC-5 não têm registros no CNEFE. A localidade Cordeiro aparece na face oposta 001/004 do setor 0092.",
       "fontes": [
         {
           "titulo": "Lista municipal por bairro, dezembro de 2025",
@@ -4278,6 +4827,17 @@
           "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=907",
           "pdf_camara_assinado": true,
           "camara": "https://leis.morrinhos.go.leg.br/leis/2639/lei-3011-2013"
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0092 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000092/A3_521380605000092_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces 001/004 e 004/002 na BV-1."
+        },
+        {
+          "titulo": "IBGE, CNEFE de 2022",
+          "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5213806_MORRINHOS.zip",
+          "nota": "Localidades por face. O CEP geral do censo não determina a cobertura dos códigos atuais."
         }
       ]
     },

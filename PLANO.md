@@ -31,7 +31,8 @@ As duas filas têm finalidades diferentes. A pesquisa pode demonstrar que dois n
 12. **Jardim Bela Vista e Jardim Portugal.** A [revisão das quatro etapas](HISTORICO-JARDIM-BELA-VISTA.md) identificou seis travessias da BV-3 e cinco ramais com letras. Falta confirmar o CEP da entrada da escola Padre Gisley. As ligações com o Jardim Portugal foram examinadas na etapa seguinte.
 13. **Jardim Portugal, Jardim Hadassa e ruas FC.** A [comparação por face](HISTORICO-JARDIM-PORTUGAL.md) situa a quadra 017 do Jardim Portugal e identifica uma divergência da FC-5 no Aeroporto II.
 14. **Geraldino, Rodrigo e Correia Bueno.** A [conferência de 21 fichas](HISTORICO-GERALDINO-E-RODRIGO.md) distingue a Geraldino do Correia Bueno e localiza uma divergência nas faces 003/002 e 045/004 no Aeroporto II.
-15. **Setor Cordeiro, Adedimas e Cristina.** A [revisão de 17 fichas](HISTORICO-CORDEIRO-ADEDIMAS.md) identifica as referências de bairro de janeiro de 2025 e a divergência das ruas 2 e 3 junto à AABB. Prosseguir pela Rua Professor José Cândido (75652-354) e pela Rua BV 1 (75652-500), conferindo os homônimos e os limites de bairro.
+15. **Setor Cordeiro, Adedimas e Cristina.** A [revisão de 17 fichas](HISTORICO-CORDEIRO-ADEDIMAS.md) identifica as referências de bairro de janeiro de 2025 e a divergência das ruas 2 e 3 junto à AABB.
+16. **Cordeiro, Cristo Redentor e Bela Vista.** A [comparação da Professor José Cândido e da BV-1](HISTORICO-CORDEIRO-BV-1.md) situa as faces de quadra e registra a grafia BV I. Prosseguir pela Rua Beraldino Jesuíno de Souza (75652-184 e 75652-148) e pela Avenida Firmo Antônio de Freitas (75652-180), conferindo a divisão entre as etapas do Cristo Redentor.
 
 ### Como encerrar uma rodada
 
