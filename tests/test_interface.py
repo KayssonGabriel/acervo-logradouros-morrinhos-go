@@ -120,6 +120,46 @@ class TestInterface(unittest.TestCase):
         self.assertEqual(oeste['historico_nomes'][0]['numero'], '506')
         self.assertNotEqual(oeste['trecho_id'], vila['trecho_id'])
 
+    def test_ruas_e_vielas_do_monte_verde_na_mesma_ficha(self):
+        finais = {3: 392, 4: 400, 5: 402, 6: 406, 7: 410, 8: 412, 9: 418, 10: 422,
+                  11: 426, 12: 428, 13: 432, 15: 430, 16: 424, 17: 420, 18: 414, 20: 404}
+        for numero, fim in finais.items():
+            with self.subTest(numero=numero):
+                rua, = self.ler_json('/api/consulta', q=f'R. MV{numero:02} Monte Verde')['resultados']
+                viela, = self.ler_json('/api/consulta', q=f'Viela MV-{numero}, Conjunto Habitacional Monte Verde')['resultados']
+                self.assertEqual(rua['trecho_id'], viela['trecho_id'])
+                self.assertEqual(rua['cep_publicado'], f'75652-{fim}')
+                self.assertEqual(rua['nome_postal_publicado'], f'Viela MV-{numero}')
+                self.assertFalse(rua['historico_nomes'])
+                self.assertEqual(rua['nomes_historicos'][0]['fonte_id'], 'planta-morrinhos-2025')
+
+    def test_monte_verde_preserva_homonimos_e_limites_incertos(self):
+        for nome in ('Monte Verde', 'Residencial Monte Verde', 'Setor Monte Verde'):
+            vias = [via for pagina in (1, 2)
+                    for via in self.ler_json('/api/consulta', q=nome, pagina=pagina)['resultados']]
+            self.assertEqual(len({v['cep_publicado'] for v in vias if v['cep_publicado']}), 25)
+            self.assertTrue(any(v['nome_municipal_documentado'] == 'Praça de Esportes Professor Paulo Antônio de Lima'
+                                for v in vias))
+        for termo, finais in [('Rua MV-3', {392, 374}), ('Rua MV-14', {436, 680}), ('Rua CP-3A', {438, 682}),
+                              ('MV-1A', {434}), ('Viela MV-21', {416}), ('Rua MV-18', {414})]:
+            vias = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual({v['cep_publicado'] for v in vias}, {f'75652-{fim}' for fim in finais})
+        for termo in ('Rua MV-3, Monte Verde, 75652-374', 'Rua MV-4, Setor Aeroporto II'):
+            self.assertFalse(self.ler_json('/api/consulta', q=termo)['resultados'])
+
+    def test_acessos_do_jardim_portugal_na_lei_1467(self):
+        for termo in ('Rua Carmindo Coelho G de Almeida', 'Rua Carmindo Coelho Gouveia de Almeida'):
+            via, = self.ler_json('/api/consulta', q=termo)['resultados']
+            self.assertEqual(via['cep_publicado'], '75652-466')
+            lei, = via['historico_nomes']
+            self.assertEqual(lei['artigo'], '2º, alínea “a”')
+            self.assertTrue(lei['pdf_camara_assinado'])
+            self.assertTrue(lei['ficha_prefeitura'].endswith('id=2427'))
+        eurico, = self.ler_json('/api/consulta', q='75652-467')['resultados']
+        self.assertFalse(eurico['historico_nomes'])
+        self.assertIn('FC-5', eurico['nota_trecho'])
+        self.assertTrue(eurico['fontes_de_trecho'][0]['pdf_camara_assinado'])
+
     def test_ruas_jc_por_numero_e_nome_do_condominio(self):
         bairro = 'Condomínio Recanto das Araras'
         for nome in (bairro, 'Recanto das Araras', 'Cond. Recanto das Araras'):

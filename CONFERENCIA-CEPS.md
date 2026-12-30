@@ -376,6 +376,10 @@ A Base de Faces do IBGE de 2022 registra a via como Rua Rodrigo Freitas de Morai
 
 Para retomar a conferência, falta uma fonte que identifique o trecho ou as faces atendidas pelo 75652-342 no Carmem Lúcia. O vínculo com o 75652-336 permanece em aberto.
 
+## Monte Verde e Jardim Portugal
+
+A [comparação das 25 linhas do Monte Verde](HISTORICO-MONTE-VERDE.md) encontrou os mesmos nomes e códigos na lista de dezembro de 2025 e nas consultas arquivadas. As 16 variantes Rua e Viela passam a localizar a mesma ficha em cada caso. MV-18 e MV-21 conservam códigos distintos. A CP-3A e a MV-14 têm fichas próprias em Cristina Park. A Rua Carmindo Coelho Gouveia de Almeida, no Jardim Portugal, passou a ter denominação documentada no CEP 75652-466. Falta localizar o encontro da Rua Eurico Coelho Cruvinel (75652-467) com a FC-5.
+
 ## Condomínio Recanto das Araras
 
 As sete fichas da [lista municipal de dezembro, p. 2](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=2) coincidem com os resultados dos Correios. O [relatório por quadra](HISTORICO-RECANTO-DAS-ARARAS.md) situa as ruas JC-I a JC-VI e distingue o acesso da Rua Adelino Ribeiro da Silva (75650-442) do trecho do Morro da Saudade (75650-534). Não há prova de substituição do antigo 75650-500 pelo 75650-442.

@@ -137,6 +137,11 @@ GRAFIAS_MARCELANIA = {
 NOMES_DE_BAIRRO = {
     **dict.fromkeys(GRAFIAS_MARCELANIA, 'povoado de marcelania'),
     **dict.fromkeys(
+        ('monte verde', 'setor monte verde', 'residencial monte verde',
+         'conjunto habitacional monte verde', 'conjunto residencial monte verde'),
+        'conjunto residencial monte verde',
+    ),
+    **dict.fromkeys(
         ('recanto das araras', 'cond recanto das araras', 'condominio recanto das araras'),
         'condominio recanto das araras',
     ),
@@ -151,7 +156,11 @@ NOMES_DE_BAIRRO = {
 def variantes_bairro(bairro):
     bairro_chave = chave(bairro)
     if bairro_chave in NOMES_DE_BAIRRO:
-        return [NOMES_DE_BAIRRO[bairro_chave]]
+        destino = NOMES_DE_BAIRRO[bairro_chave]
+        if destino == 'conjunto residencial monte verde':
+            # A lei da praça de esportes usa o nome das primeiras listas postais.
+            return [destino, 'conjunto habitacional monte verde', 'setores monte verde e felicio chaves']
+        return [destino]
     if not bairro_chave:
         return []
     prefixo, _, resto = bairro_chave.partition(' ')

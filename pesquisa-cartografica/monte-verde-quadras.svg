@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 915 910" width="915" height="910" role="img" aria-labelledby="tit des">
+<title id="tit">Monte Verde em Morrinhos</title><desc id="des">Faces de quadra do IBGE junto à Avenida Central. Em destaque, as divergências entre MV-18 e MV-21 e entre MV-1A e CP-5.</desc>
+<rect width="915" height="910" fill="#faf9f5"/>
+<g font-family="Arial, sans-serif" fill="#183443">
+<text x="35" y="39" font-size="28" font-weight="700" fill="#193e49" text-anchor="start" transform="rotate(0 35 39)" >Monte Verde</text>
+<text x="35" y="66" font-size="13" font-weight="700" fill="#106960" text-anchor="start" transform="rotate(0 35 66)" >MORRINHOS  /  GO     •     FACES DE QUADRA DO IBGE</text>
+<text x="476" y="57" font-size="18" font-weight="700" fill="#193e49" text-anchor="start" transform="rotate(0 476 57)" >N ↑</text>
+<text x="35" y="882" font-size="14" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 35 882)" >Fonte cartográfica — IBGE, Censo 2022. As linhas indicam faces de quadra, sem delimitar a entrega postal.</text>
+<polyline points="438,772 377,777" fill="none" stroke="#c06721" stroke-linecap="round" stroke-width="3"><title>MV 1A · 0023P · 005/007</title></polyline>
+<polyline points="462,675 489,556 489,520" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 005/008</title></polyline>
+<polyline points="488,252 488,202 492,195" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 005/012</title></polyline>
+<polyline points="414,809 352,816" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>CP 3A · 0023P · 005/015</title></polyline>
+<polyline points="352,816 351,807 368,786" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 005/016</title></polyline>
+<polyline points="368,786 439,780" fill="none" stroke="#c06721" stroke-linecap="round" stroke-width="3"><title>MV 1A · 0023P · 005/017</title></polyline>
+<polyline points="462,675 377,777" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 005/018</title></polyline>
+<polyline points="352,824 405,819" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>CP 3A · 0023P · 020/001</title></polyline>
+<polyline points="342,721 476,574" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 15 · 0023P · 025/001</title></polyline>
+<polyline points="476,574 453,669" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 025/002</title></polyline>
+<polyline points="349,794 342,721" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0023P · 025/003</title></polyline>
+<polyline points="453,669 349,794" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 025/004</title></polyline>
+<polyline points="333,641 479,479" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 16 · 0023P · 026/001</title></polyline>
+<polyline points="479,479 479,517 479,518 479,518 479,519 479,519 479,519 479,554" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 026/002</title></polyline>
+<polyline points="479,554 340,710" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 15 · 0023P · 026/003</title></polyline>
+<polyline points="340,710 333,641" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0023P · 026/004</title></polyline>
+<polyline points="326,561 479,397" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 17 · 0023P · 029/001</title></polyline>
+<polyline points="479,397 479,463" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 029/002</title></polyline>
+<polyline points="479,463 332,631" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 16 · 0023P · 029/003</title></polyline>
+<polyline points="332,631 326,561" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0023P · 029/004</title></polyline>
+<polyline points="489,507 489,464 489,464 489,464 489,385 489,385 489,384 489,384 489,383 489,383 488,294 488,293 488,293 488,273" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 030/004</title></polyline>
+<polyline points="324,548 316,476" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0023P · 032/004</title></polyline>
+<polyline points="306,390 478,210" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 19 · 0023P · 034/001</title></polyline>
+<polyline points="478,210 478,253 478,291" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 1 · 0023P · 034/002</title></polyline>
+<polyline points="478,291 314,466" fill="none" stroke="#c06721" stroke-linecap="round" stroke-width="3"><title>MV 18 · 0023P · 034/003</title></polyline>
+<polyline points="314,466 306,390" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0023P · 034/004</title></polyline>
+<polyline points="297,311 413,186" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 20 · 0023P · 035/001</title></polyline>
+<polyline points="413,186 471,193" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 3 · 0023P · 035/002</title></polyline>
+<polyline points="469,203 304,378" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 19 · 0023P · 035/003</title></polyline>
+<polyline points="304,378 297,311" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0023P · 035/004</title></polyline>
+<polyline points="471,193 469,203" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 3 · 0023P · 035/005</title></polyline>
+<polyline points="284,173 402,185" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 3 · 0023P · 036/001</title></polyline>
+<polyline points="402,185 295,299" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 20 · 0023P · 036/002</title></polyline>
+<polyline points="295,299 284,173" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0023P · 036/003</title></polyline>
+<polyline points="480,138 362,132" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>FC 5 · 0023P · 037/003</title></polyline>
+<polyline points="145,120 99,118" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>FC 5 · 0024P · 004/003</title></polyline>
+<polyline points="268,127 155,121" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>FC 5 · 0024P · 005/003</title></polyline>
+<polyline points="75,127 268,138" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>FC 5 · 0024P · 006/001</title></polyline>
+<polyline points="268,138 268,159" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0024P · 006/002</title></polyline>
+<polyline points="268,159 189,150 80,163" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 3 · 0024P · 006/003</title></polyline>
+<polyline points="80,163 75,156 75,127" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0024P · 006/004</title></polyline>
+<polyline points="90,173 192,159 268,169" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 3 · 0024P · 007/001</title></polyline>
+<polyline points="268,169 270,205" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0024P · 007/002</title></polyline>
+<polyline points="270,205 94,221" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 4 · 0024P · 007/003</title></polyline>
+<polyline points="94,221 90,173" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0024P · 007/004</title></polyline>
+<polyline points="95,231 272,215" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 4 · 0024P · 008/001</title></polyline>
+<polyline points="272,215 276,265" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0024P · 008/002</title></polyline>
+<polyline points="276,265 100,281" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 5 · 0024P · 008/003</title></polyline>
+<polyline points="100,281 95,231" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0024P · 008/004</title></polyline>
+<polyline points="102,291 277,275" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 5 · 0024P · 009/001</title></polyline>
+<polyline points="277,275 282,322" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0024P · 009/002</title></polyline>
+<polyline points="282,322 106,337" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 6 · 0024P · 009/003</title></polyline>
+<polyline points="106,337 102,291" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0024P · 009/004</title></polyline>
+<polyline points="82,262 89,327" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0024P · 010/002</title></polyline>
+<polyline points="79,217 82,251" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0024P · 011/002</title></polyline>
+<polyline points="285,822 333,818" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 14 · 0094P · 001/001</title></polyline>
+<polyline points="222,828 275,823" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 14 · 0094P · 002/001</title></polyline>
+<polyline points="152,835 212,829" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 14 · 0094P · 003/001</title></polyline>
+<polyline points="150,770 327,753" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 13 · 0094P · 023/001</title></polyline>
+<polyline points="327,753 333,808" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0094P · 023/002</title></polyline>
+<polyline points="333,808 279,813 279,813 279,813 278,813 278,813 217,818 217,818 216,818 216,819 216,819 156,824" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 14 · 0094P · 023/003</title></polyline>
+<polyline points="156,824 151,782 151,781 151,781 151,781 150,770" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0094P · 023/004</title></polyline>
+<polyline points="145,713 321,691" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 12 · 0094P · 024/001</title></polyline>
+<polyline points="321,691 326,743" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0094P · 024/002</title></polyline>
+<polyline points="326,743 149,760" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 13 · 0094P · 024/003</title></polyline>
+<polyline points="149,760 145,713" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0094P · 024/004</title></polyline>
+<polyline points="138,649 315,632" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 11 · 0094P · 027/001</title></polyline>
+<polyline points="315,632 320,680" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0094P · 027/002</title></polyline>
+<polyline points="320,680 144,703" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 12 · 0094P · 027/003</title></polyline>
+<polyline points="144,703 138,649" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0094P · 027/004</title></polyline>
+<polyline points="132,591 308,570" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 10 · 0094P · 028/001</title></polyline>
+<polyline points="308,570 313,622" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0094P · 028/002</title></polyline>
+<polyline points="313,622 137,639" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 11 · 0094P · 028/003</title></polyline>
+<polyline points="137,639 136,634 132,591" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0094P · 028/004</title></polyline>
+<polyline points="120,469 295,455" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 8 · 0125P · 010/001</title></polyline>
+<polyline points="295,455 300,504" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0125P · 010/002</title></polyline>
+<polyline points="300,504 125,520" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 9 · 0125P · 010/003</title></polyline>
+<polyline points="125,520 120,469" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0125P · 010/004</title></polyline>
+<polyline points="126,530 302,514" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 9 · 0125P · 011/001</title></polyline>
+<polyline points="302,514 307,560" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0125P · 011/002</title></polyline>
+<polyline points="307,560 131,581" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 10 · 0125P · 011/003</title></polyline>
+<polyline points="131,581 128,558 126,530" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0125P · 011/004</title></polyline>
+<polyline points="112,559 120,627" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0125P · 012/002</title></polyline>
+<polyline points="120,637 128,703" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0125P · 015/002</title></polyline>
+<polyline points="107,348 283,332" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 6 · 0125P · 021/001</title></polyline>
+<polyline points="283,332 288,387" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0125P · 021/002</title></polyline>
+<polyline points="288,387 113,400" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 7 · 0125P · 021/003</title></polyline>
+<polyline points="113,400 107,348" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0125P · 021/004</title></polyline>
+<polyline points="114,410 290,397" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 7 · 0125P · 022/001</title></polyline>
+<polyline points="290,397 295,445" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>CENTRAL · 0125P · 022/002</title></polyline>
+<polyline points="295,445 120,459" fill="none" stroke="#138379" stroke-linecap="round" stroke-width="3"><title>MV 8 · 0125P · 022/003</title></polyline>
+<polyline points="120,459 114,410" fill="none" stroke="#255073" stroke-linecap="round" stroke-width="3"><title>MV 2 · 0125P · 022/004</title></polyline>
+<text x="173" y="170" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-1 173 170)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-3</text>
+<text x="178" y="224" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 178 224)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-4</text>
+<text x="183" y="282" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 183 282)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-5</text>
+<text x="188" y="343" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 188 343)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-6</text>
+<text x="193" y="403" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 193 403)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-7</text>
+<text x="198" y="461" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 198 461)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-8</text>
+<text x="203" y="522" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 203 522)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-9</text>
+<text x="208" y="580" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 208 580)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-10</text>
+<text x="213" y="640" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 213 640)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-11</text>
+<text x="218" y="704" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 218 704)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-12</text>
+<text x="223" y="765" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 223 765)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-13</text>
+<text x="228" y="821" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 228 821)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-14</text>
+<text x="351" y="250" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-46 351 250)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-20</text>
+<text x="379" y="306" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-46 379 306)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-19</text>
+<text x="397" y="376" font-size="15" font-weight="700" fill="#9e4515" text-anchor="middle" transform="rotate(-46 397 376)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-18</text>
+<text x="400" y="470" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-46 400 470)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-17</text>
+<text x="400" y="552" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-46 400 552)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-16</text>
+<text x="404" y="638" font-size="15" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-46 404 638)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-15</text>
+<text x="192" y="131" font-size="14" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(3 192 131)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >FC-5</text>
+<text x="47" y="435" font-size="14" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-85 47 435)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-2</text>
+<text x="296" y="454" font-size="14" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-96 296 454)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >Avenida Central</text>
+<text x="492" y="473" font-size="14" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-90 492 473)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-1</text>
+<text x="404" y="824" font-size="14" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-6 404 824)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >CP-3A</text>
+<text x="409" y="786" font-size="14" font-weight="700" fill="#193e49" text-anchor="middle" transform="rotate(-5 409 786)" stroke="#faf9f5" stroke-width="5" paint-order="stroke" >MV-1A / CP-5</text>
+<rect x="536" y="88" width="351" height="756" rx="12" fill="#edf2f0"/>
+<text x="560" y="130" font-size="20" font-weight="700" fill="#075e52" text-anchor="start" transform="rotate(0 560 130)" >Como ler o mapa</text>
+<text x="560" y="161" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 161)" >A Avenida Central divide o conjunto.</text>
+<text x="560" y="184" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 184)" >A Lei nº 2.295/2007 deu à avenida o</text>
+<text x="560" y="207" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 207)" >nome Padre Kleibe França Ribeiro.</text>
+<text x="560" y="230" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 230)" >A oeste, as MV-3 a MV-14 chegam</text>
+<text x="560" y="253" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 253)" >à antiga MV-2, hoje Geraldo Barba.</text>
+<text x="560" y="320" font-size="20" font-weight="700" fill="#914117" text-anchor="start" transform="rotate(0 560 320)" >MV-18 e MV-21</text>
+<text x="560" y="351" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 351)" >A folha 0134 imprime os dois nomes</text>
+<text x="560" y="374" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 374)" >na diagonal em laranja. Em 2010,</text>
+<text x="560" y="397" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 397)" >o IBGE indicava ali a MV-21 e usava</text>
+<text x="560" y="420" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 420)" >MV-21 A para um braço até a MV-17.</text>
+<text x="560" y="443" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 443)" >Falta delimitar a Viela MV-21 atual.</text>
+<text x="560" y="466" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 466)" >Os dois CEPs continuam separados.</text>
+<text x="560" y="533" font-size="20" font-weight="700" fill="#914117" text-anchor="start" transform="rotate(0 560 533)" >MV-1A e CP-5</text>
+<text x="560" y="564" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 564)" >A folha 0094 usa os dois nomes no</text>
+<text x="560" y="587" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 587)" >ramal ao norte da CP-3A. As fontes</text>
+<text x="560" y="610" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 610)" >postais indicam bairros diferentes.</text>
+<text x="560" y="633" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 633)" >Falta identificar o limite entre os CEPs.</text>
+<text x="560" y="696" font-size="20" font-weight="700" fill="#075e52" text-anchor="start" transform="rotate(0 560 696)" >Uma via, duas grafias</text>
+<text x="560" y="727" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 727)" >A planta usa Rua em 16 vias que a</text>
+<text x="560" y="750" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 750)" >lista postal registra como Viela.</text>
+<text x="560" y="773" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 773)" >A busca aceita as duas formas e</text>
+<text x="560" y="796" font-size="16" font-weight="400" fill="#193e49" text-anchor="start" transform="rotate(0 560 796)" >preserva o CEP de cada ficha.</text>
+</g></svg>

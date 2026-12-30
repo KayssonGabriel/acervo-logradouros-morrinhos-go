@@ -8,6 +8,17 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Jardim Portugal e o acesso ao Monte Verde
+
+A [Lei nº 1.467/1996, art. 2º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1525/Lei-n-1467-96) autoriza a abertura de duas vias na área descrita no art. 1º como Cordeiro. A ementa trata de doação. As denominações estão nas alíneas do artigo. A [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2427) fornece uma [transcrição](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1467-de-12-de-dezembro-de-1996.pdf). O [exemplar da Câmara](https://leis.morrinhos.go.leg.br/leis/1527/lei-1467-1996) contém assinaturas. O art. 3º prevê vigência na publicação. A data de publicação aguarda certidão.
+
+- **Alínea “a” · Rua Carmindo Coelho Gouveia de Almeida**, [75652-466](fontes/ceps/correios-2026-11-25-consolidado.csv#L567). A folha [0024](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf) identifica o nome por extenso nas faces 011/001 e 017/003 entre a BV-3 e a MV-2. O CNEFE situa ambas no Jardim Portugal. A [lista municipal, p. 6](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf#page=6) e os Correios abreviam Gouveia como G. O acesso à MV-2 descrito na lei e o nome completo na folha permitem ligar o ato à ficha.
+- **Alínea “b” · Rua Eurico Coelho Cruvinel**, [75652-467](fontes/ceps/correios-2026-11-25-consolidado.csv#L622). O nome aparece na consulta dos Correios no Jardim Portugal. A folha mostra a FC-5 na face 017/001, mas não identifica o encontro com a Rua Eurico. Falta uma planta com o nome da transversal ou um documento de obra que descreva esse cruzamento. A lei aparece como fonte de pesquisa na ficha.
+
+[Desenho das faces do IBGE](pesquisa-cartografica/monte-verde-acesso.svg) · [Conferência do bairro](HISTORICO-MONTE-VERDE.md)
+
+A [Lei nº 1.065/1992, arts. 1º a 3º](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.065-de-20-de-fevereiro-de-1992.pdf) situa MV-16 e MV-17 na quadra 04. O PDF da [Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2496) inclui a folha assinada na página 3. A [Lei nº 1.756/2000, art. 1º](https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/999/Lei-n-1756-2000) relaciona MV-17 e MV-21 à quadra 03. A [transcrição municipal](https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1756-de-17-de-agosto-de-2000.pdf) não traz assinaturas. A [Câmara](https://leis.morrinhos.go.leg.br/leis/998/lei-1756-2000) fornece o exemplar assinado. Esses atos descrevem confrontações e não mudam os nomes das vielas.
+
 ## Barra do Cordeiro e setor Luiz Falone
 
 - [Lei nº 3.481, de 16/10/2019](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b3da8a4d2ecbce1dbbd1cb8140d7033b.pdf), art. 1º e parágrafo único, p. 1. Dá o nome Luiz Falone ao setor Barra do Cordeiro, Jardim América, com 11 quadras e 161 lotes. O ato menciona o reordenamento postal. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=298) · [Cópia assinada](fontes/leis/apoio/lei-3481-2019-prefeitura.pdf).

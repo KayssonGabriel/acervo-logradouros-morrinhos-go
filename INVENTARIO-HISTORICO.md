@@ -1,8 +1,8 @@
 # Histórico a confirmar por bairro
 
-**984 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
+**983 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Barra do Cordeiro](HISTORICO-BARRA-DO-CORDEIRO.md) · [Recanto das Araras](HISTORICO-RECANTO-DAS-ARARAS.md) · [Monte Verde](HISTORICO-MONTE-VERDE.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 20 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 152 | Verificar a continuidade da via na planta e no limite de bairro. |
-| Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 280 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 492 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Nome em fonte | 36 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 160 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Variante postal | 28 | Comparar edições e conferir se a lei trata do mesmo trecho. |
+| Menção no mapa | 275 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 473 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -32,7 +32,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Aldeia dos Pomares | 1 | 0 | 1 | 0 | 0 |
 | Barra do Cordeiro | 12 | 1 | 11 | 0 | 0 |
 | Condomínio Recanto das Araras | 7 | 0 | 7 | 0 | 0 |
-| Conjunto Residencial Monte Verde | 23 | 0 | 6 | 17 | 0 |
+| Conjunto Residencial Monte Verde | 23 | 16 | 7 | 0 | 0 |
 | Cristina Park | 16 | 0 | 5 | 11 | 0 |
 | Cristina Park 2 | 11 | 0 | 6 | 5 | 0 |
 | Desmembramento Fernando Azzi Teixeira | 4 | 0 | 3 | 1 | 0 |
@@ -53,7 +53,7 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Jardim Maria Estela | 1 | 0 | 1 | 0 | 0 |
 | Jardim Maria Ferreira de Souza | 2 | 0 | 1 | 1 | 0 |
 | Jardim Moisés Inocêncio | 1 | 0 | 0 | 1 | 0 |
-| Jardim Portugal | 5 | 0 | 3 | 2 | 0 |
+| Jardim Portugal | 4 | 0 | 4 | 0 | 0 |
 | Jardim Primavera | 1 | 0 | 1 | 0 | 0 |
 | Jardim Renascer | 3 | 0 | 1 | 2 | 0 |
 | Jardim Romano | 42 | 1 | 5 | 36 | 0 |
@@ -419,29 +419,29 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75652-390 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
-| 75652-392 | Viela MV-3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
-| 75652-394 | Rua MV-1 | Variante postal | Viela MV-1 | — |
-| 75652-400 | Viela MV-4 | Triagem inicial | — | — |
-| 75652-402 | Viela MV-5 | Triagem inicial | — | — |
-| 75652-404 | Viela MV-20 | Triagem inicial | — | — |
-| 75652-406 | Viela MV-6 | Triagem inicial | — | — |
-| 75652-408 | Rua MV-19 | Triagem inicial | — | — |
-| 75652-410 | Viela MV-7 | Triagem inicial | — | — |
-| 75652-412 | Viela MV-8 | Triagem inicial | — | — |
-| 75652-414 | Viela MV-18 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-paulo-antonio) |
-| 75652-416 | Viela MV-21 | Triagem inicial | — | — |
-| 75652-418 | Viela MV-9 | Triagem inicial | — | — |
-| 75652-420 | Viela MV-17 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-paulo-antonio) |
-| 75652-422 | Viela MV-10 | Triagem inicial | — | — |
-| 75652-424 | Viela MV-16 | Triagem inicial | — | — |
-| 75652-426 | Viela MV-11 | Triagem inicial | — | — |
-| 75652-428 | Viela MV-12 | Triagem inicial | — | — |
-| 75652-430 | Viela MV-15 | Triagem inicial | — | — |
-| 75652-432 | Viela MV-13 | Triagem inicial | — | — |
-| 75652-434 | Viela MV-1A | Triagem inicial | — | — |
-| 75652-436 | Rua MV-14 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mv14) |
-| 75652-438 | Rua CP-3A | Triagem inicial | — | — |
+| 75652-390 | Rua FC-5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) [2](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [3](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
+| 75652-392 | Viela MV-3 | Nome em fonte | Rua MV-3 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-eulicio) |
+| 75652-394 | Rua MV-1 | Nota territorial | Viela MV-1 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-400 | Viela MV-4 | Nome em fonte | Rua MV-4 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-402 | Viela MV-5 | Nome em fonte | Rua MV-5 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-404 | Viela MV-20 | Nome em fonte | Rua MV-20 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-406 | Viela MV-6 | Nome em fonte | Rua MV-6 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-408 | Rua MV-19 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-410 | Viela MV-7 | Nome em fonte | Rua MV-7 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-412 | Viela MV-8 | Nome em fonte | Rua MV-8 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-414 | Viela MV-18 | Nome em fonte | Rua MV-18 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-paulo-antonio) |
+| 75652-416 | Viela MV-21 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-418 | Viela MV-9 | Nome em fonte | Rua MV-9 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-420 | Viela MV-17 | Nome em fonte | Rua MV-17 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-paulo-antonio) |
+| 75652-422 | Viela MV-10 | Nome em fonte | Rua MV-10 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-424 | Viela MV-16 | Nome em fonte | Rua MV-16 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-426 | Viela MV-11 | Nome em fonte | Rua MV-11 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-428 | Viela MV-12 | Nome em fonte | Rua MV-12 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-430 | Viela MV-15 | Nome em fonte | Rua MV-15 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-432 | Viela MV-13 | Nome em fonte | Rua MV-13 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-434 | Viela MV-1A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
+| 75652-436 | Rua MV-14 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-mv14) |
+| 75652-438 | Rua CP-3A | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 
 ### Cristina Park
 
@@ -706,8 +706,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 |---|---|---|---|---|
 | 75652-460 | Rua FC-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#fc-05-bv-1) |
 | 75652-464 | Rua BV-3 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
-| 75652-466 | Rua Carmindo Coelho G de Almeida | Triagem inicial | — | — |
-| 75652-467 | Rua Eurico Coelho Cruvinel | Triagem inicial | — | — |
+| 75652-467 | Rua Eurico Coelho Cruvinel | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#monte-verde-quadras) |
 | 75652-468 | Rua BV-5 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-bv3-bv5) |
 
 ### Jardim Primavera

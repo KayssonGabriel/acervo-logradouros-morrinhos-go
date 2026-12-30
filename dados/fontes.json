@@ -1,6 +1,615 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua Carmindo Coelho G de Almeida",
+      "bairro": "Jardim Portugal",
+      "cep": "75652-466",
+      "nota_trecho": "O IBGE registra o nome por extenso nas faces 011/001 e 017/003 do setor 0024. A via fica entre a FC-5 e a BV-5 e chega à antiga MV-2 pela lateral da quadra 17 do IBGE.",
+      "fontes": [
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "As duas faces ficam entre BV-3 e MV-2."
+        }
+      ]
+    },
+    {
+      "via": "Rua Eurico Coelho Cruvinel",
+      "bairro": "Jardim Portugal",
+      "cep": "75652-467",
+      "nota_trecho": "A Lei nº 1.467/1996 dá o mesmo nome ao acesso à FC-5 de Felício Chaves. Os Correios registram a via no Jardim Portugal. Ainda falta localizar o encontro com a FC-5 para vincular o trecho da lei a este CEP.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 1.467/1996",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1525/Lei-n-1467-96",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/1527/lei-1467-1996",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2427",
+          "pagina": 1,
+          "nota": "O art. 2º, alínea “b”, descreve o acesso. A alínea “a” trata da Rua Carmindo, que chega à MV-2."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "A FC-5 margeia a quadra censitária 017. A folha não identifica a Rua Eurico pelo nome."
+        }
+      ]
+    },
+    {
+      "via": "Rua FC-5",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-390",
+      "nota_trecho": "A FC-5 passa ao norte da praça entre a FC-5 e a MV-3, na divisa com Felício Chaves. O art. 1º da Lei nº 3.333/2018 identifica a praça. O CEP da via no Monte Verde não define o endereço da praça nem as faces dos outros bairros.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 006/001."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 037/003."
+        },
+        {
+          "titulo": "Lei nº 3.333/2018",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d1fc1a17461087669930c34694e78be1.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=449",
+          "pagina": 1,
+          "nota": "O art. 1º usa as duas ruas como limites da praça.",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-3",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-392",
+      "nota_trecho": "A planta municipal usa Rua MV-3 e a lista postal usa Viela MV-3. A MV-3 fica entre a Praça Eulício Rodrigues Moreira e a quadra 18, a oeste da Avenida Central. O IBGE também marca MV-3 a leste da avenida. A planta municipal indica Antônio Firmo de Freitas desse lado. A Rua MV-3 do Aeroporto II tem ficha própria (75652-374).",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 006/003, 007/001."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 035/002, 035/005, 036/001."
+        },
+        {
+          "titulo": "Lei nº 3.333/2018",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/d1fc1a17461087669930c34694e78be1.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=449",
+          "pagina": 1,
+          "nota": "A lei usa Rua MV 03 para situar a praça.",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Rua MV-1",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-394",
+      "nota_trecho": "A MV-1 recebe as diagonais MV-15 a MV-19 a leste da Avenida Central. A Lei nº 2.295/2007 já cita Rua MV 01. A lista de janeiro de 2025 usa Viela MV-1 e a de dezembro usa Rua MV-1 no mesmo CEP. A MV-1A tem código distinto.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 005/008, 005/012, 005/016, 005/018, 025/002, 025/004, 026/002, 029/002, 030/004, 034/002."
+        },
+        {
+          "titulo": "Lei nº 2.295/2007",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/824fc9abb8e598e763c13de5f8d9a5ad.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1505",
+          "pagina": 1,
+          "nota": "As ruas MV 01 e MV 02 situam a avenida que recebeu o nome Padre Kleibe França Ribeiro.",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-4",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-400",
+      "nota_trecho": "A planta municipal usa Rua MV-4 e a lista postal usa Viela MV-4. Entre a antiga MV-2 e a Avenida Central, separa as quadras 18 e 17 da planta municipal. Fica entre as vias MV-3 e MV-5.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 007/003, 008/001."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-5",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-402",
+      "nota_trecho": "A planta municipal usa Rua MV-5 e a lista postal usa Viela MV-5. Entre a antiga MV-2 e a Avenida Central, separa as quadras 17 e 16 da planta municipal. Fica entre as vias MV-4 e MV-6.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 008/003, 009/001."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-20",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-404",
+      "nota_trecho": "A planta municipal usa Rua MV-20 e a lista postal usa Viela MV-20. A diagonal MV-20 sai da Avenida Central junto à quadra 20 e chega à transversal ao norte, antes da MV-1. A folha 0134 chama a transversal de MV-3. A planta municipal indica Antônio Firmo de Freitas.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 035/001, 036/002."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-6",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-406",
+      "nota_trecho": "A planta municipal usa Rua MV-6 e a lista postal usa Viela MV-6. Entre a antiga MV-2 e a Avenida Central, separa as quadras 16 e 15 da planta municipal. Fica entre as vias MV-5 e MV-7.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0024 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000024/A3_521380605000024_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 009/003."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 021/001."
+        }
+      ]
+    },
+    {
+      "via": "Rua MV-19",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-408",
+      "nota_trecho": "Diagonal entre a Avenida Central e a MV-1, junto às quadras 21 e 01. O número 21 dentro do círculo identifica a quadra.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 034/001, 035/003."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-7",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-410",
+      "nota_trecho": "A planta municipal usa Rua MV-7 e a lista postal usa Viela MV-7. Entre a antiga MV-2 e a Avenida Central, separa as quadras 15 e 14 da planta municipal. Fica entre as vias MV-6 e MV-8.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 021/003, 022/001."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-8",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-412",
+      "nota_trecho": "A planta municipal usa Rua MV-8 e a lista postal usa Viela MV-8. Entre a antiga MV-2 e a Avenida Central, separa as quadras 14 e 13 da planta municipal. Fica entre as vias MV-7 e MV-9.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 010/001, 022/003."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-18",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-414",
+      "nota_trecho": "A planta municipal usa Rua MV-18 e a lista postal usa Viela MV-18. Diagonal entre a Avenida Central e a MV-1, junto às quadras 01 e 02. A planta e o CNEFE usam Rua MV-18. A folha 0134 também imprime Rua MV 21 nessa diagonal. O CEP da Viela MV-21 permanece separado.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 034/003."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0023 de Morrinhos",
+          "url": "/fontes/mapas/521380605000023.pdf",
+          "pagina": 1,
+          "nota": "Comparar a diagonal MV 21 e o braço MV 21 A que segue até a MV 17."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-21",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-416",
+      "nota_trecho": "O art. 1º da Lei nº 1.756/2000 situa a MV-21 junto à quadra 03, à Avenida Central e à MV-17. A folha de 2010 distingue MV-21 e MV-21 A. A de 2022 também imprime MV-21 na diagonal da MV-18. Falta delimitar a viela de CEP 75652-416.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta serve para localizar as vias vizinhas. O traçado exato desta viela permanece em análise."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Na face 034/003 aparecem os dois rótulos MV 18 e MV 21."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0023 de Morrinhos",
+          "url": "/fontes/mapas/521380605000023.pdf",
+          "pagina": 1,
+          "nota": "Comparar a diagonal MV 21 e o braço MV 21 A que segue até a MV 17."
+        },
+        {
+          "titulo": "Lei nº 1.756/2000",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/999/Lei-n-1756-2000",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/998/lei-1756-2000",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2069",
+          "pagina": 1,
+          "nota": "O art. 1º situa as vielas MV-17 e MV-21 junto à quadra 03. A Câmara disponibiliza o exemplar assinado."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-9",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-418",
+      "nota_trecho": "A planta municipal usa Rua MV-9 e a lista postal usa Viela MV-9. Entre a antiga MV-2 e a Avenida Central, separa as quadras 13 e 12 da planta municipal. Fica entre as vias MV-8 e MV-10.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 010/003, 011/001."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-17",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-420",
+      "nota_trecho": "A planta municipal usa Rua MV-17 e a lista postal usa Viela MV-17. Entre a Avenida Central e a MV-1, junto às quadras 03 e 04. As leis nº 1.065/1992 e nº 1.756/2000 identificam a Viela MV-17. A identificação da praça de esportes de 2001 permanece em aberto.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 029/001."
+        },
+        {
+          "titulo": "Lei nº 1.065/1992, quadra 04 e vielas MV-16 e MV-17",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.065-de-20-de-fevereiro-de-1992.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2496",
+          "pagina": 1,
+          "nota": "A quadra 04 aparece no art. 1º e as confrontações no art. 2º.",
+          "pdf_prefeitura_assinado": true
+        },
+        {
+          "titulo": "Lei nº 1.756/2000",
+          "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/999/Lei-n-1756-2000",
+          "pdf_camara_assinado": true,
+          "camara": "https://leis.morrinhos.go.leg.br/leis/998/lei-1756-2000",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2069",
+          "pagina": 1,
+          "nota": "O art. 1º situa as vielas MV-17 e MV-21 junto à quadra 03. A Câmara disponibiliza o exemplar assinado."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-10",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-422",
+      "nota_trecho": "A planta municipal usa Rua MV-10 e a lista postal usa Viela MV-10. Entre a antiga MV-2 e a Avenida Central, separa as quadras 12 e 11 da planta municipal. Fica entre as vias MV-9 e MV-11.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0125 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000125/A3_521380605000125_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 011/003."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 028/001."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-16",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-424",
+      "nota_trecho": "A planta municipal usa Rua MV-16 e a lista postal usa Viela MV-16. Diagonal entre a Avenida Central e a MV-1, junto às quadras 04 e 05. O art. 2º da Lei nº 1.065/1992 cita a Viela MV-16 na quadra 04.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 026/001, 029/003."
+        },
+        {
+          "titulo": "Lei nº 1.065/1992, quadra 04 e vielas MV-16 e MV-17",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2023/11/Lei-n-1.065-de-20-de-fevereiro-de-1992.pdf",
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2496",
+          "pagina": 1,
+          "nota": "A área institucional da quadra 04 confronta com as vielas MV-16 e MV-17. Há assinaturas na página 3.",
+          "pdf_prefeitura_assinado": true
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-11",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-426",
+      "nota_trecho": "A planta municipal usa Rua MV-11 e a lista postal usa Viela MV-11. Entre a antiga MV-2 e a Avenida Central, separa as quadras 11 e 10 da planta municipal. Fica entre as vias MV-10 e MV-12.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 027/001, 028/003."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-12",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-428",
+      "nota_trecho": "A planta municipal usa Rua MV-12 e a lista postal usa Viela MV-12. Entre a antiga MV-2 e a Avenida Central, separa as quadras 10 e 09 da planta municipal. Fica entre as vias MV-11 e MV-13.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 024/001, 027/003."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-15",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-430",
+      "nota_trecho": "A planta municipal usa Rua MV-15 e a lista postal usa Viela MV-15. Diagonal entre a Avenida Central e a curva da MV-1, junto às quadras 05 e 06. A MV-16 corre ao norte.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 025/001, 026/003."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-13",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-432",
+      "nota_trecho": "A planta municipal usa Rua MV-13 e a lista postal usa Viela MV-13. Entre a antiga MV-2 e a Avenida Central, separa as quadras 09 e 08 da planta municipal. Fica entre as vias MV-12 e MV-14.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 023/001, 024/003."
+        }
+      ]
+    },
+    {
+      "via": "Viela MV-1A",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-434",
+      "nota_trecho": "O IBGE imprime Rua MV 1A e Rua CP 5 no ramal da MV-1 ao norte da CP-3A. Nas faces 005/007 e 005/017, a localidade censitária remete a Cristina Park. Falta delimitar a parte atendida por 75652-434. A CP-5 de Cristina Park mantém o CEP 75652-696.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta serve para localizar as vias vizinhas. O traçado exato desta viela permanece em análise."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Na margem direita do mapa, o ramal da MV-1 tem dois rótulos, CP 5 e MV 1A."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 005/007, 005/017."
+        },
+        {
+          "titulo": "IBGE, Censo 2010, mapa do setor 0023 de Morrinhos",
+          "url": "/fontes/mapas/521380605000023.pdf",
+          "pagina": 1,
+          "nota": "O ramal aparece como CP 5."
+        }
+      ]
+    },
+    {
+      "via": "Rua MV-14",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-436",
+      "nota_trecho": "Entre a antiga MV-2 e a Avenida Central, junto à quadra 08. O IBGE situa a face norte no Monte Verde e as faces opostas em Cristina Park (75652-680). A lista postal mantém os dois bairros separados.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 001/001, 002/001, 003/001, 023/003."
+        }
+      ]
+    },
+    {
+      "via": "Rua CP-3A",
+      "bairro": "Conjunto Residencial Monte Verde",
+      "cep": "75652-438",
+      "nota_trecho": "A CP-3A sai da Avenida Central em direção à CP-3, ao sul do ramal MV-1A. O IBGE registra Cristina Parque nesse eixo. Falta identificar a face atendida pelo CEP do Monte Verde. A ficha de Cristina Park tem CEP 75652-682.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "A planta numera as quadras em círculos. A numeração das faces do IBGE é independente."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0094 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000094/A3_521380605000094_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparar os rótulos no entorno da Avenida Central."
+        },
+        {
+          "titulo": "IBGE, Censo 2022, mapa do setor urbano 0134 de Morrinhos",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000134/A3_521380605000134_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces de referência (quadra/face) — 005/015, 020/001."
+        }
+      ]
+    },
+    {
       "via": "Rua JC-I",
       "bairro": "Condomínio Recanto das Araras",
       "cep": "75650-430",
@@ -4999,6 +5608,30 @@
     }
   ],
   "atos": [
+    {
+      "id": "lei-1467-1996",
+      "registro": "lei-1467-1996-a",
+      "arquivo": "fontes/leis/lei-1467-1996.pdf",
+      "url": "https://nucleoleg.s3.us-east-2.amazonaws.com/cliente/cm_morrinhos/1525/Lei-n-1467-96",
+      "pdf_camara_assinado": true,
+      "camara": "https://leis.morrinhos.go.leg.br/leis/1527/lei-1467-1996",
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=2427",
+      "referencia": "1996-12-12",
+      "numero": "1.467",
+      "artigo": "2º, alínea “a”",
+      "pagina": 1,
+      "bairro": "Jardim Portugal",
+      "anterior": null,
+      "atribuido": "Rua Carmindo Coelho Gouveia de Almeida",
+      "trecho": "Acesso à antiga MV-2 do Monte Verde, entre a BV-3 e a MV-2 na folha 0024 do IBGE",
+      "vinculo_postal": {
+        "nome": "Rua Carmindo Coelho G de Almeida",
+        "bairro": "Jardim Portugal",
+        "cep": "75652-466"
+      },
+      "tipo_alteracao": "Denominação",
+      "nota_ato": "O art. 1º situa a área no lugar denominado Cordeiro. O bairro postal Jardim Portugal consta na lista municipal e no CNEFE. O IBGE identifica o nome por extenso e o acesso à MV-2. A lista e os Correios abreviam Gouveia como G. O art. 3º prevê vigência na publicação, cuja data não foi confirmada por certidão."
+    },
     {
       "id": "lei-2980-2013",
       "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=877", "arquivo": "fontes/leis/lei-2980-2013.pdf",
