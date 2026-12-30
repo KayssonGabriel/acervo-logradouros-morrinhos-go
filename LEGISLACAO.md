@@ -8,6 +8,13 @@ Acervo de atos municipais que identificam, denominam ou renomeiam vias de Morrin
 
 O [relatório de revisão das leis e dos logradouros](REVISAO-LEIS.md) identifica os 77 arquivos legislativos recebidos, as duplicatas, as correções, as fontes complementares e os limites de cada ocorrência.
 
+## Rua 27 e Cemitério Municipal São Francisco de Assis
+
+- [Lei nº 3.149, de 22/10/2015](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b8870397bcbfefefec0fc0e6dd5697c2.pdf), art. 1º, p. 1. Situa o cemitério na Rua 27 em São Francisco de Assis. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=714) · [Cópia assinada](fontes/leis/apoio/lei-3149-2015-prefeitura.pdf).
+- [Lei nº 3.645, de 30/08/2021](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/39a8694e1e952509974124beba4bb526.pdf), art. 1º, p. 1. Altera a área da cessão e conserva a referência à Rua 27. [Ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=114) · [Cópia assinada](fontes/leis/apoio/lei-3645-2021-prefeitura.pdf).
+
+Os dois atos documentam o uso do endereço. A [pesquisa dos dois bairros](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) preserva as variantes encontradas nos mapas e distingue a Rua Belo Horizonte da planta atual da via ainda sem limites comprovados na Lei nº 64/1961. Não foi localizado ato que date a adoção do nome Domingos Ricardo de Souza no eixo da Rua 4.
+
 ## Avenida Tenente Santana e referências à primeira etapa da Vila Santos Dumont
 
 O art. 1º da [Lei nº 3.851, de 17/02/2023](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/cc0aadf05baca07ac47ad958738d3a0f.pdf#page=1) identifica a Avenida H no Setor Santos Dumont, 2ª Etapa. O art. 2º fixa a vigência na publicação, certificada em 02/03/2023. A [ficha da Prefeitura](https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=1202) e o exemplar assinado permanecem acessíveis. A [Lei nº 2.980/2013](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/a6e41f58368bf175c4b156ee9ac411df.pdf#page=1) situa a antiga H na rotatória da 101-B. A [folha 0027 do IBGE](https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000027/A3_521380605000027_MSU.pdf) permite acompanhar a avenida até a 102.

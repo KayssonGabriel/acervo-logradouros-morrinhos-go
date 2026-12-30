@@ -376,6 +376,12 @@ A Base de Faces do IBGE de 2022 registra a via como Rua Rodrigo Freitas de Morai
 
 Para retomar a conferência, falta uma fonte que identifique o trecho ou as faces atendidas pelo 75652-342 no Carmem Lúcia. O vínculo com o 75652-336 permanece em aberto.
 
+## São Francisco de Assis e Jardim América
+
+As [24 fichas examinadas](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) preservam o endereço dos Correios. A Rua 23 (75650-197), a Domingos Ricardo de Souza em São Francisco de Assis (75650-205) e a Rua 12 do Jardim América (75650-293) têm registro nas consultas arquivadas dos Correios. A comparação com a [lista municipal](https://morrinhos.go.gov.br/wp-content/uploads/2025/12/Morrinhos-09_12_2025_Ordem-de-Bairro.pdf) e os mapas mantém a 12 e a 16 do Jardim América separadas das homônimas da Vila Nova I.
+
+A consulta por Rua 4 passou a localizar a Domingos Ricardo de Souza em São Francisco de Assis e no Jardim América (75650-278). O CEP 75650-106 identifica a Rua 4 do Centro. As folhas de 2010 mostram os dois nomes nos trechos pesquisados. A transição entre os CEPs ainda precisa de uma fonte postal por face.
+
 ## Avenida Tenente Santana e pares de CEPs da Vila Santos Dumont
 
 A [Lei nº 3.851/2023](https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/cc0aadf05baca07ac47ad958738d3a0f.pdf#page=1) cita a segunda etapa. A busca por Avenida H e por Tenente Santana permite consultar [75654-328 na segunda etapa](fontes/ceps/correios-2026-11-25-consolidado.csv#L136) e [75654-226 na vila sem etapa indicada](fontes/ceps/correios-2026-11-25-consolidado.csv#L135). A antiga Avenida H aparece também nas listas municipais para o segundo código. Falta uma fonte que delimite as faces atendidas por cada CEP.

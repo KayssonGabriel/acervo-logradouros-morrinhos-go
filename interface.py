@@ -34,7 +34,12 @@ PDFS_LOCAIS = {
     for ato in ATOS_CATALOGADOS
     if re.fullmatch(r'fontes/leis/lei-[0-9]+-[0-9]{4}\.pdf', ato['arquivo'])
 }
-PDFS_LOCAIS['/fontes/mapas/521380605000029.pdf'] = RAIZ / 'fontes/mapas/521380605000029.pdf'
+PDFS_LOCAIS.update({
+    fonte['url']: RAIZ / 'fontes/mapas' / fonte['arquivo']
+    for fonte in FONTES_HISTORICAS.values()
+    if re.fullmatch(r'52138060500[0-9]{4}\.pdf', fonte.get('arquivo', ''))
+    and fonte.get('url') == '/fontes/mapas/' + fonte['arquivo']
+})
 ROTAS = {'/api/consulta', '/api/bairros', '/api/fontes'}
 TAMANHO_PAGINA = 20
 with (RAIZ / 'fontes/ceps/correios-2026-11-25-consolidado.csv').open(encoding='utf-8-sig', newline='') as arquivo:

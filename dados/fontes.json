@@ -1,6 +1,526 @@
 {
   "pesquisas_de_trecho": [
     {
+      "via": "Rua 27",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-170",
+      "nota_trecho": "As leis de 2015 e 2021 situam o Cemitério Municipal São Francisco de Assis na Rua 27. O IBGE acompanha a rua desde a Doutor Pedro Nunes, passando pela Rio de Janeiro, Porto Alegre e São Pedro, até a 33 e a lateral do cemitério. O CEP identifica a rua.",
+      "fontes": [
+        {
+          "titulo": "Lei nº 3.645/2021, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/39a8694e1e952509974124beba4bb526.pdf",
+          "pagina": 1,
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=114",
+          "nota": "Altera a área da cessão e mantém a referência à Rua 27."
+        },
+        {
+          "titulo": "Lei nº 3.149/2015, art. 1º",
+          "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b8870397bcbfefefec0fc0e6dd5697c2.pdf",
+          "pagina": 1,
+          "pdf_prefeitura_assinado": true,
+          "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=714",
+          "nota": "Situa o cemitério na Rua 27, em São Francisco de Assis."
+        },
+        {
+          "titulo": "IBGE, setor 0007 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "Malha entre as ruas 27, 26 e 33."
+        },
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        }
+      ]
+    },
+    {
+      "via": "Rua Camponesa",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-178",
+      "nota_trecho": "A Camponesa sai da Porto Alegre perto da 27, recebe a Independente e chega à 26. A planta da Prefeitura usa a grafia Camponeza.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0007 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "Malha entre as ruas 27, 26 e 33."
+        }
+      ]
+    },
+    {
+      "via": "Rua São Pedro",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-180",
+      "nota_trecho": "A São Pedro liga a 27 à 26, cruza a Independente e encontra a Rua 21. A Rua 33 fica ao sul.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0007 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "Malha entre as ruas 27, 26 e 33."
+        }
+      ]
+    },
+    {
+      "via": "Rua Independente",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-182",
+      "nota_trecho": "O IBGE registra Independente no eixo entre a Camponesa e o encontro da 27 com a 33. A planta usa Independência. A viela lateral não recebeu o CEP da rua por extensão.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0007 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "Malha entre as ruas 27, 26 e 33."
+        }
+      ]
+    },
+    {
+      "via": "Rua 33",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-184",
+      "nota_trecho": "A Rua 33 liga a 27 à 25, junto à 26 e à 34. No lado sul, separa as quadras censitárias 001 e 002 do setor 0041 das faces dos setores 0006 e 0007.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0007 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "Malha entre as ruas 27, 26 e 33."
+        },
+        {
+          "titulo": "IBGE, setor 0006 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000006/A3_521380605000006_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras junto à Porto Alegre e à Rua X."
+        },
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        }
+      ]
+    },
+    {
+      "via": "Rua 35",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-186",
+      "nota_trecho": "No setor 0041, a 35 acompanha a lateral da quadra 001 entre a 27 e a 25, junto ao cemitério. O IBGE identifica a 34 em outra face.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        }
+      ]
+    },
+    {
+      "via": "Rua 34",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-188",
+      "nota_trecho": "O IBGE situa a 34 entre a 33 e a 25, separando as quadras 001 e 002. A planta municipal imprime 34 junto à borda da vila onde o IBGE indica a 25. O limite postal permanece em aberto.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Conferir a indicação 34 no limite junto ao cemitério."
+        },
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        }
+      ]
+    },
+    {
+      "via": "Rua Horizonte",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-192",
+      "nota_trecho": "O IBGE situa a Horizonte entre a Independente e a 26. A planta da Prefeitura chama o trecho de Belo Horizonte. A ligação com a Rua Maestro Vicente José Vieira da Lei nº 64/1961 continua sem comprovação.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0007 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "Malha entre as ruas 27, 26 e 33."
+        }
+      ]
+    },
+    {
+      "via": "Rua 26",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-194",
+      "nota_trecho": "A Rua 26 acompanha a divisa dos setores censitários 0006 e 0007, da Doutor Pedro Nunes à 33. Cruza a Rio de Janeiro e a Porto Alegre e encontra a Camponesa e a Horizonte.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0006 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000006/A3_521380605000006_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras junto à Porto Alegre e à Rua X."
+        },
+        {
+          "titulo": "IBGE, setor 0007 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+          "pagina": 1,
+          "nota": "Malha entre as ruas 27, 26 e 33."
+        }
+      ]
+    },
+    {
+      "via": "Rua 24",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-196",
+      "nota_trecho": "A oeste da quadra 007, o IBGE registra Rua 24 e a planta municipal indica 24 de Outubro. A referência vale para o trecho que sai da Porto Alegre. A 24A da planta fica na outra lateral.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0006 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000006/A3_521380605000006_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras junto à Porto Alegre e à Rua X."
+        }
+      ]
+    },
+    {
+      "via": "Rua 23",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-197",
+      "nota_trecho": "A Rua 23 sai da Porto Alegre e encontra a X, a leste da quadra censitária 007. A planta municipal usa Rua 24A nesse lado. A lista dos Correios identifica Rua 23 em São Francisco de Assis.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0006 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000006/A3_521380605000006_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras junto à Porto Alegre e à Rua X."
+        }
+      ]
+    },
+    {
+      "via": "Rua Domingos Ricardo de Souza",
+      "bairro": "São Francisco de Assis",
+      "cep": "75650-205",
+      "nota_trecho": "O IBGE registra Rua Quatro na face sul entre a Maestro Vicente José Vieira e a Avenida C. O mapa de 2010 reúne os nomes. O CEP 75650-278 pertence ao Jardim América, além da Avenida C.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        },
+        {
+          "titulo": "IBGE, setor 0103 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000103/A3_521380605000103_MSU.pdf",
+          "pagina": 1,
+          "nota": "A face 014/003 fica do lado oposto ao setor 0041."
+        }
+      ]
+    },
+    {
+      "via": "Rua Domingos Ricardo de Souza",
+      "bairro": "Jardim América",
+      "cep": "75650-278",
+      "nota_trecho": "O mapa de 2010 associa a Rua 4 à Domingos Ricardo de Souza. No Jardim América, as faces de 2022 seguem da Avenida C à Avenida A, passando pelas ruas 15 e 14 e pela Avenida B. A divisa postal com São Francisco de Assis ainda exige confirmação.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0018 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre a Avenida B e a Barão do Rio Branco ou a Avenida A."
+        },
+        {
+          "titulo": "IBGE, setor 0104 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000104/A3_521380605000104_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre as avenidas B e C."
+        }
+      ]
+    },
+    {
+      "via": "Rua 6",
+      "bairro": "Jardim América",
+      "cep": "75650-284",
+      "nota_trecho": "No setor 0104, a Rua 6 liga a Avenida C à Rua 15, entre a Quatro e a 7. O cadastro também registra o número 6 no setor 0106. A ligação entre os dois trechos está em aberto.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0104 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000104/A3_521380605000104_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre as avenidas B e C."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparação das quadras junto à Vila Nova."
+        }
+      ]
+    },
+    {
+      "via": "Rua 7",
+      "bairro": "Jardim América",
+      "cep": "75650-286",
+      "nota_trecho": "A Rua 7 liga as avenidas C e A e cruza a 15, a Avenida B e a 14. Existem outras faces com o número 7 em direção à Vila Nova. A continuidade postal entre elas está em aberto.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0018 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre a Avenida B e a Barão do Rio Branco ou a Avenida A."
+        },
+        {
+          "titulo": "IBGE, setor 0104 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000104/A3_521380605000104_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre as avenidas B e C."
+        },
+        {
+          "titulo": "IBGE, setor 0074 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000074/A3_521380605000074_MSU.pdf",
+          "pagina": 1,
+          "nota": "Conferir os homônimos junto à Vila Nova."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces junto à Vila Nova e ao Setor Leste Universitário."
+        }
+      ]
+    },
+    {
+      "via": "Rua 9",
+      "bairro": "Jardim América",
+      "cep": "75650-288",
+      "nota_trecho": "No setor 0104, a 9 liga a Avenida C à 15, entre a 7 e a 10. No limite com a Vila Nova há outras faces identificadas como 9 ou Nove. Falta delimitar as faces do CEP.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0104 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000104/A3_521380605000104_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre as avenidas B e C."
+        },
+        {
+          "titulo": "IBGE, setor 0074 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000074/A3_521380605000074_MSU.pdf",
+          "pagina": 1,
+          "nota": "Conferir os homônimos junto à Vila Nova."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces junto à Vila Nova e ao Setor Leste Universitário."
+        }
+      ]
+    },
+    {
+      "via": "Rua 10",
+      "bairro": "Jardim América",
+      "cep": "75650-290",
+      "nota_trecho": "A 10 aparece junto à 14, à Avenida B, à 15 e à Avenida C. As faces do setor 0041 acompanham o lado sul da rua, junto às quadras 005 e 006.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0018 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre a Avenida B e a Barão do Rio Branco ou a Avenida A."
+        },
+        {
+          "titulo": "IBGE, setor 0104 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000104/A3_521380605000104_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre as avenidas B e C."
+        },
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        }
+      ]
+    },
+    {
+      "via": "Rua 11",
+      "bairro": "Jardim América",
+      "cep": "75650-292",
+      "nota_trecho": "A Rua 11 passa pelas avenidas C e B e alcança a 14 no setor 0041. O setor 0105 registra Onze perto da Boiadeira. Falta demonstrar se os dois traçados compartilham o CEP.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces junto à Vila Nova e ao Setor Leste Universitário."
+        }
+      ]
+    },
+    {
+      "via": "Rua 12",
+      "bairro": "Jardim América",
+      "cep": "75650-293",
+      "nota_trecho": "Os Correios registram Rua 12 no Jardim América. Nas faces examinadas dos setores 0105 e 0106, o cadastro de 2022 situa a Rua 12 na Vila Nova. Falta localizar uma quadra do CEP 75650-293. O CEP 75650-358 da Vila Nova I permanece separado.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces junto à Vila Nova e ao Setor Leste Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparação das quadras junto à Vila Nova."
+        }
+      ]
+    },
+    {
+      "via": "Rua 1",
+      "bairro": "Jardim América",
+      "cep": "75650-300",
+      "nota_trecho": "No setor 0018, a Rua 1 liga a Rua 14 à Barão do Rio Branco, entre a 13 de Maio e a 3. A planta da Prefeitura mostra o trecho entre as quadras municipais 1 e 2.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais 1 e 2."
+        },
+        {
+          "titulo": "IBGE, setor 0018 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre a Avenida B e a Barão do Rio Branco ou a Avenida A."
+        }
+      ]
+    },
+    {
+      "via": "Rua 5",
+      "bairro": "Jardim América",
+      "cep": "75650-302",
+      "nota_trecho": "A Rua 5 liga a 14 à Avenida A, entre as quadras municipais 4 e 5. O IBGE também registra o número 5 perto da Vila Nova. A cobertura postal dos dois lados da avenida segue em aberto.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Quadras municipais 4 e 5."
+        },
+        {
+          "titulo": "IBGE, setor 0018 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre a Avenida B e a Barão do Rio Branco ou a Avenida A."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces junto à Vila Nova e ao Setor Leste Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparação das quadras junto à Vila Nova."
+        }
+      ]
+    },
+    {
+      "via": "Rua 8",
+      "bairro": "Jardim América",
+      "cep": "75650-304",
+      "nota_trecho": "A Rua 8 aparece entre a 14 e a Avenida A. O IBGE registra também 8 e Oito em outros pontos junto à Vila Nova. A grafia por extenso não comprova que todas as faces pertençam ao mesmo CEP.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0018 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre a Avenida B e a Barão do Rio Branco ou a Avenida A."
+        },
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        },
+        {
+          "titulo": "IBGE, setor 0074 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000074/A3_521380605000074_MSU.pdf",
+          "pagina": 1,
+          "nota": "Conferir os homônimos junto à Vila Nova."
+        },
+        {
+          "titulo": "IBGE, setor 0105 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces junto à Vila Nova e ao Setor Leste Universitário."
+        },
+        {
+          "titulo": "IBGE, setor 0106 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+          "pagina": 1,
+          "nota": "Comparação das quadras junto à Vila Nova."
+        }
+      ]
+    },
+    {
+      "via": "Avenida A",
+      "bairro": "Jardim América",
+      "cep": "75650-308",
+      "nota_trecho": "A Avenida A acompanha a lateral das quadras do Jardim América entre a Rua 3 e a Rua 8 e continua ao sul. O IBGE registra também o Cordeiro no setor 0074. Falta delimitar a cobertura postal por face.",
+      "fontes": [
+        {
+          "titulo": "Planta municipal de Morrinhos, 2025",
+          "url": "https://morrinhos.go.gov.br/wp-content/uploads/2025/04/MORRINHOS-2025.pdf",
+          "pagina": 1,
+          "nota": "Limite leste das quadras numeradas de 3 a 7."
+        },
+        {
+          "titulo": "IBGE, setor 0018 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+          "pagina": 1,
+          "nota": "Quadras entre a Avenida B e a Barão do Rio Branco ou a Avenida A."
+        },
+        {
+          "titulo": "IBGE, setor 0041 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+          "pagina": 1,
+          "nota": "Faces ao sul da malha urbana dos dois bairros."
+        },
+        {
+          "titulo": "IBGE, setor 0074 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000074/A3_521380605000074_MSU.pdf",
+          "pagina": 1,
+          "nota": "Conferir os homônimos junto à Vila Nova."
+        }
+      ]
+    },
+    {
+      "via": "Rua 16",
+      "bairro": "Jardim América",
+      "cep": "75650-310",
+      "nota_trecho": "A lista municipal e os Correios registram Rua 16 no Jardim América. No setor 0074, os registros da 16 consultados no IBGE indicam Vila Nova ou Vila Nova II. Falta uma quadra vinculada ao CEP 75650-310. O CEP 75650-340 da Vila Nova I permanece separado.",
+      "fontes": [
+        {
+          "titulo": "IBGE, setor 0074 em 2022",
+          "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000074/A3_521380605000074_MSU.pdf",
+          "pagina": 1,
+          "nota": "Conferir os homônimos junto à Vila Nova."
+        }
+      ]
+    },
+    {
       "via": "Rua 5",
       "bairro": "Vila Santos Dumont",
       "cep": "75654-194",

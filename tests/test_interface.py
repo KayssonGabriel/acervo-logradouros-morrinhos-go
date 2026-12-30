@@ -120,6 +120,40 @@ class TestInterface(unittest.TestCase):
         self.assertEqual(oeste['historico_nomes'][0]['numero'], '506')
         self.assertNotEqual(oeste['trecho_id'], vila['trecho_id'])
 
+    def test_domingos_ricardo_na_rua_4_por_bairro(self):
+        for bairro, fim, setor in [('Jardim América', '278', '0018'), ('São Francisco de Assis', '205', '0041')]:
+            for termo in ['Rua 4', 'Rua Quatro', 'Rua Domingos Ricardo de Souza']:
+                ficha, = self.ler_json('/api/consulta', q=termo, bairro=bairro)['resultados']
+                self.assertEqual(ficha['cep_publicado'], '75650-' + fim)
+                uso, = ficha['nomes_historicos']
+                self.assertEqual((uso['nome'], uso['ano']), ('Rua 4', 2010))
+                self.assertEqual(uso['url'], '/fontes/mapas/52138060500' + setor + '.pdf')
+                self.assertFalse(ficha['historico_nomes'])
+            with urlopen(self.url + uso['url'], timeout=5) as pdf:
+                self.assertEqual(pdf.read(5), b'%PDF-')
+
+    def test_variantes_da_planta_em_sao_francisco_sem_criar_ato(self):
+        for termo, fim in [('Rua 24-A', '197'), ('Rua 24 de Outubro', '196'), ('Rua Camponeza', '178'),
+                           ('Rua Independência', '182'), ('Rua Belo Horizonte', '192')]:
+            fichas = self.ler_json('/api/consulta', q=termo, bairro='São Francisco de Assis')['resultados']
+            postal, = [f for f in fichas if f['cep_publicado']]
+            self.assertEqual(postal['cep_publicado'], '75650-' + fim)
+            self.assertEqual(postal['nomes_historicos'][0]['tipo_fonte'], 'planta municipal')
+            self.assertFalse(postal['historico_nomes'])
+            if fim == '192':
+                self.assertIn('64/1961', postal['nota_trecho'])
+                self.assertTrue(any(not f['cep_publicado'] for f in fichas))
+
+    def test_rua_27_e_homonimos_do_jardim_america(self):
+        via, = self.ler_json('/api/consulta', q='75650-170')['resultados']
+        self.assertEqual({f['ficha_prefeitura'].split('=')[-1] for f in via['fontes_de_trecho']
+                          if f.get('pdf_prefeitura_assinado')}, {'114', '714'})
+        for fim, outro in [('293', '358'), ('310', '340')]:
+            ficha, = self.ler_json('/api/consulta', q='75650-' + fim)['resultados']
+            self.assertEqual(ficha['bairro'], 'Jardim América')
+            self.assertIn('75650-' + outro, ficha['nota_trecho'])
+            self.assertFalse(ficha['historico_nomes'])
+
     def test_avenida_h_identifica_tenente_santana_sem_unificar_ceps(self):
         por_nome = self.ler_json('/api/consulta', q='Avenida H')['resultados']
         self.assertEqual({v['cep_publicado'] for v in por_nome if 'Tenente Santana' in v['nome_postal_publicado']},

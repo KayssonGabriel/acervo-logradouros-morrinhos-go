@@ -1,6 +1,196 @@
 {
   "fontes": [
     {
+      "id": "ibge-0018-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0018 de Morrinhos",
+      "url": "/fontes/mapas/521380605000018.pdf",
+      "arquivo": "521380605000018.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "efe48f05d05aee50ddb79c611860d0b2f16d746d33ed4b70ca426ef0c6a66c89",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000018/A4/521380605000018.pdf"
+    },
+    {
+      "id": "ibge-0041-2010",
+      "titulo": "IBGE, Censo 2010, mapa do setor 0041 de Morrinhos",
+      "url": "/fontes/mapas/521380605000041.pdf",
+      "arquivo": "521380605000041.pdf",
+      "publicacao": "2010",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "852d6b8cf4a40079eeee22978c1f6b9cda0fd99d9da394ce877ba4a500d0d20c",
+      "url_origem": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2010/mapas_e_descritivos_de_setores_censitarios/GO/5213806.zip",
+      "caminho_no_zip": "5213806/MSU/521380605000041/A3/521380605000041.pdf"
+    },
+    {
+      "id": "ibge-0006-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0006 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000006/A3_521380605000006_MSU.pdf",
+      "arquivo": "A3_521380605000006_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6e92041499a4177e03479e85be3fe0480c3ebe083fdcf97136ac3388cf3bd463"
+    },
+    {
+      "id": "ibge-0007-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0007 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000007/A3_521380605000007_MSU.pdf",
+      "arquivo": "A3_521380605000007_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "f6d629db09c081ceddc163b272ba8f65a1c126f860eed238aa65516114653a9d"
+    },
+    {
+      "id": "ibge-0018-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0018 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000018/A3_521380605000018_MSU.pdf",
+      "arquivo": "A3_521380605000018_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "6f06b2aa9dddb939a7f2f6396305a6fc57112003c7b04cf49bbfecea088898dd"
+    },
+    {
+      "id": "ibge-0041-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0041 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000041/A3_521380605000041_MSU.pdf",
+      "arquivo": "A3_521380605000041_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "af6172861e7e6e55bce16b8b6318f4c353397491db7bc0a58407e2f158afc2f9"
+    },
+    {
+      "id": "ibge-0074-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0074 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000074/A3_521380605000074_MSU.pdf",
+      "arquivo": "A3_521380605000074_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "40be16f004686371044c5488d79300c278ac60efc91ce6eeb47805d38e4be580"
+    },
+    {
+      "id": "ibge-0103-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0103 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000103/A3_521380605000103_MSU.pdf",
+      "arquivo": "A3_521380605000103_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "cf2334b35c9b8fd141d39975159aa72da6354bc55381d4d4dcb6b23ece68b819"
+    },
+    {
+      "id": "ibge-0104-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0104 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000104/A3_521380605000104_MSU.pdf",
+      "arquivo": "A3_521380605000104_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "5d2e92d29f48a189410e2b42c45189b98c43762aa9b66b75f696a803f21bd058"
+    },
+    {
+      "id": "ibge-0105-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0105 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000105/A3_521380605000105_MSU.pdf",
+      "arquivo": "A3_521380605000105_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "da47ad4423d53f69690419d174405904e171c485ed1e7de49eb8b74a62c6fe8b"
+    },
+    {
+      "id": "ibge-0106-2022",
+      "titulo": "IBGE, Censo 2022, mapa do setor urbano 0106 de Morrinhos",
+      "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000106/A3_521380605000106_MSU.pdf",
+      "arquivo": "A3_521380605000106_MSU.pdf",
+      "publicacao": "2022",
+      "tipo": "mapa censitário",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "602b45ac2f6d1555d9552ddd48d133bd7a3aea066c92ebd1307cbeac02daa47c"
+    },
+    {
+      "id": "lei-3149-2015-prefeitura",
+      "titulo": "Lei nº 3.149/2015, referência ao cemitério na Rua 27",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/b8870397bcbfefefec0fc0e6dd5697c2.pdf",
+      "arquivo": "lei-3149-2015-prefeitura.pdf",
+      "publicacao": "2015",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "3f2b0544839ca82e1e9df62e9990a837b9664334a0ae572c8a38b64129ad2a08",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=714"
+    },
+    {
+      "id": "lei-3645-2021-prefeitura",
+      "titulo": "Lei nº 3.645/2021, referência ao cemitério na Rua 27",
+      "url": "https://nucleogov.s3.us-east-2.amazonaws.com/pf_morrinhos/outros/39a8694e1e952509974124beba4bb526.pdf",
+      "arquivo": "lei-3645-2021-prefeitura.pdf",
+      "publicacao": "2021",
+      "tipo": "lei municipal",
+      "paginas": [
+        1,
+        1
+      ],
+      "jurisdicao": "Morrinhos, Goiás (IBGE 5213806)",
+      "sha256": "4ef51fb32b4839f332a859164fdae0c5647155555af9428b53774a03c7be3fc0",
+      "pdf_prefeitura_assinado": true,
+      "ficha_prefeitura": "https://acessoainformacao.morrinhos.go.gov.br/legislacao/lei/id=114"
+    },
+    {
       "id": "ibge-0025-2022",
       "titulo": "IBGE, Censo 2022, mapa do setor urbano 0025 de Morrinhos",
       "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/GO/5213806/52138060500/MSU/521380605000025/A3_521380605000025_MSU.pdf",
@@ -1358,6 +1548,118 @@
     }
   ],
   "ocorrencias_conferidas": [
+    {
+      "id": "grafia-mapa-75650-178",
+      "nome": "Rua Camponeza",
+      "localidade": "São Francisco de Assis",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua Camponesa",
+      "vinculo_postal": {
+        "nome": "Rua Camponesa",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-178"
+      },
+      "nota_vinculo": "A planta usa “R. Camponeza” na ligação da Rua Porto Alegre com a 26, junto à Independência. O IBGE e os Correios registram Camponesa."
+    },
+    {
+      "id": "grafia-mapa-75650-182",
+      "nome": "Rua Independência",
+      "localidade": "São Francisco de Assis",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua Independente",
+      "vinculo_postal": {
+        "nome": "Rua Independente",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-182"
+      },
+      "nota_vinculo": "Na planta, a Independência sai da Camponeza, cruza a São Pedro e alcança a 27 junto à 33. A folha 0007 do IBGE identifica o mesmo percurso como Independente."
+    },
+    {
+      "id": "grafia-mapa-75650-192",
+      "nome": "Rua Belo Horizonte",
+      "localidade": "São Francisco de Assis",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua Horizonte",
+      "vinculo_postal": {
+        "nome": "Rua Horizonte",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-192"
+      },
+      "nota_vinculo": "A planta usa Belo Horizonte entre a Independência e a Rua 26. O IBGE identifica a mesma transversal como Horizonte, entre a Camponesa e a São Pedro. A Lei nº 64/1961 não indica bairro nem cruzamentos. Não há prova de que a lei se refira a este trecho."
+    },
+    {
+      "id": "grafia-mapa-75650-196",
+      "nome": "Rua 24 de Outubro",
+      "localidade": "São Francisco de Assis",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua 24",
+      "vinculo_postal": {
+        "nome": "Rua 24",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-196"
+      },
+      "nota_vinculo": "Na planta, o ramo oeste da quadra triangular ao sul da Rua Porto Alegre leva o nome 24 de Outubro. O IBGE identifica esse lado como Rua 24. A correspondência se limita ao segmento junto à quadra censitária 007."
+    },
+    {
+      "id": "grafia-mapa-75650-197",
+      "nome": "Rua 24A",
+      "localidade": "São Francisco de Assis",
+      "fonte_id": "planta-morrinhos-2025",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2025,
+      "nome_correspondente": "Rua 23",
+      "vinculo_postal": {
+        "nome": "Rua 23",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-197"
+      },
+      "nota_vinculo": "A planta marca 24A no lado leste da quadra triangular entre a Porto Alegre e a Rua X, junto à Rua 25. As faces 007/002 e 008/004 do setor 0006 identificam esse lado como Rua 23. A Rua 25-A fica do outro lado da Porto Alegre."
+    },
+    {
+      "id": "grafia-mapa-75650-205",
+      "nome": "Rua 4",
+      "localidade": "São Francisco de Assis",
+      "fonte_id": "ibge-0041-2010",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2010,
+      "nome_correspondente": "Rua Domingos Ricardo de Souza",
+      "vinculo_postal": {
+        "nome": "Rua Domingos Ricardo de Souza",
+        "bairro": "São Francisco de Assis",
+        "cep": "75650-205"
+      },
+      "nota_vinculo": "A folha 0041 de 2010 identifica Domingos Ricardo de Souza ou Rua 4 no lado sul entre a Maestro Vicente José Vieira e a Avenida C. Em 2022, o IBGE registra Rua Quatro na face 004/006 de São Francisco de Assis. A fonte cartográfica não informa a data da mudança de nome."
+    },
+    {
+      "id": "grafia-mapa-75650-278",
+      "nome": "Rua 4",
+      "localidade": "Jardim América",
+      "fonte_id": "ibge-0018-2010",
+      "pagina": 1,
+      "pagina_correspondencia": 1,
+      "ano": 2010,
+      "nome_correspondente": "Rua Domingos Ricardo de Souza",
+      "vinculo_postal": {
+        "nome": "Rua Domingos Ricardo de Souza",
+        "bairro": "Jardim América",
+        "cep": "75650-278"
+      },
+      "nota_vinculo": "A folha 0018 de 2010 identifica Domingos Ricardo de Souza ou Rua 4 entre as avenidas B e A, passando pela Rua 14. O cadastro de 2010 registra os dois nomes também no setor 0019. O vínculo se limita ao Jardim América e não altera a Rua 4 do Centro."
+    },
     {
       "id": "vila-bela-rua-21-ibge-2010",
       "nome": "Rua 21",

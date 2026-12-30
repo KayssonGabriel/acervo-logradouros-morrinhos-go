@@ -2,7 +2,7 @@
 
 **984 fichas postais em 89 grupos de bairro ou localidade.** Uma via pode ter vários CEPs. A fila inclui serviços e áreas de cobertura. O cadastro sem bairro informado permanece separado.
 
-[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
+[Planejamento](PLANO.md) · [Inventário completo em CSV](INVENTARIO-HISTORICO.csv) · [Pesquisa do Centro](HISTORICO-CENTRO.md) · [Pesquisa do Setor Oeste](HISTORICO-SETOR-OESTE.md) · [Pesquisa do Setor Aeroporto](HISTORICO-SETOR-AEROPORTO.md) · [Vila Bela e Vila Nunes](HISTORICO-VILA-BELA-E-VILA-NUNES.md) · [Vila Santos Dumont e segunda etapa](HISTORICO-VILA-SANTOS-DUMONT.md) · [São Francisco de Assis e Jardim América](HISTORICO-SAO-FRANCISCO-E-JARDIM-AMERICA.md) · [Pendências de CEP](PENDENCIAS-CEP.md)
 
 Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conserva as demais pistas, as fontes e o identificador do trecho. Uma menção no mapa pode ser apenas uma comparação. A triagem inicial indica que estes critérios não encontraram pista específica. Isso não permite concluir que o nome nunca mudou.
 
@@ -10,11 +10,11 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 |---|---:|---|
 | Registro especial | 4 | Conferir a abrangência postal separadamente das leis de vias. |
 | Lei da via | 7 | Delimitar o percurso na data do ato e confrontar com o bairro postal. |
-| Nome em fonte | 11 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
-| Nota territorial | 117 | Verificar a continuidade da via na planta e no limite de bairro. |
+| Nome em fonte | 18 | Procurar o ato de denominação ou de mudança pelos dois nomes. |
+| Nota territorial | 134 | Verificar a continuidade da via na planta e no limite de bairro. |
 | Variante postal | 29 | Comparar edições e conferir se a lei trata do mesmo trecho. |
-| Menção no mapa | 285 | Ler o recorte e distinguir a via de uma referência do entorno. |
-| Triagem inicial | 531 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
+| Menção no mapa | 284 | Ler o recorte e distinguir a via de uma referência do entorno. |
+| Triagem inicial | 508 | Pesquisar o nome e as variantes na planta original e nos atos municipais. |
 
 ## Fila por bairro
 
@@ -27,8 +27,8 @@ Cada ficha entra na primeira categoria aplicável, na ordem abaixo. O CSV conser
 | Vila Nunes | 10 | 0 | 10 | 0 | 0 |
 | Vila Santos Dumont | 40 | 0 | 40 | 0 | 0 |
 | Vila Santos Dumont II | 14 | 0 | 14 | 0 | 0 |
-| São Francisco de Assis | 27 | 2 | 14 | 11 | 0 |
-| Jardim América | 18 | 0 | 6 | 12 | 0 |
+| São Francisco de Assis | 27 | 8 | 19 | 0 | 0 |
+| Jardim América | 18 | 1 | 17 | 0 | 0 |
 | Aldeia dos Pomares | 1 | 0 | 1 | 0 | 0 |
 | Barra do Cordeiro | 12 | 0 | 3 | 9 | 0 |
 | Condomínio Recanto das Araras | 7 | 0 | 0 | 7 | 0 |
@@ -135,7 +135,7 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-100 | Rua Sergipe | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sergipe) |
 | 75650-102 | Passagem de Pedestre | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#passagem-pedestre-centro) |
 | 75650-104 | Rua 2 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-2-centro) |
-| 75650-106 | Rua 4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-4-centro) |
+| 75650-106 | Rua 4 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-4-centro) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 | 75650-108 | Rua Tiradentes | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#tiradentes-centro) |
 | 75650-110 | Rua Piauí | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#acude-juncao) |
 | 75650-112 | Rua 5 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#centro-rua-5) |
@@ -329,27 +329,27 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 
 | CEP | Nome postal | Classificação | Pistas | Mapa |
 |---|---|---|---|---|
-| 75650-170 | Rua 27 | Triagem inicial | — | — |
+| 75650-170 | Rua 27 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 | 75650-172 | Rua Doutor Pedro Nunes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-e-avenida-pedro-nunes) |
 | 75650-174 | Rua Rio de Janeiro | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-rio-de-janeiro) |
 | 75650-176 | Rua Porto Alegre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#porto-alegre) |
-| 75650-178 | Rua Camponesa | Triagem inicial | — | — |
-| 75650-180 | Rua São Pedro | Triagem inicial | — | — |
-| 75650-182 | Rua Independente | Triagem inicial | — | — |
-| 75650-184 | Rua 33 | Triagem inicial | — | — |
-| 75650-186 | Rua 35 | Triagem inicial | — | — |
-| 75650-188 | Rua 34 | Triagem inicial | — | — |
+| 75650-178 | Rua Camponesa | Nome em fonte | Rua Camponeza | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
+| 75650-180 | Rua São Pedro | Nota territorial | — | — |
+| 75650-182 | Rua Independente | Nome em fonte | Rua Independência | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
+| 75650-184 | Rua 33 | Nota territorial | — | — |
+| 75650-186 | Rua 35 | Nota territorial | — | — |
+| 75650-188 | Rua 34 | Nota territorial | — | — |
 | 75650-190 | Rua 21 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#ruas-20-21-bairros) |
-| 75650-192 | Rua Horizonte | Triagem inicial | — | — |
-| 75650-194 | Rua 26 | Triagem inicial | — | — |
-| 75650-196 | Rua 24 | Triagem inicial | — | — |
-| 75650-197 | Rua 23 | Triagem inicial | — | — |
+| 75650-192 | Rua Horizonte | Nome em fonte | Rua Belo Horizonte | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
+| 75650-194 | Rua 26 | Nota territorial | — | — |
+| 75650-196 | Rua 24 | Nome em fonte | Rua 24 de Outubro | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
+| 75650-197 | Rua 23 | Nome em fonte | Rua 24A | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 | 75650-198 | Rua 25 | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-da-lavanderia) |
 | 75650-199 | Rua 25-A | Variante postal | RUA 25A | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-da-lavanderia) |
 | 75650-200 | Praça da Lavanderia | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-da-lavanderia) |
 | 75650-202 | Rua Major Evaristo Frauzino | Lei da via | lei-95-1973 · Rua São Miguel | [1](pesquisa-cartografica/trechos-em-pesquisa.html#evaristo-frauzino) |
 | 75650-204 | Rua X | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#bom-retiro) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-esperanca-sao-francisco) |
-| 75650-205 | Rua Domingos Ricardo de Souza | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-esperanca-sao-francisco) |
+| 75650-205 | Rua Domingos Ricardo de Souza | Nome em fonte | Rua 4 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-esperanca-sao-francisco) [2](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 | 75650-206 | Rua 7 de Setembro Ramal B | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-vieira) [2](pesquisa-cartografica/trechos-em-pesquisa.html#rua-sete-de-setembro-ramais) |
 | 75650-208 | Rua Caraíba | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-esperanca-sao-francisco) |
 | 75650-210 | Viela Porto Alegre | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#porto-alegre) [2](pesquisa-cartografica/trechos-em-pesquisa.html#praca-jose-vieira) |
@@ -365,20 +365,20 @@ Os links numéricos abrem os artigos que mencionam o CEP no caderno cartográfic
 | 75650-272 | Rua 13 de Maio | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#rua-13-de-maio) |
 | 75650-274 | Rua Coronel João Lopes Zedes | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#joao-lopes-zedes) |
 | 75650-276 | Rua Minervino Quintino Martins | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#maestro-minervino) |
-| 75650-278 | Rua Domingos Ricardo de Souza | Triagem inicial | — | — |
+| 75650-278 | Rua Domingos Ricardo de Souza | Nome em fonte | Rua 4 | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 | 75650-282 | Rua 2 | Variante postal | Avenida 2 | — |
-| 75650-284 | Rua 6 | Triagem inicial | — | — |
-| 75650-286 | Rua 7 | Triagem inicial | — | — |
-| 75650-288 | Rua 9 | Triagem inicial | — | — |
-| 75650-290 | Rua 10 | Triagem inicial | — | — |
-| 75650-292 | Rua 11 | Triagem inicial | — | — |
-| 75650-293 | Rua 12 | Triagem inicial | — | — |
-| 75650-300 | Rua 1 | Triagem inicial | — | — |
-| 75650-302 | Rua 5 | Triagem inicial | — | — |
-| 75650-304 | Rua 8 | Triagem inicial | — | — |
+| 75650-284 | Rua 6 | Nota territorial | — | — |
+| 75650-286 | Rua 7 | Nota territorial | — | — |
+| 75650-288 | Rua 9 | Nota territorial | — | — |
+| 75650-290 | Rua 10 | Nota territorial | — | — |
+| 75650-292 | Rua 11 | Nota territorial | — | — |
+| 75650-293 | Rua 12 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
+| 75650-300 | Rua 1 | Nota territorial | — | — |
+| 75650-302 | Rua 5 | Nota territorial | — | — |
+| 75650-304 | Rua 8 | Nota territorial | — | — |
 | 75650-306 | Rua Barão do Rio Branco | Menção no mapa | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#barao-rio-branco) [2](pesquisa-cartografica/trechos-em-pesquisa.html#jardim-america-rua-14) |
-| 75650-308 | Avenida A | Triagem inicial | — | — |
-| 75650-310 | Rua 16 | Triagem inicial | — | — |
+| 75650-308 | Avenida A | Nota territorial | — | — |
+| 75650-310 | Rua 16 | Nota territorial | — | [1](pesquisa-cartografica/trechos-em-pesquisa.html#sao-francisco-e-jardim-america) |
 
 ### Aldeia dos Pomares
 
